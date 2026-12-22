@@ -1,0 +1,20 @@
+{
+  "title": "Journal Repository of Muhammad Hamza Mubarak",
+  "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
+  "url": "https://hamza-mubk.github.io/Journal-Repository/",
+  "generated": "2026-12-22T04:37:19Z",
+  "license": "CC0-1.0 (metadata); article texts keep their own licences",
+  "author": {
+    "name": "Muhammad Hamza Mubarak",
+    "given_name": "Muhammad Hamza",
+    "family_name": "Mubarak",
+    "affiliation": "Faculty of Medicine, Universitas Islam Indonesia",
+    "affiliation_ror": "https://ror.org/000pmrk50",
+    "location": "Yogyakarta, Indonesia",
+    "orcid": "0000-0001-5329-4442",
+    "openalex_id": "A5071742215",
+    "researchgate": "https://www.researchgate.net/profile/Muhammad-Hamza-Mubarak"
+  },
+  "count": 0,
+  "works": []
+}

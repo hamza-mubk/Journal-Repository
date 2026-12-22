@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; API | Journal Repository</title>
+<meta name="description" content="Machine-readable data for Journal Repository of Muhammad Hamza Mubarak">
+<link rel="canonical" href="https://hamza-mubk.github.io/Journal-Repository/data.html">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="generator" content="Journal-Repository static builder">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="New articles" href="https://hamza-mubk.github.io/Journal-Repository/feed.xml">
+<link rel="alternate" type="text/plain" title="LLM index" href="https://hamza-mubk.github.io/Journal-Repository/llms.txt">
+<link rel="sitemap" type="application/xml" href="https://hamza-mubk.github.io/Journal-Repository/sitemap.xml">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Journal Repository<small>Muhammad Hamza Mubarak</small></a>
+<nav><a href="index.html">Articles</a><a href="about.html">About</a><a href="data.html">Data &amp; API</a></nav>
+</div></header>
+<main class="wrap"><article class="paper">
+<h1>Data &amp; API</h1>
+<p>All data on this site is static and free to use without a key. The metadata is released under CC0. Open-access PDFs and full texts keep the licence their journal gave them, shown on each article page.</p>
+<div class="cite"><span><a href="api/works.json">api/works.json</a></span>All articles with full metadata, abstracts, references and citations, as one JSON document.</div><div class="cite"><span><a href="api/works.jsonl">api/works.jsonl</a></span>The same records, one JSON object per line.</div><div class="cite"><span><a href="api/works.json">api/works/{openalex_id}.json</a></span>One article (also at articles/{slug}/article.json).</div><div class="cite"><span><a href="api/works.csl.json">api/works.csl.json</a></span>CSL-JSON for Zotero, Mendeley and citation processors.</div><div class="cite"><span><a href="api/works.bib">api/works.bib</a></span>BibTeX for LaTeX and reference managers.</div><div class="cite"><span><a href="api/works.ris">api/works.ris</a></span>RIS for EndNote and reference managers.</div><div class="cite"><span><a href="feed.xml">feed.xml</a></span>Atom feed of new articles.</div><div class="cite"><span><a href="llms.txt">llms.txt</a></span>Short index of the site for language models.</div><div class="cite"><span><a href="llms-full.txt">llms-full.txt</a></span>Every article&#x27;s metadata, abstract, references and open full text in one plain-text file.</div><div class="cite"><span><a href="sitemap.xml">sitemap.xml</a></span>All pages and PDFs for crawlers.</div><div class="cite"><span><a href="api/works.json">articles/{slug}/index.md</a></span>Each article as Markdown.</div>
+<section class="block"><h2>Example</h2><pre>curl -s https://hamza-mubk.github.io/Journal-Repository/api/works.json | jq '.works[] | {title, doi, journal, publication_date}'</pre></section>
+</article></main>
+<footer><div class="wrap">
+<p>Updated automatically on 22 December 2026, 04:37 UTC from OpenAlex, Crossref and ORCID. Each article links to its version of record through its DOI; please cite the published version.</p>
+<p class="machine">Machine-readable: <a href="api/works.json">works.json</a><a href="api/works.jsonl">works.jsonl</a><a href="api/works.bib">BibTeX</a><a href="api/works.ris">RIS</a><a href="api/works.csl.json">CSL-JSON</a><a href="feed.xml">Atom feed</a><a href="llms.txt">llms.txt</a><a href="llms-full.txt">llms-full.txt</a><a href="sitemap.xml">sitemap.xml</a></p>
+<p><a href="https://github.com/hamza-mubk/Journal-Repository">Source on GitHub</a></p>
+</div></footer>
+</body></html>

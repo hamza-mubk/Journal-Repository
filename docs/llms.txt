@@ -1,0 +1,15 @@
+# Journal Repository of Muhammad Hamza Mubarak
+
+> Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.
+
+Author: Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Faculty of Medicine, Universitas Islam Indonesia.
+All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12-22.
+
+## Data
+
+- [All articles as JSON](https://hamza-mubk.github.io/Journal-Repository/api/works.json): metadata, abstracts, references, citations in APA/Vancouver/MLA/Harvard/BibTeX/RIS
+- [Full text for language models](https://hamza-mubk.github.io/Journal-Repository/llms-full.txt): every article in plain text
+- [BibTeX](https://hamza-mubk.github.io/Journal-Repository/api/works.bib), [RIS](https://hamza-mubk.github.io/Journal-Repository/api/works.ris), [CSL-JSON](https://hamza-mubk.github.io/Journal-Repository/api/works.csl.json)
+
+## Articles
+

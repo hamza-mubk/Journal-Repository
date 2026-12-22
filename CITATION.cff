@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the individual articles by their DOI. To cite this repository itself, use the metadata below."
+title: "Journal Repository of Muhammad Hamza Mubarak"
+type: dataset
+authors:
+  - given-names: "Muhammad Hamza"
+    family-names: "Mubarak"
+    affiliation: "Faculty of Medicine, Universitas Islam Indonesia"
+    orcid: "https://orcid.org/0000-0001-5329-4442"
+url: "https://hamza-mubk.github.io/Journal-Repository/"
+repository-code: "https://github.com/hamza-mubk/Journal-Repository"
+license: CC0-1.0
+keywords:
+  - medicine
+  - journal articles
+  - open access
