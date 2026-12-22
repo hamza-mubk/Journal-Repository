@@ -447,6 +447,7 @@
   "references": [
     {
       "doi": "10.1016/j.tig.2015.10.007",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Moyra Lawrence",
@@ -483,6 +484,7 @@
     },
     {
       "doi": "10.3389/fimmu.2019.00705",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Michael G. Dorrington",
@@ -514,6 +516,7 @@
     },
     {
       "doi": "10.1016/j.cell.2016.09.034",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Boris Novakovic",
@@ -665,6 +668,7 @@
     },
     {
       "doi": "10.1038/ni.3306",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Christopher K Glass",
@@ -696,6 +700,7 @@
     },
     {
       "doi": "10.3389/fimmu.2018.02542",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ekaterini Platanitis",
@@ -727,6 +732,7 @@
     },
     {
       "doi": "10.1084/jem.20151764",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "David Langlais",
@@ -763,6 +769,7 @@
     },
     {
       "doi": "10.1038/s41392-024-01980-4",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lian Wang",
@@ -834,6 +841,7 @@
     },
     {
       "doi": "10.3389/fimmu.2019.01176",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Aleksandra Antonczyk",
@@ -895,6 +903,7 @@
     },
     {
       "doi": "10.1101/gad.256115.114",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mathieu Quesnel-Vallières",
@@ -936,6 +945,7 @@
     },
     {
       "doi": "10.1101/gad.257592.114",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Alessandra Mancino",
@@ -997,6 +1007,7 @@
     },
     {
       "doi": "10.3389/fimmu.2019.00228",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ellen V. Rothenberg",
@@ -1033,6 +1044,7 @@
     },
     {
       "doi": "10.1089/ars.2016.6691",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Joslyn M. Albright",
@@ -1084,6 +1096,7 @@
     },
     {
       "doi": "10.1155/2016/6591703",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Theodore S. Kapellos",
@@ -1115,6 +1128,7 @@
     },
     {
       "doi": "10.1016/j.immuni.2018.04.024",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Hiroyuki Hosokawa",
@@ -1176,6 +1190,7 @@
     },
     {
       "doi": "10.1093/nar/gkz093",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Baisong Lu",
@@ -1247,6 +1262,7 @@
     },
     {
       "doi": "10.1038/cr.2016.1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Susanne V Schmidt",
@@ -1338,6 +1354,7 @@
     },
     {
       "doi": "10.3390/genes11010110",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Carlos de la Calle-Fabregat",
@@ -1374,6 +1391,7 @@
     },
     {
       "doi": "10.1186/s13072-019-0279-4",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Koen F. Dekkers",
@@ -1420,6 +1438,7 @@
     },
     {
       "doi": "10.1111/imr.12943",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Adolfo B. Frias",
@@ -1461,6 +1480,7 @@
     },
     {
       "doi": "10.3389/fimmu.2022.1001201",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yilong Fang",
@@ -1562,6 +1582,7 @@
     },
     {
       "doi": "10.1007/s00018-024-05261-9",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Natalia Pinello",
@@ -1673,6 +1694,7 @@
     },
     {
       "doi": "10.3389/fimmu.2021.649572",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Takuya Yashiro",
@@ -1734,6 +1756,7 @@
     },
     {
       "doi": "10.1111/febs.70252",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Kenta Ishii",
@@ -1805,6 +1828,7 @@
     },
     {
       "doi": "10.1038/ni.3453",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ioana Visan"
@@ -1851,7 +1875,7 @@
     "Cytokine Signaling Pathways and Interactions"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "5",
   "year": 2025
 }

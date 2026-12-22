@@ -1,5 +1,5 @@
-1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316. https://doi.org/10.7717/peerj.17316
-2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453. https://doi.org/10.3390/ijms222111453
+1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316.
+2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453.
 3. Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249. https://doi.org/10.1186/s13287-020-01751-2
 4. Lebedenko, C. G., & Banerjee, I. A. (2021).
 5. Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40. https://doi.org/10.3390/biomimetics6020040
@@ -10,7 +10,7 @@
 10. Hosseinzadeh, H. (2025). Urinary System. In Fundamentals of Medicine for Biomedical Engineering (pp. 695-742). Cham: Springer Nature Switzerland.
 11. Valinsky, W. C. (2017). Functional characterization of transient receptor potential melastatin 7 (TRPM7) and renal epithelial anion currents. McGill University (Canada).
 12. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
-13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311. https://doi.org/10.1016/j.kint.2016.10.046
+13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311.
 14. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
 15. Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52. https://doi.org/10.1038/s41572-021-00284-z
 16. Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579. https://doi.org/10.1016/j.kint.2017.02.036
@@ -25,7 +25,7 @@
 25. Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692. https://doi.org/10.3390/biom9110692
 26. Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518. https://doi.org/10.1007/s00018-012-1189-9
 27. Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900. https://doi.org/10.1038/ki.2014.358
-28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture. https://doi.org/10.55677/ijcsmr/v5i10-08/2025
+28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture.
 29. Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172. https://doi.org/10.1038/cr.2009.5
 30. Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press. https://doi.org/10.1016/j.semcdb.2018.08.016
 31. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells. https://doi.org/10.1007/s00467-016-3339-z

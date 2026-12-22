@@ -49,37 +49,9 @@
   },
   {
     "id": "ref5",
-    "type": "article-journal",
-    "title": "Integration OF Medical Ethics From an Islamic Perspective on the Formation OF Professionalism in Medical Education: Literature Review",
-    "author": [
-      {
-        "family": "Amalia",
-        "given": "Rahmatul"
-      },
-      {
-        "family": "Julyani",
-        "given": "Sri"
-      },
-      {
-        "family": "Alwi",
-        "given": "Khidri"
-      }
-    ],
-    "container-title": "Journal of Asian-African Focus in Health",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    },
-    "volume": "4",
-    "issue": "1",
-    "page": "40-51",
-    "DOI": "10.71435/734649",
-    "URL": "https://doi.org/10.71435/734649",
-    "publisher": "ScieClouds Publishing",
-    "note": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124."
+    "type": "article",
+    "title": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref6",
@@ -620,28 +592,9 @@
   },
   {
     "id": "ref28",
-    "type": "article-journal",
-    "title": "ISLAMIC BIOETHICS IN THE TWENTY‐FIRST CENTURY",
-    "author": [
-      {
-        "family": "Ghaly",
-        "given": "Mohammed"
-      }
-    ],
-    "container-title": "Zygon: Journal of Religion and Science",
-    "issued": {
-      "date-parts": [
-        [
-          2013
-        ]
-      ]
-    },
-    "volume": "48",
-    "issue": "3",
-    "DOI": "10.1111/zygo.12021",
-    "URL": "https://doi.org/10.1111/zygo.12021",
-    "publisher": "Open Library of the Humanities",
-    "note": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935."
+    "type": "article",
+    "title": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref29",
@@ -657,19 +610,9 @@
   },
   {
     "id": "ref31",
-    "type": "monograph",
-    "title": "Islamic Ethics of Life",
-    "issued": {
-      "date-parts": [
-        [
-          2021
-        ]
-      ]
-    },
-    "DOI": "10.2307/j.ctv1fcf8kj",
-    "URL": "https://doi.org/10.2307/j.ctv1fcf8kj",
-    "publisher": "University of South Carolina Press",
-    "note": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008."
+    "type": "article",
+    "title": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref32",

@@ -520,6 +520,7 @@
   "references": [
     {
       "doi": "10.1002/ase.2419",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Geetika Ail",
@@ -598,6 +599,7 @@
     },
     {
       "doi": "10.1002/ase.2410",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lauren K. Bagian",
@@ -644,6 +646,7 @@
     },
     {
       "doi": "10.1002/ase.2520",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Joy Y. Balta",
@@ -700,6 +703,7 @@
     },
     {
       "doi": "10.1007/s12565-022-00664-7",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Balta J Y, Venne G, Noël G P J C. 10 tips on working with human body donors in medical training and research. Anatomical Science International,2022:97(3):307–312. https://doi.org/10.1007/s12565-022-00664-7"
@@ -712,6 +716,7 @@
     },
     {
       "doi": "10.1002/ase.1535",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Anthony C. Berman"
@@ -738,6 +743,7 @@
     },
     {
       "doi": "10.1002/ase.1543",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Paul A. Bruno",
@@ -799,6 +805,7 @@
     },
     {
       "doi": "10.1186/s12909-018-1358-0",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Hyung-Joo Chang",
@@ -845,6 +852,7 @@
     },
     {
       "doi": "10.1001/jama.2009.1387",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katherine C. Chretien"
@@ -871,6 +879,7 @@
     },
     {
       "doi": "10.1002/ar.25410",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jon Cornwall",
@@ -932,12 +941,14 @@
     },
     {
       "doi": "10.2196/58967",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Effects of the hidden curriculum in medical education: Scoping review. JMIR Medical Education,2024:10 e58967. https://doi.org/10.2196/58967"
     },
     {
       "doi": "10.1016/j.etiqe.2015.04.003",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "M.D. Elamrani",
@@ -979,6 +990,7 @@
     },
     {
       "doi": "10.1002/ase.1649",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sanjib Kumar Ghosh"
@@ -1005,6 +1017,7 @@
     },
     {
       "doi": "10.1002/ase.1836",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sanjib Kumar Ghosh",
@@ -1036,6 +1049,7 @@
     },
     {
       "doi": "10.1002/ase.1836",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sanjib Kumar Ghosh",
@@ -1067,6 +1081,7 @@
     },
     {
       "doi": "10.1016/j.surge.2013.07.004",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Theodoros I. Tosounidis",
@@ -1098,6 +1113,7 @@
     },
     {
       "doi": "10.1002/ase.2393",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Siti Nurma Hanim Hadie",
@@ -1144,6 +1160,7 @@
     },
     {
       "doi": "10.7326/m17-2058",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lisa Soleymani Lehmann",
@@ -1185,6 +1202,7 @@
     },
     {
       "doi": "10.1007/978-3-030-43283-6_23",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sabine Hildebrandt",
@@ -1216,6 +1234,7 @@
     },
     {
       "doi": "10.1097/acm.0000000000005901",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sabine Hildebrandt",
@@ -1252,6 +1271,7 @@
     },
     {
       "doi": "10.1177/23779608241274543",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Miwa Horiuchi-Hirose",
@@ -1288,6 +1308,7 @@
     },
     {
       "doi": "10.1002/ca.21223",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "D. Gareth Jones",
@@ -1319,6 +1340,7 @@
     },
     {
       "doi": "10.1002/ca.21223",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "D. Gareth Jones",
@@ -1350,6 +1372,7 @@
     },
     {
       "doi": "10.1002/ase.1816",
+      "doi_source": "printed",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -1369,6 +1392,7 @@
     },
     {
       "doi": "10.1002/ase.70171",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "David Gareth Jones"
@@ -1401,6 +1425,7 @@
     },
     {
       "doi": "10.1002/ase.90",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Thomas R. Gest",
@@ -1437,12 +1462,14 @@
     },
     {
       "doi": "10.1016/j.aegm.2025.03.004",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Knowledge, attitude, and perception of 'Cadaver as our First Teacher' among Phase 1 students in competencybased medical education. Annales de Chirurgie Plastique Esthétique / ScienceDirect,2025. https://doi.org/10.1016/j.aegm.2025.03.004"
     },
     {
       "doi": "10.1002/ase.1836",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sanjib Kumar Ghosh",
@@ -1474,6 +1501,7 @@
     },
     {
       "doi": "10.1186/s12909-025-06674-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Young Gyu Kwon",
@@ -1525,6 +1553,7 @@
     },
     {
       "doi": "10.1002/ca.20344",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Nirusha Lachman",
@@ -1556,6 +1585,7 @@
     },
     {
       "doi": "10.1002/ase.2380",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ilaisaane Foli Fakapulia",
@@ -1608,6 +1638,7 @@
     },
     {
       "doi": "10.1111/j.1365-2923.1996.tb00825.x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "D Field",
@@ -1639,6 +1670,7 @@
     },
     {
       "doi": "10.1186/s12909-023-04913-x",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ci Xin Ong",
@@ -1675,6 +1707,7 @@
     },
     {
       "doi": "10.1186/s12909-023-04913-x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ci Xin Ong",
@@ -1711,6 +1744,7 @@
     },
     {
       "doi": "10.1002/ar.10188",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lawrence J. Rizzolo"
@@ -1743,6 +1777,7 @@
     },
     {
       "doi": "10.1186/1472-6920-9-65",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Johanna Shapiro",
@@ -1799,6 +1834,7 @@
     },
     {
       "doi": "10.20529/ijme.2021.052",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "R Srivatsan"
@@ -1825,6 +1861,7 @@
     },
     {
       "doi": "10.1177/014107689809100307",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Aziz Sheikh"
@@ -1851,6 +1888,7 @@
     },
     {
       "doi": "10.1002/ase.1408",
+      "doi_source": "printed",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -1870,6 +1908,7 @@
     },
     {
       "doi": "10.1142/10118",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Goran Štrkalj",
@@ -1907,6 +1946,7 @@
     },
     {
       "doi": "10.1002/ca.22171",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Wiesława Klimek‐Piotrowska",
@@ -1943,6 +1983,7 @@
     },
     {
       "doi": "10.1007/978-3-319-08930-0_37",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Frederic W. Hafferty",
@@ -1974,6 +2015,7 @@
     },
     {
       "doi": "10.1002/ase.70177",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Bryn Bhalerao",
@@ -2020,6 +2062,7 @@
     },
     {
       "doi": "10.1186/s12909-025-07432-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Rana Elbeshbeishy",
@@ -2093,6 +2136,7 @@
     },
     {
       "doi": "10.1002/ase.1938",
+      "doi_source": "printed",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -2112,6 +2156,7 @@
     },
     {
       "doi": "10.1002/ca.22651",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Andreas Winkelmann"
@@ -2138,6 +2183,7 @@
     },
     {
       "doi": "10.2147/por.s321646",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Solomon Tesfaye",
@@ -2200,6 +2246,7 @@
     },
     {
       "doi": "10.2147/por.s321646",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Solomon Tesfaye",
@@ -2256,6 +2303,7 @@
     },
     {
       "doi": "10.1002/ca.24060",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Taylor B. Wyatt",
@@ -2292,6 +2340,7 @@
     },
     {
       "doi": "10.1002/ca.24060",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Taylor B. Wyatt",
@@ -2353,7 +2402,7 @@
     "Organ Donation and Transplantation"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",

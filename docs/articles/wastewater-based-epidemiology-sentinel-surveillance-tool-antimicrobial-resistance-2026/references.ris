@@ -197,17 +197,8 @@ EP  - i8
 N1  - As printed: Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8.
 ER  - 
 
-TY  - JOUR
-AU  - Ardila, Carlos M.
-AU  - González-Arroyave, Daniel
-AU  - Tobón, Sergio
-TI  - Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings
-JO  - PLOS ONE
-PY  - 2025
-VL  - 20
-IS  - 2
-DO  - 10.1371/journal.pone.0319460
-SP  - e0319460
+TY  - GEN
+TI  - Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460.
 N1  - As printed: Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460.
 ER  - 
 
@@ -754,22 +745,8 @@ SP  - 121989
 N1  - As printed: Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989.
 ER  - 
 
-TY  - JOUR
-AU  - Knight, Margaret E.
-AU  - Farkas, Kata
-AU  - Wade, Matthew
-AU  - Webster, Gordon
-AU  - Pass, Daniel A.
-AU  - Perry, William
-AU  - Kille, Peter
-AU  - Singer, Andrew
-AU  - Jones, Davey L.
-TI  - Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges
-JO  - Environment International
-PY  - 2025
-VL  - 195
-DO  - 10.1016/j.envint.2025.109260
-SP  - 109260
+TY  - GEN
+TI  - Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260.
 N1  - As printed: Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260.
 ER  - 
 
@@ -1075,20 +1052,8 @@ DO  - 10.1126/sciadv.aau9124
 N1  - As printed: Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124.
 ER  - 
 
-TY  - JOUR
-AU  - Pinamonti, Debora
-AU  - Vidic, Jasmina
-AU  - Maifreni, Michela
-AU  - Cossettini, Alessia
-AU  - Leguillier, Vincent
-AU  - Manzano, Marisa
-TI  - Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems
-JO  - Micromachines
-PY  - 2025
-VL  - 16
-IS  - 8
-DO  - 10.3390/mi16080934
-SP  - 934
+TY  - GEN
+TI  - Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934.
 N1  - As printed: Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934.
 ER  - 
 

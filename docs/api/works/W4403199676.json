@@ -817,6 +817,7 @@
   "references": [
     {
       "doi": "10.3322/caac.21754",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Angela N. Giaquinto",
@@ -878,6 +879,7 @@
     },
     {
       "doi": "10.1038/s41392-020-0150-x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Rui-Xue Huang",
@@ -909,6 +911,7 @@
     },
     {
       "doi": "10.3390/ijms24076834",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Léa Clusan",
@@ -950,6 +953,7 @@
     },
     {
       "doi": "10.1038/s41580-020-0218-z",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Madalena Tarsounas",
@@ -981,6 +985,7 @@
     },
     {
       "doi": "10.3390/cancers15194689",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Paulina Miziak",
@@ -1047,6 +1052,7 @@
     },
     {
       "doi": "10.1016/j.jacr.2021.04.021",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Debra L. Monticciolo",
@@ -1124,6 +1130,7 @@
     },
     {
       "doi": "10.3390/ijms232314672",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Dana Jurkovicova",
@@ -1165,6 +1172,7 @@
     },
     {
       "doi": "10.1186/s13045-022-01360-x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Shuangying Li",
@@ -1216,6 +1224,7 @@
     },
     {
       "doi": "10.3390/biology11060929",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Aleksandra Bożyk",
@@ -1257,6 +1266,7 @@
     },
     {
       "doi": "10.3390/ijms21165760",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Charu Kothari",
@@ -1293,6 +1303,7 @@
     },
     {
       "doi": "10.1093/humupd/dmz043",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Volkan Turan",
@@ -1324,6 +1335,7 @@
     },
     {
       "doi": "10.1002/cncr.32540",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yun Song",
@@ -1375,6 +1387,7 @@
     },
     {
       "doi": "10.3389/fonc.2022.880643",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Negesse Mekonnen",
@@ -1411,6 +1424,7 @@
     },
     {
       "doi": "10.1093/jnci/djaa023",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chunling Hu",
@@ -1497,6 +1511,7 @@
     },
     {
       "doi": "10.1158/0008-5472.can-22-1535",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Tzeh Keong Foo",
@@ -1528,6 +1543,7 @@
     },
     {
       "doi": "10.1542/peds.2022-056567",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jack L. Turban",
@@ -1569,6 +1585,7 @@
     },
     {
       "doi": "10.3390/jcm12062412",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Klaudia Katarzyna Brogowska",
@@ -1605,6 +1622,7 @@
     },
     {
       "doi": "10.1530/eje-21-0059",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Dorte Glintborg",
@@ -1646,6 +1664,7 @@
     },
     {
       "doi": "10.3390/ijms22084254",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Aida Dama",
@@ -1692,6 +1711,7 @@
     },
     {
       "doi": "10.1155/2020/8545643",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katarzyna Pogoda",
@@ -1748,6 +1768,7 @@
     },
     {
       "doi": "10.21873/anticanres.16241",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "IOANNIS A. VOUTSADAKIS",
@@ -1779,6 +1800,7 @@
     },
     {
       "doi": "10.3390/ijms23073754",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Tong Yi Jin",
@@ -1830,6 +1852,7 @@
     },
     {
       "doi": "10.1016/j.tjog.2023.11.012",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chia-Yu Chou",
@@ -1871,6 +1894,7 @@
     },
     {
       "doi": "10.1590/1414-431x20209794",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jia Cao",
@@ -1942,6 +1966,7 @@
     },
     {
       "doi": "10.20892/j.issn.2095-3941.2020.0177",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jiadong Zhou",
@@ -1983,6 +2008,7 @@
     },
     {
       "doi": "10.1080/15384101.2021.1966584",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Samrat Banerjee",
@@ -2014,6 +2040,7 @@
     },
     {
       "doi": "10.3390/ijms24010764",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Vera Loizzi",
@@ -2095,6 +2122,7 @@
     },
     {
       "doi": "10.3390/jcm12051855",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Anna Eleftheriades",
@@ -2156,6 +2184,7 @@
     },
     {
       "doi": "10.1210/clinem/dgaa073",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Richard J Santen",
@@ -2212,6 +2241,7 @@
     },
     {
       "doi": "10.1007/978-3-030-50224-9_2",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ashwin Somasundaram",
@@ -2248,6 +2278,7 @@
     },
     {
       "doi": "10.3390/cancers13143438",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Liliana Raimundo",
@@ -2284,6 +2315,7 @@
     },
     {
       "doi": "10.1080/09553002.2021.1913529",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sissel Hauge",
@@ -2335,6 +2367,7 @@
     },
     {
       "doi": "10.3390/jpm11040245",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Laura Cortesi",
@@ -2371,6 +2404,7 @@
     },
     {
       "doi": "10.3390/pharmaceutics15071839",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "José Peña-Guerrero",
@@ -2412,6 +2446,7 @@
     },
     {
       "doi": "10.1007/s11030-024-10964-z",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chahat",
@@ -2468,6 +2503,7 @@
     },
     {
       "doi": "10.1016/j.bbcan.2020.188482",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Arathi Rajan",
@@ -2519,6 +2555,7 @@
     },
     {
       "doi": "10.1016/j.semcancer.2021.04.012",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jake A. Kloeber",
@@ -2550,6 +2587,7 @@
     },
     {
       "doi": "10.3390/cancers13030575",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Svetlana Miklikova",
@@ -2601,6 +2639,7 @@
     },
     {
       "doi": "10.1016/j.lfs.2021.119367",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Dong Xiang",
@@ -2657,6 +2696,7 @@
     },
     {
       "doi": "10.1080/10409238.2020.1738332",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Andrea Rabellino",
@@ -2688,6 +2728,7 @@
     },
     {
       "doi": "10.1148/rg.2020190084",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Stephanie Histed Chung",
@@ -2749,6 +2790,7 @@
     },
     {
       "doi": "10.1186/s12964-022-01021-z",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Fanting Zeng",
@@ -2805,6 +2847,7 @@
     },
     {
       "doi": "10.1186/s12905-021-01278-5",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sung Ryul Lee"
@@ -2831,6 +2874,7 @@
     },
     {
       "doi": "10.3390/cells11193097",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lia Yedidia-Aryeh",
@@ -2862,6 +2906,7 @@
     },
     {
       "doi": "10.1007/s42764-024-00133-9",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Aeshah A. Awaji",
@@ -3004,6 +3049,7 @@
     },
     {
       "doi": "10.1515/hmbci-2019-0065",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Laura Sabiani",
@@ -3060,6 +3106,7 @@
     },
     {
       "doi": "10.1016/j.bbrc.2021.12.099",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Moe Moe Han",
@@ -3101,6 +3148,7 @@
     },
     {
       "doi": "10.1177/10668969211035842",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Christopher Humphries",
@@ -3155,7 +3203,7 @@
     "Breast Cancer Treatment Studies"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "1",
   "year": 2024,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",

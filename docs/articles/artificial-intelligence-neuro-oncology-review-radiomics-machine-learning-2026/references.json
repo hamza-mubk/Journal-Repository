@@ -546,59 +546,9 @@
   },
   {
     "id": "ref13",
-    "type": "article-journal",
-    "title": "Prediction of 1p/19q Codeletion in Diffuse Glioma Patients Using Pre-operative Multiparametric Magnetic Resonance Imaging",
-    "author": [
-      {
-        "family": "Kim",
-        "given": "Donnie"
-      },
-      {
-        "family": "Wang",
-        "given": "Nicholas"
-      },
-      {
-        "family": "Ravikumar",
-        "given": "Viswesh"
-      },
-      {
-        "family": "Raghuram",
-        "given": "D. R."
-      },
-      {
-        "family": "Li",
-        "given": "Jinju"
-      },
-      {
-        "family": "Patel",
-        "given": "Ankit"
-      },
-      {
-        "family": "Wendt",
-        "given": "Richard E."
-      },
-      {
-        "family": "Rao",
-        "given": "Ganesh"
-      },
-      {
-        "family": "Rao",
-        "given": "Arvind"
-      }
-    ],
-    "container-title": "Frontiers in Computational Neuroscience",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "volume": "13",
-    "DOI": "10.3389/fncom.2019.00052",
-    "URL": "https://doi.org/10.3389/fncom.2019.00052",
-    "publisher": "Frontiers Media SA",
-    "note": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
+    "type": "article",
+    "title": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref14",

@@ -87,6 +87,7 @@
   "references": [
     {
       "doi": "10.1097/md.0000000000047298",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Levent Özdemir",
@@ -138,6 +139,7 @@
     },
     {
       "doi": "10.1016/s2213-2600(21)00511-7",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Davies Adeloye",
@@ -189,6 +191,7 @@
     },
     {
       "doi": "10.1056/nejmra1900475",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alvar Agustí",
@@ -220,6 +223,7 @@
     },
     {
       "doi": "10.1136/thoraxjnl-2013-204460",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Peter Burney",
@@ -331,6 +335,7 @@
     },
     {
       "doi": "10.1056/nejmoa063070",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Peter M.A. Calverley",
@@ -392,6 +397,7 @@
     },
     {
       "doi": "10.3390/antiox13121480",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Paweł Górski",
@@ -428,6 +434,7 @@
     },
     {
       "doi": "10.1186/s12931-021-01777-x",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Akira Koarai",
@@ -479,6 +486,7 @@
     },
     {
       "doi": "10.1056/nejmoa021322",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Bartolome R. Celli",
@@ -539,53 +547,13 @@
       "text": "Celli BR, Cote CG, Marin JM, Casanova C, Montes de Oca M, Mendez RA, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(10):1005–1012."
     },
     {
-      "doi": "10.1097/cm9.0000000000001724",
-      "metadata": {
-        "authors": [
-          "Tao Li",
-          "Hao-Peng Zhou",
-          "Zhi-Jun Zhou",
-          "Li-Quan Guo",
-          "Linfu Zhou"
-        ],
-        "authors_structured": [
-          {
-            "family": "Li",
-            "given": "Tao"
-          },
-          {
-            "family": "Zhou",
-            "given": "Hao-Peng"
-          },
-          {
-            "family": "Zhou",
-            "given": "Zhi-Jun"
-          },
-          {
-            "family": "Guo",
-            "given": "Li-Quan"
-          },
-          {
-            "family": "Zhou",
-            "given": "Linfu"
-          }
-        ],
-        "doi": "10.1097/cm9.0000000000001724",
-        "issue": "17",
-        "journal": "Chinese Medical Journal",
-        "pages": "2025-2036",
-        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-        "title": "Computed tomography-identified phenotypes of small airway obstructions in chronic obstructive pulmonary disease",
-        "type": "journal-article",
-        "volume": "134",
-        "year": 2021
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036."
     },
     {
       "doi": "10.1136/bmjresp-2017-000252corr1",
+      "doi_source": "matched",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -605,6 +573,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(22)00470-6",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Stephanie A Christenson",
@@ -646,6 +615,7 @@
     },
     {
       "doi": "10.3390/diagnostics14192154",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Joytri Dutta",
@@ -698,6 +668,7 @@
     },
     {
       "doi": "10.2147/copd.s130440",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ross Edgar",
@@ -749,6 +720,7 @@
     },
     {
       "doi": "10.3390/jcm13133855",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jens Ellingsen",
@@ -815,6 +787,7 @@
     },
     {
       "doi": "10.3389/fcvm.2023.1335572",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Xiao Xu",
@@ -851,6 +824,7 @@
     },
     {
       "doi": "10.2478/sjph-2022-0031",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Dorjana Zerbo Šporin",
@@ -887,6 +861,7 @@
     },
     {
       "doi": "10.1136/bmj.1.6077.1645",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "C Fletcher",
@@ -924,6 +899,7 @@
     },
     {
       "doi": "10.1042/cs20255452",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Michael Fricker",
@@ -954,58 +930,13 @@
       "text": "Fricker M, Lokwani R. COPD: The role of neutrophils in inflammation, pathophysiology, and as drug targets. Clinical Science,2025:139(20):1199–1214."
     },
     {
-      "doi": "10.3390/antiox12061210",
-      "metadata": {
-        "authors": [
-          "Sang-Ryul Cha",
-          "Jimin Jang",
-          "Sung-Min Park",
-          "Se Min Ryu",
-          "Seong-Joon Cho",
-          "Se-Ran Yang"
-        ],
-        "authors_structured": [
-          {
-            "family": "Cha",
-            "given": "Sang-Ryul"
-          },
-          {
-            "family": "Jang",
-            "given": "Jimin"
-          },
-          {
-            "family": "Park",
-            "given": "Sung-Min"
-          },
-          {
-            "family": "Ryu",
-            "given": "Se Min"
-          },
-          {
-            "family": "Cho",
-            "given": "Seong-Joon"
-          },
-          {
-            "family": "Yang",
-            "given": "Se-Ran"
-          }
-        ],
-        "doi": "10.3390/antiox12061210",
-        "issue": "6",
-        "journal": "Antioxidants",
-        "pages": "1210",
-        "publisher": "MDPI AG",
-        "title": "Cigarette Smoke-Induced Respiratory Response: Insights into Cellular Processes and Biomarkers",
-        "type": "journal-article",
-        "volume": "12",
-        "year": 2023
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263."
     },
     {
       "doi": "10.1186/s12889-025-21680-0",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Haoshen Feng",
@@ -1041,28 +972,7 @@
       "text": "GBD Chronic Respiratory Disease Collaborators. Prevalence and attributable health burden of chronic respiratory diseases, 1990–2021: Findings from the Global Burden of Disease Study 2021. The Lancet Respiratory Medicine,2024:12(11):891–908."
     },
     {
-      "doi": "10.1111/j.1440-1843.2005.00692.x",
-      "metadata": {
-        "authors": [
-          "The Asia Pacific COPD Roundtable Group"
-        ],
-        "authors_structured": [
-          {
-            "family": "The Asia Pacific COPD Roundtable Group",
-            "given": null
-          }
-        ],
-        "doi": "10.1111/j.1440-1843.2005.00692.x",
-        "issue": "1",
-        "journal": "Respirology",
-        "pages": "9-17",
-        "publisher": "Wiley",
-        "title": "Global Initiative for Chronic Obstructive Lung Disease strategy for the diagnosis, management and prevention of chronic obstructive pulmonary disease: An Asia–Pacific perspective",
-        "type": "journal-article",
-        "volume": "10",
-        "year": 2005
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024."
     },
@@ -1074,6 +984,7 @@
     },
     {
       "doi": "10.1148/radiol.11110173",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "MeiLan K. Han",
@@ -1180,6 +1091,7 @@
     },
     {
       "doi": "10.1056/nejmoa032158",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "James C. Hogg",
@@ -1256,6 +1168,7 @@
     },
     {
       "doi": "10.3389/fphys.2022.1040693",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Yongchang Sun",
@@ -1303,6 +1216,7 @@
     },
     {
       "doi": "10.1093/bjr/tqaf160",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Hira A Awan",
@@ -1339,6 +1253,7 @@
     },
     {
       "doi": "10.1056/nejmoa1713901",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "David A. Lipson",
@@ -1456,6 +1371,7 @@
     },
     {
       "doi": "10.1183/09031936.02.00237402",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "F. Lötters",
@@ -1497,6 +1413,7 @@
     },
     {
       "doi": "10.1007/s40572-021-00328-2",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Christina M. Eckhardt",
@@ -1534,6 +1451,7 @@
     },
     {
       "doi": "10.1111/resp.14644",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Vanessa M. McDonald",
@@ -1577,6 +1495,7 @@
     },
     {
       "doi": "10.1016/s2213-2600(24)00339-4",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Maria Montes de Oca",
@@ -1658,6 +1577,7 @@
     },
     {
       "doi": "10.1016/j.eclinm.2025.103433",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Thomas J.C. Ward",
@@ -1779,6 +1699,7 @@
     },
     {
       "doi": "10.1097/01.hcr.0000314208.40170.00",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Kelly O'Brien",
@@ -1825,6 +1746,7 @@
     },
     {
       "doi": "10.3390/cells12010067",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Blanca Ortiz-Quintero",
@@ -1861,6 +1783,7 @@
     },
     {
       "doi": "10.3390/medicina62040639",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Evangelia Fouka",
@@ -1906,83 +1829,13 @@
       "text": "Palummo F, Pisano G, Terrenato I. Alpha-1 antitrypsin deficiency-associated chronic obstructive pulmonary disease. Medicina,2026:62(4):639."
     },
     {
-      "doi": "10.3390/nu18030543",
-      "metadata": {
-        "authors": [
-          "Saoussen Naas",
-          "Monika Fekete",
-          "Gabriella Szendro",
-          "Tamas Komaromi",
-          "Zsolt Rozgonyi",
-          "Erik Palmer",
-          "Lorinc Polivka",
-          "Regina Bakos",
-          "Borbala Szalai",
-          "Veronika Muller",
-          "Janos Tamas Varga"
-        ],
-        "authors_structured": [
-          {
-            "family": "Naas",
-            "given": "Saoussen"
-          },
-          {
-            "family": "Fekete",
-            "given": "Monika"
-          },
-          {
-            "family": "Szendro",
-            "given": "Gabriella"
-          },
-          {
-            "family": "Komaromi",
-            "given": "Tamas"
-          },
-          {
-            "family": "Rozgonyi",
-            "given": "Zsolt"
-          },
-          {
-            "family": "Palmer",
-            "given": "Erik"
-          },
-          {
-            "family": "Polivka",
-            "given": "Lorinc"
-          },
-          {
-            "family": "Bakos",
-            "given": "Regina"
-          },
-          {
-            "family": "Szalai",
-            "given": "Borbala"
-          },
-          {
-            "family": "Muller",
-            "given": "Veronika"
-          },
-          {
-            "family": "Varga",
-            "given": "Janos Tamas"
-          }
-        ],
-        "doi": "10.3390/nu18030543",
-        "issue": "3",
-        "journal": "Nutrients",
-        "pages": "543",
-        "publisher": "MDPI AG",
-        "title": "Multimodal Therapeutic Strategies for the Management of Sarcopenia and Frailty in Chronic Obstructive Pulmonary Disease: A Narrative Review",
-        "type": "journal-article",
-        "volume": "18",
-        "year": 2026
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215."
     },
     {
       "doi": "10.3390/medicina61101768",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Manuel Casal-Guisande",
@@ -2034,6 +1887,7 @@
     },
     {
       "doi": "10.1378/chest.128.4.2025",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Janos Porszasz",
@@ -2085,6 +1939,7 @@
     },
     {
       "doi": "10.2147/jir.s478568",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Yanan Qi",
@@ -2151,6 +2006,7 @@
     },
     {
       "doi": "10.1056/nejmoa1916046",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Klaus F. Rabe",
@@ -2242,6 +2098,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(15)60647-x",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Stephen I Rennard",
@@ -2279,6 +2136,7 @@
     },
     {
       "doi": "10.1007/s11882-026-01271-8",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Pier-Valerio Mari",
@@ -2380,6 +2238,7 @@
     },
     {
       "doi": "10.3390/jcm8010069",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Frederik Trinkmann",
@@ -2427,6 +2286,7 @@
     },
     {
       "doi": "10.4046/trd.2021.0179",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Natasha Cordeiro dos Santos",
@@ -2484,6 +2344,7 @@
     },
     {
       "doi": "10.21037/jtd-2025-705",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Fumihiro Kashizaki",
@@ -2521,6 +2382,7 @@
     },
     {
       "doi": "10.1161/01.cir.0000056767.69054.b3",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Don D. Sin",
@@ -2552,6 +2414,7 @@
     },
     {
       "doi": "10.1136/thorax-2023-220522",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sara Souto-Miranda",
@@ -2599,6 +2462,7 @@
     },
     {
       "doi": "10.1164/rccm.201810-1860so",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Robert A. Stockley",
@@ -2640,6 +2504,7 @@
     },
     {
       "doi": "10.1164/rccm.201108-1428ci",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "James K. Stoller",
@@ -2671,6 +2536,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(22)01273-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Daiana Stolz",
@@ -2843,6 +2709,7 @@
     },
     {
       "doi": "10.1007/s40265-026-02303-3",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mario Cazzola",
@@ -2895,6 +2762,7 @@
     },
     {
       "doi": "10.3389/fmed.2025.1556868",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Minjie Pan",
@@ -2926,6 +2794,7 @@
     },
     {
       "doi": "10.3389/fimmu.2024.1404615",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jiao Xu",
@@ -2972,6 +2841,7 @@
     },
     {
       "doi": "10.1111/jcmm.70229",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Maëva A. Devilliers",
@@ -3048,6 +2918,7 @@
     },
     {
       "doi": "10.3390/ijms26073365",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Chou-Chin Lan",
@@ -3135,6 +3006,7 @@
     },
     {
       "doi": "10.1056/nejmoa0805800",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Donald P. Tashkin",
@@ -3191,6 +3063,7 @@
     },
     {
       "doi": "10.1111/resp.70062",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sarita Thawanaphong",
@@ -3222,6 +3095,7 @@
     },
     {
       "doi": "10.1183/13993003.01880-2016",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "John Townend",
@@ -3323,6 +3197,7 @@
     },
     {
       "doi": "10.3390/jcm13020472",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sjoerd van der Bie",
@@ -3404,6 +3279,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(16)30069-1",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jørgen Vestbo",
@@ -3470,6 +3346,7 @@
     },
     {
       "doi": "10.1164/rccm.201204-0596pp",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jørgen Vestbo",
@@ -3562,6 +3439,7 @@
     },
     {
       "doi": "10.1080/15412555.2025.2519598",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Nixi Huang",
@@ -3623,6 +3501,7 @@
     },
     {
       "doi": "10.1186/s12967-022-03278-x",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Linfan Su",
@@ -3689,6 +3568,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(07)61382-8",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jadwiga A Wedzicha",
@@ -3726,6 +3606,7 @@
     },
     {
       "doi": "10.1002/jcsm.13221",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Xinrong Zuo",
@@ -3782,6 +3663,7 @@
     },
     {
       "doi": "10.3389/fmed.2025.1621375",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jun Xie",
@@ -3848,6 +3730,7 @@
     },
     {
       "doi": "10.3389/fcimb.2024.1386201",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Yao Li",
@@ -3939,7 +3822,7 @@
     "Cystic Fibrosis Research Advances"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026
 }

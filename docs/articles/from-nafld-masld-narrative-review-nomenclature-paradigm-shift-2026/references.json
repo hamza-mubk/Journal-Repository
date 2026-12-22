@@ -13,21 +13,9 @@
   },
   {
     "id": "ref3",
-    "type": "book-chapter",
-    "title": "Nonalcoholic Fatty Liver Disease and Hepatocellular Carcinoma",
-    "container-title": "Nonalcoholic Fatty Liver Disease (NAFLD)",
-    "issued": {
-      "date-parts": [
-        [
-          2017
-        ]
-      ]
-    },
-    "page": "137-163",
-    "DOI": "10.2174/9781681084657117010011",
-    "URL": "https://doi.org/10.2174/9781681084657117010011",
-    "publisher": "BENTHAM SCIENCE PUBLISHERS",
-    "note": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022."
+    "type": "article",
+    "title": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref4",
@@ -194,111 +182,15 @@
   },
   {
     "id": "ref8",
-    "type": "article-journal",
-    "title": "Converging Pathways between Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) and Diabetes in Children",
-    "author": [
-      {
-        "family": "Faienza",
-        "given": "Maria Felicia"
-      },
-      {
-        "family": "Farella",
-        "given": "Ilaria"
-      },
-      {
-        "family": "Khalil",
-        "given": "Mohamad"
-      },
-      {
-        "family": "Portincasa",
-        "given": "Piero"
-      }
-    ],
-    "container-title": "International Journal of Molecular Sciences",
-    "issued": {
-      "date-parts": [
-        [
-          2024
-        ]
-      ]
-    },
-    "volume": "25",
-    "issue": "18",
-    "page": "9924",
-    "DOI": "10.3390/ijms25189924",
-    "URL": "https://doi.org/10.3390/ijms25189924",
-    "publisher": "MDPI AG",
-    "note": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924."
+    "type": "article",
+    "title": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref9",
-    "type": "article-journal",
-    "title": "Deep metabolic phenotyping of humans with protein-altering variants in TM6SF2 using a genome-first approach",
-    "author": [
-      {
-        "family": "Huang",
-        "given": "Helen Ye Rim"
-      },
-      {
-        "family": "Vitali",
-        "given": "Cecilia"
-      },
-      {
-        "family": "Zhang",
-        "given": "David"
-      },
-      {
-        "family": "Hand",
-        "given": "Nicholas J."
-      },
-      {
-        "family": "Phillips",
-        "given": "Michael C."
-      },
-      {
-        "family": "Creasy",
-        "given": "Kate Townsend"
-      },
-      {
-        "family": "Scorletti",
-        "given": "Eleonora"
-      },
-      {
-        "family": "Park",
-        "given": "Joseph"
-      },
-      {
-        "family": "Regeneron Centre",
-        "given": null
-      },
-      {
-        "family": "Schneider",
-        "given": "Kai Markus"
-      },
-      {
-        "family": "Rader",
-        "given": "Daniel J."
-      },
-      {
-        "family": "Schneider",
-        "given": "Carolin Victoria"
-      }
-    ],
-    "container-title": "JHEP Reports",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "7",
-    "issue": "1",
-    "page": "101243",
-    "DOI": "10.1016/j.jhepr.2024.101243",
-    "URL": "https://doi.org/10.1016/j.jhepr.2024.101243",
-    "publisher": "Elsevier BV",
-    "note": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024."
+    "type": "article",
+    "title": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref10",
@@ -596,71 +488,15 @@
   },
   {
     "id": "ref20",
-    "type": "article-journal",
-    "title": "Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype: A randomized controlled trial",
-    "author": [
-      {
-        "family": "Dogay Us",
-        "given": "Gediz"
-      },
-      {
-        "family": "Innocenti",
-        "given": "Francesco"
-      },
-      {
-        "family": "Koc",
-        "given": "Ozgur Muhammet"
-      },
-      {
-        "family": "Alagoz",
-        "given": "Ayse Eylul"
-      },
-      {
-        "family": "Yumuk",
-        "given": "Volkan Demirhan"
-      },
-      {
-        "family": "Gungor",
-        "given": "Zeynep Banu"
-      },
-      {
-        "family": "Koek",
-        "given": "Ger H."
-      }
-    ],
-    "container-title": "Hepatology Communications",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "9",
-    "issue": "12",
-    "DOI": "10.1097/hc9.0000000000000856",
-    "URL": "https://doi.org/10.1097/hc9.0000000000000856",
-    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-    "note": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025."
+    "type": "article",
+    "title": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref21",
-    "type": "article-journal",
-    "title": "Correction to ‘Impact of\n                    <scp>PNPLA3 I148M</scp>\n                    on Clinical Outcomes in Patients With\n                    <scp>MASLD</scp>\n                    ’",
-    "container-title": "Liver International",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    },
-    "volume": "46",
-    "issue": "9",
-    "DOI": "10.1111/liv.70792",
-    "URL": "https://doi.org/10.1111/liv.70792",
-    "publisher": "Wiley",
-    "note": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615."
+    "type": "article",
+    "title": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref22",

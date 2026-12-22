@@ -404,45 +404,9 @@
   },
   {
     "id": "ref9",
-    "type": "article-journal",
-    "title": "Computed tomography-identified phenotypes of small airway obstructions in chronic obstructive pulmonary disease",
-    "author": [
-      {
-        "family": "Li",
-        "given": "Tao"
-      },
-      {
-        "family": "Zhou",
-        "given": "Hao-Peng"
-      },
-      {
-        "family": "Zhou",
-        "given": "Zhi-Jun"
-      },
-      {
-        "family": "Guo",
-        "given": "Li-Quan"
-      },
-      {
-        "family": "Zhou",
-        "given": "Linfu"
-      }
-    ],
-    "container-title": "Chinese Medical Journal",
-    "issued": {
-      "date-parts": [
-        [
-          2021
-        ]
-      ]
-    },
-    "volume": "134",
-    "issue": "17",
-    "page": "2025-2036",
-    "DOI": "10.1097/cm9.0000000000001724",
-    "URL": "https://doi.org/10.1097/cm9.0000000000001724",
-    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-    "note": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036."
+    "type": "article",
+    "title": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref10",
@@ -787,49 +751,9 @@
   },
   {
     "id": "ref21",
-    "type": "article-journal",
-    "title": "Cigarette Smoke-Induced Respiratory Response: Insights into Cellular Processes and Biomarkers",
-    "author": [
-      {
-        "family": "Cha",
-        "given": "Sang-Ryul"
-      },
-      {
-        "family": "Jang",
-        "given": "Jimin"
-      },
-      {
-        "family": "Park",
-        "given": "Sung-Min"
-      },
-      {
-        "family": "Ryu",
-        "given": "Se Min"
-      },
-      {
-        "family": "Cho",
-        "given": "Seong-Joon"
-      },
-      {
-        "family": "Yang",
-        "given": "Se-Ran"
-      }
-    ],
-    "container-title": "Antioxidants",
-    "issued": {
-      "date-parts": [
-        [
-          2023
-        ]
-      ]
-    },
-    "volume": "12",
-    "issue": "6",
-    "page": "1210",
-    "DOI": "10.3390/antiox12061210",
-    "URL": "https://doi.org/10.3390/antiox12061210",
-    "publisher": "MDPI AG",
-    "note": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263."
+    "type": "article",
+    "title": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref22",
@@ -866,29 +790,9 @@
   },
   {
     "id": "ref23",
-    "type": "article-journal",
-    "title": "Global Initiative for Chronic Obstructive Lung Disease strategy for the diagnosis, management and prevention of chronic obstructive pulmonary disease: An Asia–Pacific perspective",
-    "author": [
-      {
-        "family": "The Asia Pacific COPD Roundtable Group",
-        "given": null
-      }
-    ],
-    "container-title": "Respirology",
-    "issued": {
-      "date-parts": [
-        [
-          2005
-        ]
-      ]
-    },
-    "volume": "10",
-    "issue": "1",
-    "page": "9-17",
-    "DOI": "10.1111/j.1440-1843.2005.00692.x",
-    "URL": "https://doi.org/10.1111/j.1440-1843.2005.00692.x",
-    "publisher": "Wiley",
-    "note": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024."
+    "type": "article",
+    "title": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref24",
@@ -1635,69 +1539,9 @@
   },
   {
     "id": "ref43",
-    "type": "article-journal",
-    "title": "Multimodal Therapeutic Strategies for the Management of Sarcopenia and Frailty in Chronic Obstructive Pulmonary Disease: A Narrative Review",
-    "author": [
-      {
-        "family": "Naas",
-        "given": "Saoussen"
-      },
-      {
-        "family": "Fekete",
-        "given": "Monika"
-      },
-      {
-        "family": "Szendro",
-        "given": "Gabriella"
-      },
-      {
-        "family": "Komaromi",
-        "given": "Tamas"
-      },
-      {
-        "family": "Rozgonyi",
-        "given": "Zsolt"
-      },
-      {
-        "family": "Palmer",
-        "given": "Erik"
-      },
-      {
-        "family": "Polivka",
-        "given": "Lorinc"
-      },
-      {
-        "family": "Bakos",
-        "given": "Regina"
-      },
-      {
-        "family": "Szalai",
-        "given": "Borbala"
-      },
-      {
-        "family": "Muller",
-        "given": "Veronika"
-      },
-      {
-        "family": "Varga",
-        "given": "Janos Tamas"
-      }
-    ],
-    "container-title": "Nutrients",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    },
-    "volume": "18",
-    "issue": "3",
-    "page": "543",
-    "DOI": "10.3390/nu18030543",
-    "URL": "https://doi.org/10.3390/nu18030543",
-    "publisher": "MDPI AG",
-    "note": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215."
+    "type": "article",
+    "title": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref44",

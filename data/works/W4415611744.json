@@ -453,99 +453,18 @@
   ],
   "references": [
     {
-      "doi": "10.7717/peerj.17316",
-      "metadata": {
-        "authors": [
-          "Elena Gantsova",
-          "Oxana Serova",
-          "Polina Vishnyakova",
-          "Igor Deyev",
-          "Andrey Elchaninov",
-          "Timur Fatkhudinov"
-        ],
-        "authors_structured": [
-          {
-            "family": "Gantsova",
-            "given": "Elena"
-          },
-          {
-            "family": "Serova",
-            "given": "Oxana"
-          },
-          {
-            "family": "Vishnyakova",
-            "given": "Polina"
-          },
-          {
-            "family": "Deyev",
-            "given": "Igor"
-          },
-          {
-            "family": "Elchaninov",
-            "given": "Andrey"
-          },
-          {
-            "family": "Fatkhudinov",
-            "given": "Timur"
-          }
-        ],
-        "doi": "10.7717/peerj.17316",
-        "issue": null,
-        "journal": "PeerJ",
-        "pages": "e17316",
-        "publisher": "PeerJ",
-        "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
-        "type": "journal-article",
-        "volume": "12",
-        "year": 2024
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
     },
     {
-      "doi": "10.3390/ijms222111453",
-      "metadata": {
-        "authors": [
-          "Evgenii Gusev",
-          "Liliya Solomatina",
-          "Yulia Zhuravleva",
-          "Alexey Sarapultsev"
-        ],
-        "authors_structured": [
-          {
-            "family": "Gusev",
-            "given": "Evgenii"
-          },
-          {
-            "family": "Solomatina",
-            "given": "Liliya"
-          },
-          {
-            "family": "Zhuravleva",
-            "given": "Yulia"
-          },
-          {
-            "family": "Sarapultsev",
-            "given": "Alexey"
-          }
-        ],
-        "doi": "10.3390/ijms222111453",
-        "issue": "21",
-        "journal": "International Journal of Molecular Sciences",
-        "pages": "11453",
-        "publisher": "MDPI AG",
-        "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
-        "type": "journal-article",
-        "volume": "22",
-        "year": 2021
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
     },
     {
       "doi": "10.1186/s13287-020-01751-2",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Dongwei Liu",
@@ -593,6 +512,7 @@
     },
     {
       "doi": "10.3390/biomimetics6020040",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Charlotta G. Lebedenko",
@@ -624,6 +544,7 @@
     },
     {
       "doi": "10.1007/978-3-030-53363-2_29",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "George J. Schwartz",
@@ -655,6 +576,7 @@
     },
     {
       "doi": "10.1016/b978-0-323-47794-9.00001-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Melanie P. Hoenig",
@@ -710,6 +632,7 @@
     },
     {
       "doi": "10.1038/nrdp.2017.88",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Paola Romagnani",
@@ -775,48 +698,13 @@
       "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
     },
     {
-      "doi": "10.1016/j.kint.2016.10.046",
-      "metadata": {
-        "authors": [
-          "Andrzej S. Krolewski",
-          "Jan Skupien",
-          "Peter Rossing",
-          "James H. Warram"
-        ],
-        "authors_structured": [
-          {
-            "family": "Krolewski",
-            "given": "Andrzej S."
-          },
-          {
-            "family": "Skupien",
-            "given": "Jan"
-          },
-          {
-            "family": "Rossing",
-            "given": "Peter"
-          },
-          {
-            "family": "Warram",
-            "given": "James H."
-          }
-        ],
-        "doi": "10.1016/j.kint.2016.10.046",
-        "issue": "6",
-        "journal": "Kidney International",
-        "pages": "1300-1311",
-        "publisher": "Elsevier BV",
-        "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
-        "type": "journal-article",
-        "volume": "91",
-        "year": 2017
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
     },
     {
       "doi": "10.1038/nrdp.2017.88",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Paola Romagnani",
@@ -883,6 +771,7 @@
     },
     {
       "doi": "10.1038/s41572-021-00284-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "John A. Kellum",
@@ -934,6 +823,7 @@
     },
     {
       "doi": "10.1016/j.kint.2017.02.036",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Roland Schmitt",
@@ -965,6 +855,7 @@
     },
     {
       "doi": "10.1002/stem.2073",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Hyunsoo Kim",
@@ -1041,6 +932,7 @@
     },
     {
       "doi": "10.1038/nrneph.2015.126",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Benedetta Bussolati",
@@ -1072,6 +964,7 @@
     },
     {
       "doi": "10.1007/s00467-016-3339-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ryuichi Nishinakamura",
@@ -1114,6 +1007,7 @@
     },
     {
       "doi": "10.5966/sctm.2015-0104",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Chiara Mari",
@@ -1145,6 +1039,7 @@
     },
     {
       "doi": "10.3390/jcm13092455",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Christina Tamargo",
@@ -1181,6 +1076,7 @@
     },
     {
       "doi": "10.1038/ncb2894",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "M. Takasato",
@@ -1237,6 +1133,7 @@
     },
     {
       "doi": "10.1016/bs.pmbts.2017.11.019",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Yongping Wang",
@@ -1273,6 +1170,7 @@
     },
     {
       "doi": "10.3390/biom9110692",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Malini Mukherjee",
@@ -1314,6 +1212,7 @@
     },
     {
       "doi": "10.1007/s00018-012-1189-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Beat Trueb",
@@ -1350,6 +1249,7 @@
     },
     {
       "doi": "10.1038/ki.2014.358",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Atsuhiro Taguchi",
@@ -1380,68 +1280,13 @@
       "text": "Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900."
     },
     {
-      "doi": "10.55677/ijcsmr/v5i10-08/2025",
-      "metadata": {
-        "authors": [
-          "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "Vica Hilda Amelia",
-          "Muhammad Hamza Mubarak",
-          "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "Riyas Hasan Yazid",
-          "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "Ika Fidianingsih",
-          "Department of Histology, Universitas Islam Indonesia, Indonesia"
-        ],
-        "authors_structured": [
-          {
-            "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-            "given": null
-          },
-          {
-            "family": "Amelia",
-            "given": "Vica Hilda"
-          },
-          {
-            "family": "Mubarak",
-            "given": "Muhammad Hamza"
-          },
-          {
-            "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-            "given": null
-          },
-          {
-            "family": "Yazid",
-            "given": "Riyas Hasan"
-          },
-          {
-            "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-            "given": null
-          },
-          {
-            "family": "Fidianingsih",
-            "given": "Ika"
-          },
-          {
-            "family": "Department of Histology, Universitas Islam Indonesia, Indonesia",
-            "given": null
-          }
-        ],
-        "doi": "10.55677/ijcsmr/v5i10-08/2025",
-        "issue": "10",
-        "journal": "International Journal of Clinical Science and Medical Research",
-        "pages": null,
-        "publisher": "International Journal of Clinical Science and Medical Research",
-        "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
-        "type": "journal-article",
-        "volume": "05",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
     },
     {
       "doi": "10.1038/cr.2009.5",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jian Xu",
@@ -1478,6 +1323,7 @@
     },
     {
       "doi": "10.1016/j.semcdb.2018.08.016",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alan J. Davidson",
@@ -1519,6 +1365,7 @@
     },
     {
       "doi": "10.1007/s00467-016-3339-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ryuichi Nishinakamura",
@@ -1561,6 +1408,7 @@
     },
     {
       "doi": "10.1038/s41581-022-00620-w",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alison J. Perl",
@@ -1597,6 +1445,7 @@
     },
     {
       "doi": "10.1186/s12967-025-06076-3",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jiao Lv",
@@ -1653,6 +1502,7 @@
     },
     {
       "doi": "10.1007/s00467-016-3339-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ryuichi Nishinakamura",
@@ -1716,7 +1566,7 @@
     "Pluripotent Stem Cells Research"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "5",
   "year": 2025
 }

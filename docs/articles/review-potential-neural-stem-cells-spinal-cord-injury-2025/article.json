@@ -482,6 +482,7 @@
   "references": [
     {
       "doi": "10.1038/nrdp.2017.18",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Christopher S. Ahuja",
@@ -538,6 +539,7 @@
     },
     {
       "doi": "10.3389/fneur.2019.00282",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Arsalan Alizadeh",
@@ -574,6 +576,7 @@
     },
     {
       "doi": "10.1038/s41392-023-01477-6",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Xiao Hu",
@@ -645,6 +648,7 @@
     },
     {
       "doi": "10.1038/s41392-024-01809-0",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jonas Cerneckis",
@@ -681,6 +685,7 @@
     },
     {
       "doi": "10.1073/pnas.1108077108",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Satoshi Nori",
@@ -772,6 +777,7 @@
     },
     {
       "doi": "10.1038/nrn4021",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Catarina C. F. Homem",
@@ -808,6 +814,7 @@
     },
     {
       "doi": "10.1007/s00441-019-03039-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katari Venkatesh",
@@ -854,6 +861,7 @@
     },
     {
       "doi": "10.1002/wdev.248",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Zayna Chaker",
@@ -890,6 +898,7 @@
     },
     {
       "doi": "10.1186/s40779-020-00259-3",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Palaniappan Ganesh Nagappan",
@@ -926,6 +935,7 @@
     },
     {
       "doi": "10.1038/s41592-018-0074-3",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Hiromi Kumamaru",
@@ -982,6 +992,7 @@
     },
     {
       "doi": "10.1186/1756-6606-6-3",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Soraya Nishimura",
@@ -1063,6 +1074,7 @@
     },
     {
       "doi": "10.4103/1673-5374.206633",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yinghui Zhong",
@@ -1094,6 +1106,7 @@
     },
     {
       "doi": "10.1007/s11910-017-0715-4",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Rochelle Sweis",
@@ -1125,6 +1138,7 @@
     },
     {
       "doi": "10.1016/j.nec.2021.03.002",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Laureen D. Hachem",
@@ -1156,6 +1170,7 @@
     },
     {
       "doi": "10.3390/cells11091464",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Agnieszka Kaminska",
@@ -1202,6 +1217,7 @@
     },
     {
       "doi": "10.1007/s12264-022-00959-x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Zhengrun Gao",
@@ -1263,6 +1279,7 @@
     },
     {
       "doi": "10.3727/096368914x684042",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Nataliya Romanyuk",
@@ -1319,6 +1336,7 @@
     },
     {
       "doi": "10.1016/j.expneurol.2013.07.010",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Samuel E. Nutt",
@@ -1380,6 +1398,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0088916",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "D. Ryan Ormond",
@@ -1436,6 +1455,7 @@
     },
     {
       "doi": "10.5966/sctm.2013-0064",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katja M. Piltti",
@@ -1482,6 +1502,7 @@
     },
     {
       "doi": "10.1074/mcp.o115.052704",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lorelei D. Shoemaker",
@@ -1513,6 +1534,7 @@
     },
     {
       "doi": "10.1155/2019/1958631",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sumei Liu",
@@ -1544,6 +1566,7 @@
     },
     {
       "doi": "10.1111/ejn.13251",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Xing Jin"
@@ -1570,6 +1593,7 @@
     },
     {
       "doi": "10.1038/s41598-022-07367-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Abdolreza Narouiepour",
@@ -1616,6 +1640,7 @@
     },
     {
       "doi": "10.5966/sctm.2012-0110",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katja M. Piltti",
@@ -1662,6 +1687,7 @@
     },
     {
       "doi": "10.3727/096368914x684079",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yuriy Pomeshchik",
@@ -1728,6 +1754,7 @@
     },
     {
       "doi": "10.1080/00207454.2020.1865953",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Saeid Bagheri-Mohammadi"
@@ -1754,6 +1781,7 @@
     },
     {
       "doi": "10.1111/nmo.13369",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "C. J. McCann",
@@ -1804,7 +1832,7 @@
     "Neurogenesis and neuroplasticity mechanisms"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "5",
   "year": 2025,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/",

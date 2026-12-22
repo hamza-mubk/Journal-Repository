@@ -598,12 +598,14 @@
   "references": [
     {
       "doi": "10.1097/mpa.0b013e3182592c5c",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Aggarwal, G., Kamada, P., & Chari, S. T. (2013). Prevalence of diabetes mellitus in pancreatic cancer compared to common cancers. Pancreas, 42(2), 198–201. https://doi.org/10.1097/MPA.0b013e3182592c5c"
     },
     {
       "doi": "10.1016/j.ejca.2011.03.003",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Qiwen Ben",
@@ -665,6 +667,7 @@
     },
     {
       "doi": "10.1016/j.ejca.2015.11.009",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Hink Boer",
@@ -756,6 +759,7 @@
     },
     {
       "doi": "10.1053/j.gastro.2007.03.005",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Arnold Friedman",
@@ -787,6 +791,7 @@
     },
     {
       "doi": "10.1016/j.cell.2020.03.062",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katherine Minjee Chung",
@@ -953,6 +958,7 @@
     },
     {
       "doi": "10.1158/2159-8290.cd-11-0347",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Eric A. Collisson",
@@ -1044,18 +1050,21 @@
     },
     {
       "doi": "10.7150/ijbs.34449",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen, Y., & Chen, J. (2019). Advanced glycation end products-induced RAGE expression promotes the formation of lipid droplets and steatohepatitis through the reactive oxygen species-NF-κB/NLRP3 inflammasome axis. International Journal of Biological Sciences, 15(10), 2092–2105. https://doi.org/10.7150/ijbs.34449"
     },
     {
       "doi": "10.3390/cells12030339",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023). Regulation of class IIa HDACs and chromatin in cancer: Current knowledge and future perspectives. Cells, 12(3), 339. https://doi.org/10.3390/cells12030339"
     },
     {
       "doi": "10.1016/j.trecan.2022.05.003",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Blaire E. Barton",
@@ -1092,6 +1101,7 @@
     },
     {
       "doi": "10.1016/j.ccr.2011.05.011",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Carmen Guerra",
@@ -1158,6 +1168,7 @@
     },
     {
       "doi": "10.1038/s41591-022-02007-7",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jill Hallin",
@@ -1329,18 +1340,21 @@
     },
     {
       "doi": "10.1016/s15356108(03)00309-x",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Hingorani, S. R., Petricoin, E. F., Maitra, A., Rajapakse, V., King, C., Jacobetz, M. A., Ross, S., Conrads, T. P., Veenstra, T. D., Hitt, B. A., Kawaguchi, Y., Johann, D., Liotta, L. A., Crawford, H. C., Putt, M. E., Jacks, T., Wright, C. V. E., Hruban, R. H., Lowy, A. M., & Tuveson, D. A. (2003). Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse. Cancer Cell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x"
     },
     {
       "doi": "10.1158/0008-5472.can-19-3628",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Hobbs, G. A., Baker, N. M., Miermont, A. M., Thurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Atypical KRAS G12R mutation drives a RAS/MAPK pathway with unique functional properties. Cancer Research, 80(14), 3030–3041. https://doi.org/10.1158/0008-5472.CAN-19-3628"
     },
     {
       "doi": "10.1016/j.cmet.2019.02.005",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chun-Mei Hu",
@@ -1412,6 +1426,7 @@
     },
     {
       "doi": "10.1097/mpa.0000000000001848",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Taisuke Imamura",
@@ -1478,6 +1493,7 @@
     },
     {
       "doi": "10.1093/jnci/94.17.1293",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "D. S. Michaud"
@@ -1504,6 +1520,7 @@
     },
     {
       "doi": "10.1158/1055-9965.epi-09-0862",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Noel T. Mueller",
@@ -1560,6 +1577,7 @@
     },
     {
       "doi": "10.1002/1873-3468.14959",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Roberta Noè",
@@ -1591,12 +1609,14 @@
     },
     {
       "doi": "10.3389/fgstr.2021.676946",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). Insulin, IGF-1 and pancreatic ductal adenocarcinoma: A complex bidirectional relationship. Frontiers in Gastroenterology, 10(3), 1645459. https://doi.org/10.3389/fgstr.2021.676946"
     },
     {
       "doi": "10.1371/journal.pone.0235573",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Katsuhiko Sato",
@@ -1693,6 +1713,7 @@
     },
     {
       "doi": "10.1158/1055-9965.epi-05-0459",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jiyoung Ahn",
@@ -1759,6 +1780,7 @@
     },
     {
       "doi": "10.1053/j.gastro.2018.05.023",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ayush Sharma",
@@ -1815,6 +1837,7 @@
     },
     {
       "doi": "10.3322/caac.21763",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Rebecca L. Siegel",
@@ -1856,12 +1879,14 @@
     },
     {
       "doi": "10.3389/fonc.2020.02081",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Pancreatic cancer tumor microenvironment is a major therapeutic barrier and target. Frontiers in Oncology, 10, 2081. https://doi.org/10.3389/fonc.2020.02081"
     },
     {
       "doi": "10.1101/cshperspect.a031435",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Andrew M. Waters",
@@ -1893,6 +1918,7 @@
     },
     {
       "doi": "10.1158/1078-0432.ccr-15-0490",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Eileen White",
@@ -1929,6 +1955,7 @@
     },
     {
       "doi": "10.1016/j.cell.2012.01.058",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Haoqiang Ying",
@@ -2100,6 +2127,7 @@
     },
     {
       "doi": "10.3390/cancers8040045",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Daniel Zeitouni",
@@ -2141,6 +2169,7 @@
     },
     {
       "doi": "10.3390/cancers14133265",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Xi Lei",
@@ -2212,6 +2241,7 @@
     },
     {
       "doi": "10.18632/oncotarget.13986",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Florian Bochen",
@@ -2303,12 +2333,14 @@
     },
     {
       "doi": "10.1074/jbc.rev119.007096",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). O-GlcNAcylation regulation of cancer metabolism, signaling, and drug resistance. Journal of Biological Chemistry, 295(38), 13181–13193. https://doi.org/10.1074/jbc.REV119.007096"
     },
     {
       "doi": "10.1016/j.cmet.2020.09.002",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "María Arnoriaga-Rodríguez",
@@ -2465,6 +2497,7 @@
     },
     {
       "doi": "10.1038/s41575-019-0109-y",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Eric A. Collisson",
@@ -2506,6 +2539,7 @@
     },
     {
       "doi": "10.1053/j.gastro.2012.03.002",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Pedro A. Pérez–Mancera",
@@ -2547,6 +2581,7 @@
     },
     {
       "doi": "10.1038/nature11547",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Australian Pancreatic Cancer Genome Initiative",
@@ -2718,6 +2753,7 @@
     },
     {
       "doi": "10.1038/nature12040",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jaekyoung Son",
@@ -2829,6 +2865,7 @@
     },
     {
       "doi": "10.1038/nature19084",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Cristovão M. Sousa",
@@ -2925,6 +2962,7 @@
     },
     {
       "doi": "10.1016/j.cmet.2019.02.001",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Christopher J. Halbrook",
@@ -3061,18 +3099,21 @@
     },
     {
       "doi": "10.1038/s41575-022-00592-5",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5"
     },
     {
       "doi": "10.3389/fonc.2021.651813",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813"
     },
     {
       "doi": "10.1016/j.canlet.2013.08.015",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Andreia V. Pinho",
@@ -3109,6 +3150,7 @@
     },
     {
       "doi": "10.1016/j.canlet.2013.08.015",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Andreia V. Pinho",
@@ -3145,6 +3187,7 @@
     },
     {
       "doi": "10.2337/cd22-as01",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "American Diabetes Association"
@@ -3171,12 +3214,14 @@
     },
     {
       "doi": "10.1038/s41568-021-00383-3",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3"
     },
     {
       "doi": "10.1158/2159-8290.cd-21-1059",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Douglas Hanahan"
@@ -3203,6 +3248,7 @@
     },
     {
       "doi": "10.1016/j.cmet.2017.04.004",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Alec C. Kimmelman",
@@ -3254,7 +3300,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",

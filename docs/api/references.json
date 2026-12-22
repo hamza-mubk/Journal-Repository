@@ -8,29 +8,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
       "position": 1,
       "id": "ref1",
-      "type": "article-journal",
-      "title": "Use of Network Meta-Analysis to Compare the Efficacy of Osteobiologics in Spinal Fusion",
-      "author": [
-        {
-          "family": "Bauer",
-          "given": "Thomas W."
-        }
-      ],
-      "container-title": "Journal of Bone and Joint Surgery",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "107",
-      "issue": "18",
-      "page": "e90",
-      "DOI": "10.2106/jbjs.25.00440",
-      "URL": "https://doi.org/10.2106/jbjs.25.00440",
-      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-      "note": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
+      "type": "article",
+      "title": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v6i6-10/2026",
@@ -150,48 +130,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
       "position": 8,
       "id": "ref8",
-      "type": "article-journal",
-      "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
-      "author": [
-        {
-          "family": "Imam",
-          "given": "Mohamed A."
-        },
-        {
-          "family": "Mahmoud",
-          "given": "Samer S.S."
-        },
-        {
-          "family": "Holton",
-          "given": "James"
-        },
-        {
-          "family": "Abouelmaati",
-          "given": "Dalia"
-        },
-        {
-          "family": "Elsherbini",
-          "given": "Yasser"
-        },
-        {
-          "family": "Snow",
-          "given": "Martyn"
-        }
-      ],
-      "container-title": "SICOT-J",
-      "issued": {
-        "date-parts": [
-          [
-            2017
-          ]
-        ]
-      },
-      "volume": "3",
-      "page": "17",
-      "DOI": "10.1051/sicotj/2017007",
-      "URL": "https://doi.org/10.1051/sicotj/2017007",
-      "publisher": "EDP Sciences",
-      "note": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
+      "type": "article",
+      "title": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v6i6-10/2026",
@@ -323,48 +264,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
       "position": 13,
       "id": "ref13",
-      "type": "article-journal",
-      "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
-      "author": [
-        {
-          "family": "Lee",
-          "given": "Hyung Rae"
-        },
-        {
-          "family": "Lee",
-          "given": "Dong-Ho"
-        },
-        {
-          "family": "Seok",
-          "given": "Sang Yun"
-        },
-        {
-          "family": "Kim",
-          "given": "In Hee"
-        },
-        {
-          "family": "Cho",
-          "given": "Jae Hwan"
-        },
-        {
-          "family": "Hwang",
-          "given": "Chang Ju"
-        }
-      ],
-      "container-title": "World Neurosurgery",
-      "issued": {
-        "date-parts": [
-          [
-            2024
-          ]
-        ]
-      },
-      "volume": "183",
-      "page": "e3-e10",
-      "DOI": "10.1016/j.wneu.2023.09.035",
-      "URL": "https://doi.org/10.1016/j.wneu.2023.09.035",
-      "publisher": "Elsevier BV",
-      "note": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
+      "type": "article",
+      "title": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v6i6-10/2026",
@@ -372,41 +274,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
       "position": 14,
       "id": "ref14",
-      "type": "article-journal",
-      "title": "Low-Dose Bone Morphogenetic Protein Use in Spinal Fusion : Rethinking Clinical Efficacy",
-      "author": [
-        {
-          "family": "Lee",
-          "given": "Jun Ho"
-        },
-        {
-          "family": "Youn",
-          "given": "Ji Hyun"
-        },
-        {
-          "family": "Park",
-          "given": "Hyun Jung"
-        },
-        {
-          "family": "Hyun",
-          "given": "Seung-Jae"
-        }
-      ],
-      "container-title": "Journal of Korean Neurosurgical Society",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "68",
-      "issue": "6",
-      "page": "632-643",
-      "DOI": "10.3340/jkns.2025.0025",
-      "URL": "https://doi.org/10.3340/jkns.2025.0025",
-      "publisher": "Korean Neurosurgical Society",
-      "note": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal."
+      "type": "article",
+      "title": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v6i6-10/2026",
@@ -1179,59 +1049,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
       "position": 13,
       "id": "ref13",
-      "type": "article-journal",
-      "title": "Prediction of 1p/19q Codeletion in Diffuse Glioma Patients Using Pre-operative Multiparametric Magnetic Resonance Imaging",
-      "author": [
-        {
-          "family": "Kim",
-          "given": "Donnie"
-        },
-        {
-          "family": "Wang",
-          "given": "Nicholas"
-        },
-        {
-          "family": "Ravikumar",
-          "given": "Viswesh"
-        },
-        {
-          "family": "Raghuram",
-          "given": "D. R."
-        },
-        {
-          "family": "Li",
-          "given": "Jinju"
-        },
-        {
-          "family": "Patel",
-          "given": "Ankit"
-        },
-        {
-          "family": "Wendt",
-          "given": "Richard E."
-        },
-        {
-          "family": "Rao",
-          "given": "Ganesh"
-        },
-        {
-          "family": "Rao",
-          "given": "Arvind"
-        }
-      ],
-      "container-title": "Frontiers in Computational Neuroscience",
-      "issued": {
-        "date-parts": [
-          [
-            2019
-          ]
-        ]
-      },
-      "volume": "13",
-      "DOI": "10.3389/fncom.2019.00052",
-      "URL": "https://doi.org/10.3389/fncom.2019.00052",
-      "publisher": "Frontiers Media SA",
-      "note": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
+      "type": "article",
+      "title": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v6i6-11/2026",
@@ -5898,37 +5718,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
       "position": 14,
       "id": "ref14",
-      "type": "article-journal",
-      "title": "Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings",
-      "author": [
-        {
-          "family": "Ardila",
-          "given": "Carlos M."
-        },
-        {
-          "family": "González-Arroyave",
-          "given": "Daniel"
-        },
-        {
-          "family": "Tobón",
-          "given": "Sergio"
-        }
-      ],
-      "container-title": "PLOS ONE",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "20",
-      "issue": "2",
-      "page": "e0319460",
-      "DOI": "10.1371/journal.pone.0319460",
-      "URL": "https://doi.org/10.1371/journal.pone.0319460",
-      "publisher": "Public Library of Science (PLoS)",
-      "note": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460."
+      "type": "article",
+      "title": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8027",
@@ -7559,60 +7351,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
       "position": 50,
       "id": "ref50",
-      "type": "article-journal",
-      "title": "Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges",
-      "author": [
-        {
-          "family": "Knight",
-          "given": "Margaret E."
-        },
-        {
-          "family": "Farkas",
-          "given": "Kata"
-        },
-        {
-          "family": "Wade",
-          "given": "Matthew"
-        },
-        {
-          "family": "Webster",
-          "given": "Gordon"
-        },
-        {
-          "family": "Pass",
-          "given": "Daniel A."
-        },
-        {
-          "family": "Perry",
-          "given": "William"
-        },
-        {
-          "family": "Kille",
-          "given": "Peter"
-        },
-        {
-          "family": "Singer",
-          "given": "Andrew"
-        },
-        {
-          "family": "Jones",
-          "given": "Davey L."
-        }
-      ],
-      "container-title": "Environment International",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "195",
-      "page": "109260",
-      "DOI": "10.1016/j.envint.2025.109260",
-      "URL": "https://doi.org/10.1016/j.envint.2025.109260",
-      "publisher": "Elsevier BV",
-      "note": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260."
+      "type": "article",
+      "title": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8027",
@@ -8539,49 +8280,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
       "position": 69,
       "id": "ref69",
-      "type": "article-journal",
-      "title": "Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems",
-      "author": [
-        {
-          "family": "Pinamonti",
-          "given": "Debora"
-        },
-        {
-          "family": "Vidic",
-          "given": "Jasmina"
-        },
-        {
-          "family": "Maifreni",
-          "given": "Michela"
-        },
-        {
-          "family": "Cossettini",
-          "given": "Alessia"
-        },
-        {
-          "family": "Leguillier",
-          "given": "Vincent"
-        },
-        {
-          "family": "Manzano",
-          "given": "Marisa"
-        }
-      ],
-      "container-title": "Micromachines",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "16",
-      "issue": "8",
-      "page": "934",
-      "DOI": "10.3390/mi16080934",
-      "URL": "https://doi.org/10.3390/mi16080934",
-      "publisher": "MDPI AG",
-      "note": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934."
+      "type": "article",
+      "title": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8027",
@@ -10463,45 +10164,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
       "position": 9,
       "id": "ref9",
-      "type": "article-journal",
-      "title": "Computed tomography-identified phenotypes of small airway obstructions in chronic obstructive pulmonary disease",
-      "author": [
-        {
-          "family": "Li",
-          "given": "Tao"
-        },
-        {
-          "family": "Zhou",
-          "given": "Hao-Peng"
-        },
-        {
-          "family": "Zhou",
-          "given": "Zhi-Jun"
-        },
-        {
-          "family": "Guo",
-          "given": "Li-Quan"
-        },
-        {
-          "family": "Zhou",
-          "given": "Linfu"
-        }
-      ],
-      "container-title": "Chinese Medical Journal",
-      "issued": {
-        "date-parts": [
-          [
-            2021
-          ]
-        ]
-      },
-      "volume": "134",
-      "issue": "17",
-      "page": "2025-2036",
-      "DOI": "10.1097/cm9.0000000000001724",
-      "URL": "https://doi.org/10.1097/cm9.0000000000001724",
-      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-      "note": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036."
+      "type": "article",
+      "title": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8028",
@@ -10894,49 +10559,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
       "position": 21,
       "id": "ref21",
-      "type": "article-journal",
-      "title": "Cigarette Smoke-Induced Respiratory Response: Insights into Cellular Processes and Biomarkers",
-      "author": [
-        {
-          "family": "Cha",
-          "given": "Sang-Ryul"
-        },
-        {
-          "family": "Jang",
-          "given": "Jimin"
-        },
-        {
-          "family": "Park",
-          "given": "Sung-Min"
-        },
-        {
-          "family": "Ryu",
-          "given": "Se Min"
-        },
-        {
-          "family": "Cho",
-          "given": "Seong-Joon"
-        },
-        {
-          "family": "Yang",
-          "given": "Se-Ran"
-        }
-      ],
-      "container-title": "Antioxidants",
-      "issued": {
-        "date-parts": [
-          [
-            2023
-          ]
-        ]
-      },
-      "volume": "12",
-      "issue": "6",
-      "page": "1210",
-      "DOI": "10.3390/antiox12061210",
-      "URL": "https://doi.org/10.3390/antiox12061210",
-      "publisher": "MDPI AG",
-      "note": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263."
+      "type": "article",
+      "title": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8028",
@@ -10981,29 +10606,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
       "position": 23,
       "id": "ref23",
-      "type": "article-journal",
-      "title": "Global Initiative for Chronic Obstructive Lung Disease strategy for the diagnosis, management and prevention of chronic obstructive pulmonary disease: An Asia–Pacific perspective",
-      "author": [
-        {
-          "family": "The Asia Pacific COPD Roundtable Group",
-          "given": null
-        }
-      ],
-      "container-title": "Respirology",
-      "issued": {
-        "date-parts": [
-          [
-            2005
-          ]
-        ]
-      },
-      "volume": "10",
-      "issue": "1",
-      "page": "9-17",
-      "DOI": "10.1111/j.1440-1843.2005.00692.x",
-      "URL": "https://doi.org/10.1111/j.1440-1843.2005.00692.x",
-      "publisher": "Wiley",
-      "note": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024."
+      "type": "article",
+      "title": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8028",
@@ -11830,69 +11435,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
       "position": 43,
       "id": "ref43",
-      "type": "article-journal",
-      "title": "Multimodal Therapeutic Strategies for the Management of Sarcopenia and Frailty in Chronic Obstructive Pulmonary Disease: A Narrative Review",
-      "author": [
-        {
-          "family": "Naas",
-          "given": "Saoussen"
-        },
-        {
-          "family": "Fekete",
-          "given": "Monika"
-        },
-        {
-          "family": "Szendro",
-          "given": "Gabriella"
-        },
-        {
-          "family": "Komaromi",
-          "given": "Tamas"
-        },
-        {
-          "family": "Rozgonyi",
-          "given": "Zsolt"
-        },
-        {
-          "family": "Palmer",
-          "given": "Erik"
-        },
-        {
-          "family": "Polivka",
-          "given": "Lorinc"
-        },
-        {
-          "family": "Bakos",
-          "given": "Regina"
-        },
-        {
-          "family": "Szalai",
-          "given": "Borbala"
-        },
-        {
-          "family": "Muller",
-          "given": "Veronika"
-        },
-        {
-          "family": "Varga",
-          "given": "Janos Tamas"
-        }
-      ],
-      "container-title": "Nutrients",
-      "issued": {
-        "date-parts": [
-          [
-            2026
-          ]
-        ]
-      },
-      "volume": "18",
-      "issue": "3",
-      "page": "543",
-      "DOI": "10.3390/nu18030543",
-      "URL": "https://doi.org/10.3390/nu18030543",
-      "publisher": "MDPI AG",
-      "note": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215."
+      "type": "article",
+      "title": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8028",
@@ -13837,37 +13382,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
       "position": 5,
       "id": "ref5",
-      "type": "article-journal",
-      "title": "Integration OF Medical Ethics From an Islamic Perspective on the Formation OF Professionalism in Medical Education: Literature Review",
-      "author": [
-        {
-          "family": "Amalia",
-          "given": "Rahmatul"
-        },
-        {
-          "family": "Julyani",
-          "given": "Sri"
-        },
-        {
-          "family": "Alwi",
-          "given": "Khidri"
-        }
-      ],
-      "container-title": "Journal of Asian-African Focus in Health",
-      "issued": {
-        "date-parts": [
-          [
-            2026
-          ]
-        ]
-      },
-      "volume": "4",
-      "issue": "1",
-      "page": "40-51",
-      "DOI": "10.71435/734649",
-      "URL": "https://doi.org/10.71435/734649",
-      "publisher": "ScieClouds Publishing",
-      "note": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124."
+      "type": "article",
+      "title": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8036",
@@ -14500,28 +14017,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
       "position": 28,
       "id": "ref28",
-      "type": "article-journal",
-      "title": "ISLAMIC BIOETHICS IN THE TWENTY‐FIRST CENTURY",
-      "author": [
-        {
-          "family": "Ghaly",
-          "given": "Mohammed"
-        }
-      ],
-      "container-title": "Zygon: Journal of Religion and Science",
-      "issued": {
-        "date-parts": [
-          [
-            2013
-          ]
-        ]
-      },
-      "volume": "48",
-      "issue": "3",
-      "DOI": "10.1111/zygo.12021",
-      "URL": "https://doi.org/10.1111/zygo.12021",
-      "publisher": "Open Library of the Humanities",
-      "note": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935."
+      "type": "article",
+      "title": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8036",
@@ -14549,19 +14047,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
       "position": 31,
       "id": "ref31",
-      "type": "monograph",
-      "title": "Islamic Ethics of Life",
-      "issued": {
-        "date-parts": [
-          [
-            2021
-          ]
-        ]
-      },
-      "DOI": "10.2307/j.ctv1fcf8kj",
-      "URL": "https://doi.org/10.2307/j.ctv1fcf8kj",
-      "publisher": "University of South Carolina Press",
-      "note": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008."
+      "type": "article",
+      "title": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8036",
@@ -14733,21 +14221,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
       "position": 3,
       "id": "ref3",
-      "type": "book-chapter",
-      "title": "Nonalcoholic Fatty Liver Disease and Hepatocellular Carcinoma",
-      "container-title": "Nonalcoholic Fatty Liver Disease (NAFLD)",
-      "issued": {
-        "date-parts": [
-          [
-            2017
-          ]
-        ]
-      },
-      "page": "137-163",
-      "DOI": "10.2174/9781681084657117010011",
-      "URL": "https://doi.org/10.2174/9781681084657117010011",
-      "publisher": "BENTHAM SCIENCE PUBLISHERS",
-      "note": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022."
+      "type": "article",
+      "title": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8025",
@@ -14934,41 +14410,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
       "position": 8,
       "id": "ref8",
-      "type": "article-journal",
-      "title": "Converging Pathways between Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) and Diabetes in Children",
-      "author": [
-        {
-          "family": "Faienza",
-          "given": "Maria Felicia"
-        },
-        {
-          "family": "Farella",
-          "given": "Ilaria"
-        },
-        {
-          "family": "Khalil",
-          "given": "Mohamad"
-        },
-        {
-          "family": "Portincasa",
-          "given": "Piero"
-        }
-      ],
-      "container-title": "International Journal of Molecular Sciences",
-      "issued": {
-        "date-parts": [
-          [
-            2024
-          ]
-        ]
-      },
-      "volume": "25",
-      "issue": "18",
-      "page": "9924",
-      "DOI": "10.3390/ijms25189924",
-      "URL": "https://doi.org/10.3390/ijms25189924",
-      "publisher": "MDPI AG",
-      "note": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924."
+      "type": "article",
+      "title": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8025",
@@ -14976,73 +14420,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
       "position": 9,
       "id": "ref9",
-      "type": "article-journal",
-      "title": "Deep metabolic phenotyping of humans with protein-altering variants in TM6SF2 using a genome-first approach",
-      "author": [
-        {
-          "family": "Huang",
-          "given": "Helen Ye Rim"
-        },
-        {
-          "family": "Vitali",
-          "given": "Cecilia"
-        },
-        {
-          "family": "Zhang",
-          "given": "David"
-        },
-        {
-          "family": "Hand",
-          "given": "Nicholas J."
-        },
-        {
-          "family": "Phillips",
-          "given": "Michael C."
-        },
-        {
-          "family": "Creasy",
-          "given": "Kate Townsend"
-        },
-        {
-          "family": "Scorletti",
-          "given": "Eleonora"
-        },
-        {
-          "family": "Park",
-          "given": "Joseph"
-        },
-        {
-          "family": "Regeneron Centre",
-          "given": null
-        },
-        {
-          "family": "Schneider",
-          "given": "Kai Markus"
-        },
-        {
-          "family": "Rader",
-          "given": "Daniel J."
-        },
-        {
-          "family": "Schneider",
-          "given": "Carolin Victoria"
-        }
-      ],
-      "container-title": "JHEP Reports",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "7",
-      "issue": "1",
-      "page": "101243",
-      "DOI": "10.1016/j.jhepr.2024.101243",
-      "URL": "https://doi.org/10.1016/j.jhepr.2024.101243",
-      "publisher": "Elsevier BV",
-      "note": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024."
+      "type": "article",
+      "title": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8025",
@@ -15384,52 +14764,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
       "position": 20,
       "id": "ref20",
-      "type": "article-journal",
-      "title": "Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype: A randomized controlled trial",
-      "author": [
-        {
-          "family": "Dogay Us",
-          "given": "Gediz"
-        },
-        {
-          "family": "Innocenti",
-          "given": "Francesco"
-        },
-        {
-          "family": "Koc",
-          "given": "Ozgur Muhammet"
-        },
-        {
-          "family": "Alagoz",
-          "given": "Ayse Eylul"
-        },
-        {
-          "family": "Yumuk",
-          "given": "Volkan Demirhan"
-        },
-        {
-          "family": "Gungor",
-          "given": "Zeynep Banu"
-        },
-        {
-          "family": "Koek",
-          "given": "Ger H."
-        }
-      ],
-      "container-title": "Hepatology Communications",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "9",
-      "issue": "12",
-      "DOI": "10.1097/hc9.0000000000000856",
-      "URL": "https://doi.org/10.1097/hc9.0000000000000856",
-      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-      "note": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025."
+      "type": "article",
+      "title": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8025",
@@ -15437,22 +14774,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
       "position": 21,
       "id": "ref21",
-      "type": "article-journal",
-      "title": "Correction to ‘Impact of\n                    <scp>PNPLA3 I148M</scp>\n                    on Clinical Outcomes in Patients With\n                    <scp>MASLD</scp>\n                    ’",
-      "container-title": "Liver International",
-      "issued": {
-        "date-parts": [
-          [
-            2026
-          ]
-        ]
-      },
-      "volume": "46",
-      "issue": "9",
-      "DOI": "10.1111/liv.70792",
-      "URL": "https://doi.org/10.1111/liv.70792",
-      "publisher": "Wiley",
-      "note": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615."
+      "type": "article",
+      "title": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8025",
@@ -19567,41 +18891,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
       "position": 6,
       "id": "ref6",
-      "type": "article-journal",
-      "title": "Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease",
-      "author": [
-        {
-          "family": "Berghout",
-          "given": "Bernhard P"
-        },
-        {
-          "family": "Soyupak",
-          "given": "Rüveyda F"
-        },
-        {
-          "family": "Ikram",
-          "given": "M Kamran"
-        },
-        {
-          "family": "Bos",
-          "given": "Daniel"
-        }
-      ],
-      "container-title": "International Journal of Stroke",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "20",
-      "issue": "7",
-      "page": "843-851",
-      "DOI": "10.1177/17474930251322678",
-      "URL": "https://doi.org/10.1177/17474930251322678",
-      "publisher": "SAGE Publications",
-      "note": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242."
+      "type": "article",
+      "title": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8034",
@@ -20392,28 +19684,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
       "position": 27,
       "id": "ref27",
-      "type": "article-journal",
-      "title": "Letter to the Editor Regarding \"Morphologic Variations in the Circle of Willis as a Risk Factor for Aneurysm Rupture in the Anterior and Posterior Communicating Arteries\"",
-      "author": [
-        {
-          "family": "Kawada",
-          "given": "Tomoyuki"
-        }
-      ],
-      "container-title": "World Neurosurgery",
-      "issued": {
-        "date-parts": [
-          [
-            2022
-          ]
-        ]
-      },
-      "volume": "161",
-      "page": "208",
-      "DOI": "10.1016/j.wneu.2022.01.115",
-      "URL": "https://doi.org/10.1016/j.wneu.2022.01.115",
-      "publisher": "Elsevier BV",
-      "note": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153."
+      "type": "article",
+      "title": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8034",
@@ -20421,43 +19694,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
       "position": 28,
       "id": "ref28",
-      "type": "article-journal",
-      "title": "Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA",
-      "author": [
-        {
-          "family": "Gaigalaite",
-          "given": "Virginija"
-        },
-        {
-          "family": "Vilimas",
-          "given": "Augenijus"
-        },
-        {
-          "family": "Dementaviciene",
-          "given": "Jurate"
-        },
-        {
-          "family": "Varvuolyte",
-          "given": "Sonata"
-        },
-        {
-          "family": "Slautaite",
-          "given": "Inga"
-        }
-      ],
-      "container-title": "Frontiers in Neurology",
-      "issued": {
-        "date-parts": [
-          [
-            2026
-          ]
-        ]
-      },
-      "volume": "17",
-      "DOI": "10.3389/fneur.2026.1752669",
-      "URL": "https://doi.org/10.3389/fneur.2026.1752669",
-      "publisher": "Frontiers Media SA",
-      "note": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669."
+      "type": "article",
+      "title": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8034",
@@ -20592,49 +19831,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
       "position": 33,
       "id": "ref33",
-      "type": "article-journal",
-      "title": "Absent Collateral Function of the Circle of Willis as Risk Factor for Ischemic Stroke",
-      "author": [
-        {
-          "family": "Hoksbergen",
-          "given": "A.W.J."
-        },
-        {
-          "family": "Legemate",
-          "given": "D.A."
-        },
-        {
-          "family": "Csiba",
-          "given": "L."
-        },
-        {
-          "family": "Csáti",
-          "given": "G."
-        },
-        {
-          "family": "Síró",
-          "given": "P."
-        },
-        {
-          "family": "Fülesdi",
-          "given": "B."
-        }
-      ],
-      "container-title": "Cerebrovascular Diseases",
-      "issued": {
-        "date-parts": [
-          [
-            2003
-          ]
-        ]
-      },
-      "volume": "16",
-      "issue": "3",
-      "page": "191-198",
-      "DOI": "10.1159/000071115",
-      "URL": "https://doi.org/10.1159/000071115",
-      "publisher": "S. Karger AG",
-      "note": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269."
+      "type": "article",
+      "title": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.66856/ijmscr.2026.8.3.8034",
@@ -21157,48 +20356,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
       "position": 1,
       "id": "ref1",
-      "type": "article-journal",
-      "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
-      "author": [
-        {
-          "family": "Gantsova",
-          "given": "Elena"
-        },
-        {
-          "family": "Serova",
-          "given": "Oxana"
-        },
-        {
-          "family": "Vishnyakova",
-          "given": "Polina"
-        },
-        {
-          "family": "Deyev",
-          "given": "Igor"
-        },
-        {
-          "family": "Elchaninov",
-          "given": "Andrey"
-        },
-        {
-          "family": "Fatkhudinov",
-          "given": "Timur"
-        }
-      ],
-      "container-title": "PeerJ",
-      "issued": {
-        "date-parts": [
-          [
-            2024
-          ]
-        ]
-      },
-      "volume": "12",
-      "page": "e17316",
-      "DOI": "10.7717/peerj.17316",
-      "URL": "https://doi.org/10.7717/peerj.17316",
-      "publisher": "PeerJ",
-      "note": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
+      "type": "article",
+      "title": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v5i10-08/2025",
@@ -21206,41 +20366,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
       "position": 2,
       "id": "ref2",
-      "type": "article-journal",
-      "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
-      "author": [
-        {
-          "family": "Gusev",
-          "given": "Evgenii"
-        },
-        {
-          "family": "Solomatina",
-          "given": "Liliya"
-        },
-        {
-          "family": "Zhuravleva",
-          "given": "Yulia"
-        },
-        {
-          "family": "Sarapultsev",
-          "given": "Alexey"
-        }
-      ],
-      "container-title": "International Journal of Molecular Sciences",
-      "issued": {
-        "date-parts": [
-          [
-            2021
-          ]
-        ]
-      },
-      "volume": "22",
-      "issue": "21",
-      "page": "11453",
-      "DOI": "10.3390/ijms222111453",
-      "URL": "https://doi.org/10.3390/ijms222111453",
-      "publisher": "MDPI AG",
-      "note": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
+      "type": "article",
+      "title": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v5i10-08/2025",
@@ -21498,41 +20626,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
       "position": 13,
       "id": "ref13",
-      "type": "article-journal",
-      "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
-      "author": [
-        {
-          "family": "Krolewski",
-          "given": "Andrzej S."
-        },
-        {
-          "family": "Skupien",
-          "given": "Jan"
-        },
-        {
-          "family": "Rossing",
-          "given": "Peter"
-        },
-        {
-          "family": "Warram",
-          "given": "James H."
-        }
-      ],
-      "container-title": "Kidney International",
-      "issued": {
-        "date-parts": [
-          [
-            2017
-          ]
-        ]
-      },
-      "volume": "91",
-      "issue": "6",
-      "page": "1300-1311",
-      "DOI": "10.1016/j.kint.2016.10.046",
-      "URL": "https://doi.org/10.1016/j.kint.2016.10.046",
-      "publisher": "Elsevier BV",
-      "note": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
+      "type": "article",
+      "title": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v5i10-08/2025",
@@ -22112,56 +21208,9 @@
       "citing_page": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
       "position": 28,
       "id": "ref28",
-      "type": "article-journal",
-      "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
-      "author": [
-        {
-          "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "given": null
-        },
-        {
-          "family": "Amelia",
-          "given": "Vica Hilda"
-        },
-        {
-          "family": "Mubarak",
-          "given": "Muhammad Hamza"
-        },
-        {
-          "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "given": null
-        },
-        {
-          "family": "Yazid",
-          "given": "Riyas Hasan"
-        },
-        {
-          "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-          "given": null
-        },
-        {
-          "family": "Fidianingsih",
-          "given": "Ika"
-        },
-        {
-          "family": "Department of Histology, Universitas Islam Indonesia, Indonesia",
-          "given": null
-        }
-      ],
-      "container-title": "International Journal of Clinical Science and Medical Research",
-      "issued": {
-        "date-parts": [
-          [
-            2025
-          ]
-        ]
-      },
-      "volume": "05",
-      "issue": "10",
-      "DOI": "10.55677/ijcsmr/v5i10-08/2025",
-      "URL": "https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
-      "publisher": "International Journal of Clinical Science and Medical Research",
-      "note": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
+      "type": "article",
+      "title": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture.",
+      "note": "Unstructured reference as printed"
     },
     {
       "citing_doi": "10.55677/ijcsmr/v5i10-08/2025",

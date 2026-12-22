@@ -252,28 +252,8 @@
   ],
   "references": [
     {
-      "doi": "10.2106/jbjs.25.00440",
-      "metadata": {
-        "authors": [
-          "Thomas W. Bauer"
-        ],
-        "authors_structured": [
-          {
-            "family": "Bauer",
-            "given": "Thomas W."
-          }
-        ],
-        "doi": "10.2106/jbjs.25.00440",
-        "issue": "18",
-        "journal": "Journal of Bone and Joint Surgery",
-        "pages": "e90",
-        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-        "title": "Use of Network Meta-Analysis to Compare the Efficacy of Osteobiologics in Spinal Fusion",
-        "type": "journal-article",
-        "volume": "107",
-        "year": 2025
-      },
-      "resolved": true,
+      "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
     },
@@ -303,6 +283,7 @@
     },
     {
       "doi": "10.1039/d4bm00848k",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Giles Michael Cheers",
@@ -374,53 +355,8 @@
       "text": "Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559."
     },
     {
-      "doi": "10.1051/sicotj/2017007",
-      "metadata": {
-        "authors": [
-          "Mohamed A. Imam",
-          "Samer S.S. Mahmoud",
-          "James Holton",
-          "Dalia Abouelmaati",
-          "Yasser Elsherbini",
-          "Martyn Snow"
-        ],
-        "authors_structured": [
-          {
-            "family": "Imam",
-            "given": "Mohamed A."
-          },
-          {
-            "family": "Mahmoud",
-            "given": "Samer S.S."
-          },
-          {
-            "family": "Holton",
-            "given": "James"
-          },
-          {
-            "family": "Abouelmaati",
-            "given": "Dalia"
-          },
-          {
-            "family": "Elsherbini",
-            "given": "Yasser"
-          },
-          {
-            "family": "Snow",
-            "given": "Martyn"
-          }
-        ],
-        "doi": "10.1051/sicotj/2017007",
-        "issue": null,
-        "journal": "SICOT-J",
-        "pages": "17",
-        "publisher": "EDP Sciences",
-        "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
-        "type": "journal-article",
-        "volume": "3",
-        "year": 2017
-      },
-      "resolved": true,
+      "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
     },
@@ -432,6 +368,7 @@
     },
     {
       "doi": "10.14444/8560",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Safdar N. Khan",
@@ -463,6 +400,7 @@
     },
     {
       "doi": "10.1177/21925682231205099",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mark J. Lambrechts",
@@ -544,99 +482,20 @@
       "text": "Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523."
     },
     {
-      "doi": "10.1016/j.wneu.2023.09.035",
-      "metadata": {
-        "authors": [
-          "Hyung Rae Lee",
-          "Dong-Ho Lee",
-          "Sang Yun Seok",
-          "In Hee Kim",
-          "Jae Hwan Cho",
-          "Chang Ju Hwang"
-        ],
-        "authors_structured": [
-          {
-            "family": "Lee",
-            "given": "Hyung Rae"
-          },
-          {
-            "family": "Lee",
-            "given": "Dong-Ho"
-          },
-          {
-            "family": "Seok",
-            "given": "Sang Yun"
-          },
-          {
-            "family": "Kim",
-            "given": "In Hee"
-          },
-          {
-            "family": "Cho",
-            "given": "Jae Hwan"
-          },
-          {
-            "family": "Hwang",
-            "given": "Chang Ju"
-          }
-        ],
-        "doi": "10.1016/j.wneu.2023.09.035",
-        "issue": null,
-        "journal": "World Neurosurgery",
-        "pages": "e3-e10",
-        "publisher": "Elsevier BV",
-        "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
-        "type": "journal-article",
-        "volume": "183",
-        "year": 2024
-      },
-      "resolved": true,
+      "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
     },
     {
-      "doi": "10.3340/jkns.2025.0025",
-      "metadata": {
-        "authors": [
-          "Jun Ho Lee",
-          "Ji Hyun Youn",
-          "Hyun Jung Park",
-          "Seung-Jae Hyun"
-        ],
-        "authors_structured": [
-          {
-            "family": "Lee",
-            "given": "Jun Ho"
-          },
-          {
-            "family": "Youn",
-            "given": "Ji Hyun"
-          },
-          {
-            "family": "Park",
-            "given": "Hyun Jung"
-          },
-          {
-            "family": "Hyun",
-            "given": "Seung-Jae"
-          }
-        ],
-        "doi": "10.3340/jkns.2025.0025",
-        "issue": "6",
-        "journal": "Journal of Korean Neurosurgical Society",
-        "pages": "632-643",
-        "publisher": "Korean Neurosurgical Society",
-        "title": "Low-Dose Bone Morphogenetic Protein Use in Spinal Fusion : Rethinking Clinical Efficacy",
-        "type": "journal-article",
-        "volume": "68",
-        "year": 2025
-      },
-      "resolved": true,
+      "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal."
     },
     {
       "doi": "10.1016/j.spinee.2020.04.012",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Evan J. Lytle",
@@ -695,6 +554,7 @@
     },
     {
       "doi": "10.13004/kjnt.2024.20.e13",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Min cheol Seok",
@@ -797,7 +657,7 @@
     "Spinal Fractures and Fixation Techniques"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",

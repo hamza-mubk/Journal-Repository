@@ -589,6 +589,7 @@
   "references": [
     {
       "doi": "10.1155/2023/9430510",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mohannad Eid Aburuz",
@@ -625,6 +626,7 @@
     },
     {
       "doi": "10.1109/acsat.2015.10",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sabaa Ahmed Yahya Al-Galal",
@@ -666,6 +668,7 @@
     },
     {
       "doi": "10.3390/brainsci15060537",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Claude Alain",
@@ -712,6 +715,7 @@
     },
     {
       "doi": "10.1126/science.1149213",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Michael T. Alkire",
@@ -748,6 +752,7 @@
     },
     {
       "doi": "10.1097/00000542-200604000-00031",
+      "doi_source": "printed",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -767,6 +772,7 @@
     },
     {
       "doi": "10.31436/imjm.v12i2.509",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ariff MS",
@@ -819,6 +825,7 @@
     },
     {
       "doi": "10.1016/s0079-6123(05)50004-9",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Bernard J. Baars"
@@ -851,6 +858,7 @@
     },
     {
       "doi": "10.1007/s10943-016-0281-0",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Hassan Babamohamadi",
@@ -902,6 +910,7 @@
     },
     {
       "doi": "10.1038/s41598-020-59745-2",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Karuppiah Chockalingam",
@@ -948,6 +957,7 @@
     },
     {
       "doi": "10.1016/j.iccn.2021.103111",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sara Bayramzadeh",
@@ -984,6 +994,7 @@
     },
     {
       "doi": "10.1007/s10943-013-9691-4",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Raphael M. Bonelli",
@@ -1015,6 +1026,7 @@
     },
     {
       "doi": "10.3389/ijph.2022.1604998",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Wan Nor Atikah Che Wan Mohd Rozali",
@@ -1066,6 +1078,7 @@
     },
     {
       "doi": "10.1016/j.biopsycho.2023.108727",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Árpád Csathó",
@@ -1102,6 +1115,7 @@
     },
     {
       "doi": "10.1016/j.surg.2015.01.014",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Naomi M. Sell",
@@ -1163,6 +1177,7 @@
     },
     {
       "doi": "10.1016/j.wneu.2017.05.053",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chikezie I. Eseonu",
@@ -1214,6 +1229,7 @@
     },
     {
       "doi": "10.4103/ijnmr.ijnmr_173_17",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ashraf Ghiasi",
@@ -1245,6 +1261,7 @@
     },
     {
       "doi": "10.4103/ijnmr.ijnmr_173_17",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Ashraf Ghiasi",
@@ -1276,6 +1293,7 @@
     },
     {
       "doi": "10.18051/univmed.2024.v43.61-68",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Muchtar Hanafi",
@@ -1317,6 +1335,7 @@
     },
     {
       "doi": "10.47750/jptcp.2023.30.08.036",
+      "doi_source": "printed",
       "metadata": {
         "authors": [],
         "authors_structured": [],
@@ -1336,6 +1355,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0190057",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Stefan Koelsch",
@@ -1372,6 +1392,7 @@
     },
     {
       "doi": "10.3171/2009.8.focus09141",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Theodoros Kombos",
@@ -1403,6 +1424,7 @@
     },
     {
       "doi": "10.1002/bjs.10853",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "A Y R Kühlmann",
@@ -1454,6 +1476,7 @@
     },
     {
       "doi": "10.1002/bjs.10853",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "A Y R Kühlmann",
@@ -1505,6 +1528,7 @@
     },
     {
       "doi": "10.1093/brain/123.8.1589",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "S. Laureys"
@@ -1531,6 +1555,7 @@
     },
     {
       "doi": "10.1007/s10943-014-9821-7",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Monireh Mahjoob",
@@ -1572,6 +1597,7 @@
     },
     {
       "doi": "10.7759/cureus.76290",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Billy McBenedict",
@@ -1638,6 +1664,7 @@
     },
     {
       "doi": "10.1007/s12630-017-0840-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lingzhong Meng",
@@ -1679,6 +1706,7 @@
     },
     {
       "doi": "10.1007/s00701-014-2038-4",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Monika Milian",
@@ -1715,6 +1743,7 @@
     },
     {
       "doi": "10.1007/s12013-015-0629-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lei Mou",
@@ -1771,6 +1800,7 @@
     },
     {
       "doi": "10.3389/fneur.2019.00377",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yoko Nagai",
@@ -1807,6 +1837,7 @@
     },
     {
       "doi": "10.1097/ana.0000000000000675",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Daniele Natalini",
@@ -1863,6 +1894,7 @@
     },
     {
       "doi": "10.1016/s0163-8343(01)00142-6",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Janet E Osterman",
@@ -1909,6 +1941,7 @@
     },
     {
       "doi": "10.1308/rcsann.2017.0053",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "J Bechar",
@@ -1950,6 +1983,7 @@
     },
     {
       "doi": "10.1016/s0896-6273(00)00169-0",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chiara M. Portas",
@@ -2001,6 +2035,7 @@
     },
     {
       "doi": "10.1097/aln.0000000000000841",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Patrick L. Purdon",
@@ -2042,6 +2077,7 @@
     },
     {
       "doi": "10.1097/00000539-199805000-00030",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "David O. Warner",
@@ -2095,12 +2131,14 @@
     },
     {
       "doi": "10.1186/s40981-02100412-4",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Sato T, Nishiwaki K. Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: A retrospective study. JA Clinical Reports,2021:7 5. https://doi.org/10.1186/s40981-02100412-4"
     },
     {
       "doi": "10.1371/journal.pone.0080564",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Stavros Skouras",
@@ -2142,12 +2180,14 @@
     },
     {
       "doi": "10.1038/s41598021-04026-9",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Umaba C, Mineharu Y, Liang N, Mizota T, Yamawaki R, Ueda M, et al. Intraoperative hand strength as an indicator of consciousness during awake craniotomy: A prospective, observational study. Scientific Reports,2022:12 519. https://doi.org/10.1038/s41598021-04026-9"
     },
     {
       "doi": "10.1016/s1388-2457(02)00158-x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Heidi Yppärilä",
@@ -2194,6 +2234,7 @@
     },
     {
       "doi": "10.1109/isms.2012.60",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Noor Ashikin Zulkurnaini",
@@ -2255,7 +2296,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026
 }

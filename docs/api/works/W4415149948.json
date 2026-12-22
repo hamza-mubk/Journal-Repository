@@ -500,6 +500,7 @@
   "references": [
     {
       "doi": "10.1007/s11936-024-01062-2",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Lorenzo V. Arvanitis",
@@ -541,6 +542,7 @@
     },
     {
       "doi": "10.1038/s41440-024-01704-9",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Annalisa Biffi",
@@ -597,6 +599,7 @@
     },
     {
       "doi": "10.1007/s11906-022-01173-w",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Luisa Campos Caldeira Brant",
@@ -648,6 +651,7 @@
     },
     {
       "doi": "10.1161/hyp.0000000000000084",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Robert M. Carey",
@@ -764,6 +768,7 @@
     },
     {
       "doi": "10.5114/areh.2025.149192",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Tawfeek Tawfeek Mahmoud Emara",
@@ -805,6 +810,7 @@
     },
     {
       "doi": "10.1155/2023/2722727",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Maoxia Fan",
@@ -846,6 +852,7 @@
     },
     {
       "doi": "10.1089/acu.2022.0050",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Clare Foley",
@@ -877,6 +884,7 @@
     },
     {
       "doi": "10.2147/vhrm.s408082",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Luiz Tadeu Giollo-Junior",
@@ -953,6 +961,7 @@
     },
     {
       "doi": "10.1016/j.ctim.2022.102905",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sz. Hamvas",
@@ -1004,6 +1013,7 @@
     },
     {
       "doi": "10.1142/s0192415x24500617",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Chien-Chen Huang",
@@ -1055,6 +1065,7 @@
     },
     {
       "doi": "10.1097/md.0000000000029077",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Kuei-Yu Huang",
@@ -1096,6 +1107,7 @@
     },
     {
       "doi": "10.1038/sj.jhh.1001112",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "F Jacobsson",
@@ -1142,6 +1154,7 @@
     },
     {
       "doi": "10.1016/j.heliyon.2023.e20577",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Tae-Hun Kim",
@@ -1193,6 +1206,7 @@
     },
     {
       "doi": "10.2147/jir.s341581",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ningcen Li",
@@ -1279,6 +1293,7 @@
     },
     {
       "doi": "10.1016/j.autneu.2010.05.006",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Peng Li",
@@ -1320,6 +1335,7 @@
     },
     {
       "doi": "10.3389/fnins.2022.1038945",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yan-Wei Li",
@@ -1391,6 +1407,7 @@
     },
     {
       "doi": "10.3389/fneph.2022.1006506",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Xinyin Liu",
@@ -1432,6 +1449,7 @@
     },
     {
       "doi": "10.3390/ijms222212305",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Julia Shanks",
@@ -1463,6 +1481,7 @@
     },
     {
       "doi": "10.3109/08037051.2012.680737",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jonas Silverdal",
@@ -1509,6 +1528,7 @@
     },
     {
       "doi": "10.7759/cureus.66304",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Oluwaremilekun Tolu-Akinnawo",
@@ -1555,6 +1575,7 @@
     },
     {
       "doi": "10.2147/jmdh.s476319",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Shengfeng Wang",
@@ -1621,6 +1642,7 @@
     },
     {
       "doi": "10.1097/md.0000000000026412",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Si-Han Wang",
@@ -1662,6 +1684,7 @@
     },
     {
       "doi": "10.1186/s13020-023-00743-7",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Meng Xu",
@@ -1733,6 +1756,7 @@
     },
     {
       "doi": "10.1186/s12938-025-01357-w",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Liang Yunshan",
@@ -1784,6 +1808,7 @@
     },
     {
       "doi": "10.1111/opn.12613",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Huiling Zhang",
@@ -1840,6 +1865,7 @@
     },
     {
       "doi": "10.2147/jpr.s351320",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Chengqiang Zheng",
@@ -1871,6 +1897,7 @@
     },
     {
       "doi": "10.2147/ijgm.s387490",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mi Zhou",
@@ -1932,6 +1959,7 @@
     },
     {
       "doi": "10.1016/j.heliyon.2024.e38197",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Xiang Zhou",
@@ -1998,6 +2026,7 @@
     },
     {
       "doi": "10.1093/ckj/sfad251",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Carmine Zoccali",
@@ -2059,7 +2088,7 @@
     "Traditional Chinese Medicine Studies"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "5",
   "year": 2025,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",

@@ -75,6 +75,7 @@
   "references": [
     {
       "doi": "10.1126/science.aba3432",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Frank M. Aarestrup",
@@ -112,6 +113,7 @@
     },
     {
       "doi": "10.1186/s42522-025-00145-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Jyoti Acharya",
@@ -203,6 +205,7 @@
     },
     {
       "doi": "10.1016/j.scitotenv.2024.171566",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Carly Adams",
@@ -274,6 +277,7 @@
     },
     {
       "doi": "10.3389/fenvs.2021.797992",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Anthony A. Adegoke",
@@ -320,6 +324,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0297921",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Samuel Ajulo",
@@ -351,6 +356,7 @@
     },
     {
       "doi": "10.1016/j.jwpe.2020.101472",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Amani A. Al Ali",
@@ -392,6 +398,7 @@
     },
     {
       "doi": "10.1038/s41598-025-91516-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ahmad Ibrahim Al-Mustapha",
@@ -544,6 +551,7 @@
     },
     {
       "doi": "10.3390/antibiotics12030523",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Tabish Ali",
@@ -580,6 +588,7 @@
     },
     {
       "doi": "10.3390/w16020314",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ahmed E. Alprol",
@@ -621,6 +630,7 @@
     },
     {
       "doi": "10.1007/978-981-19-9279-7_33",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "P. Anand Kumar"
@@ -647,6 +657,7 @@
     },
     {
       "doi": "10.1093/jac/dkae275",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sophie S Arbefeville",
@@ -682,38 +693,7 @@
       "text": "Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8."
     },
     {
-      "doi": "10.1371/journal.pone.0319460",
-      "metadata": {
-        "authors": [
-          "Carlos M. Ardila",
-          "Daniel González-Arroyave",
-          "Sergio Tobón"
-        ],
-        "authors_structured": [
-          {
-            "family": "Ardila",
-            "given": "Carlos M."
-          },
-          {
-            "family": "González-Arroyave",
-            "given": "Daniel"
-          },
-          {
-            "family": "Tobón",
-            "given": "Sergio"
-          }
-        ],
-        "doi": "10.1371/journal.pone.0319460",
-        "issue": "2",
-        "journal": "PLOS ONE",
-        "pages": "e0319460",
-        "publisher": "Public Library of Science (PLoS)",
-        "title": "Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings",
-        "type": "journal-article",
-        "volume": "20",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460."
     },
@@ -725,6 +705,7 @@
     },
     {
       "doi": "10.1016/j.watres.2024.122747",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mohammed Rafi Arefin",
@@ -862,6 +843,7 @@
     },
     {
       "doi": "10.1002/bies.70034",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "José L. Balcázar"
@@ -888,6 +870,7 @@
     },
     {
       "doi": "10.3390/antibiotics14080798",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Kenia Barrantes-Jiménez",
@@ -949,6 +932,7 @@
     },
     {
       "doi": "10.3390/antibiotics14080840",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Irene Beltrán de Heredia",
@@ -990,6 +974,7 @@
     },
     {
       "doi": "10.1093/femsre/fux053",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Johan Bengtsson-Palme",
@@ -1026,6 +1011,7 @@
     },
     {
       "doi": "10.1038/nrmicro3439",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Thomas U. Berendonk",
@@ -1132,6 +1118,7 @@
     },
     {
       "doi": "10.1016/j.csbj.2025.01.006",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Hazrat Bilal",
@@ -1203,6 +1190,7 @@
     },
     {
       "doi": "10.1038/s41598-021-83081-8",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Connor L. Brown",
@@ -1254,6 +1242,7 @@
     },
     {
       "doi": "10.1016/j.lanmic.2025.101092",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Noemí Cajas-Corrales",
@@ -1290,6 +1279,7 @@
     },
     {
       "doi": "10.1016/j.envpol.2017.01.035",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "William Calero-Cáceres",
@@ -1331,6 +1321,7 @@
     },
     {
       "doi": "10.15620/cdc:82532",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Centers for Disease Control and Prevention (U.S.)"
@@ -1363,6 +1354,7 @@
     },
     {
       "doi": "10.1016/j.envint.2022.107171",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "K.K. Chau",
@@ -1445,6 +1437,7 @@
     },
     {
       "doi": "10.1128/mmbr.00016-10",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Julian Davies",
@@ -1476,6 +1469,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0298325",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Gihan Daw Elbait",
@@ -1542,6 +1536,7 @@
     },
     {
       "doi": "10.1371/journal.pmed.1002184",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Marlieke E. A. de Kraker",
@@ -1578,6 +1573,7 @@
     },
     {
       "doi": "10.1007/s10916-024-02089-5",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "José M. Pérez de la Lastra",
@@ -1624,6 +1620,7 @@
     },
     {
       "doi": "10.1186/s12889-024-19158-6",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Léo Delpy",
@@ -1690,6 +1687,7 @@
     },
     {
       "doi": "10.1016/j.envpol.2017.04.036",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Andrea Di Cesare",
@@ -1731,6 +1729,7 @@
     },
     {
       "doi": "10.1016/j.heliyon.2020.e03899",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Kingsley Ehi Ebomah",
@@ -1762,6 +1761,7 @@
     },
     {
       "doi": "10.2147/idr.s170715",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mutshiene Deogratias Ekwanzala",
@@ -1803,6 +1803,7 @@
     },
     {
       "doi": "10.1111/1758-2229.70008",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "María Fernández Salgueiro",
@@ -1844,6 +1845,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0189621",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Raspail Carrel Founou",
@@ -1880,6 +1882,7 @@
     },
     {
       "doi": "10.1021/acs.estlett.5c00782",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Kerry A. Hamilton",
@@ -1956,6 +1959,7 @@
     },
     {
       "doi": "10.3389/fmicb.2017.01282",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Norman Hembach",
@@ -2013,6 +2017,7 @@
     },
     {
       "doi": "10.1016/j.envpol.2020.114200",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Patricia M.C. Huijbers",
@@ -2049,6 +2054,7 @@
     },
     {
       "doi": "10.1186/s13756-021-00931-w",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Katia Iskandar",
@@ -2155,6 +2161,7 @@
     },
     {
       "doi": "10.1186/s42522-025-00170-8",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Gashaw Enbiyale Kasse",
@@ -2196,6 +2203,7 @@
     },
     {
       "doi": "10.3390/microorganisms13020238",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mohammad Shehryaar Khan",
@@ -2247,6 +2255,7 @@
     },
     {
       "doi": "10.1038/s44259-025-00154-8",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Uli Klümper",
@@ -2313,6 +2322,7 @@
     },
     {
       "doi": "10.1016/j.watres.2024.121989",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Margaret E. Knight",
@@ -2398,73 +2408,13 @@
       "text": "Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989."
     },
     {
-      "doi": "10.1016/j.envint.2025.109260",
-      "metadata": {
-        "authors": [
-          "Margaret E. Knight",
-          "Kata Farkas",
-          "Matthew Wade",
-          "Gordon Webster",
-          "Daniel A. Pass",
-          "William Perry",
-          "Peter Kille",
-          "Andrew Singer",
-          "Davey L. Jones"
-        ],
-        "authors_structured": [
-          {
-            "family": "Knight",
-            "given": "Margaret E."
-          },
-          {
-            "family": "Farkas",
-            "given": "Kata"
-          },
-          {
-            "family": "Wade",
-            "given": "Matthew"
-          },
-          {
-            "family": "Webster",
-            "given": "Gordon"
-          },
-          {
-            "family": "Pass",
-            "given": "Daniel A."
-          },
-          {
-            "family": "Perry",
-            "given": "William"
-          },
-          {
-            "family": "Kille",
-            "given": "Peter"
-          },
-          {
-            "family": "Singer",
-            "given": "Andrew"
-          },
-          {
-            "family": "Jones",
-            "given": "Davey L."
-          }
-        ],
-        "doi": "10.1016/j.envint.2025.109260",
-        "issue": null,
-        "journal": "Environment International",
-        "pages": "109260",
-        "publisher": "Elsevier BV",
-        "title": "Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges",
-        "type": "journal-article",
-        "volume": "195",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260."
     },
     {
       "doi": "10.1038/s41579-021-00649-x",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "D. G. Joakim Larsson",
@@ -2496,6 +2446,7 @@
     },
     {
       "doi": "10.1016/j.envint.2018.04.041",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "D.G. Joakim Larsson",
@@ -2647,6 +2598,7 @@
     },
     {
       "doi": "10.1016/s1473-3099(13)70318-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ramanan Laxminarayan",
@@ -2798,6 +2750,7 @@
     },
     {
       "doi": "10.1007/s15010-017-1007-2",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Christoph Lübbert",
@@ -2854,6 +2807,7 @@
     },
     {
       "doi": "10.3390/microorganisms13122739",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Diamantina Lymperatou",
@@ -2935,6 +2889,7 @@
     },
     {
       "doi": "10.3390/microorganisms13092073",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Hannah B. Malcom",
@@ -2966,6 +2921,7 @@
     },
     {
       "doi": "10.1016/j.tim.2016.11.014",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Célia M. Manaia"
@@ -2992,6 +2948,7 @@
     },
     {
       "doi": "10.3390/molecules23040795",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Christy Manyi-Loh",
@@ -3033,6 +2990,7 @@
     },
     {
       "doi": "10.1038/nrmicro3399",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "José L. Martínez",
@@ -3069,6 +3027,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0218650",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Dimitria A. Mathys",
@@ -3146,6 +3105,7 @@
     },
     {
       "doi": "10.1002/tqem.70115",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Timoth Mkilima"
@@ -3172,6 +3132,7 @@
     },
     {
       "doi": "10.3389/fpubh.2025.1652535",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Bradd Mendoza-Guido",
@@ -3230,6 +3191,7 @@
     },
     {
       "doi": "10.17226/27516",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Committee on Community Wastewater-based Infectious Disease Surveillance",
@@ -3287,6 +3249,7 @@
     },
     {
       "doi": "10.1126/sciadv.aau9124",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Katariina M. M. Pärnänen",
@@ -3437,58 +3400,13 @@
       "text": "Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124."
     },
     {
-      "doi": "10.3390/mi16080934",
-      "metadata": {
-        "authors": [
-          "Debora Pinamonti",
-          "Jasmina Vidic",
-          "Michela Maifreni",
-          "Alessia Cossettini",
-          "Vincent Leguillier",
-          "Marisa Manzano"
-        ],
-        "authors_structured": [
-          {
-            "family": "Pinamonti",
-            "given": "Debora"
-          },
-          {
-            "family": "Vidic",
-            "given": "Jasmina"
-          },
-          {
-            "family": "Maifreni",
-            "given": "Michela"
-          },
-          {
-            "family": "Cossettini",
-            "given": "Alessia"
-          },
-          {
-            "family": "Leguillier",
-            "given": "Vincent"
-          },
-          {
-            "family": "Manzano",
-            "given": "Marisa"
-          }
-        ],
-        "doi": "10.3390/mi16080934",
-        "issue": "8",
-        "journal": "Micromachines",
-        "pages": "934",
-        "publisher": "MDPI AG",
-        "title": "Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems",
-        "type": "journal-article",
-        "volume": "16",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934."
     },
     {
       "doi": "10.3390/antibiotics13040307",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Rafaela Pinto-de-Sá",
@@ -3525,6 +3443,7 @@
     },
     {
       "doi": "10.1002/bies.70001",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Aubin Pitiot",
@@ -3566,6 +3485,7 @@
     },
     {
       "doi": "10.1021/es060413l",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Amy Pruden",
@@ -3607,6 +3527,7 @@
     },
     {
       "doi": "10.1016/j.onehlt.2025.101139",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Rhiannon Punch",
@@ -3663,6 +3584,7 @@
     },
     {
       "doi": "10.2807/1560-7917.es.2018.23.6.17-00672",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ana Rita Rebelo",
@@ -3784,6 +3706,7 @@
     },
     {
       "doi": "10.1007/s11356-023-29434-4",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Moustaq Karim Khan Rony",
@@ -3820,6 +3743,7 @@
     },
     {
       "doi": "10.3390/antibiotics12030452",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Aikaterini Sakagianni",
@@ -3876,6 +3800,7 @@
     },
     {
       "doi": "10.1016/j.scitotenv.2020.136499",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Laura Schages",
@@ -3917,6 +3842,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0313927",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Hannes Schenk",
@@ -3958,6 +3884,7 @@
     },
     {
       "doi": "10.1177/15248399241275617",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Rebecca Schneider",
@@ -4044,6 +3971,7 @@
     },
     {
       "doi": "10.1080/17460913.2025.2567804",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Rubens R Sousa-Carmo",
@@ -4075,6 +4003,7 @@
     },
     {
       "doi": "10.1093/femsec/fiy130",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Robert D Stedtfeld",
@@ -4171,6 +4100,7 @@
     },
     {
       "doi": "10.1093/cid/ciaf216",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alexander J Sundermann",
@@ -4272,6 +4202,7 @@
     },
     {
       "doi": "10.1017/ice.2025.10355",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alexander Sundermann",
@@ -4338,6 +4269,7 @@
     },
     {
       "doi": "10.1186/s40793-024-00658-2",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Absar Talat",
@@ -4389,6 +4321,7 @@
     },
     {
       "doi": "10.1128/spectrum.02711-21",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Adela Teban-Man",
@@ -4455,6 +4388,7 @@
     },
     {
       "doi": "10.1126/science.aaw1944",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Thomas P. Van Boeckel",
@@ -4527,6 +4461,7 @@
     },
     {
       "doi": "10.1016/j.scitotenv.2023.163785",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Vijay S. Wadi",
@@ -4618,6 +4553,7 @@
     },
     {
       "doi": "10.1016/s1473-3099(11)70059-7",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Timothy R Walsh",
@@ -4659,6 +4595,7 @@
     },
     {
       "doi": "10.1038/s41467-018-03205-z",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ruobing Wang",
@@ -4760,6 +4697,7 @@
     },
     {
       "doi": "10.1016/j.envint.2024.109029",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Maryem Wardi",
@@ -4811,6 +4749,7 @@
     },
     {
       "doi": "10.1177/23996544241313454",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Josie Wittmer",
@@ -4847,6 +4786,7 @@
     },
     {
       "doi": "10.1098/rstb.2014.0083",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mark Woolhouse",
@@ -4894,6 +4834,7 @@
     },
     {
       "doi": "10.4103/jms.jms_25_17",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "SaurabhRamBihariLal Shrivastava",
@@ -4948,6 +4889,7 @@
     },
     {
       "doi": "10.2471/b09585",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "World Health Organization"
@@ -4999,7 +4941,7 @@
     "Antibiotic Resistance in Bacteria"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",

@@ -133,41 +133,9 @@
   },
   {
     "id": "ref6",
-    "type": "article-journal",
-    "title": "Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease",
-    "author": [
-      {
-        "family": "Berghout",
-        "given": "Bernhard P"
-      },
-      {
-        "family": "Soyupak",
-        "given": "Rüveyda F"
-      },
-      {
-        "family": "Ikram",
-        "given": "M Kamran"
-      },
-      {
-        "family": "Bos",
-        "given": "Daniel"
-      }
-    ],
-    "container-title": "International Journal of Stroke",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "20",
-    "issue": "7",
-    "page": "843-851",
-    "DOI": "10.1177/17474930251322678",
-    "URL": "https://doi.org/10.1177/17474930251322678",
-    "publisher": "SAGE Publications",
-    "note": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242."
+    "type": "article",
+    "title": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref7",
@@ -874,68 +842,15 @@
   },
   {
     "id": "ref27",
-    "type": "article-journal",
-    "title": "Letter to the Editor Regarding \"Morphologic Variations in the Circle of Willis as a Risk Factor for Aneurysm Rupture in the Anterior and Posterior Communicating Arteries\"",
-    "author": [
-      {
-        "family": "Kawada",
-        "given": "Tomoyuki"
-      }
-    ],
-    "container-title": "World Neurosurgery",
-    "issued": {
-      "date-parts": [
-        [
-          2022
-        ]
-      ]
-    },
-    "volume": "161",
-    "page": "208",
-    "DOI": "10.1016/j.wneu.2022.01.115",
-    "URL": "https://doi.org/10.1016/j.wneu.2022.01.115",
-    "publisher": "Elsevier BV",
-    "note": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153."
+    "type": "article",
+    "title": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref28",
-    "type": "article-journal",
-    "title": "Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA",
-    "author": [
-      {
-        "family": "Gaigalaite",
-        "given": "Virginija"
-      },
-      {
-        "family": "Vilimas",
-        "given": "Augenijus"
-      },
-      {
-        "family": "Dementaviciene",
-        "given": "Jurate"
-      },
-      {
-        "family": "Varvuolyte",
-        "given": "Sonata"
-      },
-      {
-        "family": "Slautaite",
-        "given": "Inga"
-      }
-    ],
-    "container-title": "Frontiers in Neurology",
-    "issued": {
-      "date-parts": [
-        [
-          2026
-        ]
-      ]
-    },
-    "volume": "17",
-    "DOI": "10.3389/fneur.2026.1752669",
-    "URL": "https://doi.org/10.3389/fneur.2026.1752669",
-    "publisher": "Frontiers Media SA",
-    "note": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669."
+    "type": "article",
+    "title": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref29",
@@ -1050,49 +965,9 @@
   },
   {
     "id": "ref33",
-    "type": "article-journal",
-    "title": "Absent Collateral Function of the Circle of Willis as Risk Factor for Ischemic Stroke",
-    "author": [
-      {
-        "family": "Hoksbergen",
-        "given": "A.W.J."
-      },
-      {
-        "family": "Legemate",
-        "given": "D.A."
-      },
-      {
-        "family": "Csiba",
-        "given": "L."
-      },
-      {
-        "family": "Csáti",
-        "given": "G."
-      },
-      {
-        "family": "Síró",
-        "given": "P."
-      },
-      {
-        "family": "Fülesdi",
-        "given": "B."
-      }
-    ],
-    "container-title": "Cerebrovascular Diseases",
-    "issued": {
-      "date-parts": [
-        [
-          2003
-        ]
-      ]
-    },
-    "volume": "16",
-    "issue": "3",
-    "page": "191-198",
-    "DOI": "10.1159/000071115",
-    "URL": "https://doi.org/10.1159/000071115",
-    "publisher": "S. Karger AG",
-    "note": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269."
+    "type": "article",
+    "title": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref34",

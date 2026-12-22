@@ -1,29 +1,9 @@
 [
   {
     "id": "ref1",
-    "type": "article-journal",
-    "title": "Use of Network Meta-Analysis to Compare the Efficacy of Osteobiologics in Spinal Fusion",
-    "author": [
-      {
-        "family": "Bauer",
-        "given": "Thomas W."
-      }
-    ],
-    "container-title": "Journal of Bone and Joint Surgery",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "107",
-    "issue": "18",
-    "page": "e90",
-    "DOI": "10.2106/jbjs.25.00440",
-    "URL": "https://doi.org/10.2106/jbjs.25.00440",
-    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-    "note": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
+    "type": "article",
+    "title": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref2",
@@ -115,48 +95,9 @@
   },
   {
     "id": "ref8",
-    "type": "article-journal",
-    "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
-    "author": [
-      {
-        "family": "Imam",
-        "given": "Mohamed A."
-      },
-      {
-        "family": "Mahmoud",
-        "given": "Samer S.S."
-      },
-      {
-        "family": "Holton",
-        "given": "James"
-      },
-      {
-        "family": "Abouelmaati",
-        "given": "Dalia"
-      },
-      {
-        "family": "Elsherbini",
-        "given": "Yasser"
-      },
-      {
-        "family": "Snow",
-        "given": "Martyn"
-      }
-    ],
-    "container-title": "SICOT-J",
-    "issued": {
-      "date-parts": [
-        [
-          2017
-        ]
-      ]
-    },
-    "volume": "3",
-    "page": "17",
-    "DOI": "10.1051/sicotj/2017007",
-    "URL": "https://doi.org/10.1051/sicotj/2017007",
-    "publisher": "EDP Sciences",
-    "note": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
+    "type": "article",
+    "title": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref9",
@@ -268,86 +209,15 @@
   },
   {
     "id": "ref13",
-    "type": "article-journal",
-    "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
-    "author": [
-      {
-        "family": "Lee",
-        "given": "Hyung Rae"
-      },
-      {
-        "family": "Lee",
-        "given": "Dong-Ho"
-      },
-      {
-        "family": "Seok",
-        "given": "Sang Yun"
-      },
-      {
-        "family": "Kim",
-        "given": "In Hee"
-      },
-      {
-        "family": "Cho",
-        "given": "Jae Hwan"
-      },
-      {
-        "family": "Hwang",
-        "given": "Chang Ju"
-      }
-    ],
-    "container-title": "World Neurosurgery",
-    "issued": {
-      "date-parts": [
-        [
-          2024
-        ]
-      ]
-    },
-    "volume": "183",
-    "page": "e3-e10",
-    "DOI": "10.1016/j.wneu.2023.09.035",
-    "URL": "https://doi.org/10.1016/j.wneu.2023.09.035",
-    "publisher": "Elsevier BV",
-    "note": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
+    "type": "article",
+    "title": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref14",
-    "type": "article-journal",
-    "title": "Low-Dose Bone Morphogenetic Protein Use in Spinal Fusion : Rethinking Clinical Efficacy",
-    "author": [
-      {
-        "family": "Lee",
-        "given": "Jun Ho"
-      },
-      {
-        "family": "Youn",
-        "given": "Ji Hyun"
-      },
-      {
-        "family": "Park",
-        "given": "Hyun Jung"
-      },
-      {
-        "family": "Hyun",
-        "given": "Seung-Jae"
-      }
-    ],
-    "container-title": "Journal of Korean Neurosurgical Society",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "68",
-    "issue": "6",
-    "page": "632-643",
-    "DOI": "10.3340/jkns.2025.0025",
-    "URL": "https://doi.org/10.3340/jkns.2025.0025",
-    "publisher": "Korean Neurosurgical Society",
-    "note": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal."
+    "type": "article",
+    "title": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref15",

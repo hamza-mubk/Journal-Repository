@@ -1,86 +1,15 @@
 [
   {
     "id": "ref1",
-    "type": "article-journal",
-    "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
-    "author": [
-      {
-        "family": "Gantsova",
-        "given": "Elena"
-      },
-      {
-        "family": "Serova",
-        "given": "Oxana"
-      },
-      {
-        "family": "Vishnyakova",
-        "given": "Polina"
-      },
-      {
-        "family": "Deyev",
-        "given": "Igor"
-      },
-      {
-        "family": "Elchaninov",
-        "given": "Andrey"
-      },
-      {
-        "family": "Fatkhudinov",
-        "given": "Timur"
-      }
-    ],
-    "container-title": "PeerJ",
-    "issued": {
-      "date-parts": [
-        [
-          2024
-        ]
-      ]
-    },
-    "volume": "12",
-    "page": "e17316",
-    "DOI": "10.7717/peerj.17316",
-    "URL": "https://doi.org/10.7717/peerj.17316",
-    "publisher": "PeerJ",
-    "note": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
+    "type": "article",
+    "title": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref2",
-    "type": "article-journal",
-    "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
-    "author": [
-      {
-        "family": "Gusev",
-        "given": "Evgenii"
-      },
-      {
-        "family": "Solomatina",
-        "given": "Liliya"
-      },
-      {
-        "family": "Zhuravleva",
-        "given": "Yulia"
-      },
-      {
-        "family": "Sarapultsev",
-        "given": "Alexey"
-      }
-    ],
-    "container-title": "International Journal of Molecular Sciences",
-    "issued": {
-      "date-parts": [
-        [
-          2021
-        ]
-      ]
-    },
-    "volume": "22",
-    "issue": "21",
-    "page": "11453",
-    "DOI": "10.3390/ijms222111453",
-    "URL": "https://doi.org/10.3390/ijms222111453",
-    "publisher": "MDPI AG",
-    "note": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
+    "type": "article",
+    "title": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref3",
@@ -294,41 +223,9 @@
   },
   {
     "id": "ref13",
-    "type": "article-journal",
-    "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
-    "author": [
-      {
-        "family": "Krolewski",
-        "given": "Andrzej S."
-      },
-      {
-        "family": "Skupien",
-        "given": "Jan"
-      },
-      {
-        "family": "Rossing",
-        "given": "Peter"
-      },
-      {
-        "family": "Warram",
-        "given": "James H."
-      }
-    ],
-    "container-title": "Kidney International",
-    "issued": {
-      "date-parts": [
-        [
-          2017
-        ]
-      ]
-    },
-    "volume": "91",
-    "issue": "6",
-    "page": "1300-1311",
-    "DOI": "10.1016/j.kint.2016.10.046",
-    "URL": "https://doi.org/10.1016/j.kint.2016.10.046",
-    "publisher": "Elsevier BV",
-    "note": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
+    "type": "article",
+    "title": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref14",
@@ -848,56 +745,9 @@
   },
   {
     "id": "ref28",
-    "type": "article-journal",
-    "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
-    "author": [
-      {
-        "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-        "given": null
-      },
-      {
-        "family": "Amelia",
-        "given": "Vica Hilda"
-      },
-      {
-        "family": "Mubarak",
-        "given": "Muhammad Hamza"
-      },
-      {
-        "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-        "given": null
-      },
-      {
-        "family": "Yazid",
-        "given": "Riyas Hasan"
-      },
-      {
-        "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-        "given": null
-      },
-      {
-        "family": "Fidianingsih",
-        "given": "Ika"
-      },
-      {
-        "family": "Department of Histology, Universitas Islam Indonesia, Indonesia",
-        "given": null
-      }
-    ],
-    "container-title": "International Journal of Clinical Science and Medical Research",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "05",
-    "issue": "10",
-    "DOI": "10.55677/ijcsmr/v5i10-08/2025",
-    "URL": "https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
-    "publisher": "International Journal of Clinical Science and Medical Research",
-    "note": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
+    "type": "article",
+    "title": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref29",

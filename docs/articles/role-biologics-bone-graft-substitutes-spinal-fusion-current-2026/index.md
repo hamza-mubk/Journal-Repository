@@ -615,20 +615,20 @@ Available at: https://journalofmedical.org/
 
 ## References
 
-1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication. https://doi.org/10.2106/jbjs.25.00440
+1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication.
 2. Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of
 3. Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of
 4. Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702.
 5. Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal.
 6. Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472. https://doi.org/10.1039/d4bm00848k
 7. Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559.
-8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17. https://doi.org/10.1051/sicotj/2017007
+8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17.
 9. Khalid, M. U., et al. (2023). Stem cells in degenerative lumbar spine disease: A review. Journal of Spine Surgery, 9, 93–107.
 10. Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428. https://doi.org/10.14444/8560
 11. Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768. https://doi.org/10.1177/21925682231205099
 12. Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523.
-13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200. https://doi.org/10.1016/j.wneu.2023.09.035
-14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. https://doi.org/10.3340/jkns.2025.0025
+13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200.
+14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal.
 15. Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304. https://doi.org/10.1016/j.spinee.2020.04.012
 16. Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134.
 17. Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71.

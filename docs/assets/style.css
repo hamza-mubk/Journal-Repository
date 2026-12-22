@@ -32,7 +32,7 @@ article.paper h1{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;li
 .author-list{font-size:1rem;margin:0 0 4px}.author-list sup{color:var(--muted)}
 .affils{color:var(--muted);font-size:.88rem;margin:0 0 14px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
-.facts div span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.facts div{overflow-wrap:anywhere}.facts div span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .btn{display:inline-block;padding:9px 16px;border-radius:9px;border:1px solid var(--accent);color:var(--accent);font-weight:600;font-size:.92rem}
 .btn.primary{background:var(--accent);color:#fff}

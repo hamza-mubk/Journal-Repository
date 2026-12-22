@@ -2,7 +2,7 @@
 2. Bennett LR. Assisted reproduction in Indonesia: Policy reform in an Islamic culture and developing nation. Reproductive BioMedicine & Society Online,2014:1(1):3–13. https://doi.org/10.1016/j.rbms.2015.04.002
 3. Bin Abdulrahman KA, Khalaf AM, Bin Abbas FB, Alanazi OT. Self-reported cheating among medical students: An alarming finding in a cross-sectional study from Saudi Arabia. Journal of Family Medicine and Primary Care,2018:7(1):194–199.
 4. Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University
-5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124. https://doi.org/10.71435/734649
+5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124.
 6. Sirjani M, Hosseini SA, Rezaei M. Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value. BMC Medical Education,2026:26(1) 88. https://doi.org/10.1371/journal.pone.0350651
 7. Tomić S, Petek D, Kolčić I. Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education,2015:15 40. https://doi.org/10.1186/s12909-014-0277-y
 8. Yasin RM, Nawawi MSAM, Bahri S. The positive role of religiosity in dealing with academic dishonesty. Journal of Accounting and Investment,2021:22(1):90– 105. https://doi.org/10.1080/23311975.2021.1875541
@@ -25,10 +25,10 @@
 25. Burks DJ. Beauchamp and Childress: The four principles [Lecture notes]. Wilmington College Department of Biology,2013.
 26. Mittelstadt B. Principles alone cannot guarantee ethical AI. Nature Machine Intelligence,2019:1(11):501–507. https://doi.org/10.1038/s42256-019-0114-4
 27. University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021.
-28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935. https://doi.org/10.1111/zygo.12021
+28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935.
 29. Azalan NN. Islamic bioethics in health technology assessment: Emerging applications. Malaysian Journal of Bioethics,2023:5(1):12–24.
 30. Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97.
-31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008. https://doi.org/10.2307/j.ctv1fcf8kj
+31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008.
 32. Mukti AG, Sutomo AH. Islam dan etika kedokteran di Indonesia [Islam and medical ethics in Indonesia].
 33. Gadjah Mada University Press,1993.
 34. World Medical Association. WMA declaration of Geneva. WMA General Assembly,2022.

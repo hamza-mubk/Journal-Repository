@@ -615,20 +615,20 @@ Available at: https://journalofmedical.org/
 
 ## References
 
-1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication. https://doi.org/10.2106/jbjs.25.00440
+1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication.
 2. Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of
 3. Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of
 4. Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702.
 5. Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal.
 6. Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472. https://doi.org/10.1039/d4bm00848k
 7. Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559.
-8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17. https://doi.org/10.1051/sicotj/2017007
+8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17.
 9. Khalid, M. U., et al. (2023). Stem cells in degenerative lumbar spine disease: A review. Journal of Spine Surgery, 9, 93–107.
 10. Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428. https://doi.org/10.14444/8560
 11. Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768. https://doi.org/10.1177/21925682231205099
 12. Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523.
-13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200. https://doi.org/10.1016/j.wneu.2023.09.035
-14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. https://doi.org/10.3340/jkns.2025.0025
+13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200.
+14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal.
 15. Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304. https://doi.org/10.1016/j.spinee.2020.04.012
 16. Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134.
 17. Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71.
@@ -1230,7 +1230,7 @@ Available at: https://journalofmedical.org/
 10. Fan, H., et al. (2024). Artificial intelligence based MRI radiomics and radiogenomics in glioma. https://doi.org/10.1186/s40644-024-00682-y
 11. Kawaguchi, R. K., et al. (2021). Assessing versatile machine learning models for glioma radiogenomic studies across hospitals. Cancers, 13(14), 3611. https://doi.org/10.3390/cancers13143611
 12. Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889. https://doi.org/10.1148/radiol.2016160845
-13. Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198. https://doi.org/10.3389/fncom.2019.00052
+13. Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198.
 14. Lambin, P., Leijenaar, R. T. H., Deist, T. M., Peerlings, J., de Jong, E. E. C., van Timmeren, J., Sanduleanu, S., Larue, R. T. H. M., Even, A. J. G., Jochems, A., van Wijk, Y., Woodruff, H., van Soest, J., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker, A., Mottaghy, F. M., Wildberger, J. E., & Walsh, S. (2017). Radiomics: The bridge between medical imaging and personalized medicine. Nature Reviews Clinical Oncology, 14(12), 749–762. https://doi.org/10.1038/nrclinonc.2017.141
 15. Leone, A., et al. (2025). Virtual biopsy for prediction of MGMT promoter methylation status in gliomas: A systematic review of radiomics and deep learning. Diagnostics, 15(3), 251.
 16. Louis, D. N., Perry, A., Wesseling, P., Brat, D. J., Cree, I. A., Figarella-Branger, D., Hawkins, C., Ng, H. K., Pfister, S. M., Reifenberger, G., Soffietti, R., von Deimling, A., & Ellison, D. W. (2021). The 2021 WHO classification of tumors of the central nervous system: A summary. Neuro-Oncology, 23(8), 1231–1251. https://doi.org/10.1093/neuonc/noab106
@@ -3601,7 +3601,7 @@ Vancouver: Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a se
 11. Alprol AE, Mansour AT, El-Din Ibrahim M, Ashour M. Artificial intelligence technologies revolutionizing wastewater treatment: Current trends and future prospective. Water,2024:16(2):314. https://doi.org/10.3390/w16020314
 12. Anand Kumar P. Antimicrobial resistance (AMR) surveillance under One Health. Handbook of antimicrobial resistance. Springer Nature,2023:711– 725. https://doi.org/10.1007/978-981-19-9279-7_33
 13. Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8. https://doi.org/10.1093/jac/dkae275
-14. Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460. https://doi.org/10.1371/journal.pone.0319460
+14. Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460.
 15. Ardila CM, Yadalam PK, González-Arroyave D. Integrating whole genome sequencing and machine critical pathogens: A systematic review of antimicrobial susceptibility tests. PeerJ,2024:12: e18213.
 16. Arefin MR, Prouse C, Wittmer J, Amin N, Assunção M, Benezra A, et al. Making waves: A justice-centred framework for wastewater-based public health surveillance. Water Research,2025:268:122747. https://doi.org/10.1016/j.watres.2024.122747
 17. Association of State and Territorial Health Officials. Framework for addressing ethical considerations in infectious diseases public health wastewater surveillance. ASTHO,2025.
@@ -3637,7 +3637,7 @@ Vancouver: Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a se
 47. Khan MS, Wurzbacher C, Uchaikina A, Pleshkov B, Mirshina O, Drewes JE. A perspective on wastewater and environmental surveillance as a public health tool for lowand middle-income countries. Microorganisms,2025:13(2):238. https://doi.org/10.3390/microorganisms13020238
 48. Klümper U, et al. Towards the integration of antibiotic resistance gene mobility into environmental surveillance and risk assessment. npj Antimicrobials and Resistance,2025:3:81. https://doi.org/10.1038/s44259-025-00154-8
 49. Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989. https://doi.org/10.1016/j.watres.2024.121989
-50. Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260. https://doi.org/10.1016/j.envint.2025.109260
+50. Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260.
 51. Larsson DGJ, Flach CF. Antibiotic resistance in the environment. Nature Reviews Microbiology,2022:20(5):257–269. https://doi.org/10.1038/s41579-021-00649-x
 52. Larsson DGJ, Andremont A, Bengtsson-Palme J, Brandt KK, de Roda Husman AM, Fagerstedt P, et al. Critical knowledge gaps and research needs related to the environmental dimensions of antibiotic resistance. Environment International,2018:117:132–138. https://doi.org/10.1016/j.envint.2018.04.041
 53. Laxminarayan R, Duse A, Wattal C, Zaidi AKM, Wertheim HFL, Sumpradit N, et al. Antibiotic resistance: The need for global solutions. The Lancet Infectious Diseases,2013:13(12):1057–1098. https://doi.org/10.1016/s1473-3099(13)70318-9
@@ -3656,7 +3656,7 @@ Vancouver: Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a se
 66. National Academies of Sciences, Engineering, and Medicine. Increasing the utility of wastewater-based disease surveillance for public health action: A phase 2 report. The National Academies Press,2024. https://doi.org/10.17226/27516
 67. O’Neill J. Tackling drug-resistant infections globally: Final report and recommendations. Review on Antimicrobial Resistance, HM Government and Wellcome Trust,2016.
 68. Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124. https://doi.org/10.1126/sciadv.aau9124
-69. Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934. https://doi.org/10.3390/mi16080934
+69. Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934.
 70. Pinto-de-Sá R, Sousa-Pinto B, Costa-de-Oliveira S. Brave new world of artificial intelligence: Its use in antimicrobial stewardship: A systematic review. Antibiotics,2024:13(4):307. https://doi.org/10.3390/antibiotics13040307
 71. Pitiot A, Rolin C, Seguin-Devaux C, Zimmer J. Fighting antibiotic resistance: Insights into human barriers and new opportunities. BioEssays,2025:47: e70001. https://doi.org/10.1002/bies.70001
 72. Pruden A, Pei R, Storteboom H, Carlson KH. Antibiotic resistance genes as emerging contaminants: Studies in northern Colorado. Environmental Science & Technology,2006:40(23):7445–7450. https://doi.org/10.1021/es060413l
@@ -3730,7 +3730,7 @@ Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, d
 6. Cardoso AL, Fernandes A, Aguilar-Pimentel JA, de Angelis MH, Guedes JR, Brito MA, et al. Aging lung: Molecular drivers and impact on respiratory diseases — a narrative clinical review. Antioxidants,2024:13(12):1480. https://doi.org/10.3390/antiox13121480
 7. Cazzola M, Rogliani P, Matera MG. Triple versus LAMA/LABA combination therapy for patients with COPD: A systematic review and meta-analysis. Respiratory Research,2021:22:171. https://doi.org/10.1186/s12931-021-01777-x
 8. Celli BR, Cote CG, Marin JM, Casanova C, Montes de Oca M, Mendez RA, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(10):1005–1012. https://doi.org/10.1056/nejmoa021322
-9. Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036. https://doi.org/10.1097/cm9.0000000000001724
+9. Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036.
 10. Choi S, Hoffman EA, Wenzel SE, Castro M, Lin CL. Differentiation of quantitative CT imaging phenotypes in asthma versus COPD. BMJ Open Respiratory Research,2017:4(1): e000252. https://doi.org/10.1136/bmjresp-2017-000252corr1
 11. Christenson SA, Smith BM, Bafadhel M, Putcha N. Chronic obstructive pulmonary disease. The Lancet,2022:399(10342):2227–2242. https://doi.org/10.1016/s0140-6736(22)00470-6
 12. Diagnostic Challenges and Pathogenetic Differences in Biomass-Smoke-Induced versus Tobacco-SmokeInduced COPD Study Group. Diagnostic challenges and pathogenetic differences in biomass-smoke-induced versus tobacco-smoke-induced COPD: A comparative review. Journal of Clinical Medicine,2024:13(19):5730. https://doi.org/10.3390/diagnostics14192154
@@ -3742,9 +3742,9 @@ Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, d
 18. Fletcher C, Peto R. The natural history of chronic airflow obstruction. British Medical Journal,1977:1(6077):1645–1648. https://doi.org/10.1136/bmj.1.6077.1645
 19. Franciosi AN, Fraughen D, Carroll TP, McElvaney NG. Alpha-1 antitrypsin deficiency: Genetics, clinical manifestations, AI prognostics, and advanced imaging in liver disease. World Journal of Hepatology,2025:17(9):1–18.
 20. Fricker M, Lokwani R. COPD: The role of neutrophils in inflammation, pathophysiology, and as drug targets. Clinical Science,2025:139(20):1199–1214. https://doi.org/10.1042/cs20255452
-21. Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263. https://doi.org/10.3390/antiox12061210
+21. Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263.
 22. GBD Chronic Respiratory Disease Collaborators. Prevalence and attributable health burden of chronic respiratory diseases, 1990–2021: Findings from the Global Burden of Disease Study 2021. The Lancet Respiratory Medicine,2024:12(11):891–908. https://doi.org/10.1186/s12889-025-21680-0
-23. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024. https://doi.org/10.1111/j.1440-1843.2005.00692.x
+23. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024.
 24. Halpin DMG. COPD drug development in 2025: Trouble ahead? Apria Clinical Education Hub,2025.
 25. Han MK, Kazerooni EA, Lynch DA, Liu LX, Murray S, Curtis JL, et al. Chronic obstructive pulmonary disease exacerbations in the COPDGene study: Associated radiologic phenotypes. Radiology,2011:261(1):274–282. https://doi.org/10.1148/radiol.11110173
 26. Hogg JC, Chu F, Utokaparch S, Woods R, Elliott WM, Buzatu L, et al. The nature of small-airway obstruction in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(26):2645–2653. https://doi.org/10.1056/nejmoa032158
@@ -3764,7 +3764,7 @@ Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, d
 40. O'Brien K, Geddes EL, Reid WD, Brooks D, Crowe J. Inspiratory muscle training compared with other rehabilitation interventions in chronic obstructive pulmonary disease: A systematic review update. Journal of Cardiopulmonary Rehabilitation and Prevention,2008:28(2):128–141. https://doi.org/10.1097/01.hcr.0000314208.40170.00
 41. Ortiz-Quintero B, Martínez-Espinosa I, Pérez-Padilla R. Mechanisms of lung damage and development of COPD due to household biomass-smoke exposure: Inflammation, oxidative stress, microRNAs, and gene polymorphisms. Cells,2023:12(1):67. https://doi.org/10.3390/cells12010067
 42. Palummo F, Pisano G, Terrenato I. Alpha-1 antitrypsin deficiency-associated chronic obstructive pulmonary disease. Medicina,2026:62(4):639. https://doi.org/10.3390/medicina62040639
-43. Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215. https://doi.org/10.3390/nu18030543
+43. Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215.
 44. Papi A, Faner R, Torres A. Applications of artificial intelligence in alpha-1 antitrypsin deficiency: A systematic review from a respiratory medicine perspective. Diagnostics,2025:15(20):2612. https://doi.org/10.3390/medicina61101768
 45. Porszasz J, Emtner M, Goto S, Somfay A, Whipp BJ, Casaburi R. Exercise training decreases ventilatory requirements and exercise-induced hyperinflation at submaximal intensities in patients with COPD. Chest,2005:128(4):2025–2034. https://doi.org/10.1378/chest.128.4.2025
 46. Qi Y, Zhang X, Wang L. Inflammatory and immune mechanisms in COPD: Current status and therapeutic prospects. Journal of Inflammation Research,2024:17:6603–6618. https://doi.org/10.2147/jir.s478568
@@ -3844,7 +3844,7 @@ Vancouver: Mubarak MH, Kharisma M. Religiosity and the formation of bioethical r
 2. Bennett LR. Assisted reproduction in Indonesia: Policy reform in an Islamic culture and developing nation. Reproductive BioMedicine & Society Online,2014:1(1):3–13. https://doi.org/10.1016/j.rbms.2015.04.002
 3. Bin Abdulrahman KA, Khalaf AM, Bin Abbas FB, Alanazi OT. Self-reported cheating among medical students: An alarming finding in a cross-sectional study from Saudi Arabia. Journal of Family Medicine and Primary Care,2018:7(1):194–199.
 4. Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University
-5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124. https://doi.org/10.71435/734649
+5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124.
 6. Sirjani M, Hosseini SA, Rezaei M. Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value. BMC Medical Education,2026:26(1) 88. https://doi.org/10.1371/journal.pone.0350651
 7. Tomić S, Petek D, Kolčić I. Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education,2015:15 40. https://doi.org/10.1186/s12909-014-0277-y
 8. Yasin RM, Nawawi MSAM, Bahri S. The positive role of religiosity in dealing with academic dishonesty. Journal of Accounting and Investment,2021:22(1):90– 105. https://doi.org/10.1080/23311975.2021.1875541
@@ -3867,10 +3867,10 @@ Vancouver: Mubarak MH, Kharisma M. Religiosity and the formation of bioethical r
 25. Burks DJ. Beauchamp and Childress: The four principles [Lecture notes]. Wilmington College Department of Biology,2013.
 26. Mittelstadt B. Principles alone cannot guarantee ethical AI. Nature Machine Intelligence,2019:1(11):501–507. https://doi.org/10.1038/s42256-019-0114-4
 27. University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021.
-28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935. https://doi.org/10.1111/zygo.12021
+28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935.
 29. Azalan NN. Islamic bioethics in health technology assessment: Emerging applications. Malaysian Journal of Bioethics,2023:5(1):12–24.
 30. Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97.
-31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008. https://doi.org/10.2307/j.ctv1fcf8kj
+31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008.
 32. Mukti AG, Sutomo AH. Islam dan etika kedokteran di Indonesia [Islam and medical ethics in Indonesia].
 33. Gadjah Mada University Press,1993.
 34. World Medical Association. WMA declaration of Geneva. WMA General Assembly,2022.
@@ -3913,13 +3913,13 @@ Vancouver: Asghar MS, Mubarak MH. From NAFLD to MASLD: A narrative review of the
 
 1. A (AASLD). New MASLD nomenclature. 2023 [cited Jul 16]. Available from: https://www.aasld.org/new-masld-nomenclature
 2. American Association for the Study of Liver Diseases. Resmetirom therapy for metabolic dysfunctionassociated steatohepatitis: An update to the 2023 AASLD practice guidance. Hepatology. 2025;81(1).
-3. American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022. https://doi.org/10.2174/9781681084657117010011
+3. American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022.
 4. American Journal of Managed Care. FDA approves semaglutide for MASH with fibrosis. 2025 Aug.
 5. Applied Clinical Trials Online. Efruxifermin shows long-term promise in MASH-related cirrhosis despite missing primary endpoint in phase IIb trial. 2026.
 6. Atherosclerosis. Metabolic dysfunction-associated steatotic liver disease, cardiometabolic risk factors, and cardiovascular disease. 2025. https://doi.org/10.1016/j.atherosclerosis.2025.120551
 7. BRAVES Trial Collaborative Group. Bariatricmetabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): A multicentre, open-label, randomised trial. Lancet. 2023. https://doi.org/10.1016/s0140-6736(23)00634-7
-8. Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924. https://doi.org/10.3390/ijms25189924
-9. Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024. https://doi.org/10.1016/j.jhepr.2024.101243
+8. Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924.
+9. Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024.
 10. Diagnosis and management of lean metabolic dysfunction-associated steatotic liver disease (MASLD): A systematic review. PMC. 2024;11560387. https://doi.org/10.21203/rs.3.rs-3940574/v1
 11. Epic Research. “Lean MASLD” typically clustered near obese BMI threshold. 2026.
 12. Eslam M, Sanyal AJ, George J, et al. MAFLD: A consensus-driven proposed nomenclature for metabolic associated fatty liver disease. Gastroenterology. 2020;158(7):1999–2014. https://doi.org/10.1053/j.gastro.2019.11.312
@@ -3930,8 +3930,8 @@ Vancouver: Asghar MS, Mubarak MH. From NAFLD to MASLD: A narrative review of the
 17. Front Nutr. Italian style coffee consumption and MASLD: A cohort study in Southern Italy. 2026.
 18. Front Public Health. Occupational and lifestyle risk factors associated with metabolic fatty liver disease among university staff in Indonesia. 2026. https://doi.org/10.3389/fpubh.2025.1739931
 19. Expert Rev Gastroenterol Hepatol. Non-invasive assessment of liver fibrosis in MASLD: The need of sex-adjusted scores. 2025. https://doi.org/10.1080/17474124.2025.2557243
-20. Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025. https://doi.org/10.1097/hc9.0000000000000856
-21. Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615. https://doi.org/10.1111/liv.70792
+20. Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025.
+21. Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615.
 22. Institute for Health Metrics and Evaluation. Global burden of MASLD, 1990–2023, and projections to 2050. 2026.
 23. Intern Emerg Med. Global burden and risk factors of MASLD: Trends and predictions. 2025.
 24. Joszt L. FDA approves resmetirom, first treatment for NASH with liver fibrosis. Am J Manag Care. 2024 Mar 14.
@@ -4169,7 +4169,7 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 3. Alharbi A, Al Saffar H. Anatomical variations of the circle of Willis in a Saudi population using magnetic resonance angiography. Saudi Medical Journal,2022:43(6):601–609.
 4. Ayre AJ, Cornwall J, Osborne NJ, Petcu EB, Ranaraja S, Straube S, et al. A new classification system for the anatomical variations of the human circle of Willis: A systematic review. Journal of Anatomy,2022:241(2):275–293. https://doi.org/10.1111/joa.13616
 5. Ballesteros-Zebadua P, Pardo-Villarreal T, FrancoChavez MA. Circle of Willis variants and their relationship to carotid stenosis in patients with ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2020:29(7):104858. https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.104
-6. Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242. https://doi.org/10.1177/17474930251322678
+6. Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242.
 7. Boyajian RA, Krayenbühl N, Lasjaunias P. Circle of Willis in adults. Saudi Medical Journal,2001:22(10):899–902. https://doi.org/10.15537/1658-3175.1519
 8. Brownlee RD, Tranmer BI, Sevick RJ, Karmy G, Curry BJ. Circle of Willis variation in a complex stroke presentation: A case report. Journal of Medical Case Reports,2006:12(1):45–49. https://doi.org/10.1186/1752-1947-1-45
 9. Casas-Vara A, Vazquez R, Marti-Fabregas J. Correlation between the integrity of the circle of Willis and the severity of initial noncardiac cerebral infarction increased odds of intracranial aneurysms: The Tromsø study. Journal of the Neurological Sciences,2024:452:120754. https://doi.org/10.1016/j.jns.2023.120754
@@ -4190,13 +4190,13 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 24. Poudel S, Shrestha B, Karki DB. Prevalence and patterns of circle of Willis variants in a civil service hospital: A retrospective cross-sectional study using 3 Tesla magnetic resonance angiography. Journal of Nepal Health Research Council,2025:23(2):210–217. https://doi.org/10.31729/jnma.9057
 25. Prasad V, Menon S, Balaji R. Circle of Willis variations and features in an American Midwestern cadaver population. Translational Research in Anatomy,2025:39:100365. https://doi.org/10.1016/j.tria.2025.100365
 26. Qiu C, Zhang Y, Wang Q, Li J, Zhu W. Multidetector CT angiography of the circle of Willis: Association of its variants with carotid artery disease and brain ischemia. European Radiology,2022:32(1):233–243. https://doi.org/10.1007/s00330-021-08095-5
-27. Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153. https://doi.org/10.1016/j.wneu.2022.01.115
-28. Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669. https://doi.org/10.3389/fneur.2026.1752669
+27. Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153.
+28. Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669.
 29. Ravindran K, Casabella-Abril C, Ogilvy CS. Collateral circulation in ischemic stroke: An updated review. Journal of Stroke,2022:25(1):1–17. https://doi.org/10.5853/jos.2022.02936
 30. Sanchez van Kammen M, van Rooij FG, Rinkel GJE. Left anterior cerebral artery arising from a right internal carotid artery: A rare case of carotid–anterior cerebral artery anastomosis. Interdisciplinary Neurosurgery,2023:33:101740. https://doi.org/10.1016/j.inat.2023.101740
 31. Shah DJ, Husain AM, Rathod AD, Panchal DR, Vora RK. A cross-sectional study on the variations of the circle of Willis in human cadavers and its clinical significance. European Journal of Cardiovascular Medicine,2019:9(3):112–120.
 32. Sharma S, Deo T, Kumar M. Configuration of circle of Willis and its clinical significance. Journal of Bahria University Medical and Dental College,2018:8(4):270– 273. https://doi.org/10.51985/jbumdc2018078
-33. Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269. https://doi.org/10.1159/000071115
+33. Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269.
 34. Tanaka H, Fujita N, Enoki T, Matsumoto K, Watanabe Y, Murase K, et al. Relationship between variations in the circle of Willis and flow rates in internal carotid and basilar arteries determined by means of magnetic resonance imaging with semiautomated lumen segmentation: Reference data from 125 healthy volunteers. American Journal of Neuroradiology,2006:27(8):1770–1775.
 35. Tandel AP, Bhojwani NK, Patel NK. Circle of Willis configuration and thrombus localization impact on ischemic stroke patient outcomes: A systematic review. Journal of Clinical Medicine,2022:11(24):7482. https://doi.org/10.3390/jcm11247482
 36. Tricco AC, Lillie E, Zarin W, O'Brien KK, Colquhoun H, Levac D, et al. PRISMA extension for scoping reviews (PRISMA-ScR): Checklist and explanation. Annals of Internal Medicine,2018:169(7):467–473. https://doi.org/10.7326/M18-0850
@@ -4992,8 +4992,8 @@ Available at: https://journalofmedical.org/
 
 ## References
 
-1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316. https://doi.org/10.7717/peerj.17316
-2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453. https://doi.org/10.3390/ijms222111453
+1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316.
+2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453.
 3. Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249. https://doi.org/10.1186/s13287-020-01751-2
 4. Lebedenko, C. G., & Banerjee, I. A. (2021).
 5. Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40. https://doi.org/10.3390/biomimetics6020040
@@ -5004,7 +5004,7 @@ Available at: https://journalofmedical.org/
 10. Hosseinzadeh, H. (2025). Urinary System. In Fundamentals of Medicine for Biomedical Engineering (pp. 695-742). Cham: Springer Nature Switzerland.
 11. Valinsky, W. C. (2017). Functional characterization of transient receptor potential melastatin 7 (TRPM7) and renal epithelial anion currents. McGill University (Canada).
 12. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
-13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311. https://doi.org/10.1016/j.kint.2016.10.046
+13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311.
 14. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
 15. Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52. https://doi.org/10.1038/s41572-021-00284-z
 16. Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579. https://doi.org/10.1016/j.kint.2017.02.036
@@ -5019,7 +5019,7 @@ Available at: https://journalofmedical.org/
 25. Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692. https://doi.org/10.3390/biom9110692
 26. Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518. https://doi.org/10.1007/s00018-012-1189-9
 27. Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900. https://doi.org/10.1038/ki.2014.358
-28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture. https://doi.org/10.55677/ijcsmr/v5i10-08/2025
+28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture.
 29. Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172. https://doi.org/10.1038/cr.2009.5
 30. Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press. https://doi.org/10.1016/j.semcdb.2018.08.016
 31. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells. https://doi.org/10.1007/s00467-016-3339-z

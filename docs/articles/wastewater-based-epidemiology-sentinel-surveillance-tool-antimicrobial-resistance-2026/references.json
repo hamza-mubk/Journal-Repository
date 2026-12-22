@@ -539,37 +539,9 @@
   },
   {
     "id": "ref14",
-    "type": "article-journal",
-    "title": "Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings",
-    "author": [
-      {
-        "family": "Ardila",
-        "given": "Carlos M."
-      },
-      {
-        "family": "González-Arroyave",
-        "given": "Daniel"
-      },
-      {
-        "family": "Tobón",
-        "given": "Sergio"
-      }
-    ],
-    "container-title": "PLOS ONE",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "20",
-    "issue": "2",
-    "page": "e0319460",
-    "DOI": "10.1371/journal.pone.0319460",
-    "URL": "https://doi.org/10.1371/journal.pone.0319460",
-    "publisher": "Public Library of Science (PLoS)",
-    "note": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460."
+    "type": "article",
+    "title": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref15",
@@ -2056,60 +2028,9 @@
   },
   {
     "id": "ref50",
-    "type": "article-journal",
-    "title": "Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges",
-    "author": [
-      {
-        "family": "Knight",
-        "given": "Margaret E."
-      },
-      {
-        "family": "Farkas",
-        "given": "Kata"
-      },
-      {
-        "family": "Wade",
-        "given": "Matthew"
-      },
-      {
-        "family": "Webster",
-        "given": "Gordon"
-      },
-      {
-        "family": "Pass",
-        "given": "Daniel A."
-      },
-      {
-        "family": "Perry",
-        "given": "William"
-      },
-      {
-        "family": "Kille",
-        "given": "Peter"
-      },
-      {
-        "family": "Singer",
-        "given": "Andrew"
-      },
-      {
-        "family": "Jones",
-        "given": "Davey L."
-      }
-    ],
-    "container-title": "Environment International",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "195",
-    "page": "109260",
-    "DOI": "10.1016/j.envint.2025.109260",
-    "URL": "https://doi.org/10.1016/j.envint.2025.109260",
-    "publisher": "Elsevier BV",
-    "note": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260."
+    "type": "article",
+    "title": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref51",
@@ -2960,49 +2881,9 @@
   },
   {
     "id": "ref69",
-    "type": "article-journal",
-    "title": "Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems",
-    "author": [
-      {
-        "family": "Pinamonti",
-        "given": "Debora"
-      },
-      {
-        "family": "Vidic",
-        "given": "Jasmina"
-      },
-      {
-        "family": "Maifreni",
-        "given": "Michela"
-      },
-      {
-        "family": "Cossettini",
-        "given": "Alessia"
-      },
-      {
-        "family": "Leguillier",
-        "given": "Vincent"
-      },
-      {
-        "family": "Manzano",
-        "given": "Marisa"
-      }
-    ],
-    "container-title": "Micromachines",
-    "issued": {
-      "date-parts": [
-        [
-          2025
-        ]
-      ]
-    },
-    "volume": "16",
-    "issue": "8",
-    "page": "934",
-    "DOI": "10.3390/mi16080934",
-    "URL": "https://doi.org/10.3390/mi16080934",
-    "publisher": "MDPI AG",
-    "note": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934."
+    "type": "article",
+    "title": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934.",
+    "note": "Unstructured reference as printed"
   },
   {
     "id": "ref70",

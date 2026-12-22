@@ -416,6 +416,7 @@
     },
     {
       "doi": "10.3892/mi.2024.164",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Adham Al‑Rahbi",
@@ -452,6 +453,7 @@
     },
     {
       "doi": "10.1038/sdata.2017.117",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Spyridon Bakas",
@@ -524,6 +526,7 @@
     },
     {
       "doi": "10.1158/1078-0432.ccr-17-2236",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ken Chang",
@@ -695,6 +698,7 @@
     },
     {
       "doi": "10.3390/jcm11123445",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Sixuan Chen",
@@ -783,6 +787,7 @@
     },
     {
       "doi": "10.7326/m14-0697",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Gary S. Collins",
@@ -824,6 +829,7 @@
     },
     {
       "doi": "10.1186/s40644-024-00682-y",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Haiqing Fan",
@@ -895,6 +901,7 @@
     },
     {
       "doi": "10.3390/cancers13143611",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Risa K. Kawaguchi",
@@ -961,6 +968,7 @@
     },
     {
       "doi": "10.1148/radiol.2016160845",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Philipp Kickingereder",
@@ -1036,73 +1044,13 @@
       "text": "Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889."
     },
     {
-      "doi": "10.3389/fncom.2019.00052",
-      "metadata": {
-        "authors": [
-          "Donnie Kim",
-          "Nicholas Wang",
-          "Viswesh Ravikumar",
-          "D. R. Raghuram",
-          "Jinju Li",
-          "Ankit Patel",
-          "Richard E. Wendt",
-          "Ganesh Rao",
-          "Arvind Rao"
-        ],
-        "authors_structured": [
-          {
-            "family": "Kim",
-            "given": "Donnie"
-          },
-          {
-            "family": "Wang",
-            "given": "Nicholas"
-          },
-          {
-            "family": "Ravikumar",
-            "given": "Viswesh"
-          },
-          {
-            "family": "Raghuram",
-            "given": "D. R."
-          },
-          {
-            "family": "Li",
-            "given": "Jinju"
-          },
-          {
-            "family": "Patel",
-            "given": "Ankit"
-          },
-          {
-            "family": "Wendt",
-            "given": "Richard E."
-          },
-          {
-            "family": "Rao",
-            "given": "Ganesh"
-          },
-          {
-            "family": "Rao",
-            "given": "Arvind"
-          }
-        ],
-        "doi": "10.3389/fncom.2019.00052",
-        "issue": null,
-        "journal": "Frontiers in Computational Neuroscience",
-        "pages": null,
-        "publisher": "Frontiers Media SA",
-        "title": "Prediction of 1p/19q Codeletion in Diffuse Glioma Patients Using Pre-operative Multiparametric Magnetic Resonance Imaging",
-        "type": "journal-article",
-        "volume": "13",
-        "year": 2019
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
     },
     {
       "doi": "10.1038/nrclinonc.2017.141",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Philippe Lambin",
@@ -1230,6 +1178,7 @@
     },
     {
       "doi": "10.1093/neuonc/noab106",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "David N Louis",
@@ -1322,6 +1271,7 @@
     },
     {
       "doi": "10.1148/ryai.2020200029",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "John Mongan",
@@ -1364,6 +1314,7 @@
     },
     {
       "doi": "10.1038/s41416-021-01387-w",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Gagandeep Singh",
@@ -1435,6 +1386,7 @@
     },
     {
       "doi": "10.55677/ijcsmr/v6i6-11/2026",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Muhammad Hamza Mubarak",
@@ -1472,6 +1424,7 @@
     },
     {
       "doi": "10.1158/0008-5472.can-17-0339",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Joost J.M. van Griethuysen",
@@ -1549,6 +1502,7 @@
     },
     {
       "doi": "10.7326/m18-1376",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Robert F. Wolff",
@@ -1620,6 +1574,7 @@
     },
     {
       "doi": "10.1093/noajnl/vdaa066",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Chandan Ganesh Bangalore Yogananda",
@@ -1707,6 +1662,7 @@
     },
     {
       "doi": "10.1148/radiol.2020191145",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Alex Zwanenburg",
@@ -1897,7 +1853,7 @@
     "Brain Tumor Detection and Classification"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",

@@ -77,21 +77,7 @@
       "text": "American Association for the Study of Liver Diseases. Resmetirom therapy for metabolic dysfunctionassociated steatohepatitis: An update to the 2023 AASLD practice guidance. Hepatology. 2025;81(1)."
     },
     {
-      "doi": "10.2174/9781681084657117010011",
-      "metadata": {
-        "authors": [],
-        "authors_structured": [],
-        "doi": "10.2174/9781681084657117010011",
-        "issue": null,
-        "journal": "Nonalcoholic Fatty Liver Disease (NAFLD)",
-        "pages": "137-163",
-        "publisher": "BENTHAM SCIENCE PUBLISHERS",
-        "title": "Nonalcoholic Fatty Liver Disease and Hepatocellular Carcinoma",
-        "type": "book-chapter",
-        "volume": null,
-        "year": 2017
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022."
     },
@@ -109,6 +95,7 @@
     },
     {
       "doi": "10.1016/j.atherosclerosis.2025.120551",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Lærke Kristine Kyhl",
@@ -150,6 +137,7 @@
     },
     {
       "doi": "10.1016/s0140-6736(23)00634-7",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ornella Verrastro",
@@ -285,129 +273,18 @@
       "text": "BRAVES Trial Collaborative Group. Bariatricmetabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): A multicentre, open-label, randomised trial. Lancet. 2023."
     },
     {
-      "doi": "10.3390/ijms25189924",
-      "metadata": {
-        "authors": [
-          "Maria Felicia Faienza",
-          "Ilaria Farella",
-          "Mohamad Khalil",
-          "Piero Portincasa"
-        ],
-        "authors_structured": [
-          {
-            "family": "Faienza",
-            "given": "Maria Felicia"
-          },
-          {
-            "family": "Farella",
-            "given": "Ilaria"
-          },
-          {
-            "family": "Khalil",
-            "given": "Mohamad"
-          },
-          {
-            "family": "Portincasa",
-            "given": "Piero"
-          }
-        ],
-        "doi": "10.3390/ijms25189924",
-        "issue": "18",
-        "journal": "International Journal of Molecular Sciences",
-        "pages": "9924",
-        "publisher": "MDPI AG",
-        "title": "Converging Pathways between Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) and Diabetes in Children",
-        "type": "journal-article",
-        "volume": "25",
-        "year": 2024
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924."
     },
     {
-      "doi": "10.1016/j.jhepr.2024.101243",
-      "metadata": {
-        "authors": [
-          "Helen Ye Rim Huang",
-          "Cecilia Vitali",
-          "David Zhang",
-          "Nicholas J. Hand",
-          "Michael C. Phillips",
-          "Kate Townsend Creasy",
-          "Eleonora Scorletti",
-          "Joseph Park",
-          "Regeneron Centre",
-          "Kai Markus Schneider",
-          "Daniel J. Rader",
-          "Carolin Victoria Schneider"
-        ],
-        "authors_structured": [
-          {
-            "family": "Huang",
-            "given": "Helen Ye Rim"
-          },
-          {
-            "family": "Vitali",
-            "given": "Cecilia"
-          },
-          {
-            "family": "Zhang",
-            "given": "David"
-          },
-          {
-            "family": "Hand",
-            "given": "Nicholas J."
-          },
-          {
-            "family": "Phillips",
-            "given": "Michael C."
-          },
-          {
-            "family": "Creasy",
-            "given": "Kate Townsend"
-          },
-          {
-            "family": "Scorletti",
-            "given": "Eleonora"
-          },
-          {
-            "family": "Park",
-            "given": "Joseph"
-          },
-          {
-            "family": "Regeneron Centre",
-            "given": null
-          },
-          {
-            "family": "Schneider",
-            "given": "Kai Markus"
-          },
-          {
-            "family": "Rader",
-            "given": "Daniel J."
-          },
-          {
-            "family": "Schneider",
-            "given": "Carolin Victoria"
-          }
-        ],
-        "doi": "10.1016/j.jhepr.2024.101243",
-        "issue": "1",
-        "journal": "JHEP Reports",
-        "pages": "101243",
-        "publisher": "Elsevier BV",
-        "title": "Deep metabolic phenotyping of humans with protein-altering variants in TM6SF2 using a genome-first approach",
-        "type": "journal-article",
-        "volume": "7",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024."
     },
     {
       "doi": "10.21203/rs.3.rs-3940574/v1",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Basile Njei",
@@ -460,6 +337,7 @@
     },
     {
       "doi": "10.1053/j.gastro.2019.11.312",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mohammed Eslam",
@@ -661,6 +539,7 @@
     },
     {
       "doi": "10.3389/fpubh.2025.1739931",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Mutmainnah Husaema",
@@ -707,6 +586,7 @@
     },
     {
       "doi": "10.1080/17474124.2025.2557243",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Fabio Novielli",
@@ -747,77 +627,12 @@
       "text": "Expert Rev Gastroenterol Hepatol. Non-invasive assessment of liver fibrosis in MASLD: The need of sex-adjusted scores. 2025."
     },
     {
-      "doi": "10.1097/hc9.0000000000000856",
-      "metadata": {
-        "authors": [
-          "Gediz Dogay Us",
-          "Francesco Innocenti",
-          "Ozgur Muhammet Koc",
-          "Ayse Eylul Alagoz",
-          "Volkan Demirhan Yumuk",
-          "Zeynep Banu Gungor",
-          "Ger H. Koek"
-        ],
-        "authors_structured": [
-          {
-            "family": "Dogay Us",
-            "given": "Gediz"
-          },
-          {
-            "family": "Innocenti",
-            "given": "Francesco"
-          },
-          {
-            "family": "Koc",
-            "given": "Ozgur Muhammet"
-          },
-          {
-            "family": "Alagoz",
-            "given": "Ayse Eylul"
-          },
-          {
-            "family": "Yumuk",
-            "given": "Volkan Demirhan"
-          },
-          {
-            "family": "Gungor",
-            "given": "Zeynep Banu"
-          },
-          {
-            "family": "Koek",
-            "given": "Ger H."
-          }
-        ],
-        "doi": "10.1097/hc9.0000000000000856",
-        "issue": "12",
-        "journal": "Hepatology Communications",
-        "pages": null,
-        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-        "title": "Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype: A randomized controlled trial",
-        "type": "journal-article",
-        "volume": "9",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025."
     },
     {
-      "doi": "10.1111/liv.70792",
-      "metadata": {
-        "authors": [],
-        "authors_structured": [],
-        "doi": "10.1111/liv.70792",
-        "issue": "9",
-        "journal": "Liver International",
-        "pages": null,
-        "publisher": "Wiley",
-        "title": "Correction to ‘Impact of\n                    <scp>PNPLA3 I148M</scp>\n                    on Clinical Outcomes in Patients With\n                    <scp>MASLD</scp>\n                    ’",
-        "type": "journal-article",
-        "volume": "46",
-        "year": 2026
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615."
     },
@@ -841,6 +656,7 @@
     },
     {
       "doi": "10.1007/s11606-024-08955-9",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ted G. Xiao",
@@ -997,6 +813,7 @@
     },
     {
       "doi": "10.1093/gastro/goaf018",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ke Mi",
@@ -1087,7 +904,7 @@
     "Liver Diseases and Immunity"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",

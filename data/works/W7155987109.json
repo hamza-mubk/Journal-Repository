@@ -321,6 +321,7 @@
   "references": [
     {
       "doi": "10.1200/jco.20.01035",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Wassim Abida",
@@ -482,6 +483,7 @@
     },
     {
       "doi": "10.3343/alm.2020.40.2.131",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Christian Albert",
@@ -548,6 +550,7 @@
     },
     {
       "doi": "10.1001/jamaoncol.2023.6944",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jan Lubinski",
@@ -719,6 +722,7 @@
     },
     {
       "doi": "10.1200/jco.20.02246",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mark C. Markowski",
@@ -750,6 +754,7 @@
     },
     {
       "doi": "10.1186/s13053-024-00277-5",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Steven A. Narod",
@@ -921,6 +926,7 @@
     },
     {
       "doi": "10.1186/s12575-020-00133-5",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Fatemeh Sadeghi",
@@ -977,6 +983,7 @@
     },
     {
       "doi": "10.1186/s12575-020-00133-5",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Fatemeh Sadeghi",
@@ -1033,6 +1040,7 @@
     },
     {
       "doi": "10.1001/jamaoncol.2020.2134",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Valentina Silvestri",
@@ -1204,6 +1212,7 @@
     },
     {
       "doi": "10.1002/cncr.32540",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Yun Song",
@@ -1276,7 +1285,7 @@
     "Mechanisms of cancer metastasis"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:19:01Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "6",
   "year": 2026
 }

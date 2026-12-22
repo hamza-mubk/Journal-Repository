@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-22T05:33:20Z",
+  "generated": "2026-12-22T05:35:47Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -272,28 +272,8 @@
       ],
       "references": [
         {
-          "doi": "10.2106/jbjs.25.00440",
-          "metadata": {
-            "authors": [
-              "Thomas W. Bauer"
-            ],
-            "authors_structured": [
-              {
-                "family": "Bauer",
-                "given": "Thomas W."
-              }
-            ],
-            "doi": "10.2106/jbjs.25.00440",
-            "issue": "18",
-            "journal": "Journal of Bone and Joint Surgery",
-            "pages": "e90",
-            "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-            "title": "Use of Network Meta-Analysis to Compare the Efficacy of Osteobiologics in Spinal Fusion",
-            "type": "journal-article",
-            "volume": "107",
-            "year": 2025
-          },
-          "resolved": true,
+          "doi": null,
+          "resolved": false,
           "source": "pdf",
           "text": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
         },
@@ -323,6 +303,7 @@
         },
         {
           "doi": "10.1039/d4bm00848k",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Giles Michael Cheers",
@@ -394,53 +375,8 @@
           "text": "Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559."
         },
         {
-          "doi": "10.1051/sicotj/2017007",
-          "metadata": {
-            "authors": [
-              "Mohamed A. Imam",
-              "Samer S.S. Mahmoud",
-              "James Holton",
-              "Dalia Abouelmaati",
-              "Yasser Elsherbini",
-              "Martyn Snow"
-            ],
-            "authors_structured": [
-              {
-                "family": "Imam",
-                "given": "Mohamed A."
-              },
-              {
-                "family": "Mahmoud",
-                "given": "Samer S.S."
-              },
-              {
-                "family": "Holton",
-                "given": "James"
-              },
-              {
-                "family": "Abouelmaati",
-                "given": "Dalia"
-              },
-              {
-                "family": "Elsherbini",
-                "given": "Yasser"
-              },
-              {
-                "family": "Snow",
-                "given": "Martyn"
-              }
-            ],
-            "doi": "10.1051/sicotj/2017007",
-            "issue": null,
-            "journal": "SICOT-J",
-            "pages": "17",
-            "publisher": "EDP Sciences",
-            "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
-            "type": "journal-article",
-            "volume": "3",
-            "year": 2017
-          },
-          "resolved": true,
+          "doi": null,
+          "resolved": false,
           "source": "pdf",
           "text": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
         },
@@ -452,6 +388,7 @@
         },
         {
           "doi": "10.14444/8560",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Safdar N. Khan",
@@ -483,6 +420,7 @@
         },
         {
           "doi": "10.1177/21925682231205099",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mark J. Lambrechts",
@@ -564,99 +502,20 @@
           "text": "Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523."
         },
         {
-          "doi": "10.1016/j.wneu.2023.09.035",
-          "metadata": {
-            "authors": [
-              "Hyung Rae Lee",
-              "Dong-Ho Lee",
-              "Sang Yun Seok",
-              "In Hee Kim",
-              "Jae Hwan Cho",
-              "Chang Ju Hwang"
-            ],
-            "authors_structured": [
-              {
-                "family": "Lee",
-                "given": "Hyung Rae"
-              },
-              {
-                "family": "Lee",
-                "given": "Dong-Ho"
-              },
-              {
-                "family": "Seok",
-                "given": "Sang Yun"
-              },
-              {
-                "family": "Kim",
-                "given": "In Hee"
-              },
-              {
-                "family": "Cho",
-                "given": "Jae Hwan"
-              },
-              {
-                "family": "Hwang",
-                "given": "Chang Ju"
-              }
-            ],
-            "doi": "10.1016/j.wneu.2023.09.035",
-            "issue": null,
-            "journal": "World Neurosurgery",
-            "pages": "e3-e10",
-            "publisher": "Elsevier BV",
-            "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
-            "type": "journal-article",
-            "volume": "183",
-            "year": 2024
-          },
-          "resolved": true,
+          "doi": null,
+          "resolved": false,
           "source": "pdf",
           "text": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
         },
         {
-          "doi": "10.3340/jkns.2025.0025",
-          "metadata": {
-            "authors": [
-              "Jun Ho Lee",
-              "Ji Hyun Youn",
-              "Hyun Jung Park",
-              "Seung-Jae Hyun"
-            ],
-            "authors_structured": [
-              {
-                "family": "Lee",
-                "given": "Jun Ho"
-              },
-              {
-                "family": "Youn",
-                "given": "Ji Hyun"
-              },
-              {
-                "family": "Park",
-                "given": "Hyun Jung"
-              },
-              {
-                "family": "Hyun",
-                "given": "Seung-Jae"
-              }
-            ],
-            "doi": "10.3340/jkns.2025.0025",
-            "issue": "6",
-            "journal": "Journal of Korean Neurosurgical Society",
-            "pages": "632-643",
-            "publisher": "Korean Neurosurgical Society",
-            "title": "Low-Dose Bone Morphogenetic Protein Use in Spinal Fusion : Rethinking Clinical Efficacy",
-            "type": "journal-article",
-            "volume": "68",
-            "year": 2025
-          },
-          "resolved": true,
+          "doi": null,
+          "resolved": false,
           "source": "pdf",
           "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal."
         },
         {
           "doi": "10.1016/j.spinee.2020.04.012",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Evan J. Lytle",
@@ -715,6 +574,7 @@
         },
         {
           "doi": "10.13004/kjnt.2024.20.e13",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Min cheol Seok",
@@ -817,7 +677,7 @@
         "Spinal Fractures and Fixation Techniques"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
@@ -1254,6 +1114,7 @@
         },
         {
           "doi": "10.3892/mi.2024.164",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Adham Al‑Rahbi",
@@ -1290,6 +1151,7 @@
         },
         {
           "doi": "10.1038/sdata.2017.117",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Spyridon Bakas",
@@ -1362,6 +1224,7 @@
         },
         {
           "doi": "10.1158/1078-0432.ccr-17-2236",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ken Chang",
@@ -1533,6 +1396,7 @@
         },
         {
           "doi": "10.3390/jcm11123445",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sixuan Chen",
@@ -1621,6 +1485,7 @@
         },
         {
           "doi": "10.7326/m14-0697",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Gary S. Collins",
@@ -1662,6 +1527,7 @@
         },
         {
           "doi": "10.1186/s40644-024-00682-y",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Haiqing Fan",
@@ -1733,6 +1599,7 @@
         },
         {
           "doi": "10.3390/cancers13143611",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Risa K. Kawaguchi",
@@ -1799,6 +1666,7 @@
         },
         {
           "doi": "10.1148/radiol.2016160845",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Philipp Kickingereder",
@@ -1874,73 +1742,13 @@
           "text": "Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889."
         },
         {
-          "doi": "10.3389/fncom.2019.00052",
-          "metadata": {
-            "authors": [
-              "Donnie Kim",
-              "Nicholas Wang",
-              "Viswesh Ravikumar",
-              "D. R. Raghuram",
-              "Jinju Li",
-              "Ankit Patel",
-              "Richard E. Wendt",
-              "Ganesh Rao",
-              "Arvind Rao"
-            ],
-            "authors_structured": [
-              {
-                "family": "Kim",
-                "given": "Donnie"
-              },
-              {
-                "family": "Wang",
-                "given": "Nicholas"
-              },
-              {
-                "family": "Ravikumar",
-                "given": "Viswesh"
-              },
-              {
-                "family": "Raghuram",
-                "given": "D. R."
-              },
-              {
-                "family": "Li",
-                "given": "Jinju"
-              },
-              {
-                "family": "Patel",
-                "given": "Ankit"
-              },
-              {
-                "family": "Wendt",
-                "given": "Richard E."
-              },
-              {
-                "family": "Rao",
-                "given": "Ganesh"
-              },
-              {
-                "family": "Rao",
-                "given": "Arvind"
-              }
-            ],
-            "doi": "10.3389/fncom.2019.00052",
-            "issue": null,
-            "journal": "Frontiers in Computational Neuroscience",
-            "pages": null,
-            "publisher": "Frontiers Media SA",
-            "title": "Prediction of 1p/19q Codeletion in Diffuse Glioma Patients Using Pre-operative Multiparametric Magnetic Resonance Imaging",
-            "type": "journal-article",
-            "volume": "13",
-            "year": 2019
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
         },
         {
           "doi": "10.1038/nrclinonc.2017.141",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Philippe Lambin",
@@ -2068,6 +1876,7 @@
         },
         {
           "doi": "10.1093/neuonc/noab106",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "David N Louis",
@@ -2160,6 +1969,7 @@
         },
         {
           "doi": "10.1148/ryai.2020200029",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "John Mongan",
@@ -2202,6 +2012,7 @@
         },
         {
           "doi": "10.1038/s41416-021-01387-w",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Gagandeep Singh",
@@ -2273,6 +2084,7 @@
         },
         {
           "doi": "10.55677/ijcsmr/v6i6-11/2026",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Muhammad Hamza Mubarak",
@@ -2310,6 +2122,7 @@
         },
         {
           "doi": "10.1158/0008-5472.can-17-0339",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Joost J.M. van Griethuysen",
@@ -2387,6 +2200,7 @@
         },
         {
           "doi": "10.7326/m18-1376",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Robert F. Wolff",
@@ -2458,6 +2272,7 @@
         },
         {
           "doi": "10.1093/noajnl/vdaa066",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Chandan Ganesh Bangalore Yogananda",
@@ -2545,6 +2360,7 @@
         },
         {
           "doi": "10.1148/radiol.2020191145",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alex Zwanenburg",
@@ -2735,7 +2551,7 @@
         "Brain Tumor Detection and Classification"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
@@ -3354,12 +3170,14 @@
       "references": [
         {
           "doi": "10.1097/mpa.0b013e3182592c5c",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Aggarwal, G., Kamada, P., & Chari, S. T. (2013). Prevalence of diabetes mellitus in pancreatic cancer compared to common cancers. Pancreas, 42(2), 198–201. https://doi.org/10.1097/MPA.0b013e3182592c5c"
         },
         {
           "doi": "10.1016/j.ejca.2011.03.003",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Qiwen Ben",
@@ -3421,6 +3239,7 @@
         },
         {
           "doi": "10.1016/j.ejca.2015.11.009",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Hink Boer",
@@ -3512,6 +3331,7 @@
         },
         {
           "doi": "10.1053/j.gastro.2007.03.005",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Arnold Friedman",
@@ -3543,6 +3363,7 @@
         },
         {
           "doi": "10.1016/j.cell.2020.03.062",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katherine Minjee Chung",
@@ -3709,6 +3530,7 @@
         },
         {
           "doi": "10.1158/2159-8290.cd-11-0347",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Eric A. Collisson",
@@ -3800,18 +3622,21 @@
         },
         {
           "doi": "10.7150/ijbs.34449",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen, Y., & Chen, J. (2019). Advanced glycation end products-induced RAGE expression promotes the formation of lipid droplets and steatohepatitis through the reactive oxygen species-NF-κB/NLRP3 inflammasome axis. International Journal of Biological Sciences, 15(10), 2092–2105. https://doi.org/10.7150/ijbs.34449"
         },
         {
           "doi": "10.3390/cells12030339",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023). Regulation of class IIa HDACs and chromatin in cancer: Current knowledge and future perspectives. Cells, 12(3), 339. https://doi.org/10.3390/cells12030339"
         },
         {
           "doi": "10.1016/j.trecan.2022.05.003",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Blaire E. Barton",
@@ -3848,6 +3673,7 @@
         },
         {
           "doi": "10.1016/j.ccr.2011.05.011",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Carmen Guerra",
@@ -3914,6 +3740,7 @@
         },
         {
           "doi": "10.1038/s41591-022-02007-7",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jill Hallin",
@@ -4085,18 +3912,21 @@
         },
         {
           "doi": "10.1016/s15356108(03)00309-x",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Hingorani, S. R., Petricoin, E. F., Maitra, A., Rajapakse, V., King, C., Jacobetz, M. A., Ross, S., Conrads, T. P., Veenstra, T. D., Hitt, B. A., Kawaguchi, Y., Johann, D., Liotta, L. A., Crawford, H. C., Putt, M. E., Jacks, T., Wright, C. V. E., Hruban, R. H., Lowy, A. M., & Tuveson, D. A. (2003). Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse. Cancer Cell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x"
         },
         {
           "doi": "10.1158/0008-5472.can-19-3628",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Hobbs, G. A., Baker, N. M., Miermont, A. M., Thurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Atypical KRAS G12R mutation drives a RAS/MAPK pathway with unique functional properties. Cancer Research, 80(14), 3030–3041. https://doi.org/10.1158/0008-5472.CAN-19-3628"
         },
         {
           "doi": "10.1016/j.cmet.2019.02.005",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chun-Mei Hu",
@@ -4168,6 +3998,7 @@
         },
         {
           "doi": "10.1097/mpa.0000000000001848",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Taisuke Imamura",
@@ -4234,6 +4065,7 @@
         },
         {
           "doi": "10.1093/jnci/94.17.1293",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "D. S. Michaud"
@@ -4260,6 +4092,7 @@
         },
         {
           "doi": "10.1158/1055-9965.epi-09-0862",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Noel T. Mueller",
@@ -4316,6 +4149,7 @@
         },
         {
           "doi": "10.1002/1873-3468.14959",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Roberta Noè",
@@ -4347,12 +4181,14 @@
         },
         {
           "doi": "10.3389/fgstr.2021.676946",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). Insulin, IGF-1 and pancreatic ductal adenocarcinoma: A complex bidirectional relationship. Frontiers in Gastroenterology, 10(3), 1645459. https://doi.org/10.3389/fgstr.2021.676946"
         },
         {
           "doi": "10.1371/journal.pone.0235573",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katsuhiko Sato",
@@ -4449,6 +4285,7 @@
         },
         {
           "doi": "10.1158/1055-9965.epi-05-0459",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jiyoung Ahn",
@@ -4515,6 +4352,7 @@
         },
         {
           "doi": "10.1053/j.gastro.2018.05.023",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ayush Sharma",
@@ -4571,6 +4409,7 @@
         },
         {
           "doi": "10.3322/caac.21763",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Rebecca L. Siegel",
@@ -4612,12 +4451,14 @@
         },
         {
           "doi": "10.3389/fonc.2020.02081",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Pancreatic cancer tumor microenvironment is a major therapeutic barrier and target. Frontiers in Oncology, 10, 2081. https://doi.org/10.3389/fonc.2020.02081"
         },
         {
           "doi": "10.1101/cshperspect.a031435",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Andrew M. Waters",
@@ -4649,6 +4490,7 @@
         },
         {
           "doi": "10.1158/1078-0432.ccr-15-0490",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Eileen White",
@@ -4685,6 +4527,7 @@
         },
         {
           "doi": "10.1016/j.cell.2012.01.058",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Haoqiang Ying",
@@ -4856,6 +4699,7 @@
         },
         {
           "doi": "10.3390/cancers8040045",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Daniel Zeitouni",
@@ -4897,6 +4741,7 @@
         },
         {
           "doi": "10.3390/cancers14133265",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Xi Lei",
@@ -4968,6 +4813,7 @@
         },
         {
           "doi": "10.18632/oncotarget.13986",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Florian Bochen",
@@ -5059,12 +4905,14 @@
         },
         {
           "doi": "10.1074/jbc.rev119.007096",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). O-GlcNAcylation regulation of cancer metabolism, signaling, and drug resistance. Journal of Biological Chemistry, 295(38), 13181–13193. https://doi.org/10.1074/jbc.REV119.007096"
         },
         {
           "doi": "10.1016/j.cmet.2020.09.002",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "María Arnoriaga-Rodríguez",
@@ -5221,6 +5069,7 @@
         },
         {
           "doi": "10.1038/s41575-019-0109-y",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Eric A. Collisson",
@@ -5262,6 +5111,7 @@
         },
         {
           "doi": "10.1053/j.gastro.2012.03.002",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Pedro A. Pérez–Mancera",
@@ -5303,6 +5153,7 @@
         },
         {
           "doi": "10.1038/nature11547",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Australian Pancreatic Cancer Genome Initiative",
@@ -5474,6 +5325,7 @@
         },
         {
           "doi": "10.1038/nature12040",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jaekyoung Son",
@@ -5585,6 +5437,7 @@
         },
         {
           "doi": "10.1038/nature19084",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Cristovão M. Sousa",
@@ -5681,6 +5534,7 @@
         },
         {
           "doi": "10.1016/j.cmet.2019.02.001",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Christopher J. Halbrook",
@@ -5817,18 +5671,21 @@
         },
         {
           "doi": "10.1038/s41575-022-00592-5",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5"
         },
         {
           "doi": "10.3389/fonc.2021.651813",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813"
         },
         {
           "doi": "10.1016/j.canlet.2013.08.015",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Andreia V. Pinho",
@@ -5865,6 +5722,7 @@
         },
         {
           "doi": "10.1016/j.canlet.2013.08.015",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Andreia V. Pinho",
@@ -5901,6 +5759,7 @@
         },
         {
           "doi": "10.2337/cd22-as01",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "American Diabetes Association"
@@ -5927,12 +5786,14 @@
         },
         {
           "doi": "10.1038/s41568-021-00383-3",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3"
         },
         {
           "doi": "10.1158/2159-8290.cd-21-1059",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Douglas Hanahan"
@@ -5959,6 +5820,7 @@
         },
         {
           "doi": "10.1016/j.cmet.2017.04.004",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Alec C. Kimmelman",
@@ -6010,7 +5872,7 @@
         "Cancer, Lipids, and Metabolism"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
@@ -6351,6 +6213,7 @@
       "references": [
         {
           "doi": "10.1200/jco.20.01035",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Wassim Abida",
@@ -6512,6 +6375,7 @@
         },
         {
           "doi": "10.3343/alm.2020.40.2.131",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Christian Albert",
@@ -6578,6 +6442,7 @@
         },
         {
           "doi": "10.1001/jamaoncol.2023.6944",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jan Lubinski",
@@ -6749,6 +6614,7 @@
         },
         {
           "doi": "10.1200/jco.20.02246",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mark C. Markowski",
@@ -6780,6 +6646,7 @@
         },
         {
           "doi": "10.1186/s13053-024-00277-5",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Steven A. Narod",
@@ -6951,6 +6818,7 @@
         },
         {
           "doi": "10.1186/s12575-020-00133-5",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Fatemeh Sadeghi",
@@ -7007,6 +6875,7 @@
         },
         {
           "doi": "10.1186/s12575-020-00133-5",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Fatemeh Sadeghi",
@@ -7063,6 +6932,7 @@
         },
         {
           "doi": "10.1001/jamaoncol.2020.2134",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Valentina Silvestri",
@@ -7234,6 +7104,7 @@
         },
         {
           "doi": "10.1002/cncr.32540",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yun Song",
@@ -7305,7 +7176,7 @@
         "Mechanisms of cancer metastasis"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",
@@ -7401,6 +7272,7 @@
       "references": [
         {
           "doi": "10.1126/science.aba3432",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Frank M. Aarestrup",
@@ -7438,6 +7310,7 @@
         },
         {
           "doi": "10.1186/s42522-025-00145-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jyoti Acharya",
@@ -7529,6 +7402,7 @@
         },
         {
           "doi": "10.1016/j.scitotenv.2024.171566",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Carly Adams",
@@ -7600,6 +7474,7 @@
         },
         {
           "doi": "10.3389/fenvs.2021.797992",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Anthony A. Adegoke",
@@ -7646,6 +7521,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0297921",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Samuel Ajulo",
@@ -7677,6 +7553,7 @@
         },
         {
           "doi": "10.1016/j.jwpe.2020.101472",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Amani A. Al Ali",
@@ -7718,6 +7595,7 @@
         },
         {
           "doi": "10.1038/s41598-025-91516-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ahmad Ibrahim Al-Mustapha",
@@ -7870,6 +7748,7 @@
         },
         {
           "doi": "10.3390/antibiotics12030523",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Tabish Ali",
@@ -7906,6 +7785,7 @@
         },
         {
           "doi": "10.3390/w16020314",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ahmed E. Alprol",
@@ -7947,6 +7827,7 @@
         },
         {
           "doi": "10.1007/978-981-19-9279-7_33",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "P. Anand Kumar"
@@ -7973,6 +7854,7 @@
         },
         {
           "doi": "10.1093/jac/dkae275",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sophie S Arbefeville",
@@ -8008,38 +7890,7 @@
           "text": "Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8."
         },
         {
-          "doi": "10.1371/journal.pone.0319460",
-          "metadata": {
-            "authors": [
-              "Carlos M. Ardila",
-              "Daniel González-Arroyave",
-              "Sergio Tobón"
-            ],
-            "authors_structured": [
-              {
-                "family": "Ardila",
-                "given": "Carlos M."
-              },
-              {
-                "family": "González-Arroyave",
-                "given": "Daniel"
-              },
-              {
-                "family": "Tobón",
-                "given": "Sergio"
-              }
-            ],
-            "doi": "10.1371/journal.pone.0319460",
-            "issue": "2",
-            "journal": "PLOS ONE",
-            "pages": "e0319460",
-            "publisher": "Public Library of Science (PLoS)",
-            "title": "Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings",
-            "type": "journal-article",
-            "volume": "20",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460."
         },
@@ -8051,6 +7902,7 @@
         },
         {
           "doi": "10.1016/j.watres.2024.122747",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mohammed Rafi Arefin",
@@ -8188,6 +8040,7 @@
         },
         {
           "doi": "10.1002/bies.70034",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "José L. Balcázar"
@@ -8214,6 +8067,7 @@
         },
         {
           "doi": "10.3390/antibiotics14080798",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Kenia Barrantes-Jiménez",
@@ -8275,6 +8129,7 @@
         },
         {
           "doi": "10.3390/antibiotics14080840",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Irene Beltrán de Heredia",
@@ -8316,6 +8171,7 @@
         },
         {
           "doi": "10.1093/femsre/fux053",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Johan Bengtsson-Palme",
@@ -8352,6 +8208,7 @@
         },
         {
           "doi": "10.1038/nrmicro3439",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Thomas U. Berendonk",
@@ -8458,6 +8315,7 @@
         },
         {
           "doi": "10.1016/j.csbj.2025.01.006",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Hazrat Bilal",
@@ -8529,6 +8387,7 @@
         },
         {
           "doi": "10.1038/s41598-021-83081-8",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Connor L. Brown",
@@ -8580,6 +8439,7 @@
         },
         {
           "doi": "10.1016/j.lanmic.2025.101092",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Noemí Cajas-Corrales",
@@ -8616,6 +8476,7 @@
         },
         {
           "doi": "10.1016/j.envpol.2017.01.035",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "William Calero-Cáceres",
@@ -8657,6 +8518,7 @@
         },
         {
           "doi": "10.15620/cdc:82532",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Centers for Disease Control and Prevention (U.S.)"
@@ -8689,6 +8551,7 @@
         },
         {
           "doi": "10.1016/j.envint.2022.107171",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "K.K. Chau",
@@ -8771,6 +8634,7 @@
         },
         {
           "doi": "10.1128/mmbr.00016-10",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Julian Davies",
@@ -8802,6 +8666,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0298325",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Gihan Daw Elbait",
@@ -8868,6 +8733,7 @@
         },
         {
           "doi": "10.1371/journal.pmed.1002184",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Marlieke E. A. de Kraker",
@@ -8904,6 +8770,7 @@
         },
         {
           "doi": "10.1007/s10916-024-02089-5",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "José M. Pérez de la Lastra",
@@ -8950,6 +8817,7 @@
         },
         {
           "doi": "10.1186/s12889-024-19158-6",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Léo Delpy",
@@ -9016,6 +8884,7 @@
         },
         {
           "doi": "10.1016/j.envpol.2017.04.036",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Andrea Di Cesare",
@@ -9057,6 +8926,7 @@
         },
         {
           "doi": "10.1016/j.heliyon.2020.e03899",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Kingsley Ehi Ebomah",
@@ -9088,6 +8958,7 @@
         },
         {
           "doi": "10.2147/idr.s170715",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mutshiene Deogratias Ekwanzala",
@@ -9129,6 +9000,7 @@
         },
         {
           "doi": "10.1111/1758-2229.70008",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "María Fernández Salgueiro",
@@ -9170,6 +9042,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0189621",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Raspail Carrel Founou",
@@ -9206,6 +9079,7 @@
         },
         {
           "doi": "10.1021/acs.estlett.5c00782",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Kerry A. Hamilton",
@@ -9282,6 +9156,7 @@
         },
         {
           "doi": "10.3389/fmicb.2017.01282",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Norman Hembach",
@@ -9339,6 +9214,7 @@
         },
         {
           "doi": "10.1016/j.envpol.2020.114200",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Patricia M.C. Huijbers",
@@ -9375,6 +9251,7 @@
         },
         {
           "doi": "10.1186/s13756-021-00931-w",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Katia Iskandar",
@@ -9481,6 +9358,7 @@
         },
         {
           "doi": "10.1186/s42522-025-00170-8",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Gashaw Enbiyale Kasse",
@@ -9522,6 +9400,7 @@
         },
         {
           "doi": "10.3390/microorganisms13020238",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mohammad Shehryaar Khan",
@@ -9573,6 +9452,7 @@
         },
         {
           "doi": "10.1038/s44259-025-00154-8",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Uli Klümper",
@@ -9639,6 +9519,7 @@
         },
         {
           "doi": "10.1016/j.watres.2024.121989",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Margaret E. Knight",
@@ -9724,73 +9605,13 @@
           "text": "Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989."
         },
         {
-          "doi": "10.1016/j.envint.2025.109260",
-          "metadata": {
-            "authors": [
-              "Margaret E. Knight",
-              "Kata Farkas",
-              "Matthew Wade",
-              "Gordon Webster",
-              "Daniel A. Pass",
-              "William Perry",
-              "Peter Kille",
-              "Andrew Singer",
-              "Davey L. Jones"
-            ],
-            "authors_structured": [
-              {
-                "family": "Knight",
-                "given": "Margaret E."
-              },
-              {
-                "family": "Farkas",
-                "given": "Kata"
-              },
-              {
-                "family": "Wade",
-                "given": "Matthew"
-              },
-              {
-                "family": "Webster",
-                "given": "Gordon"
-              },
-              {
-                "family": "Pass",
-                "given": "Daniel A."
-              },
-              {
-                "family": "Perry",
-                "given": "William"
-              },
-              {
-                "family": "Kille",
-                "given": "Peter"
-              },
-              {
-                "family": "Singer",
-                "given": "Andrew"
-              },
-              {
-                "family": "Jones",
-                "given": "Davey L."
-              }
-            ],
-            "doi": "10.1016/j.envint.2025.109260",
-            "issue": null,
-            "journal": "Environment International",
-            "pages": "109260",
-            "publisher": "Elsevier BV",
-            "title": "Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges",
-            "type": "journal-article",
-            "volume": "195",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260."
         },
         {
           "doi": "10.1038/s41579-021-00649-x",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "D. G. Joakim Larsson",
@@ -9822,6 +9643,7 @@
         },
         {
           "doi": "10.1016/j.envint.2018.04.041",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "D.G. Joakim Larsson",
@@ -9973,6 +9795,7 @@
         },
         {
           "doi": "10.1016/s1473-3099(13)70318-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ramanan Laxminarayan",
@@ -10124,6 +9947,7 @@
         },
         {
           "doi": "10.1007/s15010-017-1007-2",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Christoph Lübbert",
@@ -10180,6 +10004,7 @@
         },
         {
           "doi": "10.3390/microorganisms13122739",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Diamantina Lymperatou",
@@ -10261,6 +10086,7 @@
         },
         {
           "doi": "10.3390/microorganisms13092073",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Hannah B. Malcom",
@@ -10292,6 +10118,7 @@
         },
         {
           "doi": "10.1016/j.tim.2016.11.014",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Célia M. Manaia"
@@ -10318,6 +10145,7 @@
         },
         {
           "doi": "10.3390/molecules23040795",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Christy Manyi-Loh",
@@ -10359,6 +10187,7 @@
         },
         {
           "doi": "10.1038/nrmicro3399",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "José L. Martínez",
@@ -10395,6 +10224,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0218650",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Dimitria A. Mathys",
@@ -10472,6 +10302,7 @@
         },
         {
           "doi": "10.1002/tqem.70115",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Timoth Mkilima"
@@ -10498,6 +10329,7 @@
         },
         {
           "doi": "10.3389/fpubh.2025.1652535",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Bradd Mendoza-Guido",
@@ -10556,6 +10388,7 @@
         },
         {
           "doi": "10.17226/27516",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Committee on Community Wastewater-based Infectious Disease Surveillance",
@@ -10613,6 +10446,7 @@
         },
         {
           "doi": "10.1126/sciadv.aau9124",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Katariina M. M. Pärnänen",
@@ -10763,58 +10597,13 @@
           "text": "Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124."
         },
         {
-          "doi": "10.3390/mi16080934",
-          "metadata": {
-            "authors": [
-              "Debora Pinamonti",
-              "Jasmina Vidic",
-              "Michela Maifreni",
-              "Alessia Cossettini",
-              "Vincent Leguillier",
-              "Marisa Manzano"
-            ],
-            "authors_structured": [
-              {
-                "family": "Pinamonti",
-                "given": "Debora"
-              },
-              {
-                "family": "Vidic",
-                "given": "Jasmina"
-              },
-              {
-                "family": "Maifreni",
-                "given": "Michela"
-              },
-              {
-                "family": "Cossettini",
-                "given": "Alessia"
-              },
-              {
-                "family": "Leguillier",
-                "given": "Vincent"
-              },
-              {
-                "family": "Manzano",
-                "given": "Marisa"
-              }
-            ],
-            "doi": "10.3390/mi16080934",
-            "issue": "8",
-            "journal": "Micromachines",
-            "pages": "934",
-            "publisher": "MDPI AG",
-            "title": "Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems",
-            "type": "journal-article",
-            "volume": "16",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934."
         },
         {
           "doi": "10.3390/antibiotics13040307",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Rafaela Pinto-de-Sá",
@@ -10851,6 +10640,7 @@
         },
         {
           "doi": "10.1002/bies.70001",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Aubin Pitiot",
@@ -10892,6 +10682,7 @@
         },
         {
           "doi": "10.1021/es060413l",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Amy Pruden",
@@ -10933,6 +10724,7 @@
         },
         {
           "doi": "10.1016/j.onehlt.2025.101139",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Rhiannon Punch",
@@ -10989,6 +10781,7 @@
         },
         {
           "doi": "10.2807/1560-7917.es.2018.23.6.17-00672",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ana Rita Rebelo",
@@ -11110,6 +10903,7 @@
         },
         {
           "doi": "10.1007/s11356-023-29434-4",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Moustaq Karim Khan Rony",
@@ -11146,6 +10940,7 @@
         },
         {
           "doi": "10.3390/antibiotics12030452",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Aikaterini Sakagianni",
@@ -11202,6 +10997,7 @@
         },
         {
           "doi": "10.1016/j.scitotenv.2020.136499",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Laura Schages",
@@ -11243,6 +11039,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0313927",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Hannes Schenk",
@@ -11284,6 +11081,7 @@
         },
         {
           "doi": "10.1177/15248399241275617",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Rebecca Schneider",
@@ -11370,6 +11168,7 @@
         },
         {
           "doi": "10.1080/17460913.2025.2567804",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Rubens R Sousa-Carmo",
@@ -11401,6 +11200,7 @@
         },
         {
           "doi": "10.1093/femsec/fiy130",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Robert D Stedtfeld",
@@ -11497,6 +11297,7 @@
         },
         {
           "doi": "10.1093/cid/ciaf216",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alexander J Sundermann",
@@ -11598,6 +11399,7 @@
         },
         {
           "doi": "10.1017/ice.2025.10355",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alexander Sundermann",
@@ -11664,6 +11466,7 @@
         },
         {
           "doi": "10.1186/s40793-024-00658-2",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Absar Talat",
@@ -11715,6 +11518,7 @@
         },
         {
           "doi": "10.1128/spectrum.02711-21",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Adela Teban-Man",
@@ -11781,6 +11585,7 @@
         },
         {
           "doi": "10.1126/science.aaw1944",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Thomas P. Van Boeckel",
@@ -11853,6 +11658,7 @@
         },
         {
           "doi": "10.1016/j.scitotenv.2023.163785",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Vijay S. Wadi",
@@ -11944,6 +11750,7 @@
         },
         {
           "doi": "10.1016/s1473-3099(11)70059-7",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Timothy R Walsh",
@@ -11985,6 +11792,7 @@
         },
         {
           "doi": "10.1038/s41467-018-03205-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ruobing Wang",
@@ -12086,6 +11894,7 @@
         },
         {
           "doi": "10.1016/j.envint.2024.109029",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Maryem Wardi",
@@ -12137,6 +11946,7 @@
         },
         {
           "doi": "10.1177/23996544241313454",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Josie Wittmer",
@@ -12173,6 +11983,7 @@
         },
         {
           "doi": "10.1098/rstb.2014.0083",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mark Woolhouse",
@@ -12220,6 +12031,7 @@
         },
         {
           "doi": "10.4103/jms.jms_25_17",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "SaurabhRamBihariLal Shrivastava",
@@ -12274,6 +12086,7 @@
         },
         {
           "doi": "10.2471/b09585",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "World Health Organization"
@@ -12325,7 +12138,7 @@
         "Antibiotic Resistance in Bacteria"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
@@ -12431,6 +12244,7 @@
       "references": [
         {
           "doi": "10.1097/md.0000000000047298",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Levent Özdemir",
@@ -12482,6 +12296,7 @@
         },
         {
           "doi": "10.1016/s2213-2600(21)00511-7",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Davies Adeloye",
@@ -12533,6 +12348,7 @@
         },
         {
           "doi": "10.1056/nejmra1900475",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alvar Agustí",
@@ -12564,6 +12380,7 @@
         },
         {
           "doi": "10.1136/thoraxjnl-2013-204460",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Peter Burney",
@@ -12675,6 +12492,7 @@
         },
         {
           "doi": "10.1056/nejmoa063070",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Peter M.A. Calverley",
@@ -12736,6 +12554,7 @@
         },
         {
           "doi": "10.3390/antiox13121480",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Paweł Górski",
@@ -12772,6 +12591,7 @@
         },
         {
           "doi": "10.1186/s12931-021-01777-x",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Akira Koarai",
@@ -12823,6 +12643,7 @@
         },
         {
           "doi": "10.1056/nejmoa021322",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Bartolome R. Celli",
@@ -12883,53 +12704,13 @@
           "text": "Celli BR, Cote CG, Marin JM, Casanova C, Montes de Oca M, Mendez RA, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(10):1005–1012."
         },
         {
-          "doi": "10.1097/cm9.0000000000001724",
-          "metadata": {
-            "authors": [
-              "Tao Li",
-              "Hao-Peng Zhou",
-              "Zhi-Jun Zhou",
-              "Li-Quan Guo",
-              "Linfu Zhou"
-            ],
-            "authors_structured": [
-              {
-                "family": "Li",
-                "given": "Tao"
-              },
-              {
-                "family": "Zhou",
-                "given": "Hao-Peng"
-              },
-              {
-                "family": "Zhou",
-                "given": "Zhi-Jun"
-              },
-              {
-                "family": "Guo",
-                "given": "Li-Quan"
-              },
-              {
-                "family": "Zhou",
-                "given": "Linfu"
-              }
-            ],
-            "doi": "10.1097/cm9.0000000000001724",
-            "issue": "17",
-            "journal": "Chinese Medical Journal",
-            "pages": "2025-2036",
-            "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-            "title": "Computed tomography-identified phenotypes of small airway obstructions in chronic obstructive pulmonary disease",
-            "type": "journal-article",
-            "volume": "134",
-            "year": 2021
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036."
         },
         {
           "doi": "10.1136/bmjresp-2017-000252corr1",
+          "doi_source": "matched",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -12949,6 +12730,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(22)00470-6",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Stephanie A Christenson",
@@ -12990,6 +12772,7 @@
         },
         {
           "doi": "10.3390/diagnostics14192154",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Joytri Dutta",
@@ -13042,6 +12825,7 @@
         },
         {
           "doi": "10.2147/copd.s130440",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ross Edgar",
@@ -13093,6 +12877,7 @@
         },
         {
           "doi": "10.3390/jcm13133855",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jens Ellingsen",
@@ -13159,6 +12944,7 @@
         },
         {
           "doi": "10.3389/fcvm.2023.1335572",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Xiao Xu",
@@ -13195,6 +12981,7 @@
         },
         {
           "doi": "10.2478/sjph-2022-0031",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Dorjana Zerbo Šporin",
@@ -13231,6 +13018,7 @@
         },
         {
           "doi": "10.1136/bmj.1.6077.1645",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "C Fletcher",
@@ -13268,6 +13056,7 @@
         },
         {
           "doi": "10.1042/cs20255452",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Michael Fricker",
@@ -13298,58 +13087,13 @@
           "text": "Fricker M, Lokwani R. COPD: The role of neutrophils in inflammation, pathophysiology, and as drug targets. Clinical Science,2025:139(20):1199–1214."
         },
         {
-          "doi": "10.3390/antiox12061210",
-          "metadata": {
-            "authors": [
-              "Sang-Ryul Cha",
-              "Jimin Jang",
-              "Sung-Min Park",
-              "Se Min Ryu",
-              "Seong-Joon Cho",
-              "Se-Ran Yang"
-            ],
-            "authors_structured": [
-              {
-                "family": "Cha",
-                "given": "Sang-Ryul"
-              },
-              {
-                "family": "Jang",
-                "given": "Jimin"
-              },
-              {
-                "family": "Park",
-                "given": "Sung-Min"
-              },
-              {
-                "family": "Ryu",
-                "given": "Se Min"
-              },
-              {
-                "family": "Cho",
-                "given": "Seong-Joon"
-              },
-              {
-                "family": "Yang",
-                "given": "Se-Ran"
-              }
-            ],
-            "doi": "10.3390/antiox12061210",
-            "issue": "6",
-            "journal": "Antioxidants",
-            "pages": "1210",
-            "publisher": "MDPI AG",
-            "title": "Cigarette Smoke-Induced Respiratory Response: Insights into Cellular Processes and Biomarkers",
-            "type": "journal-article",
-            "volume": "12",
-            "year": 2023
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263."
         },
         {
           "doi": "10.1186/s12889-025-21680-0",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Haoshen Feng",
@@ -13385,28 +13129,7 @@
           "text": "GBD Chronic Respiratory Disease Collaborators. Prevalence and attributable health burden of chronic respiratory diseases, 1990–2021: Findings from the Global Burden of Disease Study 2021. The Lancet Respiratory Medicine,2024:12(11):891–908."
         },
         {
-          "doi": "10.1111/j.1440-1843.2005.00692.x",
-          "metadata": {
-            "authors": [
-              "The Asia Pacific COPD Roundtable Group"
-            ],
-            "authors_structured": [
-              {
-                "family": "The Asia Pacific COPD Roundtable Group",
-                "given": null
-              }
-            ],
-            "doi": "10.1111/j.1440-1843.2005.00692.x",
-            "issue": "1",
-            "journal": "Respirology",
-            "pages": "9-17",
-            "publisher": "Wiley",
-            "title": "Global Initiative for Chronic Obstructive Lung Disease strategy for the diagnosis, management and prevention of chronic obstructive pulmonary disease: An Asia–Pacific perspective",
-            "type": "journal-article",
-            "volume": "10",
-            "year": 2005
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024."
         },
@@ -13418,6 +13141,7 @@
         },
         {
           "doi": "10.1148/radiol.11110173",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "MeiLan K. Han",
@@ -13524,6 +13248,7 @@
         },
         {
           "doi": "10.1056/nejmoa032158",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "James C. Hogg",
@@ -13600,6 +13325,7 @@
         },
         {
           "doi": "10.3389/fphys.2022.1040693",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Yongchang Sun",
@@ -13647,6 +13373,7 @@
         },
         {
           "doi": "10.1093/bjr/tqaf160",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Hira A Awan",
@@ -13683,6 +13410,7 @@
         },
         {
           "doi": "10.1056/nejmoa1713901",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "David A. Lipson",
@@ -13800,6 +13528,7 @@
         },
         {
           "doi": "10.1183/09031936.02.00237402",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "F. Lötters",
@@ -13841,6 +13570,7 @@
         },
         {
           "doi": "10.1007/s40572-021-00328-2",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Christina M. Eckhardt",
@@ -13878,6 +13608,7 @@
         },
         {
           "doi": "10.1111/resp.14644",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Vanessa M. McDonald",
@@ -13921,6 +13652,7 @@
         },
         {
           "doi": "10.1016/s2213-2600(24)00339-4",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Maria Montes de Oca",
@@ -14002,6 +13734,7 @@
         },
         {
           "doi": "10.1016/j.eclinm.2025.103433",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Thomas J.C. Ward",
@@ -14123,6 +13856,7 @@
         },
         {
           "doi": "10.1097/01.hcr.0000314208.40170.00",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Kelly O'Brien",
@@ -14169,6 +13903,7 @@
         },
         {
           "doi": "10.3390/cells12010067",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Blanca Ortiz-Quintero",
@@ -14205,6 +13940,7 @@
         },
         {
           "doi": "10.3390/medicina62040639",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Evangelia Fouka",
@@ -14250,83 +13986,13 @@
           "text": "Palummo F, Pisano G, Terrenato I. Alpha-1 antitrypsin deficiency-associated chronic obstructive pulmonary disease. Medicina,2026:62(4):639."
         },
         {
-          "doi": "10.3390/nu18030543",
-          "metadata": {
-            "authors": [
-              "Saoussen Naas",
-              "Monika Fekete",
-              "Gabriella Szendro",
-              "Tamas Komaromi",
-              "Zsolt Rozgonyi",
-              "Erik Palmer",
-              "Lorinc Polivka",
-              "Regina Bakos",
-              "Borbala Szalai",
-              "Veronika Muller",
-              "Janos Tamas Varga"
-            ],
-            "authors_structured": [
-              {
-                "family": "Naas",
-                "given": "Saoussen"
-              },
-              {
-                "family": "Fekete",
-                "given": "Monika"
-              },
-              {
-                "family": "Szendro",
-                "given": "Gabriella"
-              },
-              {
-                "family": "Komaromi",
-                "given": "Tamas"
-              },
-              {
-                "family": "Rozgonyi",
-                "given": "Zsolt"
-              },
-              {
-                "family": "Palmer",
-                "given": "Erik"
-              },
-              {
-                "family": "Polivka",
-                "given": "Lorinc"
-              },
-              {
-                "family": "Bakos",
-                "given": "Regina"
-              },
-              {
-                "family": "Szalai",
-                "given": "Borbala"
-              },
-              {
-                "family": "Muller",
-                "given": "Veronika"
-              },
-              {
-                "family": "Varga",
-                "given": "Janos Tamas"
-              }
-            ],
-            "doi": "10.3390/nu18030543",
-            "issue": "3",
-            "journal": "Nutrients",
-            "pages": "543",
-            "publisher": "MDPI AG",
-            "title": "Multimodal Therapeutic Strategies for the Management of Sarcopenia and Frailty in Chronic Obstructive Pulmonary Disease: A Narrative Review",
-            "type": "journal-article",
-            "volume": "18",
-            "year": 2026
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215."
         },
         {
           "doi": "10.3390/medicina61101768",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Manuel Casal-Guisande",
@@ -14378,6 +14044,7 @@
         },
         {
           "doi": "10.1378/chest.128.4.2025",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Janos Porszasz",
@@ -14429,6 +14096,7 @@
         },
         {
           "doi": "10.2147/jir.s478568",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Yanan Qi",
@@ -14495,6 +14163,7 @@
         },
         {
           "doi": "10.1056/nejmoa1916046",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Klaus F. Rabe",
@@ -14586,6 +14255,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(15)60647-x",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Stephen I Rennard",
@@ -14623,6 +14293,7 @@
         },
         {
           "doi": "10.1007/s11882-026-01271-8",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Pier-Valerio Mari",
@@ -14724,6 +14395,7 @@
         },
         {
           "doi": "10.3390/jcm8010069",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Frederik Trinkmann",
@@ -14771,6 +14443,7 @@
         },
         {
           "doi": "10.4046/trd.2021.0179",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Natasha Cordeiro dos Santos",
@@ -14828,6 +14501,7 @@
         },
         {
           "doi": "10.21037/jtd-2025-705",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Fumihiro Kashizaki",
@@ -14865,6 +14539,7 @@
         },
         {
           "doi": "10.1161/01.cir.0000056767.69054.b3",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Don D. Sin",
@@ -14896,6 +14571,7 @@
         },
         {
           "doi": "10.1136/thorax-2023-220522",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sara Souto-Miranda",
@@ -14943,6 +14619,7 @@
         },
         {
           "doi": "10.1164/rccm.201810-1860so",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Robert A. Stockley",
@@ -14984,6 +14661,7 @@
         },
         {
           "doi": "10.1164/rccm.201108-1428ci",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "James K. Stoller",
@@ -15015,6 +14693,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(22)01273-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Daiana Stolz",
@@ -15187,6 +14866,7 @@
         },
         {
           "doi": "10.1007/s40265-026-02303-3",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mario Cazzola",
@@ -15239,6 +14919,7 @@
         },
         {
           "doi": "10.3389/fmed.2025.1556868",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Minjie Pan",
@@ -15270,6 +14951,7 @@
         },
         {
           "doi": "10.3389/fimmu.2024.1404615",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jiao Xu",
@@ -15316,6 +14998,7 @@
         },
         {
           "doi": "10.1111/jcmm.70229",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Maëva A. Devilliers",
@@ -15392,6 +15075,7 @@
         },
         {
           "doi": "10.3390/ijms26073365",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Chou-Chin Lan",
@@ -15479,6 +15163,7 @@
         },
         {
           "doi": "10.1056/nejmoa0805800",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Donald P. Tashkin",
@@ -15535,6 +15220,7 @@
         },
         {
           "doi": "10.1111/resp.70062",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sarita Thawanaphong",
@@ -15566,6 +15252,7 @@
         },
         {
           "doi": "10.1183/13993003.01880-2016",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "John Townend",
@@ -15667,6 +15354,7 @@
         },
         {
           "doi": "10.3390/jcm13020472",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sjoerd van der Bie",
@@ -15748,6 +15436,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(16)30069-1",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jørgen Vestbo",
@@ -15814,6 +15503,7 @@
         },
         {
           "doi": "10.1164/rccm.201204-0596pp",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jørgen Vestbo",
@@ -15906,6 +15596,7 @@
         },
         {
           "doi": "10.1080/15412555.2025.2519598",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Nixi Huang",
@@ -15967,6 +15658,7 @@
         },
         {
           "doi": "10.1186/s12967-022-03278-x",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Linfan Su",
@@ -16033,6 +15725,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(07)61382-8",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jadwiga A Wedzicha",
@@ -16070,6 +15763,7 @@
         },
         {
           "doi": "10.1002/jcsm.13221",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Xinrong Zuo",
@@ -16126,6 +15820,7 @@
         },
         {
           "doi": "10.3389/fmed.2025.1621375",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jun Xie",
@@ -16192,6 +15887,7 @@
         },
         {
           "doi": "10.3389/fcimb.2024.1386201",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Yao Li",
@@ -16282,7 +15978,7 @@
         "Cystic Fibrosis Research Advances"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
@@ -16723,6 +16419,7 @@
         },
         {
           "doi": "10.1016/j.rbms.2015.04.002",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Martin H. Johnson",
@@ -16765,43 +16462,13 @@
           "text": "Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University"
         },
         {
-          "doi": "10.71435/734649",
-          "metadata": {
-            "authors": [
-              "Rahmatul Amalia",
-              "Sri Julyani",
-              "Khidri Alwi"
-            ],
-            "authors_structured": [
-              {
-                "family": "Amalia",
-                "given": "Rahmatul"
-              },
-              {
-                "family": "Julyani",
-                "given": "Sri"
-              },
-              {
-                "family": "Alwi",
-                "given": "Khidri"
-              }
-            ],
-            "doi": "10.71435/734649",
-            "issue": "1",
-            "journal": "Journal of Asian-African Focus in Health",
-            "pages": "40-51",
-            "publisher": "ScieClouds Publishing",
-            "title": "Integration OF Medical Ethics From an Islamic Perspective on the Formation OF Professionalism in Medical Education: Literature Review",
-            "type": "journal-article",
-            "volume": "4",
-            "year": 2026
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124."
         },
         {
           "doi": "10.1371/journal.pone.0350651",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Amir Hossin Moradpour Dehnavi",
@@ -16843,6 +16510,7 @@
         },
         {
           "doi": "10.1186/s12909-014-0277-y",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Varja Đogaš",
@@ -16884,6 +16552,7 @@
         },
         {
           "doi": "10.1080/23311975.2021.1875541",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ridwan Ridwan",
@@ -16921,6 +16590,7 @@
         },
         {
           "doi": "10.1186/s12910-024-01073-5",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Martin Zielina",
@@ -16988,6 +16658,7 @@
         },
         {
           "doi": "10.12669/pjms.41.6.11736",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Noor Alamgir",
@@ -17029,6 +16700,7 @@
         },
         {
           "doi": "10.4103/amhs.amhs_131_25",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Dharmendra Kumar Gupta",
@@ -17060,6 +16732,7 @@
         },
         {
           "doi": "10.5041/rmmj.10537",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Michael Reese Professor of Anesthesiology and Vice Head for Research and Faculty Affairs, Department of Anesthesiology, University of Illinois College of Medicine",
@@ -17106,6 +16779,7 @@
         },
         {
           "doi": "10.7759/cureus.76113",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sana Noor",
@@ -17173,6 +16847,7 @@
         },
         {
           "doi": "10.1007/s11218-022-09742-2",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Nina Reinhardt",
@@ -17209,6 +16884,7 @@
         },
         {
           "doi": "10.3390/ijerph17020494",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Klara Malinakova",
@@ -17255,6 +16931,7 @@
         },
         {
           "doi": "10.1016/j.paid.2015.01.036",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Raluca D. Szekely",
@@ -17297,6 +16974,7 @@
         },
         {
           "doi": "10.1093/medlaw/fwy011",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ruth Chadwick",
@@ -17352,6 +17030,7 @@
         },
         {
           "doi": "10.1038/s42256-019-0114-4",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Brent Mittelstadt"
@@ -17383,28 +17062,7 @@
           "text": "University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021."
         },
         {
-          "doi": "10.1111/zygo.12021",
-          "metadata": {
-            "authors": [
-              "Mohammed Ghaly"
-            ],
-            "authors_structured": [
-              {
-                "family": "Ghaly",
-                "given": "Mohammed"
-              }
-            ],
-            "doi": "10.1111/zygo.12021",
-            "issue": "3",
-            "journal": "Zygon: Journal of Religion and Science",
-            "pages": null,
-            "publisher": "Open Library of the Humanities",
-            "title": "ISLAMIC BIOETHICS IN THE TWENTY‐FIRST CENTURY",
-            "type": "journal-article",
-            "volume": "48",
-            "year": 2013
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935."
         },
@@ -17421,21 +17079,7 @@
           "text": "Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97."
         },
         {
-          "doi": "10.2307/j.ctv1fcf8kj",
-          "metadata": {
-            "authors": [],
-            "authors_structured": [],
-            "doi": "10.2307/j.ctv1fcf8kj",
-            "issue": null,
-            "journal": null,
-            "pages": null,
-            "publisher": "University of South Carolina Press",
-            "title": "Islamic Ethics of Life",
-            "type": "monograph",
-            "volume": null,
-            "year": 2021
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008."
         },
@@ -17459,6 +17103,7 @@
         },
         {
           "doi": "10.1080/00405847709542675",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Lawrence Kohlberg",
@@ -17490,6 +17135,7 @@
         },
         {
           "doi": "10.1037/0022-0663.91.4.644",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "James R. Rest",
@@ -17531,6 +17177,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0017406",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Darko Hren",
@@ -17586,7 +17233,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
@@ -17683,21 +17330,7 @@
           "text": "American Association for the Study of Liver Diseases. Resmetirom therapy for metabolic dysfunctionassociated steatohepatitis: An update to the 2023 AASLD practice guidance. Hepatology. 2025;81(1)."
         },
         {
-          "doi": "10.2174/9781681084657117010011",
-          "metadata": {
-            "authors": [],
-            "authors_structured": [],
-            "doi": "10.2174/9781681084657117010011",
-            "issue": null,
-            "journal": "Nonalcoholic Fatty Liver Disease (NAFLD)",
-            "pages": "137-163",
-            "publisher": "BENTHAM SCIENCE PUBLISHERS",
-            "title": "Nonalcoholic Fatty Liver Disease and Hepatocellular Carcinoma",
-            "type": "book-chapter",
-            "volume": null,
-            "year": 2017
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022."
         },
@@ -17715,6 +17348,7 @@
         },
         {
           "doi": "10.1016/j.atherosclerosis.2025.120551",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Lærke Kristine Kyhl",
@@ -17756,6 +17390,7 @@
         },
         {
           "doi": "10.1016/s0140-6736(23)00634-7",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ornella Verrastro",
@@ -17891,129 +17526,18 @@
           "text": "BRAVES Trial Collaborative Group. Bariatricmetabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): A multicentre, open-label, randomised trial. Lancet. 2023."
         },
         {
-          "doi": "10.3390/ijms25189924",
-          "metadata": {
-            "authors": [
-              "Maria Felicia Faienza",
-              "Ilaria Farella",
-              "Mohamad Khalil",
-              "Piero Portincasa"
-            ],
-            "authors_structured": [
-              {
-                "family": "Faienza",
-                "given": "Maria Felicia"
-              },
-              {
-                "family": "Farella",
-                "given": "Ilaria"
-              },
-              {
-                "family": "Khalil",
-                "given": "Mohamad"
-              },
-              {
-                "family": "Portincasa",
-                "given": "Piero"
-              }
-            ],
-            "doi": "10.3390/ijms25189924",
-            "issue": "18",
-            "journal": "International Journal of Molecular Sciences",
-            "pages": "9924",
-            "publisher": "MDPI AG",
-            "title": "Converging Pathways between Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) and Diabetes in Children",
-            "type": "journal-article",
-            "volume": "25",
-            "year": 2024
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924."
         },
         {
-          "doi": "10.1016/j.jhepr.2024.101243",
-          "metadata": {
-            "authors": [
-              "Helen Ye Rim Huang",
-              "Cecilia Vitali",
-              "David Zhang",
-              "Nicholas J. Hand",
-              "Michael C. Phillips",
-              "Kate Townsend Creasy",
-              "Eleonora Scorletti",
-              "Joseph Park",
-              "Regeneron Centre",
-              "Kai Markus Schneider",
-              "Daniel J. Rader",
-              "Carolin Victoria Schneider"
-            ],
-            "authors_structured": [
-              {
-                "family": "Huang",
-                "given": "Helen Ye Rim"
-              },
-              {
-                "family": "Vitali",
-                "given": "Cecilia"
-              },
-              {
-                "family": "Zhang",
-                "given": "David"
-              },
-              {
-                "family": "Hand",
-                "given": "Nicholas J."
-              },
-              {
-                "family": "Phillips",
-                "given": "Michael C."
-              },
-              {
-                "family": "Creasy",
-                "given": "Kate Townsend"
-              },
-              {
-                "family": "Scorletti",
-                "given": "Eleonora"
-              },
-              {
-                "family": "Park",
-                "given": "Joseph"
-              },
-              {
-                "family": "Regeneron Centre",
-                "given": null
-              },
-              {
-                "family": "Schneider",
-                "given": "Kai Markus"
-              },
-              {
-                "family": "Rader",
-                "given": "Daniel J."
-              },
-              {
-                "family": "Schneider",
-                "given": "Carolin Victoria"
-              }
-            ],
-            "doi": "10.1016/j.jhepr.2024.101243",
-            "issue": "1",
-            "journal": "JHEP Reports",
-            "pages": "101243",
-            "publisher": "Elsevier BV",
-            "title": "Deep metabolic phenotyping of humans with protein-altering variants in TM6SF2 using a genome-first approach",
-            "type": "journal-article",
-            "volume": "7",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024."
         },
         {
           "doi": "10.21203/rs.3.rs-3940574/v1",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Basile Njei",
@@ -18066,6 +17590,7 @@
         },
         {
           "doi": "10.1053/j.gastro.2019.11.312",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mohammed Eslam",
@@ -18267,6 +17792,7 @@
         },
         {
           "doi": "10.3389/fpubh.2025.1739931",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Mutmainnah Husaema",
@@ -18313,6 +17839,7 @@
         },
         {
           "doi": "10.1080/17474124.2025.2557243",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Fabio Novielli",
@@ -18353,77 +17880,12 @@
           "text": "Expert Rev Gastroenterol Hepatol. Non-invasive assessment of liver fibrosis in MASLD: The need of sex-adjusted scores. 2025."
         },
         {
-          "doi": "10.1097/hc9.0000000000000856",
-          "metadata": {
-            "authors": [
-              "Gediz Dogay Us",
-              "Francesco Innocenti",
-              "Ozgur Muhammet Koc",
-              "Ayse Eylul Alagoz",
-              "Volkan Demirhan Yumuk",
-              "Zeynep Banu Gungor",
-              "Ger H. Koek"
-            ],
-            "authors_structured": [
-              {
-                "family": "Dogay Us",
-                "given": "Gediz"
-              },
-              {
-                "family": "Innocenti",
-                "given": "Francesco"
-              },
-              {
-                "family": "Koc",
-                "given": "Ozgur Muhammet"
-              },
-              {
-                "family": "Alagoz",
-                "given": "Ayse Eylul"
-              },
-              {
-                "family": "Yumuk",
-                "given": "Volkan Demirhan"
-              },
-              {
-                "family": "Gungor",
-                "given": "Zeynep Banu"
-              },
-              {
-                "family": "Koek",
-                "given": "Ger H."
-              }
-            ],
-            "doi": "10.1097/hc9.0000000000000856",
-            "issue": "12",
-            "journal": "Hepatology Communications",
-            "pages": null,
-            "publisher": "Ovid Technologies (Wolters Kluwer Health)",
-            "title": "Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype: A randomized controlled trial",
-            "type": "journal-article",
-            "volume": "9",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025."
         },
         {
-          "doi": "10.1111/liv.70792",
-          "metadata": {
-            "authors": [],
-            "authors_structured": [],
-            "doi": "10.1111/liv.70792",
-            "issue": "9",
-            "journal": "Liver International",
-            "pages": null,
-            "publisher": "Wiley",
-            "title": "Correction to ‘Impact of\n                    <scp>PNPLA3 I148M</scp>\n                    on Clinical Outcomes in Patients With\n                    <scp>MASLD</scp>\n                    ’",
-            "type": "journal-article",
-            "volume": "46",
-            "year": 2026
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615."
         },
@@ -18447,6 +17909,7 @@
         },
         {
           "doi": "10.1007/s11606-024-08955-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ted G. Xiao",
@@ -18603,6 +18066,7 @@
         },
         {
           "doi": "10.1093/gastro/goaf018",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ke Mi",
@@ -18693,7 +18157,7 @@
         "Liver Diseases and Immunity"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
@@ -19233,6 +18697,7 @@
       "references": [
         {
           "doi": "10.1002/ase.2419",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Geetika Ail",
@@ -19311,6 +18776,7 @@
         },
         {
           "doi": "10.1002/ase.2410",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lauren K. Bagian",
@@ -19357,6 +18823,7 @@
         },
         {
           "doi": "10.1002/ase.2520",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Joy Y. Balta",
@@ -19413,6 +18880,7 @@
         },
         {
           "doi": "10.1007/s12565-022-00664-7",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Balta J Y, Venne G, Noël G P J C. 10 tips on working with human body donors in medical training and research. Anatomical Science International,2022:97(3):307–312. https://doi.org/10.1007/s12565-022-00664-7"
@@ -19425,6 +18893,7 @@
         },
         {
           "doi": "10.1002/ase.1535",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Anthony C. Berman"
@@ -19451,6 +18920,7 @@
         },
         {
           "doi": "10.1002/ase.1543",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Paul A. Bruno",
@@ -19512,6 +18982,7 @@
         },
         {
           "doi": "10.1186/s12909-018-1358-0",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Hyung-Joo Chang",
@@ -19558,6 +19029,7 @@
         },
         {
           "doi": "10.1001/jama.2009.1387",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katherine C. Chretien"
@@ -19584,6 +19056,7 @@
         },
         {
           "doi": "10.1002/ar.25410",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jon Cornwall",
@@ -19645,12 +19118,14 @@
         },
         {
           "doi": "10.2196/58967",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Effects of the hidden curriculum in medical education: Scoping review. JMIR Medical Education,2024:10 e58967. https://doi.org/10.2196/58967"
         },
         {
           "doi": "10.1016/j.etiqe.2015.04.003",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "M.D. Elamrani",
@@ -19692,6 +19167,7 @@
         },
         {
           "doi": "10.1002/ase.1649",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sanjib Kumar Ghosh"
@@ -19718,6 +19194,7 @@
         },
         {
           "doi": "10.1002/ase.1836",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sanjib Kumar Ghosh",
@@ -19749,6 +19226,7 @@
         },
         {
           "doi": "10.1002/ase.1836",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sanjib Kumar Ghosh",
@@ -19780,6 +19258,7 @@
         },
         {
           "doi": "10.1016/j.surge.2013.07.004",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Theodoros I. Tosounidis",
@@ -19811,6 +19290,7 @@
         },
         {
           "doi": "10.1002/ase.2393",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Siti Nurma Hanim Hadie",
@@ -19857,6 +19337,7 @@
         },
         {
           "doi": "10.7326/m17-2058",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lisa Soleymani Lehmann",
@@ -19898,6 +19379,7 @@
         },
         {
           "doi": "10.1007/978-3-030-43283-6_23",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sabine Hildebrandt",
@@ -19929,6 +19411,7 @@
         },
         {
           "doi": "10.1097/acm.0000000000005901",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sabine Hildebrandt",
@@ -19965,6 +19448,7 @@
         },
         {
           "doi": "10.1177/23779608241274543",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Miwa Horiuchi-Hirose",
@@ -20001,6 +19485,7 @@
         },
         {
           "doi": "10.1002/ca.21223",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "D. Gareth Jones",
@@ -20032,6 +19517,7 @@
         },
         {
           "doi": "10.1002/ca.21223",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "D. Gareth Jones",
@@ -20063,6 +19549,7 @@
         },
         {
           "doi": "10.1002/ase.1816",
+          "doi_source": "printed",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -20082,6 +19569,7 @@
         },
         {
           "doi": "10.1002/ase.70171",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "David Gareth Jones"
@@ -20114,6 +19602,7 @@
         },
         {
           "doi": "10.1002/ase.90",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Thomas R. Gest",
@@ -20150,12 +19639,14 @@
         },
         {
           "doi": "10.1016/j.aegm.2025.03.004",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Knowledge, attitude, and perception of 'Cadaver as our First Teacher' among Phase 1 students in competencybased medical education. Annales de Chirurgie Plastique Esthétique / ScienceDirect,2025. https://doi.org/10.1016/j.aegm.2025.03.004"
         },
         {
           "doi": "10.1002/ase.1836",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Sanjib Kumar Ghosh",
@@ -20187,6 +19678,7 @@
         },
         {
           "doi": "10.1186/s12909-025-06674-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Young Gyu Kwon",
@@ -20238,6 +19730,7 @@
         },
         {
           "doi": "10.1002/ca.20344",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Nirusha Lachman",
@@ -20269,6 +19762,7 @@
         },
         {
           "doi": "10.1002/ase.2380",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ilaisaane Foli Fakapulia",
@@ -20321,6 +19815,7 @@
         },
         {
           "doi": "10.1111/j.1365-2923.1996.tb00825.x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "D Field",
@@ -20352,6 +19847,7 @@
         },
         {
           "doi": "10.1186/s12909-023-04913-x",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ci Xin Ong",
@@ -20388,6 +19884,7 @@
         },
         {
           "doi": "10.1186/s12909-023-04913-x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ci Xin Ong",
@@ -20424,6 +19921,7 @@
         },
         {
           "doi": "10.1002/ar.10188",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lawrence J. Rizzolo"
@@ -20456,6 +19954,7 @@
         },
         {
           "doi": "10.1186/1472-6920-9-65",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Johanna Shapiro",
@@ -20512,6 +20011,7 @@
         },
         {
           "doi": "10.20529/ijme.2021.052",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "R Srivatsan"
@@ -20538,6 +20038,7 @@
         },
         {
           "doi": "10.1177/014107689809100307",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Aziz Sheikh"
@@ -20564,6 +20065,7 @@
         },
         {
           "doi": "10.1002/ase.1408",
+          "doi_source": "printed",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -20583,6 +20085,7 @@
         },
         {
           "doi": "10.1142/10118",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Goran Štrkalj",
@@ -20620,6 +20123,7 @@
         },
         {
           "doi": "10.1002/ca.22171",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Wiesława Klimek‐Piotrowska",
@@ -20656,6 +20160,7 @@
         },
         {
           "doi": "10.1007/978-3-319-08930-0_37",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Frederic W. Hafferty",
@@ -20687,6 +20192,7 @@
         },
         {
           "doi": "10.1002/ase.70177",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Bryn Bhalerao",
@@ -20733,6 +20239,7 @@
         },
         {
           "doi": "10.1186/s12909-025-07432-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Rana Elbeshbeishy",
@@ -20806,6 +20313,7 @@
         },
         {
           "doi": "10.1002/ase.1938",
+          "doi_source": "printed",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -20825,6 +20333,7 @@
         },
         {
           "doi": "10.1002/ca.22651",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Andreas Winkelmann"
@@ -20851,6 +20360,7 @@
         },
         {
           "doi": "10.2147/por.s321646",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Solomon Tesfaye",
@@ -20913,6 +20423,7 @@
         },
         {
           "doi": "10.2147/por.s321646",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Solomon Tesfaye",
@@ -20969,6 +20480,7 @@
         },
         {
           "doi": "10.1002/ca.24060",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Taylor B. Wyatt",
@@ -21005,6 +20517,7 @@
         },
         {
           "doi": "10.1002/ca.24060",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Taylor B. Wyatt",
@@ -21066,7 +20579,7 @@
         "Organ Donation and Transplantation"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
@@ -21674,6 +21187,7 @@
       "references": [
         {
           "doi": "10.1155/2023/9430510",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mohannad Eid Aburuz",
@@ -21710,6 +21224,7 @@
         },
         {
           "doi": "10.1109/acsat.2015.10",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sabaa Ahmed Yahya Al-Galal",
@@ -21751,6 +21266,7 @@
         },
         {
           "doi": "10.3390/brainsci15060537",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Claude Alain",
@@ -21797,6 +21313,7 @@
         },
         {
           "doi": "10.1126/science.1149213",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Michael T. Alkire",
@@ -21833,6 +21350,7 @@
         },
         {
           "doi": "10.1097/00000542-200604000-00031",
+          "doi_source": "printed",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -21852,6 +21370,7 @@
         },
         {
           "doi": "10.31436/imjm.v12i2.509",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ariff MS",
@@ -21904,6 +21423,7 @@
         },
         {
           "doi": "10.1016/s0079-6123(05)50004-9",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Bernard J. Baars"
@@ -21936,6 +21456,7 @@
         },
         {
           "doi": "10.1007/s10943-016-0281-0",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Hassan Babamohamadi",
@@ -21987,6 +21508,7 @@
         },
         {
           "doi": "10.1038/s41598-020-59745-2",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Karuppiah Chockalingam",
@@ -22033,6 +21555,7 @@
         },
         {
           "doi": "10.1016/j.iccn.2021.103111",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sara Bayramzadeh",
@@ -22069,6 +21592,7 @@
         },
         {
           "doi": "10.1007/s10943-013-9691-4",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Raphael M. Bonelli",
@@ -22100,6 +21624,7 @@
         },
         {
           "doi": "10.3389/ijph.2022.1604998",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Wan Nor Atikah Che Wan Mohd Rozali",
@@ -22151,6 +21676,7 @@
         },
         {
           "doi": "10.1016/j.biopsycho.2023.108727",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Árpád Csathó",
@@ -22187,6 +21713,7 @@
         },
         {
           "doi": "10.1016/j.surg.2015.01.014",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Naomi M. Sell",
@@ -22248,6 +21775,7 @@
         },
         {
           "doi": "10.1016/j.wneu.2017.05.053",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chikezie I. Eseonu",
@@ -22299,6 +21827,7 @@
         },
         {
           "doi": "10.4103/ijnmr.ijnmr_173_17",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ashraf Ghiasi",
@@ -22330,6 +21859,7 @@
         },
         {
           "doi": "10.4103/ijnmr.ijnmr_173_17",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ashraf Ghiasi",
@@ -22361,6 +21891,7 @@
         },
         {
           "doi": "10.18051/univmed.2024.v43.61-68",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Muchtar Hanafi",
@@ -22402,6 +21933,7 @@
         },
         {
           "doi": "10.47750/jptcp.2023.30.08.036",
+          "doi_source": "printed",
           "metadata": {
             "authors": [],
             "authors_structured": [],
@@ -22421,6 +21953,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0190057",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Stefan Koelsch",
@@ -22457,6 +21990,7 @@
         },
         {
           "doi": "10.3171/2009.8.focus09141",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Theodoros Kombos",
@@ -22488,6 +22022,7 @@
         },
         {
           "doi": "10.1002/bjs.10853",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "A Y R Kühlmann",
@@ -22539,6 +22074,7 @@
         },
         {
           "doi": "10.1002/bjs.10853",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "A Y R Kühlmann",
@@ -22590,6 +22126,7 @@
         },
         {
           "doi": "10.1093/brain/123.8.1589",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "S. Laureys"
@@ -22616,6 +22153,7 @@
         },
         {
           "doi": "10.1007/s10943-014-9821-7",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Monireh Mahjoob",
@@ -22657,6 +22195,7 @@
         },
         {
           "doi": "10.7759/cureus.76290",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Billy McBenedict",
@@ -22723,6 +22262,7 @@
         },
         {
           "doi": "10.1007/s12630-017-0840-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lingzhong Meng",
@@ -22764,6 +22304,7 @@
         },
         {
           "doi": "10.1007/s00701-014-2038-4",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Monika Milian",
@@ -22800,6 +22341,7 @@
         },
         {
           "doi": "10.1007/s12013-015-0629-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lei Mou",
@@ -22856,6 +22398,7 @@
         },
         {
           "doi": "10.3389/fneur.2019.00377",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yoko Nagai",
@@ -22892,6 +22435,7 @@
         },
         {
           "doi": "10.1097/ana.0000000000000675",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Daniele Natalini",
@@ -22948,6 +22492,7 @@
         },
         {
           "doi": "10.1016/s0163-8343(01)00142-6",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Janet E Osterman",
@@ -22994,6 +22539,7 @@
         },
         {
           "doi": "10.1308/rcsann.2017.0053",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "J Bechar",
@@ -23035,6 +22581,7 @@
         },
         {
           "doi": "10.1016/s0896-6273(00)00169-0",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chiara M. Portas",
@@ -23086,6 +22633,7 @@
         },
         {
           "doi": "10.1097/aln.0000000000000841",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Patrick L. Purdon",
@@ -23127,6 +22675,7 @@
         },
         {
           "doi": "10.1097/00000539-199805000-00030",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "David O. Warner",
@@ -23180,12 +22729,14 @@
         },
         {
           "doi": "10.1186/s40981-02100412-4",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Sato T, Nishiwaki K. Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: A retrospective study. JA Clinical Reports,2021:7 5. https://doi.org/10.1186/s40981-02100412-4"
         },
         {
           "doi": "10.1371/journal.pone.0080564",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Stavros Skouras",
@@ -23227,12 +22778,14 @@
         },
         {
           "doi": "10.1038/s41598021-04026-9",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Umaba C, Mineharu Y, Liang N, Mizota T, Yamawaki R, Ueda M, et al. Intraoperative hand strength as an indicator of consciousness during awake craniotomy: A prospective, observational study. Scientific Reports,2022:12 519. https://doi.org/10.1038/s41598021-04026-9"
         },
         {
           "doi": "10.1016/s1388-2457(02)00158-x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Heidi Yppärilä",
@@ -23279,6 +22832,7 @@
         },
         {
           "doi": "10.1109/isms.2012.60",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Noor Ashikin Zulkurnaini",
@@ -23339,7 +22893,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",
@@ -23852,6 +23406,7 @@
       "references": [
         {
           "doi": "10.15537/1658-3175.1519",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Saleh M. Al-Hussain",
@@ -23888,6 +23443,7 @@
         },
         {
           "doi": "10.1016/j.jbiomech.2006.07.008",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "J. Alastruey",
@@ -23940,6 +23496,7 @@
         },
         {
           "doi": "10.1111/joa.13616",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "James R. Ayre",
@@ -23986,53 +23543,19 @@
         },
         {
           "doi": "10.1016/j.jstrokecerebrovasdis.2020.104",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Ballesteros-Zebadua P, Pardo-Villarreal T, FrancoChavez MA. Circle of Willis variants and their relationship to carotid stenosis in patients with ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2020:29(7):104858. https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.104"
         },
         {
-          "doi": "10.1177/17474930251322678",
-          "metadata": {
-            "authors": [
-              "Bernhard P Berghout",
-              "Rüveyda F Soyupak",
-              "M Kamran Ikram",
-              "Daniel Bos"
-            ],
-            "authors_structured": [
-              {
-                "family": "Berghout",
-                "given": "Bernhard P"
-              },
-              {
-                "family": "Soyupak",
-                "given": "Rüveyda F"
-              },
-              {
-                "family": "Ikram",
-                "given": "M Kamran"
-              },
-              {
-                "family": "Bos",
-                "given": "Daniel"
-              }
-            ],
-            "doi": "10.1177/17474930251322678",
-            "issue": "7",
-            "journal": "International Journal of Stroke",
-            "pages": "843-851",
-            "publisher": "SAGE Publications",
-            "title": "Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease",
-            "type": "journal-article",
-            "volume": "20",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242."
         },
         {
           "doi": "10.15537/1658-3175.1519",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Saleh M. Al-Hussain",
@@ -24069,6 +23592,7 @@
         },
         {
           "doi": "10.1186/1752-1947-1-45",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Javed Ahmad",
@@ -24105,6 +23629,7 @@
         },
         {
           "doi": "10.1016/j.jns.2023.120754",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mohammad Wasay",
@@ -24231,6 +23756,7 @@
         },
         {
           "doi": "10.1002/ca.23662",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Joshua D. Jones",
@@ -24272,6 +23798,7 @@
         },
         {
           "doi": "10.1111/j.1447-073x.2008.00229.x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Robert V. Hill",
@@ -24303,6 +23830,7 @@
         },
         {
           "doi": "10.1111/aor.13616",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mehmet Karahan",
@@ -24379,6 +23907,7 @@
         },
         {
           "doi": "10.1161/01.str.15.5.846",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "K N Kayembe",
@@ -24415,18 +23944,21 @@
         },
         {
           "doi": "10.1186/s12883025-04082-y",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Kirtiraj N, Deopujari C. Association of circle of Willis variants with stroke and aneurysm: Insights from a tertiary hospital in Ethiopia. BMC Neurology,2025:25:78. https://doi.org/10.1186/s12883025-04082-y"
         },
         {
           "doi": "10.5603/fm.a2015.0134",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Klimek-Piotrowska W, Kopec M, Kochana M, Krzyżewski RM, Tomaszewski KA, Brzegowy P. Configurations of the circle of Willis: A computed tomography angiography-based study on a Polish population. Folia Morphologica,2016:75(3):337–343. https://doi.org/10.5603/FM.a2015.0134"
         },
         {
           "doi": "10.1148/radiology.207.1.9530305",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "M J Krabbe-Hartkamp",
@@ -24488,6 +24020,7 @@
         },
         {
           "doi": "10.1148/radiology.207.1.9530305",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "M J Krabbe-Hartkamp",
@@ -24549,6 +24082,7 @@
         },
         {
           "doi": "10.1136/jnis.2010.004358",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Marc A Lazzaro",
@@ -24585,6 +24119,7 @@
         },
         {
           "doi": "10.1016/j.jocn.2010.07.137",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Qi Li",
@@ -24636,6 +24171,7 @@
         },
         {
           "doi": "10.3174/ajnr.a0848",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "A.M. McKinney",
@@ -24682,6 +24218,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0191493",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Seung Seog Han",
@@ -24744,12 +24281,14 @@
         },
         {
           "doi": "10.1510/icvts.2006.147041",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Papantchev V, Hristov S, Todorova D, Naydenov E, Paloff A, Nikolov D, et al. Analysis of the circle of Willis morphology in relation to the vessel diameters. Interactive Cardiovascular and Thoracic Surgery,2007:6(3):348–353. https://doi.org/10.1510/icvts.2006.147041"
         },
         {
           "doi": "10.31729/jnma.9057",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Subash Thapa",
@@ -24791,90 +24330,31 @@
         },
         {
           "doi": "10.1016/j.tria.2025.100365",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Prasad V, Menon S, Balaji R. Circle of Willis variations and features in an American Midwestern cadaver population. Translational Research in Anatomy,2025:39:100365. https://doi.org/10.1016/j.tria.2025.100365"
         },
         {
           "doi": "10.1007/s00330-021-08095-5",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Qiu C, Zhang Y, Wang Q, Li J, Zhu W. Multidetector CT angiography of the circle of Willis: Association of its variants with carotid artery disease and brain ischemia. European Radiology,2022:32(1):233–243. https://doi.org/10.1007/s00330-021-08095-5"
         },
         {
-          "doi": "10.1016/j.wneu.2022.01.115",
-          "metadata": {
-            "authors": [
-              "Tomoyuki Kawada"
-            ],
-            "authors_structured": [
-              {
-                "family": "Kawada",
-                "given": "Tomoyuki"
-              }
-            ],
-            "doi": "10.1016/j.wneu.2022.01.115",
-            "issue": null,
-            "journal": "World Neurosurgery",
-            "pages": "208",
-            "publisher": "Elsevier BV",
-            "title": "Letter to the Editor Regarding \"Morphologic Variations in the Circle of Willis as a Risk Factor for Aneurysm Rupture in the Anterior and Posterior Communicating Arteries\"",
-            "type": "journal-article",
-            "volume": "161",
-            "year": 2022
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153."
         },
         {
-          "doi": "10.3389/fneur.2026.1752669",
-          "metadata": {
-            "authors": [
-              "Virginija Gaigalaite",
-              "Augenijus Vilimas",
-              "Jurate Dementaviciene",
-              "Sonata Varvuolyte",
-              "Inga Slautaite"
-            ],
-            "authors_structured": [
-              {
-                "family": "Gaigalaite",
-                "given": "Virginija"
-              },
-              {
-                "family": "Vilimas",
-                "given": "Augenijus"
-              },
-              {
-                "family": "Dementaviciene",
-                "given": "Jurate"
-              },
-              {
-                "family": "Varvuolyte",
-                "given": "Sonata"
-              },
-              {
-                "family": "Slautaite",
-                "given": "Inga"
-              }
-            ],
-            "doi": "10.3389/fneur.2026.1752669",
-            "issue": null,
-            "journal": "Frontiers in Neurology",
-            "pages": null,
-            "publisher": "Frontiers Media SA",
-            "title": "Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA",
-            "type": "journal-article",
-            "volume": "17",
-            "year": 2026
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669."
         },
         {
           "doi": "10.5853/jos.2022.02936",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Gino Maguida",
@@ -24906,6 +24386,7 @@
         },
         {
           "doi": "10.1016/j.inat.2023.101740",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Thakul Oearsakul",
@@ -24948,6 +24429,7 @@
         },
         {
           "doi": "10.51985/jbumdc2018078",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Aisha Hassan Brohi",
@@ -24993,53 +24475,7 @@
           "text": "Sharma S, Deo T, Kumar M. Configuration of circle of Willis and its clinical significance. Journal of Bahria University Medical and Dental College,2018:8(4):270– 273."
         },
         {
-          "doi": "10.1159/000071115",
-          "metadata": {
-            "authors": [
-              "A.W.J. Hoksbergen",
-              "D.A. Legemate",
-              "L. Csiba",
-              "G. Csáti",
-              "P. Síró",
-              "B. Fülesdi"
-            ],
-            "authors_structured": [
-              {
-                "family": "Hoksbergen",
-                "given": "A.W.J."
-              },
-              {
-                "family": "Legemate",
-                "given": "D.A."
-              },
-              {
-                "family": "Csiba",
-                "given": "L."
-              },
-              {
-                "family": "Csáti",
-                "given": "G."
-              },
-              {
-                "family": "Síró",
-                "given": "P."
-              },
-              {
-                "family": "Fülesdi",
-                "given": "B."
-              }
-            ],
-            "doi": "10.1159/000071115",
-            "issue": "3",
-            "journal": "Cerebrovascular Diseases",
-            "pages": "191-198",
-            "publisher": "S. Karger AG",
-            "title": "Absent Collateral Function of the Circle of Willis as Risk Factor for Ischemic Stroke",
-            "type": "journal-article",
-            "volume": "16",
-            "year": 2003
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269."
         },
@@ -25051,6 +24487,7 @@
         },
         {
           "doi": "10.3390/jcm11247482",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jer-Shen Chen",
@@ -25092,6 +24529,7 @@
         },
         {
           "doi": "10.7326/m18-0850",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Andrea C. Tricco",
@@ -25253,6 +24691,7 @@
         },
         {
           "doi": "10.7759/cureus.53321",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Tara Tritsch",
@@ -25294,6 +24733,7 @@
         },
         {
           "doi": "10.1007/s00234-006-0104-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Osamu Sasaki",
@@ -25372,6 +24812,7 @@
         },
         {
           "doi": "10.1155/2015/976340",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Chuanya Qiu",
@@ -25418,12 +24859,14 @@
         },
         {
           "doi": "10.1155/2020/3067679",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "BioMed Research International,2020:2020:3067679. https://doi.org/10.1155/2020/3067679"
         },
         {
           "doi": "10.1371/journal.pone.0319500",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Xiaohui Li",
@@ -25490,6 +24933,7 @@
         },
         {
           "doi": "10.4137/ccrep.s918",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Alaattin Yurt",
@@ -25536,6 +24980,7 @@
         },
         {
           "doi": "10.1016/j.clineuro.2018.07.015",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Kai-Uwe Lewandrowski"
@@ -25562,6 +25007,7 @@
         },
         {
           "doi": "10.3389/fneur.2023.1091361",
+          "doi_source": "printed",
           "resolved": false,
           "source": "pdf",
           "text": "Zhang Q, Li Y, Chen K, Liu Z, Xu D. Anatomical variations in the circle of Willis and the formation and rupture of intracranial aneurysms: A systematic review and meta-analysis. Frontiers in Neurology,2023:14:1091361. https://doi.org/10.3389/fneur.2023.1091361"
@@ -25587,7 +25033,7 @@
         "Vascular anomalies and interventions"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
@@ -26059,99 +25505,18 @@
       ],
       "references": [
         {
-          "doi": "10.7717/peerj.17316",
-          "metadata": {
-            "authors": [
-              "Elena Gantsova",
-              "Oxana Serova",
-              "Polina Vishnyakova",
-              "Igor Deyev",
-              "Andrey Elchaninov",
-              "Timur Fatkhudinov"
-            ],
-            "authors_structured": [
-              {
-                "family": "Gantsova",
-                "given": "Elena"
-              },
-              {
-                "family": "Serova",
-                "given": "Oxana"
-              },
-              {
-                "family": "Vishnyakova",
-                "given": "Polina"
-              },
-              {
-                "family": "Deyev",
-                "given": "Igor"
-              },
-              {
-                "family": "Elchaninov",
-                "given": "Andrey"
-              },
-              {
-                "family": "Fatkhudinov",
-                "given": "Timur"
-              }
-            ],
-            "doi": "10.7717/peerj.17316",
-            "issue": null,
-            "journal": "PeerJ",
-            "pages": "e17316",
-            "publisher": "PeerJ",
-            "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
-            "type": "journal-article",
-            "volume": "12",
-            "year": 2024
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
         },
         {
-          "doi": "10.3390/ijms222111453",
-          "metadata": {
-            "authors": [
-              "Evgenii Gusev",
-              "Liliya Solomatina",
-              "Yulia Zhuravleva",
-              "Alexey Sarapultsev"
-            ],
-            "authors_structured": [
-              {
-                "family": "Gusev",
-                "given": "Evgenii"
-              },
-              {
-                "family": "Solomatina",
-                "given": "Liliya"
-              },
-              {
-                "family": "Zhuravleva",
-                "given": "Yulia"
-              },
-              {
-                "family": "Sarapultsev",
-                "given": "Alexey"
-              }
-            ],
-            "doi": "10.3390/ijms222111453",
-            "issue": "21",
-            "journal": "International Journal of Molecular Sciences",
-            "pages": "11453",
-            "publisher": "MDPI AG",
-            "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
-            "type": "journal-article",
-            "volume": "22",
-            "year": 2021
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
         },
         {
           "doi": "10.1186/s13287-020-01751-2",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Dongwei Liu",
@@ -26199,6 +25564,7 @@
         },
         {
           "doi": "10.3390/biomimetics6020040",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Charlotta G. Lebedenko",
@@ -26230,6 +25596,7 @@
         },
         {
           "doi": "10.1007/978-3-030-53363-2_29",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "George J. Schwartz",
@@ -26261,6 +25628,7 @@
         },
         {
           "doi": "10.1016/b978-0-323-47794-9.00001-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Melanie P. Hoenig",
@@ -26316,6 +25684,7 @@
         },
         {
           "doi": "10.1038/nrdp.2017.88",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Paola Romagnani",
@@ -26381,48 +25750,13 @@
           "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
         },
         {
-          "doi": "10.1016/j.kint.2016.10.046",
-          "metadata": {
-            "authors": [
-              "Andrzej S. Krolewski",
-              "Jan Skupien",
-              "Peter Rossing",
-              "James H. Warram"
-            ],
-            "authors_structured": [
-              {
-                "family": "Krolewski",
-                "given": "Andrzej S."
-              },
-              {
-                "family": "Skupien",
-                "given": "Jan"
-              },
-              {
-                "family": "Rossing",
-                "given": "Peter"
-              },
-              {
-                "family": "Warram",
-                "given": "James H."
-              }
-            ],
-            "doi": "10.1016/j.kint.2016.10.046",
-            "issue": "6",
-            "journal": "Kidney International",
-            "pages": "1300-1311",
-            "publisher": "Elsevier BV",
-            "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
-            "type": "journal-article",
-            "volume": "91",
-            "year": 2017
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
         },
         {
           "doi": "10.1038/nrdp.2017.88",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Paola Romagnani",
@@ -26489,6 +25823,7 @@
         },
         {
           "doi": "10.1038/s41572-021-00284-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "John A. Kellum",
@@ -26540,6 +25875,7 @@
         },
         {
           "doi": "10.1016/j.kint.2017.02.036",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Roland Schmitt",
@@ -26571,6 +25907,7 @@
         },
         {
           "doi": "10.1002/stem.2073",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Hyunsoo Kim",
@@ -26647,6 +25984,7 @@
         },
         {
           "doi": "10.1038/nrneph.2015.126",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Benedetta Bussolati",
@@ -26678,6 +26016,7 @@
         },
         {
           "doi": "10.1007/s00467-016-3339-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ryuichi Nishinakamura",
@@ -26720,6 +26059,7 @@
         },
         {
           "doi": "10.5966/sctm.2015-0104",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Chiara Mari",
@@ -26751,6 +26091,7 @@
         },
         {
           "doi": "10.3390/jcm13092455",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Christina Tamargo",
@@ -26787,6 +26128,7 @@
         },
         {
           "doi": "10.1038/ncb2894",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "M. Takasato",
@@ -26843,6 +26185,7 @@
         },
         {
           "doi": "10.1016/bs.pmbts.2017.11.019",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Yongping Wang",
@@ -26879,6 +26222,7 @@
         },
         {
           "doi": "10.3390/biom9110692",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Malini Mukherjee",
@@ -26920,6 +26264,7 @@
         },
         {
           "doi": "10.1007/s00018-012-1189-9",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Beat Trueb",
@@ -26956,6 +26301,7 @@
         },
         {
           "doi": "10.1038/ki.2014.358",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Atsuhiro Taguchi",
@@ -26986,68 +26332,13 @@
           "text": "Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900."
         },
         {
-          "doi": "10.55677/ijcsmr/v5i10-08/2025",
-          "metadata": {
-            "authors": [
-              "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-              "Vica Hilda Amelia",
-              "Muhammad Hamza Mubarak",
-              "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-              "Riyas Hasan Yazid",
-              "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-              "Ika Fidianingsih",
-              "Department of Histology, Universitas Islam Indonesia, Indonesia"
-            ],
-            "authors_structured": [
-              {
-                "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-                "given": null
-              },
-              {
-                "family": "Amelia",
-                "given": "Vica Hilda"
-              },
-              {
-                "family": "Mubarak",
-                "given": "Muhammad Hamza"
-              },
-              {
-                "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-                "given": null
-              },
-              {
-                "family": "Yazid",
-                "given": "Riyas Hasan"
-              },
-              {
-                "family": "Faculty of medicine, Universitas Islam Indonesia, Indonesia",
-                "given": null
-              },
-              {
-                "family": "Fidianingsih",
-                "given": "Ika"
-              },
-              {
-                "family": "Department of Histology, Universitas Islam Indonesia, Indonesia",
-                "given": null
-              }
-            ],
-            "doi": "10.55677/ijcsmr/v5i10-08/2025",
-            "issue": "10",
-            "journal": "International Journal of Clinical Science and Medical Research",
-            "pages": null,
-            "publisher": "International Journal of Clinical Science and Medical Research",
-            "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
-            "type": "journal-article",
-            "volume": "05",
-            "year": 2025
-          },
-          "resolved": true,
+          "resolved": false,
           "source": "pdf",
           "text": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
         },
         {
           "doi": "10.1038/cr.2009.5",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jian Xu",
@@ -27084,6 +26375,7 @@
         },
         {
           "doi": "10.1016/j.semcdb.2018.08.016",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alan J. Davidson",
@@ -27125,6 +26417,7 @@
         },
         {
           "doi": "10.1007/s00467-016-3339-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ryuichi Nishinakamura",
@@ -27167,6 +26460,7 @@
         },
         {
           "doi": "10.1038/s41581-022-00620-w",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Alison J. Perl",
@@ -27203,6 +26497,7 @@
         },
         {
           "doi": "10.1186/s12967-025-06076-3",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Jiao Lv",
@@ -27259,6 +26554,7 @@
         },
         {
           "doi": "10.1007/s00467-016-3339-z",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ryuichi Nishinakamura",
@@ -27321,7 +26617,7 @@
         "Pluripotent Stem Cells Research"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
@@ -27842,6 +27138,7 @@
       "references": [
         {
           "doi": "10.1007/s11936-024-01062-2",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lorenzo V. Arvanitis",
@@ -27883,6 +27180,7 @@
         },
         {
           "doi": "10.1038/s41440-024-01704-9",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Annalisa Biffi",
@@ -27939,6 +27237,7 @@
         },
         {
           "doi": "10.1007/s11906-022-01173-w",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Luisa Campos Caldeira Brant",
@@ -27990,6 +27289,7 @@
         },
         {
           "doi": "10.1161/hyp.0000000000000084",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Robert M. Carey",
@@ -28106,6 +27406,7 @@
         },
         {
           "doi": "10.5114/areh.2025.149192",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Tawfeek Tawfeek Mahmoud Emara",
@@ -28147,6 +27448,7 @@
         },
         {
           "doi": "10.1155/2023/2722727",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Maoxia Fan",
@@ -28188,6 +27490,7 @@
         },
         {
           "doi": "10.1089/acu.2022.0050",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Clare Foley",
@@ -28219,6 +27522,7 @@
         },
         {
           "doi": "10.2147/vhrm.s408082",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Luiz Tadeu Giollo-Junior",
@@ -28295,6 +27599,7 @@
         },
         {
           "doi": "10.1016/j.ctim.2022.102905",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sz. Hamvas",
@@ -28346,6 +27651,7 @@
         },
         {
           "doi": "10.1142/s0192415x24500617",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chien-Chen Huang",
@@ -28397,6 +27703,7 @@
         },
         {
           "doi": "10.1097/md.0000000000029077",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Kuei-Yu Huang",
@@ -28438,6 +27745,7 @@
         },
         {
           "doi": "10.1038/sj.jhh.1001112",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "F Jacobsson",
@@ -28484,6 +27792,7 @@
         },
         {
           "doi": "10.1016/j.heliyon.2023.e20577",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Tae-Hun Kim",
@@ -28535,6 +27844,7 @@
         },
         {
           "doi": "10.2147/jir.s341581",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Ningcen Li",
@@ -28621,6 +27931,7 @@
         },
         {
           "doi": "10.1016/j.autneu.2010.05.006",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Peng Li",
@@ -28662,6 +27973,7 @@
         },
         {
           "doi": "10.3389/fnins.2022.1038945",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yan-Wei Li",
@@ -28733,6 +28045,7 @@
         },
         {
           "doi": "10.3389/fneph.2022.1006506",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Xinyin Liu",
@@ -28774,6 +28087,7 @@
         },
         {
           "doi": "10.3390/ijms222212305",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Julia Shanks",
@@ -28805,6 +28119,7 @@
         },
         {
           "doi": "10.3109/08037051.2012.680737",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jonas Silverdal",
@@ -28851,6 +28166,7 @@
         },
         {
           "doi": "10.7759/cureus.66304",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Oluwaremilekun Tolu-Akinnawo",
@@ -28897,6 +28213,7 @@
         },
         {
           "doi": "10.2147/jmdh.s476319",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Shengfeng Wang",
@@ -28963,6 +28280,7 @@
         },
         {
           "doi": "10.1097/md.0000000000026412",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Si-Han Wang",
@@ -29004,6 +28322,7 @@
         },
         {
           "doi": "10.1186/s13020-023-00743-7",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Meng Xu",
@@ -29075,6 +28394,7 @@
         },
         {
           "doi": "10.1186/s12938-025-01357-w",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Liang Yunshan",
@@ -29126,6 +28446,7 @@
         },
         {
           "doi": "10.1111/opn.12613",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Huiling Zhang",
@@ -29182,6 +28503,7 @@
         },
         {
           "doi": "10.2147/jpr.s351320",
+          "doi_source": "matched",
           "metadata": {
             "authors": [
               "Chengqiang Zheng",
@@ -29213,6 +28535,7 @@
         },
         {
           "doi": "10.2147/ijgm.s387490",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mi Zhou",
@@ -29274,6 +28597,7 @@
         },
         {
           "doi": "10.1016/j.heliyon.2024.e38197",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Xiang Zhou",
@@ -29340,6 +28664,7 @@
         },
         {
           "doi": "10.1093/ckj/sfad251",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Carmine Zoccali",
@@ -29401,7 +28726,7 @@
         "Traditional Chinese Medicine Studies"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:19:01Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
@@ -29867,6 +29192,7 @@
       "references": [
         {
           "doi": "10.1016/j.tig.2015.10.007",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Moyra Lawrence",
@@ -29903,6 +29229,7 @@
         },
         {
           "doi": "10.3389/fimmu.2019.00705",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Michael G. Dorrington",
@@ -29934,6 +29261,7 @@
         },
         {
           "doi": "10.1016/j.cell.2016.09.034",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Boris Novakovic",
@@ -30085,6 +29413,7 @@
         },
         {
           "doi": "10.1038/ni.3306",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Christopher K Glass",
@@ -30116,6 +29445,7 @@
         },
         {
           "doi": "10.3389/fimmu.2018.02542",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ekaterini Platanitis",
@@ -30147,6 +29477,7 @@
         },
         {
           "doi": "10.1084/jem.20151764",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "David Langlais",
@@ -30183,6 +29514,7 @@
         },
         {
           "doi": "10.1038/s41392-024-01980-4",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lian Wang",
@@ -30254,6 +29586,7 @@
         },
         {
           "doi": "10.3389/fimmu.2019.01176",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Aleksandra Antonczyk",
@@ -30315,6 +29648,7 @@
         },
         {
           "doi": "10.1101/gad.256115.114",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Mathieu Quesnel-Vallières",
@@ -30356,6 +29690,7 @@
         },
         {
           "doi": "10.1101/gad.257592.114",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Alessandra Mancino",
@@ -30417,6 +29752,7 @@
         },
         {
           "doi": "10.3389/fimmu.2019.00228",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ellen V. Rothenberg",
@@ -30453,6 +29789,7 @@
         },
         {
           "doi": "10.1089/ars.2016.6691",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Joslyn M. Albright",
@@ -30504,6 +29841,7 @@
         },
         {
           "doi": "10.1155/2016/6591703",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Theodore S. Kapellos",
@@ -30535,6 +29873,7 @@
         },
         {
           "doi": "10.1016/j.immuni.2018.04.024",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Hiroyuki Hosokawa",
@@ -30596,6 +29935,7 @@
         },
         {
           "doi": "10.1093/nar/gkz093",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Baisong Lu",
@@ -30667,6 +30007,7 @@
         },
         {
           "doi": "10.1038/cr.2016.1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Susanne V Schmidt",
@@ -30758,6 +30099,7 @@
         },
         {
           "doi": "10.3390/genes11010110",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Carlos de la Calle-Fabregat",
@@ -30794,6 +30136,7 @@
         },
         {
           "doi": "10.1186/s13072-019-0279-4",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Koen F. Dekkers",
@@ -30840,6 +30183,7 @@
         },
         {
           "doi": "10.1111/imr.12943",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Adolfo B. Frias",
@@ -30881,6 +30225,7 @@
         },
         {
           "doi": "10.3389/fimmu.2022.1001201",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yilong Fang",
@@ -30982,6 +30327,7 @@
         },
         {
           "doi": "10.1007/s00018-024-05261-9",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Natalia Pinello",
@@ -31093,6 +30439,7 @@
         },
         {
           "doi": "10.3389/fimmu.2021.649572",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Takuya Yashiro",
@@ -31154,6 +30501,7 @@
         },
         {
           "doi": "10.1111/febs.70252",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Kenta Ishii",
@@ -31225,6 +30573,7 @@
         },
         {
           "doi": "10.1038/ni.3453",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ioana Visan"
@@ -31270,7 +30619,7 @@
         "Cytokine Signaling Pathways and Interactions"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",
@@ -31772,6 +31121,7 @@
       "references": [
         {
           "doi": "10.1038/nrdp.2017.18",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Christopher S. Ahuja",
@@ -31828,6 +31178,7 @@
         },
         {
           "doi": "10.3389/fneur.2019.00282",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Arsalan Alizadeh",
@@ -31864,6 +31215,7 @@
         },
         {
           "doi": "10.1038/s41392-023-01477-6",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Xiao Hu",
@@ -31935,6 +31287,7 @@
         },
         {
           "doi": "10.1038/s41392-024-01809-0",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jonas Cerneckis",
@@ -31971,6 +31324,7 @@
         },
         {
           "doi": "10.1073/pnas.1108077108",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Satoshi Nori",
@@ -32062,6 +31416,7 @@
         },
         {
           "doi": "10.1038/nrn4021",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Catarina C. F. Homem",
@@ -32098,6 +31453,7 @@
         },
         {
           "doi": "10.1007/s00441-019-03039-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katari Venkatesh",
@@ -32144,6 +31500,7 @@
         },
         {
           "doi": "10.1002/wdev.248",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Zayna Chaker",
@@ -32180,6 +31537,7 @@
         },
         {
           "doi": "10.1186/s40779-020-00259-3",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Palaniappan Ganesh Nagappan",
@@ -32216,6 +31574,7 @@
         },
         {
           "doi": "10.1038/s41592-018-0074-3",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Hiromi Kumamaru",
@@ -32272,6 +31631,7 @@
         },
         {
           "doi": "10.1186/1756-6606-6-3",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Soraya Nishimura",
@@ -32353,6 +31713,7 @@
         },
         {
           "doi": "10.4103/1673-5374.206633",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yinghui Zhong",
@@ -32384,6 +31745,7 @@
         },
         {
           "doi": "10.1007/s11910-017-0715-4",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Rochelle Sweis",
@@ -32415,6 +31777,7 @@
         },
         {
           "doi": "10.1016/j.nec.2021.03.002",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Laureen D. Hachem",
@@ -32446,6 +31809,7 @@
         },
         {
           "doi": "10.3390/cells11091464",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Agnieszka Kaminska",
@@ -32492,6 +31856,7 @@
         },
         {
           "doi": "10.1007/s12264-022-00959-x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Zhengrun Gao",
@@ -32553,6 +31918,7 @@
         },
         {
           "doi": "10.3727/096368914x684042",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Nataliya Romanyuk",
@@ -32609,6 +31975,7 @@
         },
         {
           "doi": "10.1016/j.expneurol.2013.07.010",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Samuel E. Nutt",
@@ -32670,6 +32037,7 @@
         },
         {
           "doi": "10.1371/journal.pone.0088916",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "D. Ryan Ormond",
@@ -32726,6 +32094,7 @@
         },
         {
           "doi": "10.5966/sctm.2013-0064",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katja M. Piltti",
@@ -32772,6 +32141,7 @@
         },
         {
           "doi": "10.1074/mcp.o115.052704",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lorelei D. Shoemaker",
@@ -32803,6 +32173,7 @@
         },
         {
           "doi": "10.1155/2019/1958631",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sumei Liu",
@@ -32834,6 +32205,7 @@
         },
         {
           "doi": "10.1111/ejn.13251",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Xing Jin"
@@ -32860,6 +32232,7 @@
         },
         {
           "doi": "10.1038/s41598-022-07367-1",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Abdolreza Narouiepour",
@@ -32906,6 +32279,7 @@
         },
         {
           "doi": "10.5966/sctm.2012-0110",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katja M. Piltti",
@@ -32952,6 +32326,7 @@
         },
         {
           "doi": "10.3727/096368914x684079",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yuriy Pomeshchik",
@@ -33018,6 +32393,7 @@
         },
         {
           "doi": "10.1080/00207454.2020.1865953",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Saeid Bagheri-Mohammadi"
@@ -33044,6 +32420,7 @@
         },
         {
           "doi": "10.1111/nmo.13369",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "C. J. McCann",
@@ -33094,7 +32471,7 @@
         "Neurogenesis and neuroplasticity mechanisms"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/",
@@ -33930,6 +33307,7 @@
       "references": [
         {
           "doi": "10.3322/caac.21754",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Angela N. Giaquinto",
@@ -33991,6 +33369,7 @@
         },
         {
           "doi": "10.1038/s41392-020-0150-x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Rui-Xue Huang",
@@ -34022,6 +33401,7 @@
         },
         {
           "doi": "10.3390/ijms24076834",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Léa Clusan",
@@ -34063,6 +33443,7 @@
         },
         {
           "doi": "10.1038/s41580-020-0218-z",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Madalena Tarsounas",
@@ -34094,6 +33475,7 @@
         },
         {
           "doi": "10.3390/cancers15194689",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Paulina Miziak",
@@ -34160,6 +33542,7 @@
         },
         {
           "doi": "10.1016/j.jacr.2021.04.021",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Debra L. Monticciolo",
@@ -34237,6 +33620,7 @@
         },
         {
           "doi": "10.3390/ijms232314672",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Dana Jurkovicova",
@@ -34278,6 +33662,7 @@
         },
         {
           "doi": "10.1186/s13045-022-01360-x",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Shuangying Li",
@@ -34329,6 +33714,7 @@
         },
         {
           "doi": "10.3390/biology11060929",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Aleksandra Bożyk",
@@ -34370,6 +33756,7 @@
         },
         {
           "doi": "10.3390/ijms21165760",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Charu Kothari",
@@ -34406,6 +33793,7 @@
         },
         {
           "doi": "10.1093/humupd/dmz043",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Volkan Turan",
@@ -34437,6 +33825,7 @@
         },
         {
           "doi": "10.1002/cncr.32540",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Yun Song",
@@ -34488,6 +33877,7 @@
         },
         {
           "doi": "10.3389/fonc.2022.880643",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Negesse Mekonnen",
@@ -34524,6 +33914,7 @@
         },
         {
           "doi": "10.1093/jnci/djaa023",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chunling Hu",
@@ -34610,6 +34001,7 @@
         },
         {
           "doi": "10.1158/0008-5472.can-22-1535",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Tzeh Keong Foo",
@@ -34641,6 +34033,7 @@
         },
         {
           "doi": "10.1542/peds.2022-056567",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jack L. Turban",
@@ -34682,6 +34075,7 @@
         },
         {
           "doi": "10.3390/jcm12062412",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Klaudia Katarzyna Brogowska",
@@ -34718,6 +34112,7 @@
         },
         {
           "doi": "10.1530/eje-21-0059",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Dorte Glintborg",
@@ -34759,6 +34154,7 @@
         },
         {
           "doi": "10.3390/ijms22084254",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Aida Dama",
@@ -34805,6 +34201,7 @@
         },
         {
           "doi": "10.1155/2020/8545643",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Katarzyna Pogoda",
@@ -34861,6 +34258,7 @@
         },
         {
           "doi": "10.21873/anticanres.16241",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "IOANNIS A. VOUTSADAKIS",
@@ -34892,6 +34290,7 @@
         },
         {
           "doi": "10.3390/ijms23073754",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Tong Yi Jin",
@@ -34943,6 +34342,7 @@
         },
         {
           "doi": "10.1016/j.tjog.2023.11.012",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chia-Yu Chou",
@@ -34984,6 +34384,7 @@
         },
         {
           "doi": "10.1590/1414-431x20209794",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jia Cao",
@@ -35055,6 +34456,7 @@
         },
         {
           "doi": "10.20892/j.issn.2095-3941.2020.0177",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jiadong Zhou",
@@ -35096,6 +34498,7 @@
         },
         {
           "doi": "10.1080/15384101.2021.1966584",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Samrat Banerjee",
@@ -35127,6 +34530,7 @@
         },
         {
           "doi": "10.3390/ijms24010764",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Vera Loizzi",
@@ -35208,6 +34612,7 @@
         },
         {
           "doi": "10.3390/jcm12051855",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Anna Eleftheriades",
@@ -35269,6 +34674,7 @@
         },
         {
           "doi": "10.1210/clinem/dgaa073",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Richard J Santen",
@@ -35325,6 +34731,7 @@
         },
         {
           "doi": "10.1007/978-3-030-50224-9_2",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Ashwin Somasundaram",
@@ -35361,6 +34768,7 @@
         },
         {
           "doi": "10.3390/cancers13143438",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Liliana Raimundo",
@@ -35397,6 +34805,7 @@
         },
         {
           "doi": "10.1080/09553002.2021.1913529",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sissel Hauge",
@@ -35448,6 +34857,7 @@
         },
         {
           "doi": "10.3390/jpm11040245",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Laura Cortesi",
@@ -35484,6 +34894,7 @@
         },
         {
           "doi": "10.3390/pharmaceutics15071839",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "José Peña-Guerrero",
@@ -35525,6 +34936,7 @@
         },
         {
           "doi": "10.1007/s11030-024-10964-z",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Chahat",
@@ -35581,6 +34993,7 @@
         },
         {
           "doi": "10.1016/j.bbcan.2020.188482",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Arathi Rajan",
@@ -35632,6 +35045,7 @@
         },
         {
           "doi": "10.1016/j.semcancer.2021.04.012",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Jake A. Kloeber",
@@ -35663,6 +35077,7 @@
         },
         {
           "doi": "10.3390/cancers13030575",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Svetlana Miklikova",
@@ -35714,6 +35129,7 @@
         },
         {
           "doi": "10.1016/j.lfs.2021.119367",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Dong Xiang",
@@ -35770,6 +35186,7 @@
         },
         {
           "doi": "10.1080/10409238.2020.1738332",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Andrea Rabellino",
@@ -35801,6 +35218,7 @@
         },
         {
           "doi": "10.1148/rg.2020190084",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Stephanie Histed Chung",
@@ -35862,6 +35280,7 @@
         },
         {
           "doi": "10.1186/s12964-022-01021-z",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Fanting Zeng",
@@ -35918,6 +35337,7 @@
         },
         {
           "doi": "10.1186/s12905-021-01278-5",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Sung Ryul Lee"
@@ -35944,6 +35364,7 @@
         },
         {
           "doi": "10.3390/cells11193097",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Lia Yedidia-Aryeh",
@@ -35975,6 +35396,7 @@
         },
         {
           "doi": "10.1007/s42764-024-00133-9",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Aeshah A. Awaji",
@@ -36117,6 +35539,7 @@
         },
         {
           "doi": "10.1515/hmbci-2019-0065",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Laura Sabiani",
@@ -36173,6 +35596,7 @@
         },
         {
           "doi": "10.1016/j.bbrc.2021.12.099",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Moe Moe Han",
@@ -36214,6 +35638,7 @@
         },
         {
           "doi": "10.1177/10668969211035842",
+          "doi_source": "printed",
           "metadata": {
             "authors": [
               "Christopher Humphries",
@@ -36268,7 +35693,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:54:34Z",
+      "updated": "2026-12-22T05:35:03Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",

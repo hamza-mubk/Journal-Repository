@@ -494,6 +494,7 @@
   "references": [
     {
       "doi": "10.15537/1658-3175.1519",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Saleh M. Al-Hussain",
@@ -530,6 +531,7 @@
     },
     {
       "doi": "10.1016/j.jbiomech.2006.07.008",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "J. Alastruey",
@@ -582,6 +584,7 @@
     },
     {
       "doi": "10.1111/joa.13616",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "James R. Ayre",
@@ -628,53 +631,19 @@
     },
     {
       "doi": "10.1016/j.jstrokecerebrovasdis.2020.104",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Ballesteros-Zebadua P, Pardo-Villarreal T, FrancoChavez MA. Circle of Willis variants and their relationship to carotid stenosis in patients with ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2020:29(7):104858. https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.104"
     },
     {
-      "doi": "10.1177/17474930251322678",
-      "metadata": {
-        "authors": [
-          "Bernhard P Berghout",
-          "Rüveyda F Soyupak",
-          "M Kamran Ikram",
-          "Daniel Bos"
-        ],
-        "authors_structured": [
-          {
-            "family": "Berghout",
-            "given": "Bernhard P"
-          },
-          {
-            "family": "Soyupak",
-            "given": "Rüveyda F"
-          },
-          {
-            "family": "Ikram",
-            "given": "M Kamran"
-          },
-          {
-            "family": "Bos",
-            "given": "Daniel"
-          }
-        ],
-        "doi": "10.1177/17474930251322678",
-        "issue": "7",
-        "journal": "International Journal of Stroke",
-        "pages": "843-851",
-        "publisher": "SAGE Publications",
-        "title": "Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease",
-        "type": "journal-article",
-        "volume": "20",
-        "year": 2025
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242."
     },
     {
       "doi": "10.15537/1658-3175.1519",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Saleh M. Al-Hussain",
@@ -711,6 +680,7 @@
     },
     {
       "doi": "10.1186/1752-1947-1-45",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Javed Ahmad",
@@ -747,6 +717,7 @@
     },
     {
       "doi": "10.1016/j.jns.2023.120754",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mohammad Wasay",
@@ -873,6 +844,7 @@
     },
     {
       "doi": "10.1002/ca.23662",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Joshua D. Jones",
@@ -914,6 +886,7 @@
     },
     {
       "doi": "10.1111/j.1447-073x.2008.00229.x",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Robert V. Hill",
@@ -945,6 +918,7 @@
     },
     {
       "doi": "10.1111/aor.13616",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Mehmet Karahan",
@@ -1021,6 +995,7 @@
     },
     {
       "doi": "10.1161/01.str.15.5.846",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "K N Kayembe",
@@ -1057,18 +1032,21 @@
     },
     {
       "doi": "10.1186/s12883025-04082-y",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Kirtiraj N, Deopujari C. Association of circle of Willis variants with stroke and aneurysm: Insights from a tertiary hospital in Ethiopia. BMC Neurology,2025:25:78. https://doi.org/10.1186/s12883025-04082-y"
     },
     {
       "doi": "10.5603/fm.a2015.0134",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Klimek-Piotrowska W, Kopec M, Kochana M, Krzyżewski RM, Tomaszewski KA, Brzegowy P. Configurations of the circle of Willis: A computed tomography angiography-based study on a Polish population. Folia Morphologica,2016:75(3):337–343. https://doi.org/10.5603/FM.a2015.0134"
     },
     {
       "doi": "10.1148/radiology.207.1.9530305",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "M J Krabbe-Hartkamp",
@@ -1130,6 +1108,7 @@
     },
     {
       "doi": "10.1148/radiology.207.1.9530305",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "M J Krabbe-Hartkamp",
@@ -1191,6 +1170,7 @@
     },
     {
       "doi": "10.1136/jnis.2010.004358",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Marc A Lazzaro",
@@ -1227,6 +1207,7 @@
     },
     {
       "doi": "10.1016/j.jocn.2010.07.137",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Qi Li",
@@ -1278,6 +1259,7 @@
     },
     {
       "doi": "10.3174/ajnr.a0848",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "A.M. McKinney",
@@ -1324,6 +1306,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0191493",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Seung Seog Han",
@@ -1386,12 +1369,14 @@
     },
     {
       "doi": "10.1510/icvts.2006.147041",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Papantchev V, Hristov S, Todorova D, Naydenov E, Paloff A, Nikolov D, et al. Analysis of the circle of Willis morphology in relation to the vessel diameters. Interactive Cardiovascular and Thoracic Surgery,2007:6(3):348–353. https://doi.org/10.1510/icvts.2006.147041"
     },
     {
       "doi": "10.31729/jnma.9057",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Subash Thapa",
@@ -1433,90 +1418,31 @@
     },
     {
       "doi": "10.1016/j.tria.2025.100365",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Prasad V, Menon S, Balaji R. Circle of Willis variations and features in an American Midwestern cadaver population. Translational Research in Anatomy,2025:39:100365. https://doi.org/10.1016/j.tria.2025.100365"
     },
     {
       "doi": "10.1007/s00330-021-08095-5",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Qiu C, Zhang Y, Wang Q, Li J, Zhu W. Multidetector CT angiography of the circle of Willis: Association of its variants with carotid artery disease and brain ischemia. European Radiology,2022:32(1):233–243. https://doi.org/10.1007/s00330-021-08095-5"
     },
     {
-      "doi": "10.1016/j.wneu.2022.01.115",
-      "metadata": {
-        "authors": [
-          "Tomoyuki Kawada"
-        ],
-        "authors_structured": [
-          {
-            "family": "Kawada",
-            "given": "Tomoyuki"
-          }
-        ],
-        "doi": "10.1016/j.wneu.2022.01.115",
-        "issue": null,
-        "journal": "World Neurosurgery",
-        "pages": "208",
-        "publisher": "Elsevier BV",
-        "title": "Letter to the Editor Regarding \"Morphologic Variations in the Circle of Willis as a Risk Factor for Aneurysm Rupture in the Anterior and Posterior Communicating Arteries\"",
-        "type": "journal-article",
-        "volume": "161",
-        "year": 2022
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153."
     },
     {
-      "doi": "10.3389/fneur.2026.1752669",
-      "metadata": {
-        "authors": [
-          "Virginija Gaigalaite",
-          "Augenijus Vilimas",
-          "Jurate Dementaviciene",
-          "Sonata Varvuolyte",
-          "Inga Slautaite"
-        ],
-        "authors_structured": [
-          {
-            "family": "Gaigalaite",
-            "given": "Virginija"
-          },
-          {
-            "family": "Vilimas",
-            "given": "Augenijus"
-          },
-          {
-            "family": "Dementaviciene",
-            "given": "Jurate"
-          },
-          {
-            "family": "Varvuolyte",
-            "given": "Sonata"
-          },
-          {
-            "family": "Slautaite",
-            "given": "Inga"
-          }
-        ],
-        "doi": "10.3389/fneur.2026.1752669",
-        "issue": null,
-        "journal": "Frontiers in Neurology",
-        "pages": null,
-        "publisher": "Frontiers Media SA",
-        "title": "Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA",
-        "type": "journal-article",
-        "volume": "17",
-        "year": 2026
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669."
     },
     {
       "doi": "10.5853/jos.2022.02936",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Gino Maguida",
@@ -1548,6 +1474,7 @@
     },
     {
       "doi": "10.1016/j.inat.2023.101740",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Thakul Oearsakul",
@@ -1590,6 +1517,7 @@
     },
     {
       "doi": "10.51985/jbumdc2018078",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Aisha Hassan Brohi",
@@ -1635,53 +1563,7 @@
       "text": "Sharma S, Deo T, Kumar M. Configuration of circle of Willis and its clinical significance. Journal of Bahria University Medical and Dental College,2018:8(4):270– 273."
     },
     {
-      "doi": "10.1159/000071115",
-      "metadata": {
-        "authors": [
-          "A.W.J. Hoksbergen",
-          "D.A. Legemate",
-          "L. Csiba",
-          "G. Csáti",
-          "P. Síró",
-          "B. Fülesdi"
-        ],
-        "authors_structured": [
-          {
-            "family": "Hoksbergen",
-            "given": "A.W.J."
-          },
-          {
-            "family": "Legemate",
-            "given": "D.A."
-          },
-          {
-            "family": "Csiba",
-            "given": "L."
-          },
-          {
-            "family": "Csáti",
-            "given": "G."
-          },
-          {
-            "family": "Síró",
-            "given": "P."
-          },
-          {
-            "family": "Fülesdi",
-            "given": "B."
-          }
-        ],
-        "doi": "10.1159/000071115",
-        "issue": "3",
-        "journal": "Cerebrovascular Diseases",
-        "pages": "191-198",
-        "publisher": "S. Karger AG",
-        "title": "Absent Collateral Function of the Circle of Willis as Risk Factor for Ischemic Stroke",
-        "type": "journal-article",
-        "volume": "16",
-        "year": 2003
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269."
     },
@@ -1693,6 +1575,7 @@
     },
     {
       "doi": "10.3390/jcm11247482",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Jer-Shen Chen",
@@ -1734,6 +1617,7 @@
     },
     {
       "doi": "10.7326/m18-0850",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Andrea C. Tricco",
@@ -1895,6 +1779,7 @@
     },
     {
       "doi": "10.7759/cureus.53321",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Tara Tritsch",
@@ -1936,6 +1821,7 @@
     },
     {
       "doi": "10.1007/s00234-006-0104-1",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Osamu Sasaki",
@@ -2014,6 +1900,7 @@
     },
     {
       "doi": "10.1155/2015/976340",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Chuanya Qiu",
@@ -2060,12 +1947,14 @@
     },
     {
       "doi": "10.1155/2020/3067679",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "BioMed Research International,2020:2020:3067679. https://doi.org/10.1155/2020/3067679"
     },
     {
       "doi": "10.1371/journal.pone.0319500",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Xiaohui Li",
@@ -2132,6 +2021,7 @@
     },
     {
       "doi": "10.4137/ccrep.s918",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Alaattin Yurt",
@@ -2178,6 +2068,7 @@
     },
     {
       "doi": "10.1016/j.clineuro.2018.07.015",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Kai-Uwe Lewandrowski"
@@ -2204,6 +2095,7 @@
     },
     {
       "doi": "10.3389/fneur.2023.1091361",
+      "doi_source": "printed",
       "resolved": false,
       "source": "pdf",
       "text": "Zhang Q, Li Y, Chen K, Liu Z, Xu D. Anatomical variations in the circle of Willis and the formation and rupture of intracranial aneurysms: A systematic review and meta-analysis. Frontiers in Neurology,2023:14:1091361. https://doi.org/10.3389/fneur.2023.1091361"
@@ -2230,7 +2122,7 @@
     "Vascular anomalies and interventions"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026
 }

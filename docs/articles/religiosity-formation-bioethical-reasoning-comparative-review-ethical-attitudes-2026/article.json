@@ -421,6 +421,7 @@
     },
     {
       "doi": "10.1016/j.rbms.2015.04.002",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Martin H. Johnson",
@@ -463,43 +464,13 @@
       "text": "Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University"
     },
     {
-      "doi": "10.71435/734649",
-      "metadata": {
-        "authors": [
-          "Rahmatul Amalia",
-          "Sri Julyani",
-          "Khidri Alwi"
-        ],
-        "authors_structured": [
-          {
-            "family": "Amalia",
-            "given": "Rahmatul"
-          },
-          {
-            "family": "Julyani",
-            "given": "Sri"
-          },
-          {
-            "family": "Alwi",
-            "given": "Khidri"
-          }
-        ],
-        "doi": "10.71435/734649",
-        "issue": "1",
-        "journal": "Journal of Asian-African Focus in Health",
-        "pages": "40-51",
-        "publisher": "ScieClouds Publishing",
-        "title": "Integration OF Medical Ethics From an Islamic Perspective on the Formation OF Professionalism in Medical Education: Literature Review",
-        "type": "journal-article",
-        "volume": "4",
-        "year": 2026
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124."
     },
     {
       "doi": "10.1371/journal.pone.0350651",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Amir Hossin Moradpour Dehnavi",
@@ -541,6 +512,7 @@
     },
     {
       "doi": "10.1186/s12909-014-0277-y",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Varja Đogaš",
@@ -582,6 +554,7 @@
     },
     {
       "doi": "10.1080/23311975.2021.1875541",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ridwan Ridwan",
@@ -619,6 +592,7 @@
     },
     {
       "doi": "10.1186/s12910-024-01073-5",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Martin Zielina",
@@ -686,6 +660,7 @@
     },
     {
       "doi": "10.12669/pjms.41.6.11736",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Noor Alamgir",
@@ -727,6 +702,7 @@
     },
     {
       "doi": "10.4103/amhs.amhs_131_25",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Dharmendra Kumar Gupta",
@@ -758,6 +734,7 @@
     },
     {
       "doi": "10.5041/rmmj.10537",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Michael Reese Professor of Anesthesiology and Vice Head for Research and Faculty Affairs, Department of Anesthesiology, University of Illinois College of Medicine",
@@ -804,6 +781,7 @@
     },
     {
       "doi": "10.7759/cureus.76113",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Sana Noor",
@@ -871,6 +849,7 @@
     },
     {
       "doi": "10.1007/s11218-022-09742-2",
+      "doi_source": "printed",
       "metadata": {
         "authors": [
           "Nina Reinhardt",
@@ -907,6 +886,7 @@
     },
     {
       "doi": "10.3390/ijerph17020494",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Klara Malinakova",
@@ -953,6 +933,7 @@
     },
     {
       "doi": "10.1016/j.paid.2015.01.036",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Raluca D. Szekely",
@@ -995,6 +976,7 @@
     },
     {
       "doi": "10.1093/medlaw/fwy011",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Ruth Chadwick",
@@ -1050,6 +1032,7 @@
     },
     {
       "doi": "10.1038/s42256-019-0114-4",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Brent Mittelstadt"
@@ -1081,28 +1064,7 @@
       "text": "University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021."
     },
     {
-      "doi": "10.1111/zygo.12021",
-      "metadata": {
-        "authors": [
-          "Mohammed Ghaly"
-        ],
-        "authors_structured": [
-          {
-            "family": "Ghaly",
-            "given": "Mohammed"
-          }
-        ],
-        "doi": "10.1111/zygo.12021",
-        "issue": "3",
-        "journal": "Zygon: Journal of Religion and Science",
-        "pages": null,
-        "publisher": "Open Library of the Humanities",
-        "title": "ISLAMIC BIOETHICS IN THE TWENTY‐FIRST CENTURY",
-        "type": "journal-article",
-        "volume": "48",
-        "year": 2013
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935."
     },
@@ -1119,21 +1081,7 @@
       "text": "Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97."
     },
     {
-      "doi": "10.2307/j.ctv1fcf8kj",
-      "metadata": {
-        "authors": [],
-        "authors_structured": [],
-        "doi": "10.2307/j.ctv1fcf8kj",
-        "issue": null,
-        "journal": null,
-        "pages": null,
-        "publisher": "University of South Carolina Press",
-        "title": "Islamic Ethics of Life",
-        "type": "monograph",
-        "volume": null,
-        "year": 2021
-      },
-      "resolved": true,
+      "resolved": false,
       "source": "pdf",
       "text": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008."
     },
@@ -1157,6 +1105,7 @@
     },
     {
       "doi": "10.1080/00405847709542675",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Lawrence Kohlberg",
@@ -1188,6 +1137,7 @@
     },
     {
       "doi": "10.1037/0022-0663.91.4.644",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "James R. Rest",
@@ -1229,6 +1179,7 @@
     },
     {
       "doi": "10.1371/journal.pone.0017406",
+      "doi_source": "matched",
       "metadata": {
         "authors": [
           "Darko Hren",
@@ -1284,7 +1235,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:35:03Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
