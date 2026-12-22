@@ -1,0 +1,95 @@
+{
+  "abstract": "Antimicrobial resistance (AMR) is projected to remain one of the defining public health threats of this century, yet clinical surveillance in low- and middle-income countries (LMICs) continues to capture only a fraction of the true resistance burden. Wastewater-based epidemiology (WBE), long associated with poliovirus and SARS-CoV-2 tracking, has re-emerged as a population-level complement to clinical AMR surveillance because it is culture-independent, requires no individual consent for sample collection, and can capture asymptomatic carriage and community-level transmission dynamics that clinical sampling frames tend to miss. This narrative review synthesizes evidence published largely between 2019 and 2026 on the methodological maturation of wastewater-based AMR surveillance, its uneven geographic deployment, and the structural barriers that continue to limit its scale-up in resource-constrained settings. Methodologically, the field has moved from culture-based indicator organisms toward quantitative PCR gene panels, shotgun and long-read metagenomics, and, more recently, machine-learning-assisted signal interpretation, each carrying distinct trade-offs in sensitivity, cost, and infrastructure demand. Evidence from LMIC catchments in sub-Saharan Africa, South Asia, and the Middle East demonstrates technical feasibility even under constrained conditions, yet these programmes remain donor-dependent, methodologically heterogeneous, and rarely linked to national AMR action plans. Four interlocking barriers are identified: inadequate sanitation and sewer infrastructure, limited laboratory and bioinformatics capacity, fragile and non-recurrent financing, and weak governance mandates for translating signals into policy response. The review also examines unresolved ethical tensions around community-level data, stigma, and consent, and considers how justice-oriented governance frameworks might be adapted to environmental AMR surveillance. It concludes that wastewater-based AMR surveillance holds genuine promise for closing LMIC-specific gaps in the Global Antimicrobial Resistance and Use Surveillance System, but only if methodological harmonization, sustainable financing, and community-centred governance are pursued as a single, coordinated agenda rather than as separate technical, financial, and ethical projects.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": false,
+      "family": "Amelia",
+      "given": "Vica Hilda",
+      "institutions": [],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Jeem",
+      "given": "Yaltafit Abror",
+      "institutions": [],
+      "name": "Yaltafit Abror Jeem",
+      "openalex_id": "A5057980629",
+      "orcid": "0000-0003-1388-2922",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.66856/ijmscr.2026.8.3.8027",
+  "field": "Environmental Science",
+  "first_page": "43",
+  "is_oa": false,
+  "issn": [
+    "2664-7753",
+    "2664-7761"
+  ],
+  "issn_l": "2664-7753",
+  "issue": "3",
+  "journal": "International Journal of Medical Science and Clinical Research",
+  "journal_openalex_id": "S7407058483",
+  "keywords": [
+    "wastewater-based epidemiology",
+    "antimicrobial resistance surveillance",
+    "low- and middle-income countries",
+    "sentinel surveillance",
+    "environmental surveillance",
+    "metagenomics",
+    "stigma",
+    "implementation barriers",
+    "equity"
+  ],
+  "landing_page_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8027",
+  "language": "en",
+  "last_page": "56",
+  "license": null,
+  "oa_status": "closed",
+  "openalex_id": "W7172526786",
+  "pdf_mirrored": false,
+  "publication_date": "2026-01-01",
+  "publisher": "Royal Publications",
+  "publisher_pdf_url": null,
+  "referenced_works": [],
+  "related_works": [
+    "W4407238558",
+    "W2784446823",
+    "W4411336260",
+    "W7125775479",
+    "W4388039228",
+    "W7143998310",
+    "W7214647226",
+    "W6960337748",
+    "W7153854234",
+    "W3128774728"
+  ],
+  "slug": "wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026",
+  "subfield": "Pollution",
+  "title": "Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026)",
+  "topics": [
+    "Pharmaceutical and Antibiotic Environmental Impacts",
+    "Antibiotic Use and Resistance",
+    "Antibiotic Resistance in Bacteria"
+  ],
+  "type": "review",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "8",
+  "year": 2026
+}

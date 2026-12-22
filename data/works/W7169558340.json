@@ -1,0 +1,87 @@
+{
+  "abstract": "For nearly three decades, the hepatic manifestation of metabolic syndrome was described by the exclusionary and stigmatizing term nonalcoholic fatty liver disease. In 2023, an international consensus process replaced it with metabolic dysfunction-associated steatotic liver disease (MASLD), a diagnosis anchored directly in cardiometabolic risk. This narrative review synthesizes the rationale for that change and translates it into a practical framework for internists, covering diagnostic criteria, genetic and epidemiologic context, special populations, non-invasive fibrosis risk stratification, hepatocellular carcinoma surveillance, and the expanding pharmacologic landscape. MASLD is diagnosed when hepatic steatosis coexists with at least one of five cardiometabolic risk factors, in the absence of excessive alcohol intake. The fibrosis-4 index remains the recommended first-line tool for risk stratification in non-specialist settings. Since 2024, resmetirom and semaglutide have become the first two pharmacologic agents approved for steatohepatitis with fibrosis. Internists occupy a pivotal position across this care pathway, from opportunistic case finding to coordination of multidisciplinary management, making familiarity with the updated framework essential to timely and effective care.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": false,
+      "family": "Asghar",
+      "given": "Muhammad Salman",
+      "institutions": [],
+      "name": "Muhammad Salman Asghar",
+      "openalex_id": "A5101191781",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.66856/ijmscr.2026.8.3.8025",
+  "field": "Medicine",
+  "first_page": "8",
+  "is_oa": false,
+  "issn": [
+    "2664-7753",
+    "2664-7761"
+  ],
+  "issn_l": "2664-7753",
+  "issue": "3",
+  "journal": "International Journal of Medical Science and Clinical Research",
+  "journal_openalex_id": "S7407058483",
+  "keywords": [
+    "non-alcoholic fatty liver disease",
+    "nomenclatural changes",
+    "metabolic syndrome",
+    "cardiometabolic risk",
+    "hepatic steatosis",
+    "FIB-4",
+    "HCC surveillance",
+    "resmetirom",
+    "semaglutide",
+    "steatohepatitis",
+    "internal medicine management"
+  ],
+  "landing_page_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8025",
+  "language": "en",
+  "last_page": "15",
+  "license": null,
+  "oa_status": "closed",
+  "openalex_id": "W7169558340",
+  "pdf_mirrored": false,
+  "publication_date": "2026-01-01",
+  "publisher": "Royal Publications",
+  "publisher_pdf_url": null,
+  "referenced_works": [],
+  "related_works": [
+    "W4394739043",
+    "W4402977818",
+    "W4389948166",
+    "W4402968449",
+    "W3199680282",
+    "W4389981865",
+    "W4401647991",
+    "W4417434720",
+    "W4417434665",
+    "W4389828113"
+  ],
+  "slug": "from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026",
+  "subfield": "Hepatology",
+  "title": "From NAFLD to MASLD: A narrative review of the nomenclature paradigm shift and its practical implications for internal medicine",
+  "topics": [
+    "Liver Disease Diagnosis and Treatment",
+    "Alcohol Consumption and Health Effects",
+    "Liver Diseases and Immunity"
+  ],
+  "type": "review",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "8",
+  "year": 2026
+}

@@ -1,0 +1,26 @@
+TY  - JOUR
+AU  - Salman Ashghar, Muhammad
+AU  - Hamza Mubarak, Muhammad
+TI  - Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R
+JO  - International Journal of Clinical Science and Medical Research
+PY  - 2026
+DA  - 2026/04/27
+VL  - 6
+IS  - 4
+DO  - 10.55677/ijcsmr/v6i4-07/2026
+UR  - https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/
+PB  - International Journal of Clinical Science and Medical Research
+AB  - Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.
+LA  - en
+SN  - 2770-5803
+SN  - 2770-582X
+KW  - CDH1
+KW  - E-cadherin
+KW  - breast cancer
+KW  - gene expression
+KW  - differential gene expression
+KW  - tumor suppressor
+KW  - reproducibility
+KW  - tumor versus normal tissue comparison
+L1  - https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf
+ER  - 

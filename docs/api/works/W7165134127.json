@@ -1,0 +1,587 @@
+{
+  "abstract": "Modern glioma diagnosis depends on molecular alterations that cannot be determined reliably from conventional imaging alone. Radiomics and machine learning attempt to bridge this gap by transforming magnetic resonance images into quantitative signatures associated with isocitrate dehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter methylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the principal workflows, reported performance, methodological limitations, and translational priorities of artificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of isocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA methyltransferase are promising but less stable across institutions. Handcrafted radiomics offers interpretability and modest data requirements, whereas deep learning can learn hierarchical spatial patterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical adoption will require harmonized imaging, reproducible segmentation, transparent reporting, prospective multicenter validation, calibration analysis, and workflows that preserve tissue-based diagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative decision support and sampling tool rather than a replacement for neuropathology.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Waleed",
+      "given": "Muhammad",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Waleed",
+      "openalex_id": "A5138962543",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i6-11/2026",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_words": 3119,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "6",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "glioma",
+    "radiogenomics",
+    "radiomics",
+    "machine learning",
+    "IDH mutation",
+    "1p/19q codeletion",
+    "MGMT promoter methylation",
+    "ATRX loss",
+    "magnetic resonance imaging",
+    "deep learning",
+    "neuropathology",
+    "overfitting"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-11/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7165134127",
+  "pdf_bytes": 324783,
+  "pdf_mirrored": true,
+  "publication_date": "2026-06-18",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/storage/articles/pdf/articles_20260618_104420.pdf",
+  "referenced_works": [
+    "W1641498739",
+    "W2078271269",
+    "W2465688795",
+    "W2624092670",
+    "W2751069891",
+    "W2763355946",
+    "W2767128594",
+    "W2770261599",
+    "W2907554860",
+    "W2998789541",
+    "W3013294478",
+    "W3135724915",
+    "W3158735907",
+    "W3174246647",
+    "W3186910135",
+    "W4392810470",
+    "W4399125735",
+    "W4401153062",
+    "W4405073968",
+    "W4406696174"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "David N. Louis",
+        "Arie Perry",
+        "Pieter Wesseling",
+        "Daniel Jay Brat",
+        "Ian A. Cree",
+        "Dominique Figarella‐Branger",
+        "et al."
+      ],
+      "doi": "10.1093/neuonc/noab106",
+      "journal": "Neuro-Oncology",
+      "openalex_id": "W3174246647",
+      "title": "The 2021 WHO Classification of Tumors of the Central Nervous System: a summary",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Bjoern H. Menze",
+        "Jakab András",
+        "Stefan Bauer",
+        "Jayashree Kalpathy–Cramer",
+        "Keyvan Farahani",
+        "Justin Kirby",
+        "et al."
+      ],
+      "doi": "10.1109/tmi.2014.2377694",
+      "journal": "IEEE Transactions on Medical Imaging",
+      "openalex_id": "W1641498739",
+      "title": "The Multimodal Brain Tumor Image Segmentation Benchmark (BRATS)",
+      "year": 2014
+    },
+    {
+      "authors": [
+        "Joost J. M. van Griethuysen",
+        "Andriy Fedorov",
+        "Chintan Parmar",
+        "Ahmed Hosny",
+        "Nicole Aucoin",
+        "Vivek Narayan",
+        "et al."
+      ],
+      "doi": "10.1158/0008-5472.can-17-0339",
+      "journal": "Cancer Research",
+      "openalex_id": "W2767128594",
+      "title": "Computational Radiomics System to Decode the Radiographic Phenotype",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Philippe Lambin",
+        "Ralph T. H. Leijenaar",
+        "Timo M. Deist",
+        "Jurgen Peerlings",
+        "Evelyn E.C. de Jong",
+        "Janita E. van Timmeren",
+        "et al."
+      ],
+      "doi": "10.1038/nrclinonc.2017.141",
+      "journal": "Nature Reviews Clinical Oncology",
+      "openalex_id": "W2763355946",
+      "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Alex Zwanenburg",
+        "Martin Vallières",
+        "Mahmoud A. Abdalah",
+        "Hugo J.W.L. Aerts",
+        "Vincent Andrearczyk",
+        "Aditya Apte",
+        "et al."
+      ],
+      "doi": "10.1148/radiol.2020191145",
+      "journal": "Radiology",
+      "openalex_id": "W2998789541",
+      "title": "The Image Biomarker Standardization Initiative: Standardized Quantitative Radiomics for High-Throughput Image-based Phenotyping",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Gary S. Collins",
+        "Johannes B. Reitsma",
+        "Douglas G. Altman",
+        "Karel G.M. Moons"
+      ],
+      "doi": "10.7326/m14-0697",
+      "journal": "Annals of Internal Medicine",
+      "openalex_id": "W2078271269",
+      "title": "Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD): The TRIPOD Statement",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Robert F. Wolff",
+        "Karel G.M. Moons",
+        "Richard D Riley",
+        "Penny F. Whiting",
+        "Marie E. Westwood",
+        "Gary S. Collins",
+        "et al."
+      ],
+      "doi": "10.7326/m18-1376",
+      "journal": "Annals of Internal Medicine",
+      "openalex_id": "W2907554860",
+      "title": "PROBAST: A Tool to Assess the Risk of Bias and Applicability of Prediction Model Studies",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Spyridon Bakas",
+        "Hamed Akbari",
+        "Aristeidis Sotiras",
+        "Michel Bilello",
+        "Martin Rozycki",
+        "Justin Kirby",
+        "et al."
+      ],
+      "doi": "10.1038/sdata.2017.117",
+      "journal": "Scientific Data",
+      "openalex_id": "W2751069891",
+      "title": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "John Mongan",
+        "Linda P. Moy",
+        "Charles E. Kahn"
+      ],
+      "doi": "10.1148/ryai.2020200029",
+      "journal": "Radiology: Artificial Intelligence",
+      "openalex_id": "W3013294478",
+      "title": "Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A Guide for Authors and Reviewers",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Ali Shah Tejani",
+        "Michail E. Klontzas",
+        "Anthony A. Gatti",
+        "John Mongan",
+        "Linda P. Moy",
+        "Seong Ho Park",
+        "et al."
+      ],
+      "doi": "10.1148/ryai.240300",
+      "journal": "Radiology: Artificial Intelligence",
+      "openalex_id": "W4399125735",
+      "title": "Checklist for Artificial Intelligence in Medical Imaging (CLAIM): 2024 Update",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Philipp Kickingereder",
+        "Sina Burth",
+        "Antje Wick",
+        "Michael A. Goetz",
+        "Oliver Eidel",
+        "Heinz‐Peter Schlemmer",
+        "et al."
+      ],
+      "doi": "10.1148/radiol.2016160845",
+      "journal": "Radiology",
+      "openalex_id": "W2465688795",
+      "title": "Radiomic Profiling of Glioblastoma: Identifying an Imaging Predictor of Patient Survival with Improved Performance over Established Clinical and Radiologic Risk Models",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Ken Chang",
+        "Harrison Xiao Bai",
+        "Hao Zhou",
+        "Chang Su",
+        "Wenya Linda Bi",
+        "Ena Agbodza",
+        "et al."
+      ],
+      "doi": "10.1158/1078-0432.ccr-17-2236",
+      "journal": "Clinical Cancer Research",
+      "openalex_id": "W2770261599",
+      "title": "Residual Convolutional Neural Network for the Determination of IDH Status in Low- and High-Grade Gliomas from MR Imaging",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Gagandeep Singh",
+        "Sunil V. Manjila",
+        "Nicole Marie Sakla",
+        "Alan True",
+        "Amr H. Wardeh",
+        "Niha G. Beig",
+        "et al."
+      ],
+      "doi": "10.1038/s41416-021-01387-w",
+      "journal": "British Journal of Cancer",
+      "openalex_id": "W3158735907",
+      "title": "Radiomics and radiogenomics in gliomas: a contemporary update",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Zeynettin Akkus",
+        "Issa M. Ali",
+        "Jiří Sedlář",
+        "Jay P. Agrawal",
+        "Ian F. Parney",
+        "Caterina Giannini",
+        "et al."
+      ],
+      "doi": "10.1007/s10278-017-9984-3",
+      "journal": "Journal of Imaging Informatics in Medicine",
+      "openalex_id": "W2624092670",
+      "title": "Predicting Deletion of Chromosomal Arms 1p/19q in Low-Grade Gliomas from MR Images Using Machine Intelligence",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Haiqing Fan",
+        "Yilin Luo",
+        "Fang Gu",
+        "Bin Tian",
+        "Yongqin Xiong",
+        "Guipeng Wu",
+        "et al."
+      ],
+      "doi": "10.1186/s40644-024-00682-y",
+      "journal": "Cancer Imaging",
+      "openalex_id": "W4392810470",
+      "title": "Artificial intelligence-based MRI radiomics and radiogenomics in glioma",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Chandan Ganesh Bangalore Yogananda",
+        "Bhavya Shah",
+        "Sahil Sunil Nalawade",
+        "Gowtham Krishnan Murugesan",
+        "Fang Frank Yu",
+        "Marco C. Pinho",
+        "et al."
+      ],
+      "doi": "10.3174/ajnr.a7029",
+      "journal": "American Journal of Neuroradiology",
+      "openalex_id": "W3135724915",
+      "title": "MRI-Based Deep-Learning Method for Determining Glioma MGMT Promoter Methylation Status",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Augusto Leone",
+        "Veronica Di Napoli",
+        "Nicola Pio Fochi",
+        "Giuseppe Di Perna",
+        "Uwe Spetzger",
+        "Elena Filimonova",
+        "et al."
+      ],
+      "doi": "10.3390/diagnostics15030251",
+      "journal": "Diagnostics",
+      "openalex_id": "W4406696174",
+      "title": "Virtual Biopsy for the Prediction of MGMT Promoter Methylation in Gliomas: A Comprehensive Review of Radiomics and Deep Learning Approaches Applied to MRI",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Xiaoli Chen",
+        "Junqiang Lei",
+        "Shuaiwen Wang",
+        "Jing Zhang",
+        "Lubin Gou"
+      ],
+      "doi": "10.3389/fonc.2024.1409760",
+      "journal": "Frontiers in Oncology",
+      "openalex_id": "W4401153062",
+      "title": "Diagnostic accuracy of a machine learning-based radiomics approach of MR in predicting IDH mutations in glioma patients: a systematic review and meta-analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Shailesh Nayak",
+        "Saikiran Pendem",
+        "Girish R. Menon",
+        "Niranjana Sampathila",
+        "Prakashini Koteshwar"
+      ],
+      "doi": "10.3390/diagnostics14232741",
+      "journal": "Diagnostics",
+      "openalex_id": "W4405073968",
+      "title": "Quality Assessment of MRI-Radiomics-Based Machine Learning Methods in Classification of Brain Tumors: Systematic Review",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Risa Karakida Kawaguchi",
+        "Masamichi Takahashi",
+        "Mototaka Miyake",
+        "Manabu Kinoshita",
+        "Satoshi Takahashi",
+        "Koichi Ichimura",
+        "et al."
+      ],
+      "doi": "10.3390/cancers13143611",
+      "journal": "Cancers",
+      "openalex_id": "W3186910135",
+      "title": "Assessing Versatile Machine Learning Models for Glioma Radiogenomic Studies across Hospitals",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Akkus, Z., Ali, I., Sedlar, J., Kline, T. L., Agrawal, J. P., Parney, I. F., Giannini, C., & Erickson, B. J. (2017). Predicting 1p/19q chromosomal deletion of low-grade gliomas from MR images using deep learning. Journal of Digital Imaging, 30(4), 469– 476."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Al-Rahbi, A., et al. (2024). Uses of artificial intelligence in glioma: A systematic review. Sultan Qaboos University Medical Journal, 24, 3–18."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Bakas, S., Akbari, H., Sotiras, A., Bilello, M., Rozycki, M., Kirby, J. S., Freymann, J. B., Farahani, K., & Davatzikos, C. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Scientific Data, 4, 170117."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Chang, K., Bai, H. X., Zhou, H., Su, C., Bi, W. L., Agbodza, E., Kavouridis, V. K., Senders, J. T., Boaro, A., Beers, A., Zhang, B., Capellini, A., Liao, W., Shen, Q., Li, X., Xiao, B., Cryan, J., Ramkissoon, S., Ramkissoon, L., ... Huang, R. Y. (2018). Residual convolutional neural network for the determination of IDH status in low and high grade gliomas from MR imaging. Clinical Cancer Research, 24(5), 1073–1081."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Chen, S., et al. (2022). Predicting MGMT promoter methylation in diffuse gliomas using deep learning with MRI: A systematic review and meta-analysis."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "European Radiology, 32, 2496–2508."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Chen, X., et al. (2024). Diagnostic accuracy of machine learning based radiomics for prediction of IDH mutation in glioma: A systematic review and meta-analysis. Frontiers in Oncology, 14, 1376228."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Collins, G. S., Reitsma, J. B., Altman, D. G., & Moons, K. G. M. (2015). Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis: The TRIPOD statement. Annals of Internal Medicine, 162(1), 55–63."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Fan, H., et al. (2024). Artificial intelligence based MRI radiomics and radiogenomics in glioma."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kawaguchi, R. K., et al. (2021). Assessing versatile machine learning models for glioma radiogenomic studies across hospitals. Cancers, 13(14), 3611."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lambin, P., Leijenaar, R. T. H., Deist, T. M., Peerlings, J., de Jong, E. E. C., van Timmeren, J., Sanduleanu, S., Larue, R. T. H. M., Even, A. J. G., Jochems, A., van Wijk, Y., Woodruff, H., van Soest, J., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker, A., Mottaghy, F. M., Wildberger, J. E., & Walsh, S. (2017). Radiomics: The bridge between medical imaging and personalized medicine. Nature Reviews Clinical Oncology, 14(12), 749–762."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Leone, A., et al. (2025). Virtual biopsy for prediction of MGMT promoter methylation status in gliomas: A systematic review of radiomics and deep learning. Diagnostics, 15(3), 251."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Louis, D. N., Perry, A., Wesseling, P., Brat, D. J., Cree, I. A., Figarella-Branger, D., Hawkins, C., Ng, H. K., Pfister, S. M., Reifenberger, G., Soffietti, R., von Deimling, A., & Ellison, D. W. (2021). The 2021 WHO classification of tumors of the central nervous system: A summary. Neuro-Oncology, 23(8), 1231–1251."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Menze, B. H., et al. (2015). The multimodal brain tumor image segmentation benchmark. IEEE Transactions on Medical Imaging, 34(10), 1993– 2024."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Mongan, J., Moy, L., & Kahn, C. E., Jr. (2020). Checklist for artificial intelligence in medical imaging: A guide for authors and reviewers. Radiology: Artificial Intelligence, 2(2), e200029."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nayak, S. S., et al. (2024). Quality assessment of MRI radiomics based machine learning studies for glioma classification: A systematic review. Diagnostics, 14, 2707."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Singh, G., Manjila, S., Sakla, N., True, A., Wardeh, A. H., Beig, N., Vaysberg, A., Matthews, J., Prasanna, P., & Spektor, V. (2021). Radiomics and radiogenomics in gliomas: A contemporary update."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "British Journal of Cancer, 125, 641–657. Available at: https://journalofmedical.org/ Muhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles"
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Tejani, A. S., et al. (2024). Checklist for artificial intelligence in medical imaging: 2024 update. Radiology: Artificial Intelligence, 6(4), e240300."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "van Griethuysen, J. J. M., Fedorov, A., Parmar, C., Hosny, A., Aucoin, N., Narayan, V., Beets-Tan, R. G. H., Fillion-Robin, J. C., Pieper, S., & Aerts, H. J. W. L. (2017). Computational radiomics system to decode the radiographic phenotype. Cancer Research, 77(21), e104–e107."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "WHO Classification of Tumours Editorial Board. (2021). Central nervous system tumours (5th ed., Vol. 6). International Agency for Research on Cancer."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Wolff, R. F., Moons, K. G. M., Riley, R. D., Whiting, P. F., Westwood, M., Collins, G. S., Reitsma, J. B., Kleijnen, J., & Mallett, S. (2019). PROBAST: A tool to assess the risk of bias and applicability of prediction model studies. Annals of Internal Medicine, 170(1), 51–58."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Yogananda, C. G. B., et al. (2021a). A novel fully automated MRI based deep learning method for classification of 1p/19q codeletion status in brain gliomas. Neuro-Oncology Advances, 3(1), vdab004."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Yogananda, C. G. B., et al. (2021b). MRI based deep learning method for determining glioma MGMT promoter methylation status. American Journal of Neuroradiology, 42(5), 845–852."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Zwanenburg, A., Vallières, M., Abdalah, M. A., Aerts, H. J. W. L., Andrearczyk, V., Apte, A., Ashrafinia, S., Bakas, S., Beukinga, R. J., Boellaard, R., Bogowicz, M., Boldrini, L., Buvat, I., Cook, G. J. R., Davatzikos, C., Depeursinge, A., Desseroit, M. C., Dinapoli, N., Dinh, C. V., ... Löck, S. (2020). The Image Biomarker Standardisation Initiative: Standardized quantitative radiomics for high throughput image based phenotyping. Radiology, 295(2), 328–338. Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W2987003156",
+    "W3041316123",
+    "W4414793290",
+    "W4392810470",
+    "W4410817476",
+    "W7213266898",
+    "W3110012725",
+    "W7151479764",
+    "W4283070582"
+  ],
+  "subfield": "Radiology, Nuclear Medicine and Imaging",
+  "title": "Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles",
+  "topics": [
+    "Radiomics and Machine Learning in Medical Imaging",
+    "Glioma Diagnosis and Treatment",
+    "Brain Tumor Detection and Classification"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf",
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v6i6-11/2026",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "citations": {
+    "apa": "Mubarak, M. H., & Waleed, M. (2026). Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-11/2026",
+    "vancouver": "Mubarak MH, Waleed M. Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-11/2026",
+    "mla": "Mubarak, Muhammad Hamza, and Muhammad Waleed. “Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles.” International Journal of Clinical Science and Medical Research, vol. 6, no. 6, 2026. https://doi.org/10.55677/ijcsmr/v6i6-11/2026.",
+    "harvard": "Mubarak, M.H. and Waleed, M. (2026) ‘Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles’, International Journal of Clinical Science and Medical Research, 6(6). doi:10.55677/ijcsmr/v6i6-11/2026.",
+    "bibtex": "@article{Mubarak2026artificial,\n  title = {{Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles}},\n  author = {Mubarak, Muhammad Hamza and Waleed, Muhammad},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2026},\n  volume = {6},\n  number = {6},\n  doi = {10.55677/ijcsmr/v6i6-11/2026},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {Modern glioma diagnosis depends on molecular alterations that cannot be determined reliably from conventional imaging alone. Radiomics and machine learning attempt to bridge this gap by transforming magnetic resonance images into quantitative signatures associated with isocitrate dehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter methylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the principal workflows, reported performance, methodological limitations, and translational priorities of artificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of isocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA methyltransferase are promising but less stable across institutions. Handcrafted radiomics offers interpretability and modest data requirements, whereas deep learning can learn hierarchical spatial patterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical adoption will require harmonized imaging, reproducible segmentation, transparent reporting, prospective multicenter validation, calibration analysis, and workflows that preserve tissue-based diagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative decision support and sampling tool rather than a replacement for neuropathology.},\n  keywords = {glioma, radiogenomics, radiomics, machine learning, IDH mutation, 1p/19q codeletion, MGMT promoter methylation, ATRX loss, magnetic resonance imaging, deep learning, neuropathology, overfitting}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Mubarak, Muhammad Hamza\nAU  - Waleed, Muhammad\nTI  - Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2026\nDA  - 2026/06/18\nVL  - 6\nIS  - 6\nDO  - 10.55677/ijcsmr/v6i6-11/2026\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - Modern glioma diagnosis depends on molecular alterations that cannot be determined reliably from conventional imaging alone. Radiomics and machine learning attempt to bridge this gap by transforming magnetic resonance images into quantitative signatures associated with isocitrate dehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter methylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the principal workflows, reported performance, methodological limitations, and translational priorities of artificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of isocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA methyltransferase are promising but less stable across institutions. Handcrafted radiomics offers interpretability and modest data requirements, whereas deep learning can learn hierarchical spatial patterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical adoption will require harmonized imaging, reproducible segmentation, transparent reporting, prospective multicenter validation, calibration analysis, and workflows that preserve tissue-based diagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative decision support and sampling tool rather than a replacement for neuropathology.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - glioma\nKW  - radiogenomics\nKW  - radiomics\nKW  - machine learning\nKW  - IDH mutation\nKW  - 1p/19q codeletion\nKW  - MGMT promoter methylation\nKW  - ATRX loss\nKW  - magnetic resonance imaging\nKW  - deep learning\nKW  - neuropathology\nKW  - overfitting\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/index.md",
+  "fulltext": "International Journal of Clinical Science and Medical Research\nISSN(print): 2770-5803, ISSN(online): 2770-582X\nVolume 06 Issue 06 June 2026\nDOI: https://doi.org/10.55677/IJCSMR/V6I6-11/2026, Impact Factor: 8.005\nPage No : 216-221\n\nArtificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\nMuhammad Hamza Mubarak1, Muhammad Waleed2\n1\n2\n\nFaculty of Medicine, Universitas Islam Indonesia, Indonesia\nFaculty of Mathematics and Natural Science, Universitas Islam Indonesia, Indonesia\nABSTRACT\nPublished Online: June 18, 2026\nModern glioma diagnosis depends on molecular alterations that cannot be determined reliably from\nconventional imaging alone. Radiomics and machine learning attempt to bridge this gap by\ntransforming magnetic resonance images into quantitative signatures associated with isocitrate\ndehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter\nmethylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the\nprincipal workflows, reported performance, methodological limitations, and translational priorities of\nartificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of\nisocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA KEYWORDS:\nmethyltransferase are promising but less stable across institutions. Handcrafted radiomics offers artificial intelligence;\ninterpretability and modest data requirements, whereas deep learning can learn hierarchical spatial glioma;\nradiomics;\npatterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical radiogenomics;\nadoption will require harmonized imaging, reproducible segmentation, transparent reporting, machine\nlearning;\nprospective multicenter validation, calibration analysis, and workflows that preserve tissue-based magnetic\nresonance\ndiagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative imaging;\nmolecular\ndecision support and sampling tool rather than a replacement for neuropathology.\nbiomarkers\n\n1. INTRODUCTION\nDiffuse gliomas are no longer classified by morphology\nalone. The fifth edition of the World Health Organization\nclassification integrates histologic findings with molecular\nalterations, particularly isocitrate dehydrogenase (IDH) status\nand chromosome 1p/19q codeletion, to define adult type\ndiffuse gliomas (Louis et al., 2021; WHO Classification of\nTumours Editorial Board, 2021). This shift improves\ndiagnostic precision, yet it also exposes a practical problem.\nDefinitive molecular characterization usually depends on\ntissue obtained through biopsy or resection, while treatment\nplanning often begins before a complete molecular report is\navailable.\nCorresponding Author: Muhammad Hamza Mubarak\n*Cite this Article: Mubarak, M.H., Waleed, M. (2026).\nArtificial Intelligence in Neuro-Oncology: A Review of\nRadiomics and Machine Learning for Predicting Glioma\nMolecular Profiles. International Journal of Clinical\nScience and Medical Research, 6(6), 216-221.\nhttps://doi.org/10.55677/IJCSMR/V6I6-11/2026\n\n216\n\nMagnetic resonance imaging (MRI) contains information\nbeyond visible anatomy. Tumor intensity, shape, texture,\ndiffusion, perfusion, and spatial relationships may reflect\ncellularity, angiogenesis, necrosis, and microenvironmental\nheterogeneity. Radiomics converts these patterns into\nnumerical features, while radiogenomics links imaging\nphenotypes to genomic or epigenomic states (Lambin et al.,\n2017; Singh et al., 2021). Machine learning can then combine\nimaging and clinical variables to estimate a molecular profile\nbefore surgery.\nThe clinical attraction is clear, but reported performance must\nbe interpreted cautiously. Many studies are retrospective,\nsingle center, and based on public datasets with incomplete\ncontrol of acquisition differences. High internal accuracy\nmay fall when a model encounters a new scanner, institution,\npatient population, or segmentation protocol (Kawaguchi et\nal., 2021; Nayak et al., 2024). This review examines what\ncurrent methods can predict, why results vary, and what is\nstill required before an imaging based virtual biopsy becomes\ndependable.\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\n2. FROM MRI TO A MOLECULAR PREDICTION\nA conventional radiomics pipeline begins with MRI\nacquisition and preprocessing, followed by tumor\nsegmentation, feature extraction, feature reduction, model\ntraining, and validation. Common sequences include T1\nweighted, contrast enhanced T1 weighted, T2 weighted, and\nfluid attenuated inversion recovery imaging. Diffusion and\nperfusion may add biologic information, although their\navailability and protocol variability can limit generalizability.\nIntensity normalization, resampling, registration, and bias\nfield correction are important because many texture features\nare sensitive to voxel size and signal distribution.\nHandcrafted radiomics typically measures first order\nintensity statistics, shape, and texture matrices. PyRadiomics\nhas improved computational accessibility, while the Image\nBiomarker Standardisation Initiative has provided reference\ndefinitions and benchmark values (van Griethuysen et al.,\n\n2017; Zwanenburg et al., 2020). Feature selection is essential\nbecause a small cohort can otherwise be overwhelmed by\nhundreds or thousands of correlated variables. Logistic\nregression, support vector machines, random forests, and\ngradient boosting remain common because they can perform\nwell in limited datasets and allow partial inspection of feature\nimportance.\nDeep learning replaces part of this engineered pipeline with\nconvolutional or transformer based networks that learn image\nrepresentations directly. It may also combine segmentation\nand molecular classification in a single model. This reduces\ndependence on handcrafted descriptors, but it does not\neliminate preprocessing bias. A network may exploit age,\ntumor location, acquisition artifacts, or dataset specific\ncharacteristics that correlate with the label without\nrepresenting tumor biology. Saliency maps are useful for\ninspection, yet they do not prove biological validity.\n\nFigure 1. Proposed workflow for MRI based glioma molecular profiling. Suggested elements: MRI acquisition,\npreprocessing, tumor segmentation, handcrafted radiomics or deep feature extraction, feature selection, model training,\ninternal validation, external validation, calibration, and clinical decision support.\n3. PREDICTION OF MAJOR GLIOMA MOLECULAR\nPROFILES\n3.1 IDH Mutation\nIDH status is the most mature imaging target. IDH mutant\ngliomas often occur in younger patients and show imaging\nphenotypes that differ from IDH wildtype tumors, including\nlocation and growth pattern. Early radiomic studies showed\nthat multiparametric MRI could stratify molecular and\nclinical phenotypes, and subsequent convolutional networks\nreported strong discrimination in multi institutional datasets\n(Kickingereder et al., 2016; Chang et al., 2018). A recent\n\n217\n\nmeta analysis of machine learning radiomics reported a\npooled area under the curve of approximately 0.90, with\nsensitivity and specificity near 0.83 and 0.84, respectively\n(Chen et al., 2024). These results support real preoperative\nvalue, particularly when molecular testing is delayed or tissue\nsampling is constrained.\nEven for IDH, performance is not uniform. Glioma grade,\nMRI sequence selection, inclusion of age and location, and\nvalidation design materially affect results. Models that\ninclude clinical variables may outperform image only\nsystems because age and tumor site carry genuine diagnostic\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\ninformation. That benefit is clinically acceptable, but it\nshould be described as multimodal prediction rather than pure\nimage based inference.\n3.2 1p/19q Codeletion\nComplete 1p/19q codeletion is required for the diagnosis of\noligodendroglioma in an IDH mutant diffuse glioma. Deep\nlearning and texture based studies have reported useful\ndiscrimination from T2 and contrast enhanced MRI,\nincluding early convolutional approaches and later automated\nnetworks (Akkus et al., 2017; Kim et al., 2019; Yogananda et\nal., 2021a). Nevertheless, the target is more difficult than IDH\nbecause codeletion must be considered within the IDH\nmutant population, class sizes are often unbalanced, and\nhistologic or molecular labels may come from different\ntesting platforms. A staged model that first predicts IDH and\nthen evaluates 1p/19q may better reflect the diagnostic\nhierarchy, although error can accumulate across stages.\n3.3 MGMT Promoter Methylation\nMGMT promoter methylation is clinically relevant because it\nis associated with greater benefit from alkylating\nchemotherapy in glioblastoma. MRI based radiomics and\n\ndeep learning studies have reported high internal\nperformance, including a T2 weighted network that combined\ntumor segmentation and methylation prediction (Yogananda\net al., 2021b). However, systematic evaluations show\nsubstantial heterogeneity related to assay method,\nmethylation threshold, tumor definition, image sequence, and\nvalidation strategy (Chen et al., 2022; Leone et al., 2025).\nMGMT prediction is therefore promising as a supportive\nestimate, but current evidence does not justify replacing\nlaboratory testing.\n3.4 Additional Markers and Integrated Classification\nResearch has expanded toward ATRX, TERT promoter\nmutation, EGFR amplification, CDKN2A/B deletion, and\ncombined molecular classes. These targets may benefit from\nmultitask learning because several alterations are biologically\nand diagnostically related. Integrated models can also predict\nthe final WHO category rather than a single marker. The\nappeal is high, but the label space becomes more complex and\nsome classes remain rare. Multicenter datasets with\nstandardized molecular ground truth are therefore more\nimportant than increasingly elaborate architectures.\n\nTable 1. Clinical interpretation of commonly predicted glioma molecular profiles\nTarget\n\nClinical relevance\n\nIDH mutation\n\nDefines major adult diffuse\nMost consistent radiomic and Dataset shift and dependence\nglioma groups and informs\ndeep learning performance\non grade, age, and location\nprognosis\n\n1p/19q codeletion\n\nRequired\nfor\nPromising, especially\noligodendroglioma diagnosis in\nmultiparametric MRI\nIDH mutant tumors\n\nMGMT promoter methylation\n\nPredicts benefit from alkylating Variable but potentially useful Assay heterogeneity and weak\ntherapy in glioblastoma\nas supportive evidence\nexternal reproducibility\n\nATRX,\nTERT,\nCDKN2A/B\n\nRefines\nclassification,\nEarly evidence and growing Rare labels, incomplete testing,\nprognosis,\nand\nbiologic\nmultitask approaches\nlimited multicenter validation\ninterpretation\n\nEGFR,\n\n4. MODEL EVALUATION AND REPRODUCIBILITY\nModel evaluation should extend beyond accuracy.\nDiscrimination should be reported with confidence intervals,\nwhile calibration should show whether predicted probabilities\ncorrespond to observed risk. Sensitivity, specificity, positive\npredictive value, and negative predictive value depend on\nprevalence and may change across clinical settings. Decision\ncurve analysis can estimate whether a model adds net benefit\nat plausible thresholds. External validation must use patients\nfrom a genuinely independent institution or time period, not\na random subdivision of the same dataset.\nReproducibility is weakened by manual segmentation,\ninconsistent MRI preprocessing, feature instability, and\ninformation leakage. Segmentation remains a major source of\nvariance, although automated methods developed through\n\n218\n\nCurrent AI evidence\n\nMain limitation\n\nwith\n\nSmaller\ncohorts,\nclass\nimbalance,\nhierarchical\nlabeling\n\ninitiatives such as the Brain Tumor Segmentation challenge\nhave reduced labor and improved consistency (Menze et al.,\n2015; Bakas et al., 2017). Feature selection, normalization,\nand augmentation must be performed within each training\nfold. If they are conducted before the data split, test\ninformation can leak into model development and inflate\nperformance.\nReporting frameworks provide a practical safeguard. CLAIM\nemphasizes transparent description of datasets, reference\nstandards, model design, evaluation, and failure analysis,\nwhile TRIPOD and PROBAST address prediction model\nreporting and risk of bias (Collins et al., 2015; Mongan et al.,\n2020; Wolff et al., 2019). The 2024 CLAIM update further\nreflects the need for clearer documentation of fairness,\ngeneralizability, and clinical context (Tejani et al., 2024).\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\nTable 2. Minimum requirements for a clinically credible glioma radiogenomics study\nDomain\n\nMinimum expectation\n\nCohort\n\nConsecutive or clearly sampled patients with explicit\nReduces spectrum and selection bias\ninclusion criteria\n\nReference standard\n\nValidated molecular testing with assay and threshold reported Prevents ambiguous or inconsistent labels\n\nImaging\n\nSequence parameters, preprocessing, harmonization, and Allows replication and assessment of\nmissing data described\nscanner effects\n\nSegmentation\n\nMethod, annotator experience, and reproducibility analysis Quantifies a major source of feature\nreported\nvariability\n\nValidation\n\nIndependent external cohort with calibration and confidence Tests\ntransportability\nintervals\nmemorization\n\nTransparency\n\nCode, model details, and preferably deidentified data or test\nSupports verification and safe reuse\nset access\n\n5. CLINICAL TRANSLATION AND FUTURE\nDIRECTIONS\nThe most realistic near term role is decision support before\nsurgery. A calibrated model could suggest the probability of\nan IDH mutant tumor, support operative planning, prioritize\nmolecular tests, or identify regions for targeted biopsy. It may\nalso help when tissue is scant, risky to obtain, or potentially\nunrepresentative of a heterogeneous lesion. The model output\nshould be presented with uncertainty and integrated with age,\nsymptoms, tumor location, and conventional radiologic\ninterpretation.\nSeveral developments may improve translation. First,\nfederated learning can permit multicenter training without\ncentralizing identifiable images. Second, harmonization\nmethods can reduce scanner and protocol effects, although\nthey must be validated without erasing biological signal.\n\nReason\n\nrather\n\nthan\n\nThird, multitask models may jointly segment tumors and\npredict several molecular endpoints. Fourth, prospective\nsilent deployment can reveal calibration drift and workflow\nproblems before predictions influence care. Finally,\nuncertainty estimation and selective prediction can allow a\nmodel to abstain when a case falls outside its training\ndistribution.\nClinical utility will depend less on a small gain in area under\nthe curve than on trustworthy behavior in difficult cases.\nModels should be tested across institutions, demographic\ngroups, tumor grades, and acquisition protocols. They should\nalso be compared with neuroradiologists and with simple\nclinical baselines. A complex network that does not\noutperform age, location, and a few semantic MRI features\nmay have limited practical value.1\n\nFigure 2. Suggested clinical integration of an AI based virtual biopsy. Suggested elements: preoperative MRI, model\nprobability with confidence or abstention flag, neuroradiologist review, multidisciplinary discussion, surgical sampling,\nmolecular laboratory confirmation, and feedback for monitoring model drift.\n\n219\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\n6. CONCLUSION\nRadiomics and machine learning can extract molecularly\nrelevant information from routine glioma MRI, with the\nstrongest evidence currently supporting IDH prediction.\nModels for 1p/19q codeletion, MGMT promoter methylation,\nand additional alterations remain promising but show greater\nvariability across cohorts and methods. The field is moving\nfrom proof of concept toward clinically oriented validation,\nyet tissue based molecular diagnosis remains indispensable.\nProgress will depend on reproducible preprocessing,\nstandardized labels, external validation, calibrated\nprobabilities, transparent reporting, and prospective\nevaluation within real neuro-oncology workflows. Used\ncautiously, artificial intelligence may become a valuable\npreoperative companion that guides sampling and decision\nmaking without overstating the certainty of an imaging\nderived molecular profile.\nREFERENCES\n1. Akkus, Z., Ali, I., Sedlar, J., Kline, T. L., Agrawal,\nJ. P., Parney, I. F., Giannini, C., & Erickson, B. J.\n(2017). Predicting 1p/19q chromosomal deletion of\nlow-grade gliomas from MR images using deep\nlearning. Journal of Digital Imaging, 30(4), 469–\n476.\n2. Al-Rahbi, A., et al. (2024). Uses of artificial\nintelligence in glioma: A systematic review. Sultan\nQaboos University Medical Journal, 24, 3–18.\n3. Bakas, S., Akbari, H., Sotiras, A., Bilello, M.,\nRozycki, M., Kirby, J. S., Freymann, J. B., Farahani,\nK., & Davatzikos, C. (2017). Advancing The Cancer\nGenome Atlas glioma MRI collections with expert\nsegmentation labels and radiomic features.\nScientific Data, 4, 170117.\n4. Chang, K., Bai, H. X., Zhou, H., Su, C., Bi, W. L.,\nAgbodza, E., Kavouridis, V. K., Senders, J. T.,\nBoaro, A., Beers, A., Zhang, B., Capellini, A., Liao,\nW., Shen, Q., Li, X., Xiao, B., Cryan, J.,\nRamkissoon, S., Ramkissoon, L., ... Huang, R. Y.\n(2018). Residual convolutional neural network for\nthe determination of IDH status in low and high\ngrade gliomas from MR imaging. Clinical Cancer\nResearch, 24(5), 1073–1081.\n5. Chen, S., et al. (2022). Predicting MGMT promoter\nmethylation in diffuse gliomas using deep learning\nwith MRI: A systematic review and meta-analysis.\nEuropean Radiology, 32, 2496–2508.\n6. Chen, X., et al. (2024). Diagnostic accuracy of\nmachine learning based radiomics for prediction of\nIDH mutation in glioma: A systematic review and\nmeta-analysis. Frontiers in Oncology, 14, 1376228.\n7. Collins, G. S., Reitsma, J. B., Altman, D. G., &\nMoons, K. G. M. (2015). Transparent reporting of a\nmultivariable prediction model for individual\n\n220\n\nprognosis or diagnosis: The TRIPOD statement.\nAnnals of Internal Medicine, 162(1), 55–63.\n8. Fan, H., et al. (2024). Artificial intelligence based\nMRI radiomics and radiogenomics in glioma.\nCancer Imaging, 24, 37.\n9. Kawaguchi, R. K., et al. (2021). Assessing versatile\nmachine learning models for glioma radiogenomic\nstudies across hospitals. Cancers, 13(14), 3611.\n10. Kickingereder, P., et al. (2016). Radiomic profiling\nof glioblastoma: Identifying an imaging predictor of\npatient survival with improved performance over\nestablished clinical and radiologic risk models.\nRadiology, 280(3), 880–889.\n11. Kim, D., et al. (2019). Prediction of 1p/19q\ncodeletion in diffuse glioma patients using\npreoperative multiparametric magnetic resonance\nimaging. European Radiology, 29, 6188–6198.\n12. Lambin, P., Leijenaar, R. T. H., Deist, T. M.,\nPeerlings, J., de Jong, E. E. C., van Timmeren, J.,\nSanduleanu, S., Larue, R. T. H. M., Even, A. J. G.,\nJochems, A., van Wijk, Y., Woodruff, H., van Soest,\nJ., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker,\nA., Mottaghy, F. M., Wildberger, J. E., & Walsh, S.\n(2017). Radiomics: The bridge between medical\nimaging and personalized medicine. Nature\nReviews Clinical Oncology, 14(12), 749–762.\n13. Leone, A., et al. (2025). Virtual biopsy for\nprediction of MGMT promoter methylation status in\ngliomas: A systematic review of radiomics and deep\nlearning. Diagnostics, 15(3), 251.\n14. Louis, D. N., Perry, A., Wesseling, P., Brat, D. J.,\nCree, I. A., Figarella-Branger, D., Hawkins, C., Ng,\nH. K., Pfister, S. M., Reifenberger, G., Soffietti, R.,\nvon Deimling, A., & Ellison, D. W. (2021). The\n2021 WHO classification of tumors of the central\nnervous system: A summary. Neuro-Oncology,\n23(8), 1231–1251.\n15. Menze, B. H., et al. (2015). The multimodal brain\ntumor image segmentation benchmark. IEEE\nTransactions on Medical Imaging, 34(10), 1993–\n2024.\n16. Mongan, J., Moy, L., & Kahn, C. E., Jr. (2020).\nChecklist for artificial intelligence in medical\nimaging: A guide for authors and reviewers.\nRadiology: Artificial Intelligence, 2(2), e200029.\n17. Nayak, S. S., et al. (2024). Quality assessment of\nMRI radiomics based machine learning studies for\nglioma classification: A systematic review.\nDiagnostics, 14, 2707.\n18. Singh, G., Manjila, S., Sakla, N., True, A., Wardeh,\nA. H., Beig, N., Vaysberg, A., Matthews, J.,\nPrasanna, P., & Spektor, V. (2021). Radiomics and\nradiogenomics in gliomas: A contemporary update.\nBritish Journal of Cancer, 125, 641–657.\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine\nLearning for Predicting Glioma Molecular Profiles\n19. Tejani, A. S., et al. (2024). Checklist for artificial\nintelligence in medical imaging: 2024 update.\nRadiology: Artificial Intelligence, 6(4), e240300.\n20. van Griethuysen, J. J. M., Fedorov, A., Parmar, C.,\nHosny, A., Aucoin, N., Narayan, V., Beets-Tan, R.\nG. H., Fillion-Robin, J. C., Pieper, S., & Aerts, H. J.\nW. L. (2017). Computational radiomics system to\ndecode the radiographic phenotype. Cancer\nResearch, 77(21), e104–e107.\n21. WHO Classification of Tumours Editorial Board.\n(2021). Central nervous system tumours (5th ed.,\nVol. 6). International Agency for Research on\nCancer.\n22. Wolff, R. F., Moons, K. G. M., Riley, R. D.,\nWhiting, P. F., Westwood, M., Collins, G. S.,\nReitsma, J. B., Kleijnen, J., & Mallett, S. (2019).\nPROBAST: A tool to assess the risk of bias and\napplicability of prediction model studies. Annals of\nInternal Medicine, 170(1), 51–58.\n23. Yogananda, C. G. B., et al. (2021a). A novel fully\nautomated MRI based deep learning method for\nclassification of 1p/19q codeletion status in brain\ngliomas. Neuro-Oncology Advances, 3(1), vdab004.\n24. Yogananda, C. G. B., et al. (2021b). MRI based deep\nlearning method for determining glioma MGMT\npromoter methylation status. American Journal of\nNeuroradiology, 42(5), 845–852.\n25. Zwanenburg, A., Vallières, M., Abdalah, M. A.,\nAerts, H. J. W. L., Andrearczyk, V., Apte, A.,\nAshrafinia, S., Bakas, S., Beukinga, R. J., Boellaard,\nR., Bogowicz, M., Boldrini, L., Buvat, I., Cook, G.\nJ. R., Davatzikos, C., Depeursinge, A., Desseroit, M.\nC., Dinapoli, N., Dinh, C. V., ... Löck, S. (2020). The\nImage Biomarker Standardisation Initiative:\nStandardized quantitative radiomics for high\nthroughput image based phenotyping. Radiology,\n295(2), 328–338.\n\n221\n\nAvailable at: https://journalofmedical.org/\n\n\f"
+}

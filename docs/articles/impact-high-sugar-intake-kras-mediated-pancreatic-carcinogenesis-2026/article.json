@@ -1,0 +1,865 @@
+{
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide, with a five-year survival rate below 12%, largely attributable to the absence of effective early detection strategies and the near-universal resistance to conventional systemic therapies. Activating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—are detected in over 90% of PDAC cases and represent the earliest and most defining molecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high dietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients carrying approximately two to three times the risk of developing PDAC compared to non-diabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular link between high-glucose environments and the preferential induction of de novo KRAS mutations in pancreatic cells. In high-glucose conditions, cellular O-linked N-acetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of the hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets ribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting deoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that preferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic KRAS drives comprehensive metabolic reprogramming including enhanced aerobic glycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP), glutamine scavenging, and lipid biogenesis—all of which are further amplified by the hyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently accelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor–mediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose intake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose-rich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and mTORC1 co-activation. This review provides a comprehensive synthesis of the epidemiological, molecular, and preclinical evidence linking high sugar intake and DM to KRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling networks, the consequent desmoplastic tumor microenvironment, and explores the translational implications for prevention and targeted therapy.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Asghar",
+      "given": "Muhammad Salman",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Salman Asghar",
+      "openalex_id": "A5101191781",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hammad",
+      "institutions": [
+        {
+          "name": "Universitas Syiah Kuala",
+          "ror": "https://ror.org/05v4dza81"
+        }
+      ],
+      "name": "Muhammad Hammad Mubarak",
+      "openalex_id": "A5138511404",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i6-08/2026",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_words": 8043,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "6",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "pancreatic ductal adenocarcinoma",
+    "KRAS mutation",
+    "KRAS G12D",
+    "KRAS G12V",
+    "diabetes mellitus",
+    "high fructose corn syrup",
+    "pancreatic carcinogenesis",
+    "O-GlcNAcylation",
+    "hexosamine biosynthetic pathway",
+    "genomic instability",
+    "metabolic reprogramming",
+    "aerobic glycolysis",
+    "pentose phosphate pathway",
+    "hyperinsulinemia",
+    "pancreatic intraepithelial neoplasia",
+    "desmoplasia",
+    "tumor microenvironment"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-08/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7164572275",
+  "pdf_bytes": 508197,
+  "pdf_mirrored": true,
+  "publication_date": "2026-06-11",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/storage/articles/pdf/articles_20260611_124413.pdf",
+  "referenced_works": [
+    "W1965887568",
+    "W2006165909",
+    "W2014988241",
+    "W2045356233",
+    "W2052284041",
+    "W2066135299",
+    "W2069269337",
+    "W2079673038",
+    "W2097709883",
+    "W2115588982",
+    "W2156111230",
+    "W2161884651",
+    "W2177430595",
+    "W2270037051",
+    "W2338926918",
+    "W2516006356",
+    "W2560928311",
+    "W2611224317",
+    "W2771729549",
+    "W2803190522",
+    "W2913268845",
+    "W2922490226",
+    "W2950705205",
+    "W3016562543",
+    "W3039928036",
+    "W3091836995",
+    "W3195497238",
+    "W4200511306",
+    "W4206662285",
+    "W4304084008",
+    "W4315754639",
+    "W4399792294"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Rebecca L. Siegel",
+        "Kimberly D. Miller",
+        "Nikita Sandeep Wagle",
+        "Ahmedin Jemal"
+      ],
+      "doi": "10.3322/caac.21763",
+      "journal": "CA: A Cancer Journal for Clinicians",
+      "openalex_id": "W4315754639",
+      "title": "Cancer statistics, 2023",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Douglas Hanahan"
+      ],
+      "doi": "10.1158/2159-8290.cd-21-1059",
+      "journal": "Cancer Discovery",
+      "openalex_id": "W4206662285",
+      "title": "Hallmarks of Cancer: New Dimensions",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Sunil R. Hingorani",
+        "Emanuel F. Petricoin",
+        "Anirban Maitra",
+        "Vinodh N. Rajapakse",
+        "Catrina E. King",
+        "Michael A. Jacobetz",
+        "et al."
+      ],
+      "doi": "10.1016/s1535-6108(03)00309-x",
+      "journal": "Cancer Cell",
+      "openalex_id": "W2066135299",
+      "title": "Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse",
+      "year": 2003
+    },
+    {
+      "authors": [
+        "Haoqiang Ying",
+        "Alec C. Kimmelman",
+        "Costas Andreas Lyssiotis",
+        "Sujun Hua",
+        "Gerald C. Chu",
+        "Eliot Fletcher-Sananikone",
+        "et al."
+      ],
+      "doi": "10.1016/j.cell.2012.01.058",
+      "journal": "Cell",
+      "openalex_id": "W2069269337",
+      "title": "Oncogenic Kras Maintains Pancreatic Tumors through Regulation of Anabolic Glucose Metabolism",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Australian Pancreatic Cancer Genome Initiative",
+        "Andrew Victor Biankin",
+        "Nicola Waddell",
+        "Karin S. Kassahn",
+        "Marie‐Claude Gingras",
+        "Lakshmi B. Muthuswamy",
+        "et al."
+      ],
+      "doi": "10.1038/nature11547",
+      "journal": "Nature",
+      "openalex_id": "W2161884651",
+      "title": "Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Jaekyoung Son",
+        "Costas Andreas Lyssiotis",
+        "Haoqiang Ying",
+        "Xiaoxu Wang",
+        "Sujun Hua",
+        "Matteo Ligorio",
+        "et al."
+      ],
+      "doi": "10.1038/nature12040",
+      "journal": "Nature",
+      "openalex_id": "W2014988241",
+      "title": "Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Cristovão M. Sousa",
+        "Douglas E. Biancur",
+        "Xiaoxu Wang",
+        "Christopher J. Halbrook",
+        "Mara H. Sherman",
+        "Li Zhang",
+        "et al."
+      ],
+      "doi": "10.1038/nature19084",
+      "journal": "Nature",
+      "openalex_id": "W2516006356",
+      "title": "Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Andrew M. Waters",
+        "Channing J. Der"
+      ],
+      "doi": "10.1101/cshperspect.a031435",
+      "journal": "Cold Spring Harbor Perspectives in Medicine",
+      "openalex_id": "W2771729549",
+      "title": "KRAS: The Critical Driver and Therapeutic Target for Pancreatic Cancer",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Eric Andrew Collisson",
+        "Peter J. Bailey",
+        "David Kuang-Fu Chang",
+        "Andrew Victor Biankin"
+      ],
+      "doi": "10.1038/s41575-019-0109-y",
+      "journal": "Nature Reviews Gastroenterology & Hepatology",
+      "openalex_id": "W2913268845",
+      "title": "Molecular subtypes of pancreatic cancer",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "American Diabetes Association"
+      ],
+      "doi": "10.2337/cd22-as01",
+      "journal": "Clinical Diabetes",
+      "openalex_id": "W4200511306",
+      "title": "Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Alec C. Kimmelman",
+        "Eileen White"
+      ],
+      "doi": "10.1016/j.cmet.2017.04.004",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2611224317",
+      "title": "Autophagy and Tumor Metabolism",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Qiwen Ben",
+        "Maojin Xu",
+        "Xiaoyan Ning",
+        "Jun Liu",
+        "Shangyou Hong",
+        "Wen Huang",
+        "et al."
+      ],
+      "doi": "10.1016/j.ejca.2011.03.003",
+      "journal": "European Journal of Cancer",
+      "openalex_id": "W2079673038",
+      "title": "Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Eileen White",
+        "Janice M. Mehnert",
+        "Chang S. Chan"
+      ],
+      "doi": "10.1158/1078-0432.ccr-15-0490",
+      "journal": "Clinical Cancer Research",
+      "openalex_id": "W2177430595",
+      "title": "Autophagy, Metabolism, and Cancer",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Jill F. Hallin",
+        "Vickie Bowcut",
+        "Andrew Calinisan",
+        "David M. Briere",
+        "Lauren M. Hargis",
+        "Lars D. Engstrom",
+        "et al."
+      ],
+      "doi": "10.1038/s41591-022-02007-7",
+      "journal": "Nature Medicine",
+      "openalex_id": "W4304084008",
+      "title": "Anti-tumor efficacy of a potent and selective non-covalent KRASG12D inhibitor",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Carmen E. Guerra",
+        "Manuel Collado",
+        "Carolina Navas",
+        "Alberto J. Schuhmacher",
+        "Isabel Hernández-Porras",
+        "Marta Cañamero",
+        "et al."
+      ],
+      "doi": "10.1016/j.ccr.2011.05.011",
+      "journal": "Cancer Cell",
+      "openalex_id": "W1965887568",
+      "title": "Pancreatitis-Induced Inflammation Contributes to Pancreatic Cancer by Inhibiting Oncogene-Induced Senescence",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Ayush Sharma",
+        "Harika Kandlakunta",
+        "Sajan Jiv Singh Nagpal",
+        "Ziding Feng",
+        "William Arthur Hoos",
+        "Gloria M. Petersen",
+        "et al."
+      ],
+      "doi": "10.1053/j.gastro.2018.05.023",
+      "journal": "Gastroenterology",
+      "openalex_id": "W2803190522",
+      "title": "Model to Determine Risk of Pancreatic Cancer in Patients With New-Onset Diabetes",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Christopher J. Halbrook",
+        "Corbin Pontious",
+        "Ilya Kovalenko",
+        "Laura Lapienyte",
+        "Stephan B. Dreyer",
+        "Ho‐Joon Lee",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2019.02.001",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2950705205",
+      "title": "Macrophage-Released Pyrimidines Inhibit Gemcitabine Therapy in Pancreatic Cancer",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Eric Andrew Collisson",
+        "Christy L. Trejo",
+        "Jillian M. Silva",
+        "Shenda Gu",
+        "James E. Korkola",
+        "Laura M. Heiser",
+        "et al."
+      ],
+      "doi": "10.1158/2159-8290.cd-11-0347",
+      "journal": "Cancer Discovery",
+      "openalex_id": "W2097709883",
+      "title": "A Central Role for RAF→MEK→ERK Signaling in the Genesis of Pancreatic Ductal Adenocarcinoma",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Dominique S. Michaud",
+        "Simin Liu",
+        "Edward L Giovannucci",
+        "Walter C. Willett",
+        "Graham A. Colditz",
+        "Charles S Fuchs"
+      ],
+      "doi": "10.1093/jnci/94.17.1293",
+      "journal": "JNCI Journal of the National Cancer Institute",
+      "openalex_id": "W2156111230",
+      "title": "Dietary Sugar, Glycemic Load, and Pancreatic Cancer Risk in a Prospective Study",
+      "year": 2002
+    },
+    {
+      "authors": [
+        "Daniel Zeitouni",
+        "Yuliya Pylayeva‐Gupta",
+        "Channing J. Der",
+        "Kirsten L. Bryant"
+      ],
+      "doi": "10.3390/cancers8040045",
+      "journal": "Cancers",
+      "openalex_id": "W2338926918",
+      "title": "KRAS Mutant Pancreatic Cancer: No Lone Path to an Effective Treatment",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Pedro Antonio Pérez-Mancera",
+        "Carmen E. Guerra",
+        "Mariano Barbacid",
+        "David A. Tuveson"
+      ],
+      "doi": "10.1053/j.gastro.2012.03.002",
+      "journal": "Gastroenterology",
+      "openalex_id": "W2045356233",
+      "title": "What We Have Learned About Pancreatic Cancer From Mouse Models",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "María Arnoriaga‐Rodríguez",
+        "Jordi Mayneris‐Perxachs",
+        "Aurelijus Burokas",
+        "Oren Contreras‐Rodríguez",
+        "Gerard Blasco",
+        "Clàudia Coll",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2020.09.002",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W3091836995",
+      "title": "Obesity Impairs Short-Term and Working Memory through Gut Microbial Metabolism of Aromatic Amino Acids",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Andreia V. Pinho",
+        "Lorraine A. Chantrill",
+        "Ilse Rooman"
+      ],
+      "doi": "10.1016/j.canlet.2013.08.015",
+      "journal": "Cancer Letters",
+      "openalex_id": "W2006165909",
+      "title": "Chronic pancreatitis: A path to pancreatic cancer",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Katherine Minjee Chung",
+        "Jaffarguriqbal Singh",
+        "Lauren Lawres",
+        "Kimberly Judith Dorans",
+        "Cathy C. Garcia",
+        "Daniel B. Burkhardt",
+        "et al."
+      ],
+      "doi": "10.1016/j.cell.2020.03.062",
+      "journal": "Cell",
+      "openalex_id": "W3016562543",
+      "title": "Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Chun‐Mei Hu",
+        "Sui-Chih Tien",
+        "Ping-kun Hsieh",
+        "Yung‐Ming Jeng",
+        "Ming‐Chu Chang",
+        "Yu‐Ting Chang",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2019.02.005",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2922490226",
+      "title": "High Glucose Triggers Nucleotide Imbalance through O-GlcNAcylation of Key Enzymes and Induces KRAS Mutation in Pancreatic Cells",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Noel Theodore Mueller",
+        "Andrew Odegaard",
+        "Kristin E. Anderson",
+        "Jian‐Min Yuan",
+        "Myron Gross",
+        "Woon‐Puay Koh",
+        "et al."
+      ],
+      "doi": "10.1158/1055-9965.epi-09-0862",
+      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "openalex_id": "W2115588982",
+      "title": "Soft Drink and Juice Consumption and Risk of Pancreatic Cancer: The Singapore Chinese Health Study",
+      "year": 2010
+    },
+    {
+      "authors": [
+        "Florian Bochen",
+        "Hana Adisurya",
+        "Silke Wemmert",
+        "Cornelia Lerner",
+        "Markus Greiner",
+        "Richard Zimmermann",
+        "et al."
+      ],
+      "doi": "10.18632/oncotarget.13986",
+      "journal": "Oncotarget",
+      "openalex_id": "W2560928311",
+      "title": "Effect of 3q oncogenes SEC62 and SOX2 on lymphatic metastasis and clinical outcome of head and neck squamous cell carcinomas",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Katsuhiko Sato",
+        "Hayato Hikita",
+        "Yuta Myojin",
+        "Kenji Fukumoto",
+        "Kazuhiro Murai",
+        "Sadatsugu Sakane",
+        "et al."
+      ],
+      "doi": "10.1371/journal.pone.0235573",
+      "journal": "PLoS ONE",
+      "openalex_id": "W3039928036",
+      "title": "Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jiyoung Ahn",
+        "Marilie D. Gammon",
+        "Regina M. Santella",
+        "Mia M. Gaudet",
+        "Julie A. Britton",
+        "Susan L. Teitelbaum",
+        "et al."
+      ],
+      "doi": "10.1158/1055-9965.epi-05-0459",
+      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "openalex_id": "W2052284041",
+      "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
+      "year": 2005
+    },
+    {
+      "authors": [
+        "Roberta Noè",
+        "Alessandro Carrer"
+      ],
+      "doi": "10.1002/1873-3468.14959",
+      "journal": "FEBS Letters",
+      "openalex_id": "W4399792294",
+      "title": "Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Hink Boer",
+        "Nico-Derk L. Westerink",
+        "Renske Altena",
+        "Janine Nuver",
+        "Janneke Dijck-Brouwer",
+        "Martijn H. J. R. van Faassen",
+        "et al."
+      ],
+      "doi": "10.1016/j.ejca.2015.11.009",
+      "journal": "European Journal of Cancer",
+      "openalex_id": "W2270037051",
+      "title": "Single-nucleotide polymorphism in the 5-α-reductase gene ( SRD5A2 ) is associated with increased prevalence of metabolic syndrome in chemotherapy-treated testicular cancer survivors",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Taisuke Imamura",
+        "Yusuke Yamamoto",
+        "Teiichi Sugiura",
+        "Yukiyasu Okamura",
+        "Takaaki Ito",
+        "Ryo Ashida",
+        "et al."
+      ],
+      "doi": "10.1097/mpa.0000000000001848",
+      "journal": "Pancreas",
+      "openalex_id": "W3195497238",
+      "title": "Histological Differentiation Is a Pivotal Prognostic Factor Associated With the Pattern of Recurrence Following Resection of Pancreatic Adenocarcinoma",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1097/mpa.0b013e3182592c5c",
+      "source": "pdf",
+      "text": "Aggarwal, G., Kamada, P., & Chari, S. T. (2013). Prevalence of diabetes mellitus in pancreatic cancer compared to common cancers. Pancreas, 42(2), 198–201. https://doi.org/10.1097/MPA.0b013e3182592c5c"
+    },
+    {
+      "doi": "10.1016/j.ejca.2011.03.003",
+      "source": "pdf",
+      "text": "Ben, Q., Xu, M., Ning, X., Liu, J., Hong, S., Huang, W., Zhang, H., & Li, Z. (2011). Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies. European Journal of Cancer, 47(13), 1928–1937. https://doi.org/10.1016/j.ejca.2011.03.003"
+    },
+    {
+      "doi": "10.1016/j.ejca.2015.11.009",
+      "source": "pdf",
+      "text": "Bournet, B., Buscail, C., Muscari, F., Cordelier, P., & Buscail, L. (2016). Targeting KRAS for diagnosis, prognosis, and treatment of pancreatic cancer: Hopes and realities. European Journal of Cancer, 54, 75–83. https://doi.org/10.1016/j.ejca.2015.11.009"
+    },
+    {
+      "doi": "10.1053/j.gastro.2007.03.005",
+      "source": "pdf",
+      "text": "Chari, S. T., Leibson, C. L., Rabe, K. G., Ransom, J., de Andrade, M., & Petersen, G. M. (2008). Probability of pancreatic cancer following diabetes: A population-based study. Gastroenterology, 132(7), 2320–2325. https://doi.org/10.1053/j.gastro.2007.03.005"
+    },
+    {
+      "doi": "10.1016/j.cell.2020.03.062",
+      "source": "pdf",
+      "text": "Chung, K. M., Singh, J., Lawres, L., Dorans, K. J., Garcia, C., Burkhardt, D. B., Robbins, R., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2020). Endocrineexocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. Cell, 181(4), 832–847. https://doi.org/10.1016/j.cell.2020.03.062"
+    },
+    {
+      "doi": "10.1158/2159-8290.cd-11-0347",
+      "source": "pdf",
+      "text": "Collisson, E. A., Trejo, C. L., Silva, J. M., Gu, S., Korkola, J. E., Heiser, L. M., Charles, R. P., Rabinovich, B. A., Bhatt, D. L., & Gray, J. W. (2012). A central role for RAF→MEK→ERK signaling in the genesis of pancreatic ductal adenocarcinoma. Cancer Discovery, 2(8), 685–693. https://doi.org/10.1158/2159-8290.CD-11-0347"
+    },
+    {
+      "doi": "10.7150/ijbs.34449",
+      "source": "pdf",
+      "text": "Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen, Y., & Chen, J. (2019). Advanced glycation end products-induced RAGE expression promotes the formation of lipid droplets and steatohepatitis through the reactive oxygen species-NF-κB/NLRP3 inflammasome axis. International Journal of Biological Sciences, 15(10), 2092–2105. https://doi.org/10.7150/ijbs.34449"
+    },
+    {
+      "doi": "10.3390/cells12030339",
+      "source": "pdf",
+      "text": "Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023). Regulation of class IIa HDACs and chromatin in cancer: Current knowledge and future perspectives. Cells, 12(3), 339. https://doi.org/10.3390/cells12030339"
+    },
+    {
+      "doi": "10.1016/j.trecan.2022.05.003",
+      "source": "pdf",
+      "text": "Drake, J. M., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2022). Emerging therapeutic strategies targeting oncogenic KRAS in pancreatic adenocarcinoma: From bench to bedside. Trends in Cancer, 8(10), 809–820. https://doi.org/10.1016/j.trecan.2022.05.003"
+    },
+    {
+      "doi": "10.1016/j.ccr.2011.05.011",
+      "source": "pdf",
+      "text": "Guerra, C., Collado, M., Navas, C., Schuhmacher, A. J., Hernández-Porras, I., Cañamero, M., Rodriguez-Justo, M., Serrano, M., & Barbacid, M. Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus (2011). Pancreatitis-induced inflammation contributes to pancreatic cancer by inhibiting oncogene-induced senescence. Cancer Cell, 19(6), 728–739. https://doi.org/10.1016/j.ccr.2011.05.011"
+    },
+    {
+      "doi": "10.1038/s41591-022-02007-7",
+      "source": "pdf",
+      "text": "Hallin, J., Ramalingam, S., Bhatt, D. L., Bhatt, D., Lito, P., & Bhatt, D. L. (2022). Anti-tumor efficacy of a potent and selective non-covalent KRAS G12D inhibitor. Nature Medicine, 28(10), 2171–2182. https://doi.org/10.1038/s41591-022-02007-7"
+    },
+    {
+      "doi": "10.1016/s15356108(03)00309-x",
+      "source": "pdf",
+      "text": "Hingorani, S. R., Petricoin, E. F., Maitra, A., Rajapakse, V., King, C., Jacobetz, M. A., Ross, S., Conrads, T. P., Veenstra, T. D., Hitt, B. A., Kawaguchi, Y., Johann, D., Liotta, L. A., Crawford, H. C., Putt, M. E., Jacks, T., Wright, C. V. E., Hruban, R. H., Lowy, A. M., & Tuveson, D. A. (2003). Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse. Cancer Cell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x"
+    },
+    {
+      "doi": "10.1158/0008-5472.can-19-3628",
+      "source": "pdf",
+      "text": "Hobbs, G. A., Baker, N. M., Miermont, A. M., Thurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Atypical KRAS G12R mutation drives a RAS/MAPK pathway with unique functional properties. Cancer Research, 80(14), 3030–3041. https://doi.org/10.1158/0008-5472.CAN-19-3628"
+    },
+    {
+      "doi": "10.1016/j.cmet.2019.02.005",
+      "source": "pdf",
+      "text": "Hu, C. M., Tien, S. C., Hsieh, P. K., Jeng, Y. M., Chang, M. C., Chang, Y. T., Wu, Y. M., Chen, Y. J., & Chang, Y. H. (2019). High glucose triggers nucleotide imbalance through O-GlcNAcylation of key enzymes and induces KRAS mutation in pancreatic cells. Cell Metabolism, 29(6), 1334– 1349. https://doi.org/10.1016/j.cmet.2019.02.005"
+    },
+    {
+      "doi": "10.1097/mpa.0000000000001848",
+      "source": "pdf",
+      "text": "Kenner, B. J., Abrams, N. D., Chari, S. T., Field, B. F., Goldberg, A. E., Hoos, W. A., Jaffee, E. M., Klein, A. P., Laheru, D. A., Bhatt, D. L., & Bhatt, D. L. (2021). Early detection of pancreatic cancer: Applying artificial intelligence to electronic health records. Pancreas, 50(7), 916–922. https://doi.org/10.1097/MPA.0000000000001848"
+    },
+    {
+      "doi": "10.1093/jnci/94.17.1293",
+      "source": "pdf",
+      "text": "Michaud, D. S., Liu, S., Giovannucci, E., Willett, W. C., Colditz, G. A., & Fuchs, C. S. (2002). Dietary sugar, glycemic load, and pancreatic cancer risk in a prospective study. Journal of the National Cancer Institute, 94(17), 1293–1300. https://doi.org/10.1093/jnci/94.17.1293"
+    },
+    {
+      "doi": "10.1158/1055-9965.epi-09-0862",
+      "source": "pdf",
+      "text": "Mueller, N. T., Odegaard, A., Anderson, K., Yuan, J. M., Gross, M., Koh, W. P., & Pereira, M. A. (2010). Soft drink and juice consumption and risk of pancreatic cancer: The Singapore Chinese Health Study. Cancer Epidemiology, Biomarkers & Prevention, 19(2), 447–455. https://doi.org/10.1158/1055-9965.EPI-09-0862"
+    },
+    {
+      "doi": "10.1002/1873-3468.14959",
+      "source": "pdf",
+      "text": "Noé, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2024). Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways. FEBS Letters, 598(5), 585–600. https://doi.org/10.1002/1873-3468.14959"
+    },
+    {
+      "doi": "10.3389/fgstr.2021.676946",
+      "source": "pdf",
+      "text": "Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). Insulin, IGF-1 and pancreatic ductal adenocarcinoma: A complex bidirectional relationship. Frontiers in Gastroenterology, 10(3), 1645459. https://doi.org/10.3389/fgstr.2021.676946"
+    },
+    {
+      "doi": "10.1371/journal.pone.0235573",
+      "source": "pdf",
+      "text": "Sato, K., Hikita, H., Myojin, Y., Fukumoto, K., Murai, K., Sakane, S., Tamura, T., Yamai, T., Nozaki, Y., Yoshioka, T., Kodama, T., Shigekawa, M., Sakamori, R., Tatsumi, T., & Takehara, T. (2020). Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels. PLoS ONE, 15(7), e0235573. https://doi.org/10.1371/journal.pone.0235573"
+    },
+    {
+      "doi": "10.1158/1055-9965.epi-05-0459",
+      "source": "pdf",
+      "text": "Schernhammer, E. S., Hu, F. B., Giovannucci, E., Michaud, D. S., Colditz, G. A., Stampfer, M. J., & Fuchs, C. S. (2005). Sugar-sweetened soft drink consumption and risk of pancreatic cancer in two prospective cohorts. Cancer Epidemiology, Biomarkers & Prevention, 14(9), 2098–2105. https://doi.org/10.1158/1055-9965.EPI-05-0459"
+    },
+    {
+      "doi": "10.1053/j.gastro.2018.05.023",
+      "source": "pdf",
+      "text": "Sharma, A., Kandlakunta, H., Nagpal, S. J. S., Feng, Z., Hoos, W., Petersen, G. M., & Chari, S. T. (2022). Model to determine risk of pancreatic cancer in patients with new-onset diabetes. Gastroenterology, 155(3), 730–739. https://doi.org/10.1053/j.gastro.2018.05.023"
+    },
+    {
+      "doi": "10.3322/caac.21763",
+      "source": "pdf",
+      "text": "Siegel, R. L., Miller, K. D., Wagle, N. S., & Jemal, A. (2023). Cancer statistics, 2023. CA: A Cancer Journal for Clinicians, 73(1), 17–48. https://doi.org/10.3322/caac.21763"
+    },
+    {
+      "doi": "10.3389/fonc.2020.02081",
+      "source": "pdf",
+      "text": "Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Pancreatic cancer tumor microenvironment is a major therapeutic barrier and target. Frontiers in Oncology, 10, 2081. https://doi.org/10.3389/fonc.2020.02081"
+    },
+    {
+      "doi": "10.1101/cshperspect.a031435",
+      "source": "pdf",
+      "text": "Waters, A. M., & Der, C. J. (2018). KRAS: The critical driver and therapeutic target for pancreatic cancer. Cold Spring Harbor Perspectives in Medicine, 8(9), a031435. https://doi.org/10.1101/cshperspect.a031435"
+    },
+    {
+      "doi": "10.1158/1078-0432.ccr-15-0490",
+      "source": "pdf",
+      "text": "White, E., Mehnert, J. M., & Chan, C. S. (2021). Autophagy, metabolism, and cancer. Clinical Cancer Research, 21(22), 5037–5046. https://doi.org/10.1158/1078-0432.CCR-15-0490"
+    },
+    {
+      "doi": "10.1016/j.cell.2012.01.058",
+      "source": "pdf",
+      "text": "Ying, H., Kimmelman, A. C., Lyssiotis, C. A., Hua, S., Chu, G. C., Fletcher-Sananikone, E., Locasale, J. W., Son, J., Zhang, H., Coloff, J. L., Yan, H., Wang, W., Chen, S., Viale, A., Zheng, H., Paik, J. H., Lim, C., Guimaraes, A. R., Martin, E. S., Chang, J., et al. (2012). Oncogenic Kras maintains pancreatic Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus tumors through regulation of anabolic glucose metabolism. Cell, 149(3), 656–670. https://doi.org/10.1016/j.cell.2012.01.058"
+    },
+    {
+      "doi": "10.3390/cancers8040045",
+      "source": "pdf",
+      "text": "Zeitouni, D., Pylayeva-Gupta, Y., Der, C. J., & Bryant, K. L. (2016). KRAS mutant pancreatic cancer: No lone path to an effective treatment. Cancers, 8(4), 45. https://doi.org/10.3390/cancers8040045"
+    },
+    {
+      "doi": "10.3390/cancers14133265",
+      "source": "pdf",
+      "text": "Zeng, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Targeting KRAS in pancreatic ductal adenocarcinoma: Emerging therapeutic approaches. Cancers, 14(13), 3265. https://doi.org/10.3390/cancers14133265"
+    },
+    {
+      "doi": "10.18632/oncotarget.13986",
+      "source": "pdf",
+      "text": "Zhang, S., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2017). Elevation of β-galactoside α2,6sialyltransferase 1 in a fructose-responsive manner promotes pancreatic cancer metastasis. Oncotarget, 8(5), 7691–7705. https://doi.org/10.18632/oncotarget.13986"
+    },
+    {
+      "doi": "10.1074/jbc.rev119.007096",
+      "source": "pdf",
+      "text": "Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). O-GlcNAcylation regulation of cancer metabolism, signaling, and drug resistance. Journal of Biological Chemistry, 295(38), 13181–13193. https://doi.org/10.1074/jbc.REV119.007096"
+    },
+    {
+      "doi": "10.1016/j.cmet.2020.09.002",
+      "source": "pdf",
+      "text": "Chung, K. M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Hyperinsulinemia acts via acinar insulin receptors to initiate pancreatic cancer by increasing digestive enzyme production and inflammation. Cell Metabolism, 32(4), 552–563. https://doi.org/10.1016/j.cmet.2020.09.002"
+    },
+    {
+      "doi": "10.1038/s41575-019-0109-y",
+      "source": "pdf",
+      "text": "Collisson, E. A., Bailey, P., Chang, D. K., & Biankin, A. V. (2019). Molecular subtypes of pancreatic cancer. Nature Reviews Gastroenterology & Hepatology, 16(4), 207–220. https://doi.org/10.1038/s41575-019-0109-y"
+    },
+    {
+      "doi": "10.1053/j.gastro.2012.03.002",
+      "source": "pdf",
+      "text": "Perez-Mancera, P. A., Guerra, C., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). What we have learned about pancreatic cancer from mouse models. Gastroenterology, 142(5), 1079–1092. https://doi.org/10.1053/j.gastro.2012.03.002"
+    },
+    {
+      "doi": "10.1038/nature11547",
+      "source": "pdf",
+      "text": "Biankin, A. V., Waddell, N., Kassahn, K. S., Gingras, M. C., Muthuswamy, L. B., Johns, A. L., Miller, D. K., Wilson, P. J., Patch, A. M., Wu, J., Chang, D. K., Cowley, M. J., Gardiner, B. B., Song, S., Harliwong, I., Idrisoglu, S., Nourse, C., Nourbakhsh, E., Manning, S., et al. (2012). Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes. Nature, 491(7424), 399–405. https://doi.org/10.1038/nature11547"
+    },
+    {
+      "doi": "10.1038/nature12040",
+      "source": "pdf",
+      "text": "Son, J., Lyssiotis, C. A., Ying, H., Wang, X., Hua, S., Ligorio, M., Perera, R. M., Ferrone, C. R., Mullarky, E., Shyh-Chang, N., Kang, Y., Fleming, J. B., Bardeesy, N., Asara, J. M., Haigis, M. C., DePinho, R. A., Cantley, L. C., & Bhatt, D. L. (2013). Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway. Nature, 496(7443), 101–105. https://doi.org/10.1038/nature12040"
+    },
+    {
+      "doi": "10.1038/nature19084",
+      "source": "pdf",
+      "text": "Sousa, C. M., Biancur, D. E., Wang, X., Halbrook, C. J., Sherman, M. H., Zhang, L., Kremer, D., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2016). Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion. Nature, 536(7617), 479–483. https://doi.org/10.1038/nature19084"
+    },
+    {
+      "doi": "10.1016/j.cmet.2019.02.001",
+      "source": "pdf",
+      "text": "Halbrook, C. J., Pontious, C., Kovalenko, I., Lapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2019). Macrophage-released pyrimidines inhibit gemcitabine therapy in pancreatic cancer. Cell Metabolism, 29(6), 1390–1399. https://doi.org/10.1016/j.cmet.2019.02.001"
+    },
+    {
+      "doi": "10.1038/s41575-022-00592-5",
+      "source": "pdf",
+      "text": "Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5"
+    },
+    {
+      "doi": "10.3389/fonc.2021.651813",
+      "source": "pdf",
+      "text": "Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813"
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer."
+    },
+    {
+      "doi": "10.1016/j.canlet.2013.08.015",
+      "source": "pdf",
+      "text": "Cancer Letters, 345(2), 203–209. https://doi.org/10.1016/j.canlet.2013.08.015"
+    },
+    {
+      "doi": "10.2337/cd22-as01",
+      "source": "pdf",
+      "text": "American Diabetes Association Professional Practice Committee. (2022). Standards of Medical Care in Diabetes—2022 abridged for primary care providers. Clinical Diabetes, 40(1), 10–38. https://doi.org/10.2337/cd22-as01"
+    },
+    {
+      "doi": "10.1038/s41568-021-00383-3",
+      "source": "pdf",
+      "text": "Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3"
+    },
+    {
+      "doi": "10.1158/2159-8290.cd-21-1059",
+      "source": "pdf",
+      "text": "Hanahan, D. (2022). Hallmarks of cancer: New dimensions. Cancer Discovery, 12(1), 31–46. https://doi.org/10.1158/2159-8290.CD-21-1059"
+    },
+    {
+      "doi": "10.1016/j.cmet.2017.04.004",
+      "source": "pdf",
+      "text": "Kimmelman, A. C., & White, E. (2017). Autophagy and tumor metabolism. Cell Metabolism, 25(5), 1037–1043. https://doi.org/10.1016/j.cmet.2017.04.004 Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W2922490226",
+    "W4297023627",
+    "W4281918943",
+    "W2235733126",
+    "W7214322226",
+    "W2778949543",
+    "W2939225692",
+    "W2939515657",
+    "W3203534952",
+    "W3047628662"
+  ],
+  "subfield": "Oncology",
+  "title": "Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus",
+  "topics": [
+    "Pancreatic and Hepatic Oncology Research",
+    "Metabolism, Diabetes, and Cancer",
+    "Cancer, Lipids, and Metabolism"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf",
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v6i6-08/2026",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "citations": {
+    "apa": "Asghar, M. S., Mubarak, M. H., & Mubarak, M. H. (2026). Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-08/2026",
+    "vancouver": "Asghar MS, Mubarak MH, Mubarak MH. Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-08/2026",
+    "mla": "Asghar, Muhammad Salman, et al. “Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus.” International Journal of Clinical Science and Medical Research, vol. 6, no. 6, 2026. https://doi.org/10.55677/ijcsmr/v6i6-08/2026.",
+    "harvard": "Asghar, M.S., Mubarak, M.H. and Mubarak, M.H. (2026) ‘Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus’, International Journal of Clinical Science and Medical Research, 6(6). doi:10.55677/ijcsmr/v6i6-08/2026.",
+    "bibtex": "@article{Asghar2026impact,\n  title = {{Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus}},\n  author = {Asghar, Muhammad Salman and Mubarak, Muhammad Hamza and Mubarak, Muhammad Hammad},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2026},\n  volume = {6},\n  number = {6},\n  doi = {10.55677/ijcsmr/v6i6-08/2026},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide, with a five-year survival rate below 12\\%, largely attributable to the absence of effective early detection strategies and the near-universal resistance to conventional systemic therapies. Activating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—are detected in over 90\\% of PDAC cases and represent the earliest and most defining molecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high dietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients carrying approximately two to three times the risk of developing PDAC compared to non-diabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular link between high-glucose environments and the preferential induction of de novo KRAS mutations in pancreatic cells. In high-glucose conditions, cellular O-linked N-acetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of the hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets ribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting deoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that preferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic KRAS drives comprehensive metabolic reprogramming including enhanced aerobic glycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP), glutamine scavenging, and lipid biogenesis—all of which are further amplified by the hyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently accelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor–mediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose intake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose-rich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and mTORC1 co-activation. This review provides a comprehensive synthesis of the epidemiological, molecular, and preclinical evidence linking high sugar intake and DM to KRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling networks, the consequent desmoplastic tumor microenvironment, and explores the translational implications for prevention and targeted therapy.},\n  keywords = {pancreatic ductal adenocarcinoma, KRAS mutation, KRAS G12D, KRAS G12V, diabetes mellitus, high fructose corn syrup, pancreatic carcinogenesis, O-GlcNAcylation, hexosamine biosynthetic pathway, genomic instability, metabolic reprogramming, aerobic glycolysis, pentose phosphate pathway, hyperinsulinemia, pancreatic intraepithelial neoplasia, desmoplasia, tumor microenvironment}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Asghar, Muhammad Salman\nAU  - Mubarak, Muhammad Hamza\nAU  - Mubarak, Muhammad Hammad\nTI  - Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2026\nDA  - 2026/06/11\nVL  - 6\nIS  - 6\nDO  - 10.55677/ijcsmr/v6i6-08/2026\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide, with a five-year survival rate below 12%, largely attributable to the absence of effective early detection strategies and the near-universal resistance to conventional systemic therapies. Activating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—are detected in over 90% of PDAC cases and represent the earliest and most defining molecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high dietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients carrying approximately two to three times the risk of developing PDAC compared to non-diabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular link between high-glucose environments and the preferential induction of de novo KRAS mutations in pancreatic cells. In high-glucose conditions, cellular O-linked N-acetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of the hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets ribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting deoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that preferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic KRAS drives comprehensive metabolic reprogramming including enhanced aerobic glycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP), glutamine scavenging, and lipid biogenesis—all of which are further amplified by the hyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently accelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor–mediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose intake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose-rich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and mTORC1 co-activation. This review provides a comprehensive synthesis of the epidemiological, molecular, and preclinical evidence linking high sugar intake and DM to KRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling networks, the consequent desmoplastic tumor microenvironment, and explores the translational implications for prevention and targeted therapy.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - pancreatic ductal adenocarcinoma\nKW  - KRAS mutation\nKW  - KRAS G12D\nKW  - KRAS G12V\nKW  - diabetes mellitus\nKW  - high fructose corn syrup\nKW  - pancreatic carcinogenesis\nKW  - O-GlcNAcylation\nKW  - hexosamine biosynthetic pathway\nKW  - genomic instability\nKW  - metabolic reprogramming\nKW  - aerobic glycolysis\nKW  - pentose phosphate pathway\nKW  - hyperinsulinemia\nKW  - pancreatic intraepithelial neoplasia\nKW  - desmoplasia\nKW  - tumor microenvironment\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/index.md",
+  "fulltext": "International Journal of Clinical Science and Medical Research\nISSN(print): 2770-5803, ISSN(online): 2770-582X\nVolume 06 Issue 06 June 2026\nDOI: https://doi.org/10.55677/IJCSMR/V6I6-08/2026, Impact Factor: 8.005\nPage No : 193-205\n\nImpact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis\nin Diabetes Mellitus\nMuhammad Salman Asghar¹, Muhammad Hamza Mubarak¹, Muhammad Hammad Mubarak2\n¹Faculty of Medicine, Universitas Islam Indonesia, Yogyakarta, Indonesia\n²Faculty of Medicine, Universitas Syiah Kuala, Banda Aceh, Indonesia\n\nABSTRACT\nPublished Online: June 11, 2026\nPancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide,\nwith a five-year survival rate below 12%, largely attributable to the absence of effective early\ndetection strategies and the near-universal resistance to conventional systemic therapies.\nActivating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—\nare detected in over 90% of PDAC cases and represent the earliest and most defining\nmolecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high\ndietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients\ncarrying approximately two to three times the risk of developing PDAC compared to nondiabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular\nlink between high-glucose environments and the preferential induction of de novo KRAS\nmutations in pancreatic cells. In high-glucose conditions, cellular O-linked Nacetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of\nthe hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets\nribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting\ndeoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that\npreferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic\nKRAS drives comprehensive metabolic reprogramming including enhanced aerobic\nglycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP),\nglutamine scavenging, and lipid biogenesis—all of which are further amplified by the\nhyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently KEYWORDS:\naccelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor– KRAS mutation; pancreatic\nmediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose ductal\nadenocarcinoma;\nintake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose- diabetes mellitus; high sugar\nrich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and intake;\nO-GlcNAcylation;\nmTORC1 co-activation. This review provides a comprehensive synthesis of the hexosamine\nbiosynthesis;\nepidemiological, molecular, and preclinical evidence linking high sugar intake and DM to Warburg\neffect;\nKRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling hyperinsulinemia;\nPanIN;\nnetworks, the consequent desmoplastic tumor microenvironment, and explores the RAF/MEK/ERK;\ntranslational implications for prevention and targeted therapy.\nPI3K/AKT/mTOR\nCorresponding Author: Muhammad Salman Asghar\n*Cite this Article: Asghar, M.S., Mubarak, M.H., Mubarak, M.H.\n(2026). Impact of High Sugar Intake on KRAS-Mediated\nPancreatic Carcinogenesis in Diabetes Mellitus. International\nJournal of Clinical Science and Medical Research, 6(6), 193-205.\nhttps://doi.org/10.55677/IJCSMR/V6I6-08/2026\n\n193\n\n1. INTRODUCTION\nPancreatic ductal adenocarcinoma (PDAC) represents the\npredominant histological subtype of pancreatic cancer,\naccounting for approximately 90–95% of all pancreatic\nmalignancies. With an incidence of approximately 60,000\nnew cases per year in the United States alone and a five-year\noverall survival rate that has minimally improved to\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\napproximately 11–12% despite decades of research, PDAC is\nprojected to become the second leading cause of cancerrelated death in the United States by approximately 2030\n(Siegel et al., 2023). The dismal prognosis reflects a\nconstellation of challenges: the absence of reliable earlydetection biomarkers, the aggressive biological behavior of\nthe disease, its propensity for early metastatic dissemination,\nthe dense desmoplastic stroma that impedes drug delivery,\nand an immunosuppressive tumor microenvironment that\nrenders conventional immunotherapy ineffective. Surgical\nresection, the only potentially curative intervention, is\nfeasible in only 15–20% of patients at the time of diagnosis\nowing to the predominantly advanced stage at presentation.\nThe molecular hallmark of PDAC is activating point mutation\nin the KRAS proto-oncogene, which encodes a small GTPase\nserving as a master switch that transmits mitogenic signals\nfrom cell surface receptors to a plethora of downstream\neffector pathways. KRAS mutations are detected in over 90%\nof PDAC cases and represent the earliest identifiable genetic\nevent in the multistep progression from normal ductal\nepithelium through pancreatic intraepithelial neoplasia\n(PanIN) grades 1–3 to invasive carcinoma (Waters & Der,\n2018). The dominance of KRAS in PDAC pathogenesis—\nalongside co-occurring inactivation of CDKN2A, TP53, and\nSMAD4 has made it the most attractive therapeutic target in\npancreatic oncology, albeit one whose clinical exploitation\nhas been frustratingly limited until the very recent\ndevelopment of covalent inhibitors targeting KRASᴳ¹²ᶜ\n(Hallin et al., 2022).\nEpidemiological and mechanistic evidence over the past two\ndecades has firmly established diabetes mellitus (DM) and\nhigh dietary sugar intake as major modifiable risk factors for\nPDAC. Diabetic patients carry approximately two to three\ntimes the risk of developing PDAC compared to non-diabetic\nindividuals, and at the time of diagnosis, nearly 80% of\nPDAC patients harbor either overt DM or impaired glucose\ntolerance (Sharma et al., 2022; Chari et al., 2008). This\nassociation is bidirectional and complex: long-standing DM\npredisposes to PDAC through chronic hyperglycemia,\nhyperinsulinemia, and inflammatory metabolic disruption,\nwhile PDAC itself frequently induces new-onset DM through\ndestruction of pancreatic islet cells and secretion of\nadrenomodulin. High consumption of simple sugars—\nparticularly free fructose from high-fructose corn syrup and\nsucrose-rich beverages—has been independently associated\nwith elevated PDAC risk in prospective epidemiological\ncohorts. Mechanistically, landmark work by Hu et al. (2019)\nin Cell Metabolism demonstrated that high-glucose\nenvironments directly induce de novo KRASᴳ¹²ᴰ mutations in\nnon-tumorigenic pancreatic cells through O-GlcNAcylationmediated impairment of ribonucleotide reductase and\nconsequent depletion of dNTP pools—providing the first\ndirect biochemical mechanistic link between perturbed sugar\nmetabolism and oncogenic KRAS mutagenesis.\n\n194\n\nThis review synthesizes the current state of knowledge\nconcerning the molecular interface between high sugar\nintake, diabetes mellitus, and KRAS-driven pancreatic\ncarcinogenesis. We examine: (1) the molecular biology of\nKRAS in PDAC; (2) the epidemiology and pathophysiology\nof the DM–PDAC relationship; (3) the direct molecular\nmechanisms through which high glucose and fructose induce\nKRAS\nmutations;\n(4)\nKRAS-driven\nmetabolic\nreprogramming and its amplification in the hyperglycemic\nmilieu; (5) downstream oncogenic signaling pathways and\ntheir interactions with the diabetic metabolic environment;\n(6) the consequent tumor microenvironment; and (7)\ntranslational implications for chemoprevention, early\ndetection, and molecularly targeted therapy.\n2. KRAS IN PANCREATIC CANCER: MOLECULAR\nBIOLOGY AND MUTATIONAL LANDSCAPE\n2.1 KRAS Structure and the GTPase Switch\nKRAS encodes a 21 kDa GTPase that functions as a binary\nmolecular switch, cycling between an active GTP-bound state\nand an inactive GDP-bound state. In its active conformation,\nKRAS recruits and activates effector proteins—most\nprominently RAF kinases, PI3K catalytic subunits, and\nRalGDS guanine nucleotide exchange factors—that relay\nmitogenic, survival, and metabolic signals to the nucleus.\nGTPase-activating proteins (GAPs), particularly NF1\n(neurofibromin 1), catalyze the intrinsic GTP hydrolysis\nreaction by several orders of magnitude, returning KRAS to\nits inactive GDP-bound state (Waters & Der, 2018). The\nactivating point mutations that characterize PDAC—\npredominantly at codons 12 and 13—abrogate the ability of\nGAPs to stimulate GTP hydrolysis, locking KRAS in a\nconstitutively GTP-bound active state that sends continuous,\nunsuppressed mitogenic signals irrespective of extracellular\ngrowth factor cues.\nThe mutational spectrum of KRAS in PDAC is dominated by\nglycine-to-aspartate substitution at codon 12 (G12D, ~44%),\nfollowed by glycine-to-valine (G12V, ~34%) and glycine-toarginine (G12R, ~20%) substitutions. The rare G12C\nsubstitution (~1.5–3%), exploited by the covalent inhibitors\nsotorasib and adagrasib that gained FDA approval for KRAS\nG12C-mutant non-small cell lung cancer in 2021–2022, is\npresent in only a small minority of PDAC cases (Hallin et al.,\n2022). Each substitution confers subtly distinct biochemical\nproperties—differing rates of intrinsic GTP hydrolysis,\neffector binding affinities, and downstream signaling\nstrengths—that may explain in part the differences in clinical\nbehavior among PDAC subtypes and their differential\nresponsiveness to therapies. Critically, G12D—the most\nprevalent PDAC KRAS mutation—has been specifically\nshown to be induced preferentially by high-glucose-driven OGlcNAcylation-mediated genomic instability in pancreatic\ncells (Hu et al., 2019), establishing a direct mutagenic link to\nthe diabetic metabolic environment.\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\n2.2 KRAS as the Initiating Oncogenic Driver in PDAC\nGenetically engineered mouse models (GEMMs) have been\ninvaluable in establishing the causal role of KRAS mutations\nin PDAC initiation and progression. The landmark\nKrasG12D mouse model, in which LSL-KrasG12D is\nconditionally activated in pancreatic cells through Pdx1-Cre\nor Ptf1a-Cre drivers, reliably develops PanIN lesions and,\nwith longer latency, invasive PDAC, demonstrating that\noncogenic KRAS is sufficient to initiate premalignant\npancreatic lesions (Hingorani et al., 2003). Full progression\nto invasive PDAC in these models requires co-deletion of\ntumor suppressors Trp53, Cdkn2a (INK4a/ARF), or SMAD4,\nreflecting the multi-hit genetic progression of human PDAC.\nA central oncogenic function of KRAS in these models—and\n\nin\nhuman\nPDAC—is\ncomprehensive\nmetabolic\nreprogramming: KRAS G12D drives upregulation of glucose\ntransporters (GLUT1, GLUT3), stimulates hexokinase II\n(HKII) and phosphofructokinase (PFK) to enhance glycolytic\nflux, directs glycolytic intermediates into the HBP and PPP\nfor biosynthetic and redox purposes, and promotes glutamine\nscavenging to replenish TCA cycle intermediates in an\nEGFR-independent manner (Ying et al., 2012). These KRASdirected metabolic adaptations are critically amplified when\nKRAS-mutant cells are exposed to the high-glucose and highinsulin environments characteristic of DM, creating a\nsynergistic oncogenic context that accelerates PDAC\nprogression (Sato et al., 2020).\n\nTable 1. KRAS mutational subtypes in PDAC: frequencies, biochemical properties, and therapeutic targeting.\nKRAS Mutation\n\nFrequency in\nPDAC\n\nGTPase\nActivity\n\nSensitivity to Inhibitors\n\nKey Reference\n\nG12D\n\n~44%\n\nSeverely\nimpaired\n\nMRTX1133 (preclinical);\nASP3082 (Phase I)\n\nBournet et al., 2016\n\nG12V\n\n~34%\n\nSeverely\nimpaired\n\nNo approved inhibitors;\nMEK/ERK targeting\n\nWaters & Der, 2018\n\nG12R\n\n~20%\n\nPartially\nretained\n\nNo approved inhibitors;\nPI3K pathway\n\nHobbs et al., 2020\n\nG12C\n\n~1.5–3%\n\nSeverely\nimpaired\n\nSotorasib (FDA 2021);\nAdagrasib (FDA 2022)\n\nHallin et al., 2022\n\nQ61H / Other\n\n~4%\n\nSeverely\nimpaired\n\nInvestigational;\ndownstream inhibitors\n\nZeng et al., 2022\n\n3. EPIDEMIOLOGY: HIGH SUGAR INTAKE,\nDIABETES MELLITUS, AND PDAC RISK\n3.1 Diabetes Mellitus as a Risk Factor for PDAC\nThe epidemiological evidence linking diabetes mellitus to\nPDAC risk is extensive and consistent. A meta-analysis of 36\ncohort studies encompassing over 9 million participants\ndemonstrated that individuals with DM have a 1.8- to 2.1-fold\nincreased risk of developing PDAC compared to non-diabetic\ncontrols (Ben et al., 2011). More recent analyses employing\nthe UK Biobank cohort—comprising over 500,000\nparticipants—have confirmed that diabetes is associated with\nmore than a three-fold increased PDAC risk (Sharma et al.,\n2022). The temporal relationship between DM onset and\nPDAC diagnosis is particularly informative: long-standing\ntype 2 DM (>5 years duration) is associated with an\napproximately 50% increased PDAC risk over background,\nand hyperglycemia has been independently identified as a\nrisk factor for PDAC in patients with DM duration of five\nyears or more (Sato et al., 2020). Conversely, new-onset DM\nwithin 12–24 months of PDAC diagnosis likely reflects DM\nas an early paraneoplastic manifestation of the developing\ntumor, mediated by adrenomodulin-dependent suppression of\n\n195\n\npancreatic β-cell insulin secretion and impaired insulin\nsensitivity from circulating tumor-derived factors.\nThe bidirectional nature of the DM–PDAC relationship\ncomplicates epidemiological interpretation: a subset of newonset DM cases in older adults may represent a paraneoplastic\nmarker of occult PDAC (pancreatogenic or type 3c DM),\nwhile long-standing DM represents a true predisposing\ncondition. Large-scale screening studies suggest that\napproximately 0.85–1.5% of new-onset DM patients aged\n>50 years harbor occult PDAC at the time of DM diagnosis,\nproviding a rationale for enriched surveillance strategies in\nthis population. The metabolic disturbances of DM—chronic\nhyperglycemia, hyperinsulinemia, dyslipidemia, and elevated\ncirculating IGF-1—together create a pro-carcinogenic\npancreatic microenvironment that lowers the threshold for\nKRAS mutagenesis and enhances clonal expansion of KRASmutant cells (Aggarwal et al., 2013; Peters et al., 2021).\n3.2 Dietary Sugar and Fructose as Independent PDAC\nRisk Factors\nIndependent of the DM–PDAC association, dietary sugar\nconsumption—particularly high intake of fructose from\nsucrose and high-fructose corn syrup (HFCS)—has been\nidentified as a PDAC risk factor in multiple prospective\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nepidemiological cohorts. Michaud et al. demonstrated that\nwomen with high glycemic load diets had significantly\nelevated PDAC risk compared to those with low glycemic\nload diets, particularly in the context of physical inactivity\nand overweight. Prospective cohort data consistently link\ndaily consumption of sugar-sweetened beverages to a 70–\n87% elevated PDAC risk compared to non-consumers,\nindependent of obesity and diabetes status (Mueller et al.,\n2010). A landmark study by Schernhammer et al. (2005) in\nthe Health Professionals Follow-Up Study and Nurses’\nHealth Study cohorts identified fructose—but not total\ncarbohydrate intake—as an independent PDAC risk factor,\nsuggesting that the specific metabolism of fructose, rather\nthan generalized glycemic load, mediates the carcinogenic\neffect. Global fructose consumption has increased\napproximately five-fold between the 19th and 21st centuries,\ndriven primarily by the widespread adoption of HFCS as a\ncommercial sweetener, providing a plausible dietary\nexplanation for rising PDAC incidence trends in\nindustrialized nations.\n4. DIRECT MECHANISMS: HIGH SUGAR-INDUCED\nKRAS MUTAGENESIS\n4.1 Hexosamine Biosynthesis Pathway Upregulation and\nO-GlcNAcylation\nThe hexosamine biosynthesis pathway (HBP) represents a\ncritical metabolic node that integrates glucose, glutamine,\nacetyl-CoA, and UTP into the final product UDP-Nacetylglucosamine (UDP-GlcNAc)—the obligate substrate\nfor O-linked N-acetylglucosaminylation (O-GlcNAcylation)\ncatalyzed by O-GlcNAc transferase (OGT). Under\nphysiological glucose concentrations, approximately 2–5%\nof intracellular glucose flux is directed through the HBP.\nHowever, in high-glucose conditions—as encountered in the\nhyperglycemic pancreatic microenvironment of DM—the\nHBP flux increases dramatically, elevating intracellular\nUDP-GlcNAc levels and substantially increasing global OGlcNAcylation of hundreds of nuclear, cytoplasmic, and\nmitochondrial proteins. In pancreatic cells specifically, this\nelevation in O-GlcNAcylation is amplified beyond what is\nobserved in most other cell types due to their\ncharacteristically low phosphofructokinase (PFK) activity:\nunlike cells with high PFK activity that efficiently commit\nglucose to glycolysis, pancreatic cells with low PFK activity\naccumulate fructose-6-phosphate upstream of PFK, which is\npreferentially shunted into the HBP, creating a cell-typespecific vulnerability to HBP-mediated genomic instability\n(Hu et al., 2019).\nThe critical oncogenic consequence of O-GlcNAcylation in\npancreatic cells under high-glucose conditions is the\nmodification of ribonucleotide reductase subunit M1 (RRM1)\nat threonine 734 (T734). RRM1, which forms the large\nsubunit of ribonucleotide reductase (RNR), is the ratelimiting enzyme for conversion of ribonucleoside\ndiphosphates to deoxyribonucleoside diphosphates (dNDPs)\n\n196\n\nand is essential for maintaining balanced dNTP pools\nnecessary for accurate DNA replication and repair. OGlcNAcylation of RRM1 at T734 alters its binding affinity to\nthe small subunit RRM2, reducing overall RNR catalytic\nactivity and creating a deficiency in the cellular dNTP pool.\nThis dNTP imbalance increases DNA polymerase error rate,\nparticularly at guanosine residues in the KRAS codon 12,\npreferentially inducing the GGT-to-GAT single-nucleotide\nvariant that encodes the glycine-to-aspartate (G12D)\nsubstitution—precisely the most prevalent KRAS mutation in\nPDAC. Landmark experiments by Hu et al. (2019)\ndemonstrated that high-glucose treatment of non-tumorigenic\nhuman pancreatic ductal epithelial cells dose-dependently\nincreased KRAS G12D somatic mutation frequency, and that\nthis effect was significantly attenuated by pharmacological\ninhibition of OGT, establishing direct causality in the high\nglucose → HBP → O-GlcNAc-RRM1 → dNTP depletion →\nKRASᴳ¹²ᴰ mutation pathway.\n4.2 STAT3 Phosphorylation and PanIN Progression\nUnder Hyperglycemia\nBeyond direct mutagenesis, hyperglycemia accelerates the\nprogression of established PanIN lesions in KRAS-mutant\npancreatic cells through non-mutagenic proliferative and\nsurvival signaling. Sato et al. (2020) demonstrated in\nKrasᶢᶢᶨᴳ¹²ᴰ mice subjected to streptozotocin-induced\nhyperglycemia that hyperglycemia significantly accelerated\nPanIN formation and progression compared to euglycemic\nKRAS-mutant controls. In vitro, high-glucose medium (25\nmM) increased cell viability and sphere formation in KRASmutant human PDAC lines (PANC-1, BxPC-3 cells with\nKRAS mutations) but not in KRAS-wild-type cells,\nconfirming that the promoting effect of hyperglycemia is\nspecifically dependent on oncogenic KRAS. Mechanistically,\nhyperglycemia strengthened STAT3 phosphorylation at\ntyrosine 705 (pSTAT3-Y705) and elevated MYC protein\nexpression in a KRAS-dependent manner, suggesting that the\nsynergy between high glucose and KRAS mutation operates\nthrough JAK-STAT3–MYC transcriptional amplification of\nmetabolic reprogramming. Immunohistochemistry in\npancreata from diabetic KRAS-mutant mice confirmed\nstronger pSTAT3 and MYC staining in PanIN lesions\ncompared to euglycemic counterparts, establishing in vivo\nrelevance.\n4.3 Fructose-Specific Mechanisms: KHK-C and KRASMAPK Amplification\nDietary fructose exerts PDAC-promoting effects through\nmechanisms partially distinct from those of glucose, centered\non ketohexokinase C (KHK-C), the rate-limiting enzyme of\nfructose metabolism. Unlike glucose, which feeds into\nglycolysis through hexokinase-dependent phosphorylation\nregulated by feedback inhibition, fructose is phosphorylated\nby KHK-C to fructose-1-phosphate in an essentially\nunregulated fashion, creating a substrate for glycolytic and\nbiosynthetic pathways that bypasses the principal regulatory\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nsteps of glucose metabolism. Zhang et al. (2017)\ndemonstrated that dietary fructose promoted the development\nof aggressive PDAC in mice conditionally expressing\nKRASᴳ¹²ᴰ in the adult pancreas. Genetic inactivation of\nKHK-C improved survival in KPC (KrasG12D/+;\nTrp53R172H/+) mice, decreased viability and migratory\ncapability of KPC cells, and—critically—strongly impaired\nactivation of the KRAS-MAPK pathway and mTORC1\nsignaling, suggesting that fructose amplifies the oncogenic\noutput of KRAS G12D through KHK-C–dependent\naugmentation of MAPK and mTOR signaling. Furthermore,\nhigh fructose intake promotes changes in glycoprotein\nsialylation—specifically elevating β-galactoside α2,6sialyltransferase 1 (ST6Gal1) expression in a fructose-\n\nresponsive manner—which enhances integrin-mediated\ninvasion and metastatic potential of PDAC cells (Zhang et al.,\n2017).\nThe mTORC1 pathway represents a key convergence point\nfor glucose- and fructose-mediated PDAC promotion:\nelevated glucose activates mTORC1 through PI3K-AKTTSC1/2 axis; fructose catabolism generates metabolites that\nactivate mTORC1 independently through nutrient sensing\nmechanisms; and oncogenic KRAS constitutively activates\nPI3K, creating a three-way convergent stimulation of\nmTORC1 that maximizes anabolic metabolism, protein\nsynthesis, and proliferative capacity in the hyperglycemic,\nhigh-fructose context of contemporary Western dietary\npatterns (Noe et al., 2024).\n\nTable 2. Molecular mechanisms through which high sugar intake induces KRAS mutagenesis and promotes PanIN progression\nin the diabetic pancreatic microenvironment.\nMechanism\n\nKey Molecular Players\n\nOncogenic Consequence\n\nReference\n\nHexosamine Biosynthesis\nPathway\n(HBP)\nupregulation\n\nGFAT, OGT,\nGlcNAcylation\n\nRedirects glucose to O-GlcNAc\nmodification\n\nHu et al., 2019\n\nO-GlcNAcylation\nof\nRRM1\n(ribonucleotide\nreductase)\n\nRNR/RRM1-T734, OGT\n\nReduces dNTP pools; genome\ninstability; KRAS G12D de novo\nmutation\n\nHu et al., 2019\n\nPhosphofructokinase\n(PFK) O-GlcNAcylation\n\nPFK-L,\nfeedback\n\nImpairs\nglycolysis;\namplification loop\n\nHu et al., 2019\n\nHyperinsulinemia / IGF-1\naxis\n\nInsulin receptor, IGF-1R,\nPI3K, MAPK\n\nPanIN initiation; acinar-to-ductal\nmetaplasia\n\nChung et al., 2020\n\nSTAT3 phosphorylation\nby hyperglycemia\n\npSTAT3, MYC, GLUT1\n\nEnhanced PanIN progression in\nKras-mutant cells\n\nSato et al., 2020\n\nFructose via KHK and\nKRAS-MAPK\n\nKHK-C, KRAS,\nmTORC1\n\nrpS6,\n\nPromotes PDAC growth and\nmetastasis; sialylation changes\n\nZhang et al., 2017\n\nAdvanced Glycation Endproducts (AGEs)\n\nRAGE, NF-κB, ROS, IL-6,\nTNF-α\n\nChronic inflammation; KRAS coactivation\n\nDeng et al., 2019\n\nOGT,\n\nPFK-O-\n\nHBP\n\nHBP\n\nFigure 01 — Mechanistic pathway from high sugar intake through O-GlcNAcylation-mediated dNTP depletion to de novo\nKRAS G12D mutagenesis and subsequent PanIN-to-PDAC progression.\n\n197\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\n5. KRAS-DRIVEN METABOLIC REPROGRAMMING\nAND AMPLIFICATION BY HYPERGLYCEMIA\n5.1 The Warburg Effect and Glycolytic Upregulation\nA canonical oncogenic function of KRAS G12D is the\nenforcement of aerobic glycolysis—the Warburg effect—\nwherein cancer cells preferentially metabolize glucose\nthrough glycolysis and lactate fermentation even in the\npresence of adequate oxygen, rather than completing glucose\noxidation through oxidative phosphorylation. KRAS G12D\ndrives this metabolic switch by upregulating glucose\ntransporters (GLUT1, GLUT3) through RAF/MEK/ERKmediated transcriptional activation of HIF-1α and MYC,\nenhancing hexokinase II (HKII) expression to commit\nglucose to glycolysis, upregulating phosphofructokinase and\npyruvate kinase M2 (PKM2), and inducing lactate\ndehydrogenase A (LDHA) to regenerate NAD+ and maintain\nglycolytic flux (Ying et al., 2012; Guerra et al., 2011). The\nnet result is a dramatic increase in glucose uptake and lactate\nsecretion that provides rapid ATP generation and—more\nimportantly—channels glycolytic intermediates into anabolic\nbiosynthetic pathways.\nIn the diabetic hyperglycemic context, the KRASupregulated glucose transporters encounter elevated\nextracellular glucose concentrations, markedly amplifying\nintracellular glucose flux and glycolytic output. The resulting\nexcess of glycolytic intermediates (glucose-6-phosphate,\nfructose-6-phosphate) further feeds the HBP and PPP at rates\nthat exceed what KRAS activation alone would achieve. This\ncreates a positive feedback loop: KRAS-upregulated GLUT1\nin the hyperglycemic DM environment increases glucose\nuptake → elevated fructose-6-phosphate → HBP\nupregulation → O-GlcNAc modification of further KRAS\npathway effectors (including KRAS itself via KRAS OGlcNAcylation which reduces GAP sensitivity) →\naugmented KRAS oncogenic signaling → further GLUT1\nupregulation (Zhu et al., 2020).\n5.2 Hexosamine Biosynthesis and Pentose Phosphate\nPathways\nThe HBP and PPP represent two critical biosynthetic\nbranches of glucose metabolism that are coordinately\nupregulated by KRAS G12D and amplified under\nhyperglycemic conditions. In the HBP, glucose is converted\nthrough\nGFAT\n(glutamine:fructose-6-phosphate\namidotransferase)—the rate-limiting enzyme—to ultimately\nproduce UDP-GlcNAc, which serves as the substrate for\nprotein O-GlcNAcylation and N-glycosylation. KRAS G12D\nhas been shown to upregulate GFAT expression through\nNFkB and MYC transcriptional programs, augmenting HBP\nflux and contributing to the hyperglycosylation of signaling\nproteins including RAS effectors and transcription factors\nthat sustain the oncogenic phenotype. O-GlcNAcylation of\noncogenic transcription factor SOX2 in pancreatic cancer\ncells has been shown to promote tumor initiation, linking\n\n198\n\nHBP-mediated\nprotein\nmodification\ndirectly\nto\ntranscriptional reprogramming (Sharma et al., 2018).\nIn the PPP, KRAS G12D upregulates glucose-6-phosphate\ndehydrogenase\n(G6PD)\nand\n6-phosphogluconate\ndehydrogenase (6PGD) to divert glucose-6-phosphate into\nribose-5-phosphate synthesis (for nucleotide biogenesis) and\nNADPH production (for anabolic reductions and ROS\ndetoxification). The increased PPP flux under KRAS G12D\nis further stimulated in the hyperglycemic context by the\nelevated glucose-6-phosphate supply and by NRF2-mediated\ntranscriptional upregulation of G6PD—NRF2 being a direct\ntranscriptional target of KRAS oncogenic signaling (Di\nGiorgio et al., 2023). The NADPH produced by the PPP is\ncritical for glutathione regeneration and thus for neutralizing\nthe elevated reactive oxygen species (ROS) generated by the\nmetabolically hyperactive KRAS-mutant pancreatic cancer\ncell, providing a survival advantage in the oxidatively\nstressful tumor microenvironment.\n6. DOWNSTREAM ONCOGENIC SIGNALING\nPATHWAYS\n6.1 RAF/MEK/ERK Pathway\nThe RAF/MEK/ERK cascade is the principal effector\npathway activated by oncogenic KRAS in PDAC and\nconstitutes the most extensively studied pro-tumorigenic\nsignal transduction axis in this malignancy. Constitutively\nGTP-bound KRAS G12D directly binds to and activates RAF\nkinases (BRAF and CRAF), which phosphorylate and\nactivate the dual-specificity kinases MEK1 and MEK2,\nwhich in turn phosphorylate and activate ERK1/2. Activated\nERK1/2 translocates to the nucleus to phosphorylate and\nactivate transcription factors including ELK1, c-FOS, and cMYC, driving the expression of cyclins, CDKs, and\nmetabolic genes that collectively promote cell cycle entry,\nproliferation, and metabolic reprogramming (Zeitouni et al.,\n2016). In the context of DM, the RAF/MEK/ERK pathway is\nco-activated by hyperinsulinemia-mediated insulin receptor\n(INSR) signaling, which recruits IRS1/2 adaptors that\nactivate RAS through SOS1/2 guanine nucleotide exchange\nfactors, creating a synergistic amplification of ERK\nactivation in KRAS-mutant pancreatic cells (Peters et al.,\n2021). Elevated circulating IGF-1—a consequence of DMassociated hyperinsulinemia-driven hepatic IGF-1 release—\nfurther amplifies this axis by engaging IGF-1R, which crossactivates RAS signaling and synergizes with KRAS G12D to\nsustain constitutive ERK activation beyond what either\nstimulus alone would achieve.\n6.2 PI3K/AKT/mTOR Pathway\nThe PI3K/AKT/mTOR pathway is the second major effector\npathway activated by KRAS G12D and is equally important\nin DM-associated PDAC pathobiology. KRAS G12D directly\nbinds and activates PI3Kα (PIK3CA), elevating PIP3\nproduction\nand\nactivating\nPDK1-mediated\nAKT\nphosphorylation at Thr308 and mTORC2-mediated AKT\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nphosphorylation at Ser473. Activated AKT promotes cell\nsurvival through phosphorylation of BAD, MDM2\n(suppressing p53), and FOXO transcription factors\n(excluding them from the nucleus), and activates mTORC1\nthrough phosphorylation of TSC1/2–RHEB axis, promoting\ncap-dependent translation, lipid biosynthesis, and\nsuppression of autophagy (Zeitouni et al., 2016). In the\ndiabetic context, hyperinsulinemia provides a strong coactivating signal through INSR-IRS1-PI3K signaling that\nconverges with KRAS G12D-driven PI3K activation,\ncreating compounded mTORC1 hyperactivation that\nmaximally stimulates protein synthesis and anabolic\nmetabolism. Crucially, insulin receptor-mediated PI3KAKT-mTOR activation in acinar cells expressing KRAS\nG12D was shown to be specifically required for\nhyperinsulinemia-driven PanIN initiation and acinar-toductal metaplasia (Chung et al., 2020), establishing insulin\nreceptor signaling in acinar cells as a mechanistic link\nbetween\nDM\nand\nKRAS-dependent\npancreatic\ncarcinogenesis.\n\n6.3 STAT3, NF-κB, and Inflammatory Signaling\nOncogenic KRAS G12D promotes inflammatory signaling\nthrough multiple mechanisms including NF-κB pathway\nactivation (through RALGDS-mediated TIAM1 and RAC1\nengagement) and autocrine cytokine signaling that activates\nJAK-STAT3 pathways. KRAS G12D induces expression of\nIL-6, IL-8, IL-1β, CXCL1, and granulocyte-colony\nstimulating\nfactor\n(G-CSF),\nwhich\nrecruit\nimmunosuppressive myeloid cells and cancer-associated\nfibroblasts (CAFs) to establish the desmoplastic tumor\nmicroenvironment. The advanced glycation end-products\n(AGEs) generated by chronic hyperglycemia in DM engage\nthe receptor for AGE (RAGE) on pancreatic cells and stromal\ncomponents, activating NF-κB and STAT3 signaling that\nsynergizes with KRAS-driven inflammatory programs to\ncreate an amplified inflammatory microenvironment\nconducive to PanIN progression and malignant\ntransformation (Deng et al., 2019). In Kras G12D mice,\nhyperglycemia-induced pSTAT3 elevation in PanIN cells\ndirectly enhanced MYC expression and accelerated\nprogression through higher-grade PanIN lesions to invasive\nPDAC, an effect that was attenuated by JAK inhibitor\ntreatment, establishing STAT3 as a therapeutic target at the\nDM–KRAS interface (Sato et al., 2020).\n\nTable 3. KRAS-activated downstream signaling pathways, their metabolic and oncogenic effects, and therapeutic targeting\nstrategies in PDAC.\nSignaling Pathway\n\nKey Components\n\nMetabolic / Oncogenic Effect\n\nTherapeutic Target\n\nRAF/MEK/ERK\n\nBRAF,\nCRAF,\nMEK1/2, ERK1/2\n\nUpregulates GLUT1, HK2,\nLDHA;\ndrives\nWarburg\nglycolysis; proliferation\n\nMEK inhibitors (trametinib,\ncobimetinib) - clinical trials\n\nPI3K/AKT/mTOR\n\nPI3Kα, AKT1/2,\nmTORC1/2\n\nStimulates HBP flux, protein\nsynthesis, survival; glucose\ntransporter upregulation\n\nAlpelisib,\ncombination\ninhibitors\n\nSTAT3\n\nJAK2,\nMYC\n\nSTAT3,\n\nPanIN\nprogression\nunder\nhyperglycemia;\nimmune\nevasion; PD-L1 upregulation\n\nRuxolitinib,\nnapabucasin;\ncombination strategies\n\nNRF2/KEAP1\n\nNRF2,\nKEAP1,\np62, HO-1\n\nROS detoxification; redirects\nPPP for NADPH; promotes\nsurvival under oxidative stress\n\nInvestigational NRF2 inhibitors\n(brusatol, ML385)\n\nIKKβ, NF-κB, IL6, TNF-α, COX-2\n\nStromal\ndesmoplasia;\nmacrophage\npolarization;\nAGE-RAGE axis activation\n\nAnti-inflammatory (celecoxib);\nJAK/STAT inhibitors\n\nRalA, RalB, TBK1,\nNF-κB\n\nAutophagy\nregulation;\nmitochondrial\nfission;\nmetastatic signaling\n\nTBK1 inhibitors; RAL-GEF\ninhibitors (investigational)\n\nNF-κB\nInflammatory\nRalGDS / RAL\n\n/\n\n7.\nTUMOR\nMICROENVIRONMENT\nAND\nDESMOPLASTIC STROMA IN DM-ASSOCIATED\nPDAC\nThe PDAC tumor microenvironment (TME) is characterized\nby a dense desmoplastic stroma that can constitute up to 90%\n\n199\n\neverolimus;\nwith\nMEK\n\nof the total tumor volume, creating extraordinarily high\ninterstitial fluid pressure, collapse of the tumor vasculature,\nprofound nutrient and oxygen deprivation, and a nearimpenetrable physical barrier to drug delivery and cytotoxic\nimmune cell infiltration. The desmoplastic stroma is\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\norchestrated primarily by cancer-associated fibroblasts\n(CAFs) and pancreatic stellate cells (PSCs), which are\nactivated by KRAS-derived growth factors (TGF-β, PDGF,\nsonic hedgehog) and deposit collagen I, fibronectin, and\nhyaluronan into the extracellular matrix. Immunologically,\nthe PDAC TME is profoundly immunosuppressive, enriched\nin M2-polarized tumor-associated macrophages (TAMs),\nmyeloid-derived suppressor cells (MDSCs), and regulatory T\ncells (Tregs), while CD8+ effector T cells are effectively\nexcluded by stromal barriers and checkpoint ligands (PD-L1,\nCTLA-4) expressed by tumor cells and macrophages (Wang\net al., 2020).\nThe diabetic metabolic environment specifically modulates\nthe PDAC TME in ways that may further entrench its\nimmunosuppressive character. Hyperglycemia promotes M2\nmacrophage polarization through AGE-RAGE-NF-κB\n\nsignaling, reducing M1 anti-tumor macrophage activity.\nHyperinsulinemia drives enhanced fibrotic stromal\ndeposition by activating IGF-1R signaling on PSCs,\namplifying desmoplasia beyond what KRAS-derived signals\nalone would induce. Elevated circulating TGF-β in T2DM\npatients reinforces SMAD4-mediated fibrotic programs in\nCAFs, contributing to the dense collagenous matrix.\nConversely, KRAS G12D treatment with the recently\ndeveloped G12D-selective inhibitor MRTX1133 induced\nmarked TME remodeling—including increased vascular\ndensity, M1 macrophage repolarization, reduced MDSC\ninfiltration, and increased CD8+ T cell influx—suggesting\nthat direct KRAS targeting can partially reverse the\nimmunosuppressive TME and may restore immunotherapy\nsensitivity (Hallin et al., 2022).\n\nFigure 02 — Impact of the diabetic metabolic environment on the PDAC desmoplastic tumor microenvironment, showing\nreinforcement of immunosuppressive and fibrotic stromal programs.\n8. HYPERINSULINEMIA, IGF-1 AXIS, AND PDAC\nINITIATION\nHyperinsulinemia, which precedes hyperglycemia in the\npathogenesis of type 2 DM and is a defining feature of\ninsulin-resistant\nobesity,\nexerts\nindependent\nand\nmechanistically distinct pro-carcinogenic effects in KRASdriven pancreatic carcinogenesis. The pancreatic acinar cell\nis extraordinarily well-supplied with insulin through\nintrapancreatic portal circulation, exposing it to\nsupraphysiological insulin concentrations that substantially\nexceed those in peripheral circulation. Chung et al. (2020)\nprovided the definitive experimental evidence that\nhyperinsulinemia drives PanIN initiation through a direct,\ncell-autonomous mechanism: insulin receptors (INSR) on\n\n200\n\nKrasG12D-expressing acinar cells are dispensable for\nglucose homeostasis but specifically required for\nhyperinsulinemia-induced PanIN formation in the context of\ndiet-induced obesity. INSR signaling in acinar cells enhanced\ndigestive enzyme production and acinar inflammation,\ncreating a state of chronic acinar stress that facilitates acinarto-ductal metaplasia (ADM)—the critical cellular\nreprogramming step that converts acinar cells to a ductal-like\nprogenitor state from which PanIN lesions arise. Genetic\ndeletion of acinar INSR specifically abolished PanIN\nformation in hyperinsulinemic KRAS-mutant mice without\naffecting peripheral glucose metabolism, establishing a\npancreas-specific insulin-KRAS carcinogenic axis.\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nHyperinsulinemia additionally drives increased hepatic\nproduction and reduced IGFBP-1/3 expression, elevating\ncirculating free IGF-1 concentrations. IGF-1 and IGF-2 bind\nIGF-1R, which is highly expressed on pancreatic ductal cells,\nand activate PI3K-AKT and MAPK pathways that are\nstructurally identical to those activated by KRAS G12D,\nthereby co-amplifying the oncogenic signal transduction\nlandscape of KRAS-mutant pancreatic cells (Peters et al.,\n2021). IGF-1R and INSR can also form hybrid receptors with\nintermediate binding affinities for insulin and IGF-1, creating\na promiscuous growth factor receptor landscape in the\nhyperinsulinemic DM context that maximizes proproliferative signaling in KRAS-mutant cells. The\nconvergent activation of PI3K-AKT and MAPK through\nINSR/IGF-1R and KRAS G12D creates a synergistic\nproliferative advantage that explains, at least in part, why the\ncombination of DM and KRAS mutation creates a\nparticularly aggressive oncogenic context.\n9.\nCLINICAL\nSIGNIFICANCE:\nDIAGNOSIS,\nPREVENTION, AND THERAPEUTIC STRATEGIES\n9.1 Early Detection in High-Risk Diabetic Populations\nThe epidemiological and mechanistic evidence reviewed\nherein has significant implications for early detection of\nPDAC in the diabetic population. Given that approximately\n0.85–1.5% of new-onset DM patients over age 50 harbor\noccult PDAC, and that the DM–PDAC relationship is now\nmechanistically grounded in KRAS mutagenesis through\nhyperglycemia, there is a compelling case for enriched PDAC\nsurveillance in carefully defined high-risk diabetic\nsubgroups.\nBiomarker\nstrategies\ncurrently\nunder\ninvestigation in this context include: serum CA19-9\ncombined with plasma ctDNA detection of KRAS mutations;\nurinary O-GlcNAc modification profiles as surrogate markers\nof HBP activation; and novel biomarker panels incorporating\nadrenomodulin, IGFBP-2, and OGlcNAcylated RRM1\npeptides. Endoscopic ultrasound (EUS) with fine needle\naspiration remains the gold standard for tissue diagnosis in\npatients with suspicious pancreatic lesions identified on\ncross-sectional imaging, and its integration into surveillance\nprotocols for high-risk diabetic patients with elevated CA199 is supported by cost-effectiveness modeling. Artificial\nintelligence-assisted analysis of electronic health records—\nintegrating new-onset DM, weight loss, abdominal pain, and\nglycemic trajectory data—is emerging as a powerful tool for\nidentifying PDAC among the vast diabetic population\n(Kenner et al., 2021).\n9.2 Metformin as a Chemopreventive Strategy\nMetformin, the most widely prescribed antidiabetic agent, has\nattracted significant interest as a PDAC chemopreventive\nagent, particularly in the DM context where its utility for\nglucose management coincides with mechanistic actions\nrelevant to KRAS-driven carcinogenesis. Metformin inhibits\nmitochondrial complex I, activating AMPK, which\nphosphorylates and activates TSC2 to suppress mTORC1 and\n\n201\n\nsimultaneously reduces hepatic glucose output to lower\ncirculating glucose and insulin levels. In KrasG12D mouse\nmodels subjected to high-fat, high-calorie diet (HFCD) to\ninduce obesity-associated hyperinsulinemia, metformin\nprevented HFCD-induced weight gain, hepatic steatosis, and\nstimulation of ERK and mTORC1 in the pancreas, and\nsignificantly reduced the formation of advanced PanIN\nlesions compared to HFCD-fed controls without metformin\n(Collisson et al., 2012). Population-based studies have shown\nthat metformin use in diabetic patients is associated with a\n20–62% reduction in PDAC risk compared to diabetics not\nusing metformin, though the magnitude of this benefit has\nbeen subject to debate due to potential methodological\nconfounding. Mechanistically, metformin’s AMPK-mediated\ninhibition of HBP flux—by reducing the GFAT substrate\nsupply through lower glucose availability—could potentially\nattenuate the O-GlcNAcylation-driven KRAS mutagenesis\npathway, providing a direct mechanistic rationale for its\nchemopreventive potential.\n9.3 Targeting Oncogenic KRAS: Progress and Challenges\nThe historically ‘undruggable’ reputation of RAS proteins\nhas been fundamentally challenged over the past decade by\nthe development of covalent small molecules that exploit the\ncysteine residue introduced by the G12C substitution.\nSotorasib (AMG 510) and adagrasib (MRTX849) covalently\nand irreversibly bind to KRAS G12C in the GDP-bound\ninactive state, preventing GEF-mediated nucleotide exchange\nand maintaining KRAS in an inactive conformation. These\nagents received FDA accelerated approval for KRAS G12Cmutant NSCLC in 2021 and 2022, respectively, but the G12C\nmutation occurs in only approximately 1–3% of PDAC cases\n(Hallin et al., 2022), severely limiting their applicability. For\nthe far more prevalent G12D mutation that constitutes\napproximately 44% of PDAC cases and is specifically linked\nto high-glucose-induced mutagenesis, MRTX1133—a highly\nselective non-covalent KRAS G12D inhibitor—has\ndemonstrated potent preclinical efficacy in PDAC cell lines\nand GEMMs, inducing not only direct anti-tumor effects but\nalso significant TME remodeling with increased anti-tumor\nimmune infiltration. Phase I clinical evaluation of\nMRTX1133 is ongoing. ASP3082, a KRAS G12D-selective\nproteolysis-targeting chimera (PROTAC) that catalytically\ndegrades KRAS G12D protein via the ubiquitin-proteasome\nsystem, represents an alternative approach currently in Phase\nI trials (Drake et al., 2022).\nDownstream pathway inhibition through MEK inhibitors\n(trametinib, cobimetinib) has shown preclinical promise,\nparticularly in combination with metabolic targeting of the\nWarburg effect. Glucose metabolism sensitization—using\nglucose transporter inhibitors (BAY-876, WZB117) or\nglycolytic enzyme inhibitors (2-deoxyglucose, 3PO)—\nsynergizes with MEK inhibition in KRAS-mutant PDAC\nmodels by simultaneously removing the metabolic fuel\nsupply that KRAS G12D depends on and blocking the\noncogenic signaling that sustains metabolic reprogramming.\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nThe combination of MEK inhibition with autophagy\ninhibitors (hydroxychloroquine)—exploiting the dependency\nof KRAS-mutant cells on autophagy for survival under MEK\ninhibitor-induced metabolic stress—is currently being\n\nevaluated in Phase I/II clinical trials and represents a\nmechanistically rational strategy for KRAS-addicted PDAC\n(White et al., 2021).\n\nTable 4. Clinical trials and emerging therapeutic strategies targeting the high sugar–KRAS–PDAC pathway.\nAgent / Strategy\n\nTarget\n\nContext\n\nPhase\n\nKey Finding / Status\n\nNucleoside\nanalog + tubulin\n\nAll-comers\nPDAC (1L)\n\nApproved\n\nOS 8.5 mo; standard of care in\nadvanced PDAC\n\nFOLFIRINOX\n\nCytotoxic\ncombination\n\nECOG PS 0-1\nPDAC (1L)\n\nApproved\n\nOS 11.1 mo; superior to gemcitabine\nalone\n\nSotorasib (AMG 510)\n\nKRAS G12C\n\nKRAS G12Cmutant PDAC\n\nPhase I/II\n\n~21% response; limited by rare\nG12C freq. in PDAC\n\nMRTX1133\n\nKRAS G12D\n\nKRAS G12D\nPDAC (most\ncommon)\n\nPhase\n(ongoing)\n\nASP3082 (PROTAC)\n\nKRAS\ndegrader\n\nG12D\n\nKRAS G12D\nPDAC\n\nPhase I\n\nFirst PROTAC in clinical evaluation\nfor PDAC\n\nMetformin\n(chemoprevention)\n\nAMPK activation\n/\nmTOR\nsuppression\n\nT2DM + high\nPDAC risk\n\nObservational /\nPhase II\n\nReduced PDAC incidence in diabetic\ncohorts; preclinical benefit in\nKrasG12D mice\n\nMEK\ninhibitor\n(trametinib) + PARP\ninhibitor\n\nMEK1/2\nPARP1/2\n\n+\n\nKRAS-mutant\nPDAC + HRD\n\nPhase II\n\nSynthetic lethality in KRAS-mutant\n+ BRCA-altered tumors\n\nAnti-PD-1\n+\nMEK/STAT3 inhibitor\n\nPD-1\nMEK/STAT3\n\n+\n\nPDAC\nwith\ninflamed TME\n\nPhase I/II\n\nConverts immunologically\nTME; ongoing\n\nDietary\nreduction\ninhibition\n\nKHK-C enzyme\n\nPDAC\nprevention\nhigh-sugar\ncontexts\n\nPreclinical\n\nGenetic KHK-C ablation improves\nsurvival in KPC mice\n\nGemcitabine\npaclitaxel\n\n/\n\n+\n\nnab-\n\nfructose\nKHK-C\n\n10. FUTURE DIRECTIONS\nThe mechanistic paradigm established by Hu et al. (2019) and\nsubsequently reinforced by studies in KRAS mouse models\n(Sato et al., 2020; Chung et al., 2020) opens several critical\ntranslational research avenues. First, the O-GlcNAcylationRRM1-KRAS mutagenesis pathway identifies OGT as a\npotential chemoprevention target; the development of\npancreas-specific\nOGT\ninhibitors\nwith\nsuitable\npharmacokinetic profiles for chronic administration in highrisk diabetic individuals—analogous to the use of\nmetformin—could reduce the incidence of KRAS mutations\nin pre-malignant pancreatic tissue. However, the pleiotropic\nroles of O-GlcNAcylation in normal cellular homeostasis\n(transcription, translation, chromatin remodeling) necessitate\ncareful preclinical evaluation of tissue specificity and toxicity\nbefore clinical translation.\nSecond, the specific link between dietary fructose and KRASMAPK pathway amplification through KHK-C establishes\ndietary modification as a mechanistically grounded\n\n202\n\nin\n\nI\n\nPromising preclinical data; TME\nremodeling observed\n\ncold\n\nchemopreventive intervention in high-risk populations.\nProspective intervention trials examining whether reduction\nof sugar-sweetened beverage consumption, specifically\ntargeting free fructose intake, reduces progression of existing\nPanIN lesions or KRAS mutation burden in ctDNA from\nhigh-risk individuals (those with familial PDAC, KRASpositive pancreatic cystic lesions, or new-onset DM) would\nprovide direct translational evidence for public health dietary\nrecommendations. Third, the development of non-invasive\nbiomarker strategies—plasma ctDNA KRAS mutation\ndetection, O-GlcNAc-modified protein signatures in urine or\nserum, and HBP metabolomics panels—could enable\nidentification of high-risk individuals in the pre-invasive\nPanIN stages when surgical cure is most feasible. Integration\nof these biomarkers with AI-driven clinical risk scores for\nnew-onset DM patients would substantially improve the\npositive predictive value of screening programs. Fourth, the\nimmunological consequences of KRAS inhibitor-driven\nTME remodeling (demonstrated with MRTX1133) provide a\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\nstrong rationale for combination trials of KRAS G12D\ninhibitors with immune checkpoint inhibitors in KRAS G12D\nPDAC, particularly in patients whose tumors exhibit cGASSTING pathway activation secondary to metabolic stressinduced DNA damage in the hyperglycemic context. Finally,\nwhether optimized glycemic control in existing T2DM\npatients reduces PDAC incidence through attenuation of the\nO-GlcNAcylation-KRAS mutagenesis pathway represents an\naddressable hypothesis that could be examined in large\nprospective cohort studies linking granular glycemic control\nmetrics (HbA1c trajectories, glucose variability) with PDAC\nincidence endpoints.\n11. CONCLUSION\nThe relationship between high sugar intake, diabetes mellitus,\nand KRAS-mediated pancreatic carcinogenesis has evolved\nfrom a statistical epidemiological association to a\nmechanistically characterized molecular pathway of\nprofound biological and clinical significance. The central\nmolecular nexus linking chronic hyperglycemia to pancreatic\ncarcinogenesis is the hexosamine biosynthesis pathway: high\nglucose concentrations elevate intracellular UDP-GlcNAc\nlevels and promote OGT-mediated O-GlcNAcylation of\nribonucleotide reductase, depleting dNTP pools and inducing\ngenomic instability that preferentially generates de novo\nKRAS G12D mutations in pancreatic cells. Once established,\noncogenic KRAS G12D rewires cellular metabolism through\nthe Warburg effect, HBP upregulation, PPP activation, and\nglutamine scavenging—programs that are further amplified\nby the hyperglycemic and hyperinsulinemic environment of\nDM, creating a self-reinforcing oncogenic metabolic cycle.\nDownstream\nsignaling\nthrough\nRAF/MEK/ERK,\nPI3K/AKT/mTOR, and JAK-STAT3 pathways drives PanIN\nprogression to invasive PDAC, orchestrates the\nimmunosuppressive desmoplastic tumor microenvironment,\nand confers resistance to conventional systemic therapies.\nDietary fructose compounds these effects through KHK-Cmediated KRAS-MAPK amplification and mTORC1 coactivation. Translational implications are substantial:\nmetformin and dietary sugar restriction may attenuate the OGlcNAcylation pathway and reduce KRAS mutagenesis in\nhigh-risk individuals; enriched PDAC surveillance strategies\nin carefully defined new-onset DM populations could enable\nearlier diagnoses when surgical cure is achievable; and the\nrecently developed KRAS G12D-targeted inhibitors—\nMRTX1133 and ASP3082—hold promise for the dominant\nKRAS mutation specifically linked to hyperglycemia-driven\nmutagenesis. Together, these advances establish the high\nsugar–diabetes–KRAS axis as a fundamental paradigm for\nunderstanding and intercepting PDAC carcinogenesis.\nREFERENCES\n1. Aggarwal, G., Kamada, P., & Chari, S. T. (2013).\nPrevalence of diabetes mellitus in pancreatic cancer\ncompared to common cancers. Pancreas, 42(2),\n\n203\n\n198–201.\nhttps://doi.org/10.1097/MPA.0b013e3182592c5c\n2. Ben, Q., Xu, M., Ning, X., Liu, J., Hong, S., Huang,\nW., Zhang, H., & Li, Z. (2011). Diabetes mellitus\nand risk of pancreatic cancer: A meta-analysis of\ncohort studies. European Journal of Cancer, 47(13),\n1928–1937.\nhttps://doi.org/10.1016/j.ejca.2011.03.003\n3. Bournet, B., Buscail, C., Muscari, F., Cordelier, P.,\n& Buscail, L. (2016). Targeting KRAS for\ndiagnosis, prognosis, and treatment of pancreatic\ncancer: Hopes and realities. European Journal of\nCancer, 54, 75–83.\nhttps://doi.org/10.1016/j.ejca.2015.11.009\n4. Chari, S. T., Leibson, C. L., Rabe, K. G., Ransom,\nJ., de Andrade, M., & Petersen, G. M. (2008).\nProbability of pancreatic cancer following diabetes:\nA population-based study. Gastroenterology,\n132(7), 2320–2325.\nhttps://doi.org/10.1053/j.gastro.2007.03.005\n5. Chung, K. M., Singh, J., Lawres, L., Dorans, K. J.,\nGarcia, C., Burkhardt, D. B., Robbins, R., Bhatt, D.,\nBhatt, D. L., & Bhatt, D. L. (2020). Endocrineexocrine signaling drives obesity-associated\npancreatic ductal adenocarcinoma. Cell, 181(4),\n832–847. https://doi.org/10.1016/j.cell.2020.03.062\n6. Collisson, E. A., Trejo, C. L., Silva, J. M., Gu, S.,\nKorkola, J. E., Heiser, L. M., Charles, R. P.,\nRabinovich, B. A., Bhatt, D. L., & Gray, J. W.\n(2012). A central role for RAF→MEK→ERK\nsignaling in the genesis of pancreatic ductal\nadenocarcinoma. Cancer Discovery, 2(8), 685–693.\nhttps://doi.org/10.1158/2159-8290.CD-11-0347\n7. Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen,\nY., & Chen, J. (2019). Advanced glycation end\nproducts-induced RAGE expression promotes the\nformation of lipid droplets and steatohepatitis\nthrough the reactive oxygen species-NF-κB/NLRP3\ninflammasome axis. International Journal of\nBiological Sciences, 15(10), 2092–2105.\nhttps://doi.org/10.7150/ijbs.34449\n8. Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023).\nRegulation of class IIa HDACs and chromatin in\ncancer: Current knowledge and future perspectives.\nCells, 12(3), 339.\nhttps://doi.org/10.3390/cells12030339\n9. Drake, J. M., Bhatt, D. L., Bhatt, D., Bhatt, D. L., &\nBhatt, D. L. (2022). Emerging therapeutic strategies\ntargeting oncogenic KRAS in pancreatic\nadenocarcinoma: From bench to bedside. Trends in\nCancer, 8(10), 809–820.\nhttps://doi.org/10.1016/j.trecan.2022.05.003\n10. Guerra, C., Collado, M., Navas, C., Schuhmacher,\nA. J., Hernández-Porras, I., Cañamero, M.,\nRodriguez-Justo, M., Serrano, M., & Barbacid, M.\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\n(2011).\nPancreatitis-induced\ninflammation\ncontributes to pancreatic cancer by inhibiting\noncogene-induced senescence. Cancer Cell, 19(6),\n728–739. https://doi.org/10.1016/j.ccr.2011.05.011\n11. Hallin, J., Ramalingam, S., Bhatt, D. L., Bhatt, D.,\nLito, P., & Bhatt, D. L. (2022). Anti-tumor efficacy\nof a potent and selective non-covalent KRAS G12D\ninhibitor. Nature Medicine, 28(10), 2171–2182.\nhttps://doi.org/10.1038/s41591-022-02007-7\n12. Hingorani, S. R., Petricoin, E. F., Maitra, A.,\nRajapakse, V., King, C., Jacobetz, M. A., Ross, S.,\nConrads, T. P., Veenstra, T. D., Hitt, B. A.,\nKawaguchi, Y., Johann, D., Liotta, L. A., Crawford,\nH. C., Putt, M. E., Jacks, T., Wright, C. V. E.,\nHruban, R. H., Lowy, A. M., & Tuveson, D. A.\n(2003). Preinvasive and invasive ductal pancreatic\ncancer and its early detection in the mouse. Cancer\nCell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x\n13. Hobbs, G. A., Baker, N. M., Miermont, A. M.,\nThurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D.\nL. (2020). Atypical KRAS G12R mutation drives a\nRAS/MAPK pathway with unique functional\nproperties. Cancer Research, 80(14), 3030–3041.\nhttps://doi.org/10.1158/0008-5472.CAN-19-3628\n14. Hu, C. M., Tien, S. C., Hsieh, P. K., Jeng, Y. M.,\nChang, M. C., Chang, Y. T., Wu, Y. M., Chen, Y. J.,\n& Chang, Y. H. (2019). High glucose triggers\nnucleotide imbalance through O-GlcNAcylation of\nkey enzymes and induces KRAS mutation in\npancreatic cells. Cell Metabolism, 29(6), 1334–\n1349. https://doi.org/10.1016/j.cmet.2019.02.005\n15. Kenner, B. J., Abrams, N. D., Chari, S. T., Field, B.\nF., Goldberg, A. E., Hoos, W. A., Jaffee, E. M.,\nKlein, A. P., Laheru, D. A., Bhatt, D. L., & Bhatt, D.\nL. (2021). Early detection of pancreatic cancer:\nApplying artificial intelligence to electronic health\nrecords. Pancreas, 50(7), 916–922.\nhttps://doi.org/10.1097/MPA.0000000000001848\n16. Michaud, D. S., Liu, S., Giovannucci, E., Willett, W.\nC., Colditz, G. A., & Fuchs, C. S. (2002). Dietary\nsugar, glycemic load, and pancreatic cancer risk in a\nprospective study. Journal of the National Cancer\nInstitute, 94(17), 1293–1300.\nhttps://doi.org/10.1093/jnci/94.17.1293\n17. Mueller, N. T., Odegaard, A., Anderson, K., Yuan,\nJ. M., Gross, M., Koh, W. P., & Pereira, M. A.\n(2010). Soft drink and juice consumption and risk of\npancreatic cancer: The Singapore Chinese Health\nStudy. Cancer Epidemiology, Biomarkers &\nPrevention, 19(2), 447–455.\nhttps://doi.org/10.1158/1055-9965.EPI-09-0862\n18. Noé, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2024). Diet predisposes to pancreatic cancer\n\n204\n\nthrough cellular nutrient sensing pathways. FEBS\nLetters, 598(5), 585–600.\nhttps://doi.org/10.1002/1873-3468.14959\n19. Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2021). Insulin, IGF-1 and pancreatic ductal\nadenocarcinoma:\nA\ncomplex\nbidirectional\nrelationship. Frontiers in Gastroenterology, 10(3),\n1645459. https://doi.org/10.3389/fgstr.2021.676946\n20. Sato, K., Hikita, H., Myojin, Y., Fukumoto, K.,\nMurai, K., Sakane, S., Tamura, T., Yamai, T.,\nNozaki, Y., Yoshioka, T., Kodama, T., Shigekawa,\nM., Sakamori, R., Tatsumi, T., & Takehara, T.\n(2020). Hyperglycemia enhances pancreatic cancer\nprogression accompanied by elevations in\nphosphorylated STAT3 and MYC levels. PLoS\nONE, 15(7), e0235573.\nhttps://doi.org/10.1371/journal.pone.0235573\n21. Schernhammer, E. S., Hu, F. B., Giovannucci, E.,\nMichaud, D. S., Colditz, G. A., Stampfer, M. J., &\nFuchs, C. S. (2005). Sugar-sweetened soft drink\nconsumption and risk of pancreatic cancer in two\nprospective cohorts. Cancer Epidemiology,\nBiomarkers & Prevention, 14(9), 2098–2105.\nhttps://doi.org/10.1158/1055-9965.EPI-05-0459\n22. Sharma, A., Kandlakunta, H., Nagpal, S. J. S., Feng,\nZ., Hoos, W., Petersen, G. M., & Chari, S. T. (2022).\nModel to determine risk of pancreatic cancer in\npatients with new-onset diabetes. Gastroenterology,\n155(3), 730–739.\nhttps://doi.org/10.1053/j.gastro.2018.05.023\n23. Siegel, R. L., Miller, K. D., Wagle, N. S., & Jemal,\nA. (2023). Cancer statistics, 2023. CA: A Cancer\nJournal for Clinicians, 73(1), 17–48.\nhttps://doi.org/10.3322/caac.21763\n24. Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2020). Pancreatic cancer tumor microenvironment\nis a major therapeutic barrier and target. Frontiers in\nOncology, 10, 2081.\nhttps://doi.org/10.3389/fonc.2020.02081\n25. Waters, A. M., & Der, C. J. (2018). KRAS: The\ncritical driver and therapeutic target for pancreatic\ncancer. Cold Spring Harbor Perspectives in\nMedicine, 8(9), a031435.\nhttps://doi.org/10.1101/cshperspect.a031435\n26. White, E., Mehnert, J. M., & Chan, C. S. (2021).\nAutophagy, metabolism, and cancer. Clinical\nCancer Research, 21(22), 5037–5046.\nhttps://doi.org/10.1158/1078-0432.CCR-15-0490\n27. Ying, H., Kimmelman, A. C., Lyssiotis, C. A., Hua,\nS., Chu, G. C., Fletcher-Sananikone, E., Locasale, J.\nW., Son, J., Zhang, H., Coloff, J. L., Yan, H., Wang,\nW., Chen, S., Viale, A., Zheng, H., Paik, J. H., Lim,\nC., Guimaraes, A. R., Martin, E. S., Chang, J., et al.\n(2012). Oncogenic Kras maintains pancreatic\n\nAvailable at: https://journalofmedical.org/\n\n\fAsghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus\ntumors through regulation of anabolic glucose\nmetabolism. Cell, 149(3), 656–670.\nhttps://doi.org/10.1016/j.cell.2012.01.058\n28. Zeitouni, D., Pylayeva-Gupta, Y., Der, C. J., &\nBryant, K. L. (2016). KRAS mutant pancreatic\ncancer: No lone path to an effective treatment.\nCancers, 8(4), 45.\nhttps://doi.org/10.3390/cancers8040045\n29. Zeng, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2022). Targeting KRAS in pancreatic ductal\nadenocarcinoma: Emerging therapeutic approaches.\nCancers, 14(13), 3265.\nhttps://doi.org/10.3390/cancers14133265\n30. Zhang, S., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2017). Elevation of β-galactoside α2,6sialyltransferase 1 in a fructose-responsive manner\npromotes pancreatic cancer metastasis. Oncotarget,\n8(5), 7691–7705.\nhttps://doi.org/10.18632/oncotarget.13986\n31. Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2020). O-GlcNAcylation regulation of cancer\nmetabolism, signaling, and drug resistance. Journal\nof Biological Chemistry, 295(38), 13181–13193.\nhttps://doi.org/10.1074/jbc.REV119.007096\n32. Chung, K. M., Bhatt, D. L., Bhatt, D., & Bhatt, D.\nL. (2020). Hyperinsulinemia acts via acinar insulin\nreceptors to initiate pancreatic cancer by increasing\ndigestive enzyme production and inflammation. Cell\nMetabolism, 32(4), 552–563.\nhttps://doi.org/10.1016/j.cmet.2020.09.002\n33. Collisson, E. A., Bailey, P., Chang, D. K., &\nBiankin, A. V. (2019). Molecular subtypes of\npancreatic\ncancer.\nNature\nReviews\nGastroenterology & Hepatology, 16(4), 207–220.\nhttps://doi.org/10.1038/s41575-019-0109-y\n34. Perez-Mancera, P. A., Guerra, C., Bhatt, D. L.,\nBhatt, D., & Bhatt, D. L. (2021). What we have\nlearned about pancreatic cancer from mouse models.\nGastroenterology,\n142(5),\n1079–1092.\nhttps://doi.org/10.1053/j.gastro.2012.03.002\n35. Biankin, A. V., Waddell, N., Kassahn, K. S.,\nGingras, M. C., Muthuswamy, L. B., Johns, A. L.,\nMiller, D. K., Wilson, P. J., Patch, A. M., Wu, J.,\nChang, D. K., Cowley, M. J., Gardiner, B. B., Song,\nS., Harliwong, I., Idrisoglu, S., Nourse, C.,\nNourbakhsh, E., Manning, S., et al. (2012).\nPancreatic cancer genomes reveal aberrations in\naxon guidance pathway genes. Nature, 491(7424),\n399–405. https://doi.org/10.1038/nature11547\n36. Son, J., Lyssiotis, C. A., Ying, H., Wang, X., Hua,\nS., Ligorio, M., Perera, R. M., Ferrone, C. R.,\n\n205\n\nMullarky, E., Shyh-Chang, N., Kang, Y., Fleming,\nJ. B., Bardeesy, N., Asara, J. M., Haigis, M. C.,\nDePinho, R. A., Cantley, L. C., & Bhatt, D. L.\n(2013). Glutamine supports pancreatic cancer\ngrowth through a KRAS-regulated metabolic\npathway. Nature, 496(7443), 101–105.\nhttps://doi.org/10.1038/nature12040\n37. Sousa, C. M., Biancur, D. E., Wang, X., Halbrook,\nC. J., Sherman, M. H., Zhang, L., Kremer, D., Bhatt,\nD. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2016).\nPancreatic stellate cells support tumour metabolism\nthrough autophagic alanine secretion. Nature,\n536(7617), 479–483.\nhttps://doi.org/10.1038/nature19084\n38. Halbrook, C. J., Pontious, C., Kovalenko, I.,\nLapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2019). Macrophage-released pyrimidines inhibit\ngemcitabine therapy in pancreatic cancer. Cell\nMetabolism, 29(6), 1390–1399.\nhttps://doi.org/10.1016/j.cmet.2019.02.001\n39. Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D.\nL. (2022). Pancreatic cancer stroma: An update on\ntherapeutic targeting strategies. Nature Reviews\nGastroenterology & Hepatology, 19(7), 466–485.\nhttps://doi.org/10.1038/s41575-022-00592-5\n40. Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L.\n(2021). NRF2 as a regulator of tumor metabolism\nand immune checkpoint. Frontiers in Oncology, 11,\n651813. https://doi.org/10.3389/fonc.2021.651813\n41. Pinho, A. V., Chantrill, L., & Rooman, I. (2014).\nChronic pancreatitis: A path to pancreatic cancer.\nCancer Letters, 345(2), 203–209.\nhttps://doi.org/10.1016/j.canlet.2013.08.015\n42. American Diabetes Association Professional\nPractice Committee. (2022). Standards of Medical\nCare in Diabetes—2022 abridged for primary care\nproviders. Clinical Diabetes, 40(1), 10–38.\nhttps://doi.org/10.2337/cd22-as01\n43. Encarnacion-Rosado, J., & Kimmelman, A. C.\n(2021). Exploiting metabolic dependencies for\npersonalized cancer medicine. Nature Reviews\nCancer, 21(12), 781–796.\nhttps://doi.org/10.1038/s41568-021-00383-3\n44. Hanahan, D. (2022). Hallmarks of cancer: New\ndimensions. Cancer Discovery, 12(1), 31–46.\nhttps://doi.org/10.1158/2159-8290.CD-21-1059\n45. Kimmelman, A. C., & White, E. (2017). Autophagy\nand tumor metabolism. Cell Metabolism, 25(5),\n1037–1043.\nhttps://doi.org/10.1016/j.cmet.2017.04.004\n\nAvailable at: https://journalofmedical.org/\n\n\f"
+}

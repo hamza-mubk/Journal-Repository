@@ -1,0 +1,852 @@
+{
+  "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide, with a five-year survival rate below 12%, largely attributable to the absence of effective early detection strategies and the near-universal resistance to conventional systemic therapies. Activating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—are detected in over 90% of PDAC cases and represent the earliest and most defining molecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high dietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients carrying approximately two to three times the risk of developing PDAC compared to non-diabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular link between high-glucose environments and the preferential induction of de novo KRAS mutations in pancreatic cells. In high-glucose conditions, cellular O-linked N-acetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of the hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets ribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting deoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that preferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic KRAS drives comprehensive metabolic reprogramming including enhanced aerobic glycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP), glutamine scavenging, and lipid biogenesis—all of which are further amplified by the hyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently accelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor–mediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose intake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose-rich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and mTORC1 co-activation. This review provides a comprehensive synthesis of the epidemiological, molecular, and preclinical evidence linking high sugar intake and DM to KRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling networks, the consequent desmoplastic tumor microenvironment, and explores the translational implications for prevention and targeted therapy.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Asghar",
+      "given": "Muhammad Salman",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Salman Asghar",
+      "openalex_id": "A5101191781",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hammad",
+      "institutions": [
+        {
+          "name": "Universitas Syiah Kuala",
+          "ror": "https://ror.org/05v4dza81"
+        }
+      ],
+      "name": "Muhammad Hammad Mubarak",
+      "openalex_id": "A5138511404",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i6-08/2026",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_file": "data/fulltext/W7164572275.txt",
+  "fulltext_words": 8043,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "6",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "pancreatic ductal adenocarcinoma",
+    "KRAS mutation",
+    "KRAS G12D",
+    "KRAS G12V",
+    "diabetes mellitus",
+    "high fructose corn syrup",
+    "pancreatic carcinogenesis",
+    "O-GlcNAcylation",
+    "hexosamine biosynthetic pathway",
+    "genomic instability",
+    "metabolic reprogramming",
+    "aerobic glycolysis",
+    "pentose phosphate pathway",
+    "hyperinsulinemia",
+    "pancreatic intraepithelial neoplasia",
+    "desmoplasia",
+    "tumor microenvironment"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-08/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7164572275",
+  "pdf_bytes": 508197,
+  "pdf_mirrored": true,
+  "publication_date": "2026-06-11",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/storage/articles/pdf/articles_20260611_124413.pdf",
+  "referenced_works": [
+    "W1965887568",
+    "W2006165909",
+    "W2014988241",
+    "W2045356233",
+    "W2052284041",
+    "W2066135299",
+    "W2069269337",
+    "W2079673038",
+    "W2097709883",
+    "W2115588982",
+    "W2156111230",
+    "W2161884651",
+    "W2177430595",
+    "W2270037051",
+    "W2338926918",
+    "W2516006356",
+    "W2560928311",
+    "W2611224317",
+    "W2771729549",
+    "W2803190522",
+    "W2913268845",
+    "W2922490226",
+    "W2950705205",
+    "W3016562543",
+    "W3039928036",
+    "W3091836995",
+    "W3195497238",
+    "W4200511306",
+    "W4206662285",
+    "W4304084008",
+    "W4315754639",
+    "W4399792294"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Rebecca L. Siegel",
+        "Kimberly D. Miller",
+        "Nikita Sandeep Wagle",
+        "Ahmedin Jemal"
+      ],
+      "doi": "10.3322/caac.21763",
+      "journal": "CA: A Cancer Journal for Clinicians",
+      "openalex_id": "W4315754639",
+      "title": "Cancer statistics, 2023",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Douglas Hanahan"
+      ],
+      "doi": "10.1158/2159-8290.cd-21-1059",
+      "journal": "Cancer Discovery",
+      "openalex_id": "W4206662285",
+      "title": "Hallmarks of Cancer: New Dimensions",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Sunil R. Hingorani",
+        "Emanuel F. Petricoin",
+        "Anirban Maitra",
+        "Vinodh N. Rajapakse",
+        "Catrina E. King",
+        "Michael A. Jacobetz",
+        "et al."
+      ],
+      "doi": "10.1016/s1535-6108(03)00309-x",
+      "journal": "Cancer Cell",
+      "openalex_id": "W2066135299",
+      "title": "Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse",
+      "year": 2003
+    },
+    {
+      "authors": [
+        "Haoqiang Ying",
+        "Alec C. Kimmelman",
+        "Costas Andreas Lyssiotis",
+        "Sujun Hua",
+        "Gerald C. Chu",
+        "Eliot Fletcher-Sananikone",
+        "et al."
+      ],
+      "doi": "10.1016/j.cell.2012.01.058",
+      "journal": "Cell",
+      "openalex_id": "W2069269337",
+      "title": "Oncogenic Kras Maintains Pancreatic Tumors through Regulation of Anabolic Glucose Metabolism",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Australian Pancreatic Cancer Genome Initiative",
+        "Andrew Victor Biankin",
+        "Nicola Waddell",
+        "Karin S. Kassahn",
+        "Marie‐Claude Gingras",
+        "Lakshmi B. Muthuswamy",
+        "et al."
+      ],
+      "doi": "10.1038/nature11547",
+      "journal": "Nature",
+      "openalex_id": "W2161884651",
+      "title": "Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Jaekyoung Son",
+        "Costas Andreas Lyssiotis",
+        "Haoqiang Ying",
+        "Xiaoxu Wang",
+        "Sujun Hua",
+        "Matteo Ligorio",
+        "et al."
+      ],
+      "doi": "10.1038/nature12040",
+      "journal": "Nature",
+      "openalex_id": "W2014988241",
+      "title": "Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Cristovão M. Sousa",
+        "Douglas E. Biancur",
+        "Xiaoxu Wang",
+        "Christopher J. Halbrook",
+        "Mara H. Sherman",
+        "Li Zhang",
+        "et al."
+      ],
+      "doi": "10.1038/nature19084",
+      "journal": "Nature",
+      "openalex_id": "W2516006356",
+      "title": "Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Andrew M. Waters",
+        "Channing J. Der"
+      ],
+      "doi": "10.1101/cshperspect.a031435",
+      "journal": "Cold Spring Harbor Perspectives in Medicine",
+      "openalex_id": "W2771729549",
+      "title": "KRAS: The Critical Driver and Therapeutic Target for Pancreatic Cancer",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Eric Andrew Collisson",
+        "Peter J. Bailey",
+        "David Kuang-Fu Chang",
+        "Andrew Victor Biankin"
+      ],
+      "doi": "10.1038/s41575-019-0109-y",
+      "journal": "Nature Reviews Gastroenterology & Hepatology",
+      "openalex_id": "W2913268845",
+      "title": "Molecular subtypes of pancreatic cancer",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "American Diabetes Association"
+      ],
+      "doi": "10.2337/cd22-as01",
+      "journal": "Clinical Diabetes",
+      "openalex_id": "W4200511306",
+      "title": "Standards of Medical Care in Diabetes—2022 Abridged for Primary Care Providers",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Alec C. Kimmelman",
+        "Eileen White"
+      ],
+      "doi": "10.1016/j.cmet.2017.04.004",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2611224317",
+      "title": "Autophagy and Tumor Metabolism",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Qiwen Ben",
+        "Maojin Xu",
+        "Xiaoyan Ning",
+        "Jun Liu",
+        "Shangyou Hong",
+        "Wen Huang",
+        "et al."
+      ],
+      "doi": "10.1016/j.ejca.2011.03.003",
+      "journal": "European Journal of Cancer",
+      "openalex_id": "W2079673038",
+      "title": "Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Eileen White",
+        "Janice M. Mehnert",
+        "Chang S. Chan"
+      ],
+      "doi": "10.1158/1078-0432.ccr-15-0490",
+      "journal": "Clinical Cancer Research",
+      "openalex_id": "W2177430595",
+      "title": "Autophagy, Metabolism, and Cancer",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Jill F. Hallin",
+        "Vickie Bowcut",
+        "Andrew Calinisan",
+        "David M. Briere",
+        "Lauren M. Hargis",
+        "Lars D. Engstrom",
+        "et al."
+      ],
+      "doi": "10.1038/s41591-022-02007-7",
+      "journal": "Nature Medicine",
+      "openalex_id": "W4304084008",
+      "title": "Anti-tumor efficacy of a potent and selective non-covalent KRASG12D inhibitor",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Carmen E. Guerra",
+        "Manuel Collado",
+        "Carolina Navas",
+        "Alberto J. Schuhmacher",
+        "Isabel Hernández-Porras",
+        "Marta Cañamero",
+        "et al."
+      ],
+      "doi": "10.1016/j.ccr.2011.05.011",
+      "journal": "Cancer Cell",
+      "openalex_id": "W1965887568",
+      "title": "Pancreatitis-Induced Inflammation Contributes to Pancreatic Cancer by Inhibiting Oncogene-Induced Senescence",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Ayush Sharma",
+        "Harika Kandlakunta",
+        "Sajan Jiv Singh Nagpal",
+        "Ziding Feng",
+        "William Arthur Hoos",
+        "Gloria M. Petersen",
+        "et al."
+      ],
+      "doi": "10.1053/j.gastro.2018.05.023",
+      "journal": "Gastroenterology",
+      "openalex_id": "W2803190522",
+      "title": "Model to Determine Risk of Pancreatic Cancer in Patients With New-Onset Diabetes",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Christopher J. Halbrook",
+        "Corbin Pontious",
+        "Ilya Kovalenko",
+        "Laura Lapienyte",
+        "Stephan B. Dreyer",
+        "Ho‐Joon Lee",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2019.02.001",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2950705205",
+      "title": "Macrophage-Released Pyrimidines Inhibit Gemcitabine Therapy in Pancreatic Cancer",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Eric Andrew Collisson",
+        "Christy L. Trejo",
+        "Jillian M. Silva",
+        "Shenda Gu",
+        "James E. Korkola",
+        "Laura M. Heiser",
+        "et al."
+      ],
+      "doi": "10.1158/2159-8290.cd-11-0347",
+      "journal": "Cancer Discovery",
+      "openalex_id": "W2097709883",
+      "title": "A Central Role for RAF→MEK→ERK Signaling in the Genesis of Pancreatic Ductal Adenocarcinoma",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Dominique S. Michaud",
+        "Simin Liu",
+        "Edward L Giovannucci",
+        "Walter C. Willett",
+        "Graham A. Colditz",
+        "Charles S Fuchs"
+      ],
+      "doi": "10.1093/jnci/94.17.1293",
+      "journal": "JNCI Journal of the National Cancer Institute",
+      "openalex_id": "W2156111230",
+      "title": "Dietary Sugar, Glycemic Load, and Pancreatic Cancer Risk in a Prospective Study",
+      "year": 2002
+    },
+    {
+      "authors": [
+        "Daniel Zeitouni",
+        "Yuliya Pylayeva‐Gupta",
+        "Channing J. Der",
+        "Kirsten L. Bryant"
+      ],
+      "doi": "10.3390/cancers8040045",
+      "journal": "Cancers",
+      "openalex_id": "W2338926918",
+      "title": "KRAS Mutant Pancreatic Cancer: No Lone Path to an Effective Treatment",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Pedro Antonio Pérez-Mancera",
+        "Carmen E. Guerra",
+        "Mariano Barbacid",
+        "David A. Tuveson"
+      ],
+      "doi": "10.1053/j.gastro.2012.03.002",
+      "journal": "Gastroenterology",
+      "openalex_id": "W2045356233",
+      "title": "What We Have Learned About Pancreatic Cancer From Mouse Models",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "María Arnoriaga‐Rodríguez",
+        "Jordi Mayneris‐Perxachs",
+        "Aurelijus Burokas",
+        "Oren Contreras‐Rodríguez",
+        "Gerard Blasco",
+        "Clàudia Coll",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2020.09.002",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W3091836995",
+      "title": "Obesity Impairs Short-Term and Working Memory through Gut Microbial Metabolism of Aromatic Amino Acids",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Andreia V. Pinho",
+        "Lorraine A. Chantrill",
+        "Ilse Rooman"
+      ],
+      "doi": "10.1016/j.canlet.2013.08.015",
+      "journal": "Cancer Letters",
+      "openalex_id": "W2006165909",
+      "title": "Chronic pancreatitis: A path to pancreatic cancer",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Katherine Minjee Chung",
+        "Jaffarguriqbal Singh",
+        "Lauren Lawres",
+        "Kimberly Judith Dorans",
+        "Cathy C. Garcia",
+        "Daniel B. Burkhardt",
+        "et al."
+      ],
+      "doi": "10.1016/j.cell.2020.03.062",
+      "journal": "Cell",
+      "openalex_id": "W3016562543",
+      "title": "Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Chun‐Mei Hu",
+        "Sui-Chih Tien",
+        "Ping-kun Hsieh",
+        "Yung‐Ming Jeng",
+        "Ming‐Chu Chang",
+        "Yu‐Ting Chang",
+        "et al."
+      ],
+      "doi": "10.1016/j.cmet.2019.02.005",
+      "journal": "Cell Metabolism",
+      "openalex_id": "W2922490226",
+      "title": "High Glucose Triggers Nucleotide Imbalance through O-GlcNAcylation of Key Enzymes and Induces KRAS Mutation in Pancreatic Cells",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Noel Theodore Mueller",
+        "Andrew Odegaard",
+        "Kristin E. Anderson",
+        "Jian‐Min Yuan",
+        "Myron Gross",
+        "Woon‐Puay Koh",
+        "et al."
+      ],
+      "doi": "10.1158/1055-9965.epi-09-0862",
+      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "openalex_id": "W2115588982",
+      "title": "Soft Drink and Juice Consumption and Risk of Pancreatic Cancer: The Singapore Chinese Health Study",
+      "year": 2010
+    },
+    {
+      "authors": [
+        "Florian Bochen",
+        "Hana Adisurya",
+        "Silke Wemmert",
+        "Cornelia Lerner",
+        "Markus Greiner",
+        "Richard Zimmermann",
+        "et al."
+      ],
+      "doi": "10.18632/oncotarget.13986",
+      "journal": "Oncotarget",
+      "openalex_id": "W2560928311",
+      "title": "Effect of 3q oncogenes SEC62 and SOX2 on lymphatic metastasis and clinical outcome of head and neck squamous cell carcinomas",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Katsuhiko Sato",
+        "Hayato Hikita",
+        "Yuta Myojin",
+        "Kenji Fukumoto",
+        "Kazuhiro Murai",
+        "Sadatsugu Sakane",
+        "et al."
+      ],
+      "doi": "10.1371/journal.pone.0235573",
+      "journal": "PLoS ONE",
+      "openalex_id": "W3039928036",
+      "title": "Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jiyoung Ahn",
+        "Marilie D. Gammon",
+        "Regina M. Santella",
+        "Mia M. Gaudet",
+        "Julie A. Britton",
+        "Susan L. Teitelbaum",
+        "et al."
+      ],
+      "doi": "10.1158/1055-9965.epi-05-0459",
+      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "openalex_id": "W2052284041",
+      "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
+      "year": 2005
+    },
+    {
+      "authors": [
+        "Roberta Noè",
+        "Alessandro Carrer"
+      ],
+      "doi": "10.1002/1873-3468.14959",
+      "journal": "FEBS Letters",
+      "openalex_id": "W4399792294",
+      "title": "Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Hink Boer",
+        "Nico-Derk L. Westerink",
+        "Renske Altena",
+        "Janine Nuver",
+        "Janneke Dijck-Brouwer",
+        "Martijn H. J. R. van Faassen",
+        "et al."
+      ],
+      "doi": "10.1016/j.ejca.2015.11.009",
+      "journal": "European Journal of Cancer",
+      "openalex_id": "W2270037051",
+      "title": "Single-nucleotide polymorphism in the 5-α-reductase gene ( SRD5A2 ) is associated with increased prevalence of metabolic syndrome in chemotherapy-treated testicular cancer survivors",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Taisuke Imamura",
+        "Yusuke Yamamoto",
+        "Teiichi Sugiura",
+        "Yukiyasu Okamura",
+        "Takaaki Ito",
+        "Ryo Ashida",
+        "et al."
+      ],
+      "doi": "10.1097/mpa.0000000000001848",
+      "journal": "Pancreas",
+      "openalex_id": "W3195497238",
+      "title": "Histological Differentiation Is a Pivotal Prognostic Factor Associated With the Pattern of Recurrence Following Resection of Pancreatic Adenocarcinoma",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1097/mpa.0b013e3182592c5c",
+      "source": "pdf",
+      "text": "Aggarwal, G., Kamada, P., & Chari, S. T. (2013). Prevalence of diabetes mellitus in pancreatic cancer compared to common cancers. Pancreas, 42(2), 198–201. https://doi.org/10.1097/MPA.0b013e3182592c5c"
+    },
+    {
+      "doi": "10.1016/j.ejca.2011.03.003",
+      "source": "pdf",
+      "text": "Ben, Q., Xu, M., Ning, X., Liu, J., Hong, S., Huang, W., Zhang, H., & Li, Z. (2011). Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies. European Journal of Cancer, 47(13), 1928–1937. https://doi.org/10.1016/j.ejca.2011.03.003"
+    },
+    {
+      "doi": "10.1016/j.ejca.2015.11.009",
+      "source": "pdf",
+      "text": "Bournet, B., Buscail, C., Muscari, F., Cordelier, P., & Buscail, L. (2016). Targeting KRAS for diagnosis, prognosis, and treatment of pancreatic cancer: Hopes and realities. European Journal of Cancer, 54, 75–83. https://doi.org/10.1016/j.ejca.2015.11.009"
+    },
+    {
+      "doi": "10.1053/j.gastro.2007.03.005",
+      "source": "pdf",
+      "text": "Chari, S. T., Leibson, C. L., Rabe, K. G., Ransom, J., de Andrade, M., & Petersen, G. M. (2008). Probability of pancreatic cancer following diabetes: A population-based study. Gastroenterology, 132(7), 2320–2325. https://doi.org/10.1053/j.gastro.2007.03.005"
+    },
+    {
+      "doi": "10.1016/j.cell.2020.03.062",
+      "source": "pdf",
+      "text": "Chung, K. M., Singh, J., Lawres, L., Dorans, K. J., Garcia, C., Burkhardt, D. B., Robbins, R., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2020). Endocrineexocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. Cell, 181(4), 832–847. https://doi.org/10.1016/j.cell.2020.03.062"
+    },
+    {
+      "doi": "10.1158/2159-8290.cd-11-0347",
+      "source": "pdf",
+      "text": "Collisson, E. A., Trejo, C. L., Silva, J. M., Gu, S., Korkola, J. E., Heiser, L. M., Charles, R. P., Rabinovich, B. A., Bhatt, D. L., & Gray, J. W. (2012). A central role for RAF→MEK→ERK signaling in the genesis of pancreatic ductal adenocarcinoma. Cancer Discovery, 2(8), 685–693. https://doi.org/10.1158/2159-8290.CD-11-0347"
+    },
+    {
+      "doi": "10.7150/ijbs.34449",
+      "source": "pdf",
+      "text": "Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen, Y., & Chen, J. (2019). Advanced glycation end products-induced RAGE expression promotes the formation of lipid droplets and steatohepatitis through the reactive oxygen species-NF-κB/NLRP3 inflammasome axis. International Journal of Biological Sciences, 15(10), 2092–2105. https://doi.org/10.7150/ijbs.34449"
+    },
+    {
+      "doi": "10.3390/cells12030339",
+      "source": "pdf",
+      "text": "Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023). Regulation of class IIa HDACs and chromatin in cancer: Current knowledge and future perspectives. Cells, 12(3), 339. https://doi.org/10.3390/cells12030339"
+    },
+    {
+      "doi": "10.1016/j.trecan.2022.05.003",
+      "source": "pdf",
+      "text": "Drake, J. M., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2022). Emerging therapeutic strategies targeting oncogenic KRAS in pancreatic adenocarcinoma: From bench to bedside. Trends in Cancer, 8(10), 809–820. https://doi.org/10.1016/j.trecan.2022.05.003"
+    },
+    {
+      "doi": "10.1016/j.ccr.2011.05.011",
+      "source": "pdf",
+      "text": "Guerra, C., Collado, M., Navas, C., Schuhmacher, A. J., Hernández-Porras, I., Cañamero, M., Rodriguez-Justo, M., Serrano, M., & Barbacid, M. Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus (2011). Pancreatitis-induced inflammation contributes to pancreatic cancer by inhibiting oncogene-induced senescence. Cancer Cell, 19(6), 728–739. https://doi.org/10.1016/j.ccr.2011.05.011"
+    },
+    {
+      "doi": "10.1038/s41591-022-02007-7",
+      "source": "pdf",
+      "text": "Hallin, J., Ramalingam, S., Bhatt, D. L., Bhatt, D., Lito, P., & Bhatt, D. L. (2022). Anti-tumor efficacy of a potent and selective non-covalent KRAS G12D inhibitor. Nature Medicine, 28(10), 2171–2182. https://doi.org/10.1038/s41591-022-02007-7"
+    },
+    {
+      "doi": "10.1016/s15356108(03)00309-x",
+      "source": "pdf",
+      "text": "Hingorani, S. R., Petricoin, E. F., Maitra, A., Rajapakse, V., King, C., Jacobetz, M. A., Ross, S., Conrads, T. P., Veenstra, T. D., Hitt, B. A., Kawaguchi, Y., Johann, D., Liotta, L. A., Crawford, H. C., Putt, M. E., Jacks, T., Wright, C. V. E., Hruban, R. H., Lowy, A. M., & Tuveson, D. A. (2003). Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse. Cancer Cell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x"
+    },
+    {
+      "doi": "10.1158/0008-5472.can-19-3628",
+      "source": "pdf",
+      "text": "Hobbs, G. A., Baker, N. M., Miermont, A. M., Thurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Atypical KRAS G12R mutation drives a RAS/MAPK pathway with unique functional properties. Cancer Research, 80(14), 3030–3041. https://doi.org/10.1158/0008-5472.CAN-19-3628"
+    },
+    {
+      "doi": "10.1016/j.cmet.2019.02.005",
+      "source": "pdf",
+      "text": "Hu, C. M., Tien, S. C., Hsieh, P. K., Jeng, Y. M., Chang, M. C., Chang, Y. T., Wu, Y. M., Chen, Y. J., & Chang, Y. H. (2019). High glucose triggers nucleotide imbalance through O-GlcNAcylation of key enzymes and induces KRAS mutation in pancreatic cells. Cell Metabolism, 29(6), 1334– 1349. https://doi.org/10.1016/j.cmet.2019.02.005"
+    },
+    {
+      "doi": "10.1097/mpa.0000000000001848",
+      "source": "pdf",
+      "text": "Kenner, B. J., Abrams, N. D., Chari, S. T., Field, B. F., Goldberg, A. E., Hoos, W. A., Jaffee, E. M., Klein, A. P., Laheru, D. A., Bhatt, D. L., & Bhatt, D. L. (2021). Early detection of pancreatic cancer: Applying artificial intelligence to electronic health records. Pancreas, 50(7), 916–922. https://doi.org/10.1097/MPA.0000000000001848"
+    },
+    {
+      "doi": "10.1093/jnci/94.17.1293",
+      "source": "pdf",
+      "text": "Michaud, D. S., Liu, S., Giovannucci, E., Willett, W. C., Colditz, G. A., & Fuchs, C. S. (2002). Dietary sugar, glycemic load, and pancreatic cancer risk in a prospective study. Journal of the National Cancer Institute, 94(17), 1293–1300. https://doi.org/10.1093/jnci/94.17.1293"
+    },
+    {
+      "doi": "10.1158/1055-9965.epi-09-0862",
+      "source": "pdf",
+      "text": "Mueller, N. T., Odegaard, A., Anderson, K., Yuan, J. M., Gross, M., Koh, W. P., & Pereira, M. A. (2010). Soft drink and juice consumption and risk of pancreatic cancer: The Singapore Chinese Health Study. Cancer Epidemiology, Biomarkers & Prevention, 19(2), 447–455. https://doi.org/10.1158/1055-9965.EPI-09-0862"
+    },
+    {
+      "doi": "10.1002/1873-3468.14959",
+      "source": "pdf",
+      "text": "Noé, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2024). Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways. FEBS Letters, 598(5), 585–600. https://doi.org/10.1002/1873-3468.14959"
+    },
+    {
+      "doi": "10.3389/fgstr.2021.676946",
+      "source": "pdf",
+      "text": "Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). Insulin, IGF-1 and pancreatic ductal adenocarcinoma: A complex bidirectional relationship. Frontiers in Gastroenterology, 10(3), 1645459. https://doi.org/10.3389/fgstr.2021.676946"
+    },
+    {
+      "doi": "10.1371/journal.pone.0235573",
+      "source": "pdf",
+      "text": "Sato, K., Hikita, H., Myojin, Y., Fukumoto, K., Murai, K., Sakane, S., Tamura, T., Yamai, T., Nozaki, Y., Yoshioka, T., Kodama, T., Shigekawa, M., Sakamori, R., Tatsumi, T., & Takehara, T. (2020). Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels. PLoS ONE, 15(7), e0235573. https://doi.org/10.1371/journal.pone.0235573"
+    },
+    {
+      "doi": "10.1158/1055-9965.epi-05-0459",
+      "source": "pdf",
+      "text": "Schernhammer, E. S., Hu, F. B., Giovannucci, E., Michaud, D. S., Colditz, G. A., Stampfer, M. J., & Fuchs, C. S. (2005). Sugar-sweetened soft drink consumption and risk of pancreatic cancer in two prospective cohorts. Cancer Epidemiology, Biomarkers & Prevention, 14(9), 2098–2105. https://doi.org/10.1158/1055-9965.EPI-05-0459"
+    },
+    {
+      "doi": "10.1053/j.gastro.2018.05.023",
+      "source": "pdf",
+      "text": "Sharma, A., Kandlakunta, H., Nagpal, S. J. S., Feng, Z., Hoos, W., Petersen, G. M., & Chari, S. T. (2022). Model to determine risk of pancreatic cancer in patients with new-onset diabetes. Gastroenterology, 155(3), 730–739. https://doi.org/10.1053/j.gastro.2018.05.023"
+    },
+    {
+      "doi": "10.3322/caac.21763",
+      "source": "pdf",
+      "text": "Siegel, R. L., Miller, K. D., Wagle, N. S., & Jemal, A. (2023). Cancer statistics, 2023. CA: A Cancer Journal for Clinicians, 73(1), 17–48. https://doi.org/10.3322/caac.21763"
+    },
+    {
+      "doi": "10.3389/fonc.2020.02081",
+      "source": "pdf",
+      "text": "Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Pancreatic cancer tumor microenvironment is a major therapeutic barrier and target. Frontiers in Oncology, 10, 2081. https://doi.org/10.3389/fonc.2020.02081"
+    },
+    {
+      "doi": "10.1101/cshperspect.a031435",
+      "source": "pdf",
+      "text": "Waters, A. M., & Der, C. J. (2018). KRAS: The critical driver and therapeutic target for pancreatic cancer. Cold Spring Harbor Perspectives in Medicine, 8(9), a031435. https://doi.org/10.1101/cshperspect.a031435"
+    },
+    {
+      "doi": "10.1158/1078-0432.ccr-15-0490",
+      "source": "pdf",
+      "text": "White, E., Mehnert, J. M., & Chan, C. S. (2021). Autophagy, metabolism, and cancer. Clinical Cancer Research, 21(22), 5037–5046. https://doi.org/10.1158/1078-0432.CCR-15-0490"
+    },
+    {
+      "doi": "10.1016/j.cell.2012.01.058",
+      "source": "pdf",
+      "text": "Ying, H., Kimmelman, A. C., Lyssiotis, C. A., Hua, S., Chu, G. C., Fletcher-Sananikone, E., Locasale, J. W., Son, J., Zhang, H., Coloff, J. L., Yan, H., Wang, W., Chen, S., Viale, A., Zheng, H., Paik, J. H., Lim, C., Guimaraes, A. R., Martin, E. S., Chang, J., et al. (2012). Oncogenic Kras maintains pancreatic Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus tumors through regulation of anabolic glucose metabolism. Cell, 149(3), 656–670. https://doi.org/10.1016/j.cell.2012.01.058"
+    },
+    {
+      "doi": "10.3390/cancers8040045",
+      "source": "pdf",
+      "text": "Zeitouni, D., Pylayeva-Gupta, Y., Der, C. J., & Bryant, K. L. (2016). KRAS mutant pancreatic cancer: No lone path to an effective treatment. Cancers, 8(4), 45. https://doi.org/10.3390/cancers8040045"
+    },
+    {
+      "doi": "10.3390/cancers14133265",
+      "source": "pdf",
+      "text": "Zeng, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Targeting KRAS in pancreatic ductal adenocarcinoma: Emerging therapeutic approaches. Cancers, 14(13), 3265. https://doi.org/10.3390/cancers14133265"
+    },
+    {
+      "doi": "10.18632/oncotarget.13986",
+      "source": "pdf",
+      "text": "Zhang, S., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2017). Elevation of β-galactoside α2,6sialyltransferase 1 in a fructose-responsive manner promotes pancreatic cancer metastasis. Oncotarget, 8(5), 7691–7705. https://doi.org/10.18632/oncotarget.13986"
+    },
+    {
+      "doi": "10.1074/jbc.rev119.007096",
+      "source": "pdf",
+      "text": "Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). O-GlcNAcylation regulation of cancer metabolism, signaling, and drug resistance. Journal of Biological Chemistry, 295(38), 13181–13193. https://doi.org/10.1074/jbc.REV119.007096"
+    },
+    {
+      "doi": "10.1016/j.cmet.2020.09.002",
+      "source": "pdf",
+      "text": "Chung, K. M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Hyperinsulinemia acts via acinar insulin receptors to initiate pancreatic cancer by increasing digestive enzyme production and inflammation. Cell Metabolism, 32(4), 552–563. https://doi.org/10.1016/j.cmet.2020.09.002"
+    },
+    {
+      "doi": "10.1038/s41575-019-0109-y",
+      "source": "pdf",
+      "text": "Collisson, E. A., Bailey, P., Chang, D. K., & Biankin, A. V. (2019). Molecular subtypes of pancreatic cancer. Nature Reviews Gastroenterology & Hepatology, 16(4), 207–220. https://doi.org/10.1038/s41575-019-0109-y"
+    },
+    {
+      "doi": "10.1053/j.gastro.2012.03.002",
+      "source": "pdf",
+      "text": "Perez-Mancera, P. A., Guerra, C., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). What we have learned about pancreatic cancer from mouse models. Gastroenterology, 142(5), 1079–1092. https://doi.org/10.1053/j.gastro.2012.03.002"
+    },
+    {
+      "doi": "10.1038/nature11547",
+      "source": "pdf",
+      "text": "Biankin, A. V., Waddell, N., Kassahn, K. S., Gingras, M. C., Muthuswamy, L. B., Johns, A. L., Miller, D. K., Wilson, P. J., Patch, A. M., Wu, J., Chang, D. K., Cowley, M. J., Gardiner, B. B., Song, S., Harliwong, I., Idrisoglu, S., Nourse, C., Nourbakhsh, E., Manning, S., et al. (2012). Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes. Nature, 491(7424), 399–405. https://doi.org/10.1038/nature11547"
+    },
+    {
+      "doi": "10.1038/nature12040",
+      "source": "pdf",
+      "text": "Son, J., Lyssiotis, C. A., Ying, H., Wang, X., Hua, S., Ligorio, M., Perera, R. M., Ferrone, C. R., Mullarky, E., Shyh-Chang, N., Kang, Y., Fleming, J. B., Bardeesy, N., Asara, J. M., Haigis, M. C., DePinho, R. A., Cantley, L. C., & Bhatt, D. L. (2013). Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway. Nature, 496(7443), 101–105. https://doi.org/10.1038/nature12040"
+    },
+    {
+      "doi": "10.1038/nature19084",
+      "source": "pdf",
+      "text": "Sousa, C. M., Biancur, D. E., Wang, X., Halbrook, C. J., Sherman, M. H., Zhang, L., Kremer, D., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2016). Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion. Nature, 536(7617), 479–483. https://doi.org/10.1038/nature19084"
+    },
+    {
+      "doi": "10.1016/j.cmet.2019.02.001",
+      "source": "pdf",
+      "text": "Halbrook, C. J., Pontious, C., Kovalenko, I., Lapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2019). Macrophage-released pyrimidines inhibit gemcitabine therapy in pancreatic cancer. Cell Metabolism, 29(6), 1390–1399. https://doi.org/10.1016/j.cmet.2019.02.001"
+    },
+    {
+      "doi": "10.1038/s41575-022-00592-5",
+      "source": "pdf",
+      "text": "Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5"
+    },
+    {
+      "doi": "10.3389/fonc.2021.651813",
+      "source": "pdf",
+      "text": "Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813"
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer."
+    },
+    {
+      "doi": "10.1016/j.canlet.2013.08.015",
+      "source": "pdf",
+      "text": "Cancer Letters, 345(2), 203–209. https://doi.org/10.1016/j.canlet.2013.08.015"
+    },
+    {
+      "doi": "10.2337/cd22-as01",
+      "source": "pdf",
+      "text": "American Diabetes Association Professional Practice Committee. (2022). Standards of Medical Care in Diabetes—2022 abridged for primary care providers. Clinical Diabetes, 40(1), 10–38. https://doi.org/10.2337/cd22-as01"
+    },
+    {
+      "doi": "10.1038/s41568-021-00383-3",
+      "source": "pdf",
+      "text": "Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3"
+    },
+    {
+      "doi": "10.1158/2159-8290.cd-21-1059",
+      "source": "pdf",
+      "text": "Hanahan, D. (2022). Hallmarks of cancer: New dimensions. Cancer Discovery, 12(1), 31–46. https://doi.org/10.1158/2159-8290.CD-21-1059"
+    },
+    {
+      "doi": "10.1016/j.cmet.2017.04.004",
+      "source": "pdf",
+      "text": "Kimmelman, A. C., & White, E. (2017). Autophagy and tumor metabolism. Cell Metabolism, 25(5), 1037–1043. https://doi.org/10.1016/j.cmet.2017.04.004 Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W2922490226",
+    "W4297023627",
+    "W4281918943",
+    "W2235733126",
+    "W7214322226",
+    "W2778949543",
+    "W2939225692",
+    "W2939515657",
+    "W3203534952",
+    "W3047628662"
+  ],
+  "slug": "impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026",
+  "subfield": "Oncology",
+  "title": "Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus",
+  "topics": [
+    "Pancreatic and Hepatic Oncology Research",
+    "Metabolism, Diabetes, and Cancer",
+    "Cancer, Lipids, and Metabolism"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026
+}

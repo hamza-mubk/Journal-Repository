@@ -1,0 +1,656 @@
+{
+  "abstract": "The nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and secretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to pathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney injury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although current therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms of renal failure, there is no curative treatment to restore native nephron function. Recent advances in regenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown promising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to differentiate into various renal cell types, including podocytes, proximal tubular cells, and renal endothelial cells, all of which are vital components for nephron regeneration. Studies have demonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating into injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of renal function in various experimental models. Nevertheless, significant obstacles remain, including immune compatibility, the refinement of differentiation techniques, and the assurance of long-term stability and functionality of regenerated nephron units. This review critically examines recent progress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate nephron lineage commitment, advancements achieved in both experimental and translational studies, and the emerging therapeutic prospects for chronic kidney disease. The continued exploration of ESC-based therapies for nephron regeneration holds transformative potential for the future of nephrology, offering a novel approach to restoring renal function in patients with nephron loss.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Riyas Hasan Yazid",
+      "openalex_id": "A5117760800",
+      "orcid": null,
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Ika Fidianingsih",
+      "openalex_id": "A5039658425",
+      "orcid": "0000-0002-1270-4545",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v5i10-08/2025",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_file": "data/fulltext/W4415611744.txt",
+  "fulltext_words": 5097,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "10",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "nephron regeneration",
+    "embryonic stem cells",
+    "kidney regeneration",
+    "stem cell therapy",
+    "renal progenitor cells",
+    "podocytes",
+    "proximal tubular epithelial cells",
+    "renal endothelial cells",
+    "diabetic nephropathy",
+    "glomerulonephritis",
+    "acute kidney injury",
+    "chronic kidney disease",
+    "end-stage renal disease",
+    "immunocompatibility",
+    "pluripotency"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W4415611744",
+  "pdf_bytes": 467838,
+  "pdf_mirrored": true,
+  "publication_date": "2025-10-28",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org//storage/articles/pdf/articles_20251028_085651.pdf",
+  "referenced_works": [
+    "W1651083567",
+    "W1760215417",
+    "W1856303224",
+    "W2017464991",
+    "W2029706942",
+    "W2075683218",
+    "W2176400172",
+    "W2258798113",
+    "W2601325510",
+    "W2737090018",
+    "W2776878927",
+    "W2889136988",
+    "W2988832808",
+    "W3037432949",
+    "W3174537929",
+    "W3209474273",
+    "W4211210745",
+    "W4211223405",
+    "W4232195731",
+    "W4295786332",
+    "W4360774541",
+    "W4395040385",
+    "W4396229026",
+    "W4406642623",
+    "W4411411630",
+    "W6940276858",
+    "W7028791372"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Jian Xu",
+        "Samy Lamouille",
+        "Rik Derynck"
+      ],
+      "doi": "10.1038/cr.2009.5",
+      "journal": "Cell Research",
+      "openalex_id": "W1760215417",
+      "title": "TGF-β-induced epithelial to mesenchymal transition",
+      "year": 2009
+    },
+    {
+      "authors": [
+        "John A. Kellum",
+        "Paola Romagnani",
+        "Gloria Ashuntantang",
+        "Claudio Ronco",
+        "Alexander Zarbock",
+        "Hans‐Joachim Anders"
+      ],
+      "doi": "10.1038/s41572-021-00284-z",
+      "journal": "Nature Reviews Disease Primers",
+      "openalex_id": "W4211223405",
+      "title": "Acute kidney injury",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Paola Romagnani",
+        "Giuseppe Remuzzi",
+        "Richard J. Glassock",
+        "Adeera Levin",
+        "Kitty J. Jager",
+        "Marcello A. Tonelli",
+        "et al."
+      ],
+      "doi": "10.1038/nrdp.2017.88",
+      "journal": "Nature Reviews Disease Primers",
+      "openalex_id": "W4211210745",
+      "title": "Chronic kidney disease",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Minoru Takasato",
+        "Pei Xuan Er",
+        "Melissa Becroft",
+        "Jessica May Vanslambrouck",
+        "Edouard G. Stanley",
+        "Andrew G. Elefanty",
+        "et al."
+      ],
+      "doi": "10.1038/ncb2894",
+      "journal": "Nature Cell Biology",
+      "openalex_id": "W2029706942",
+      "title": "Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Roland Schmitt",
+        "Anette Melk"
+      ],
+      "doi": "10.1016/j.kint.2017.02.036",
+      "journal": "Kidney International",
+      "openalex_id": "W2737090018",
+      "title": "Molecular mechanisms of renal aging",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Christina Lauren Tamargo",
+        "Mohamad A. Hanouneh",
+        "Carmen Elena Cervantes"
+      ],
+      "doi": "10.3390/jcm13092455",
+      "journal": "Journal of Clinical Medicine",
+      "openalex_id": "W4395040385",
+      "title": "Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Andrzej S. Królewski",
+        "Jan K. Skupien",
+        "Peter R Rossing",
+        "James H. Warram"
+      ],
+      "doi": "10.1016/j.kint.2016.10.046",
+      "journal": "Kidney International",
+      "openalex_id": "W2601325510",
+      "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Yongping Wang",
+        "Chengji J. Zhou",
+        "Youhua Liu"
+      ],
+      "doi": "10.1016/bs.pmbts.2017.11.019",
+      "journal": "Progress in molecular biology and translational science",
+      "openalex_id": "W2776878927",
+      "title": "Wnt Signaling in Kidney Development and Disease",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Evgenii Gusev",
+        "Л. В. Соломатина",
+        "Yulia A. Zhuravleva",
+        "Alexey Sarapultsev"
+      ],
+      "doi": "10.3390/ijms222111453",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3209474273",
+      "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Hyunsoo Kim",
+        "Hyonchol Jang",
+        "Tae Wan Kim",
+        "Byung-Hee Kang",
+        "Sang Eun Lee",
+        "Yoon Kyung Jeon",
+        "et al."
+      ],
+      "doi": "10.1002/stem.2073",
+      "journal": "Stem Cells",
+      "openalex_id": "W1651083567",
+      "title": "Core Pluripotency Factors Directly Regulate Metabolism in Embryonic Stem Cell to Maintain Pluripotency",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Dongwei Liu",
+        "Fei Cheng",
+        "Shaokang Pan",
+        "Zhangsuo Liu"
+      ],
+      "doi": "10.1186/s13287-020-01751-2",
+      "journal": "Stem Cell Research & Therapy",
+      "openalex_id": "W3037432949",
+      "title": "Stem cells: a potential treatment option for kidney diseases",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Malini Mukherjee",
+        "Eric Fogarty",
+        "Madhusudhana R. Janga",
+        "Kameswaran Surendran"
+      ],
+      "doi": "10.3390/biom9110692",
+      "journal": "Biomolecules",
+      "openalex_id": "W2988832808",
+      "title": "Notch Signaling in Kidney Development, Maintenance, and Disease",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Alison J. Perl",
+        "Meredith Posner Schuh",
+        "Raphael Kopan"
+      ],
+      "doi": "10.1038/s41581-022-00620-w",
+      "journal": "Nature Reviews Nephrology",
+      "openalex_id": "W4295786332",
+      "title": "Regulation of nephron progenitor cell lifespan and nephron endowment",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Jiao Lv",
+        "Haiying Yu",
+        "Sasa Du",
+        "Pengyu Xu",
+        "Yunyun Zhao",
+        "Wenxiu Qi",
+        "et al."
+      ],
+      "doi": "10.1186/s12967-025-06076-3",
+      "journal": "Journal of Translational Medicine",
+      "openalex_id": "W4406642623",
+      "title": "Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Benedetta Bussolati",
+        "Giovanni Camussi"
+      ],
+      "doi": "10.1038/nrneph.2015.126",
+      "journal": "Nature Reviews Nephrology",
+      "openalex_id": "W1856303224",
+      "title": "Therapeutic use of human renal progenitor cells for kidney regeneration",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Beat Trüeb",
+        "Ruth Amann",
+        "Simon D. Gerber"
+      ],
+      "doi": "10.1007/s00018-012-1189-9",
+      "journal": "Cellular and Molecular Life Sciences",
+      "openalex_id": "W2017464991",
+      "title": "Role of FGFRL1 and other FGF signaling proteins in early kidney development",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Atsuhiro Taguchi",
+        "Ryuichi Nishinakamura"
+      ],
+      "doi": "10.1038/ki.2014.358",
+      "journal": "Kidney International",
+      "openalex_id": "W2075683218",
+      "title": "Nephron reconstitution from pluripotent stem cells",
+      "year": 2014
+    },
+    {
+      "authors": [
+        "Alan James Davidson",
+        "Paula M. Lewis",
+        "Aneta J. Przepiorski",
+        "Veronika Sander"
+      ],
+      "doi": "10.1016/j.semcdb.2018.08.016",
+      "journal": "Seminars in Cell and Developmental Biology",
+      "openalex_id": "W2889136988",
+      "title": "Turning mesoderm into kidney",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Elena A. Gantsova",
+        "Oxana V. Serova",
+        "Polina Vishnyakova",
+        "I. E. Deyev",
+        "Andrey V. Elchaninov",
+        "Timur Fatkhudinov"
+      ],
+      "doi": "10.7717/peerj.17316",
+      "journal": "PeerJ",
+      "openalex_id": "W4396229026",
+      "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Charlotta G. Lebedenko",
+        "Ipsita A. Banerjee"
+      ],
+      "doi": "10.3390/biomimetics6020040",
+      "journal": "Biomimetics",
+      "openalex_id": "W3174537929",
+      "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Hamid Hosseinzadeh"
+      ],
+      "doi": "10.1007/978-3-031-74085-5_17",
+      "journal": "Springer eBooks",
+      "openalex_id": "W4411411630",
+      "title": "Urinary System",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Chiara Mari",
+        "Paul J. D. Winyard"
+      ],
+      "doi": "10.5966/sctm.2015-0104",
+      "journal": "Stem Cells Translational Medicine",
+      "openalex_id": "W2176400172",
+      "title": "Concise Review: Understanding the Renal Progenitor Cell Niche In Vivo to Recapitulate Nephrogenesis In Vitro",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Melanie P. Hoenig",
+        "Gerald A. Hladik"
+      ],
+      "doi": "10.1016/b978-0-323-47794-9.00001-9",
+      "journal": "Elsevier eBooks",
+      "openalex_id": "W4360774541",
+      "title": "Overview of Kidney Structure and Function",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Ryuichi Nishinakamura",
+        "Sazia Sharmin",
+        "Atsuhiro Taguchi"
+      ],
+      "doi": "10.1007/s00467-016-3339-z",
+      "journal": "Pediatric Nephrology",
+      "openalex_id": "W2258798113",
+      "title": "Induction of nephron progenitors and glomeruli from human pluripotent stem cells",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "George J. Schwartz",
+        "Megan Rashid"
+      ],
+      "doi": "10.1007/978-3-030-53363-2_29",
+      "journal": "Springer eBooks",
+      "openalex_id": "W4232195731",
+      "title": "Overview, Structure, and Function of the Nephron",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lebedenko, C. G., & Banerjee, I. A. (2021)."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Schwartz, G. J., & Rashid, M. (2021). Overview, structure, and function of the nephron. In Pediatric Critical Care: Text and Study Guide (pp. 863-909). Cham: Springer International Publishing."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Hoenig, M. P., & Hladik, G. A. (2018). Overview of kidney structure and function. In National Kidney Foundation's Primer on Kidney Diseases (pp. 2-18). Elsevier."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Koeppen, B. M., & Stanton, B. A. (2018). Renal Physiology E-Book: Renal Physiology E-Book."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Elsevier Health Sciences."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Hosseinzadeh, H. (2025). Urinary System. In Fundamentals of Medicine for Biomedical Engineering (pp. 695-742). Cham: Springer Nature Switzerland."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Valinsky, W. C. (2017). Functional characterization of transient receptor potential melastatin 7 (TRPM7) and renal epithelial anion currents. McGill University (Canada)."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kim, H., Jang, H., Kim, T. W., Kang, B. H., Lee, S. E., Jeon, Y. K., ... & Youn, H. D. (2015). Core pluripotency factors directly regulate metabolism in embryonic stem cell to maintain pluripotency. Stem cells, 33(9), 2699-2711."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Bussolati, B., & Camussi, G. (2015). Therapeutic use of human renal progenitor cells for kidney regeneration. Nature Reviews Nephrology, 11(12), 695-706."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Mari, C., & Winyard, P. (2015). Concise review: understanding the renal progenitor cell niche in vivo to recapitulate nephrogenesis in vitro. Stem cells translational medicine, 4(12), 1463-1471."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Tamargo, C., Hanouneh, M., & Cervantes, C. E. (2024). Treatment of acute kidney injury: a review of current approaches and emerging innovations. Journal of Clinical Medicine, 13(9), 2455."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Takasato, M., Er, P. X., Becroft, M., Vanslambrouck, J. M., Stanley, E. G., Elefanty, A. G., & Little, M. H. (2014). Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney. Nature cell biology, 16(1), 118-126."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Wang, Y., Zhou, C. J., & Liu, Y. (2018). Wnt signaling in kidney development and disease. Progress in molecular biology and translational science, 153, 181-207."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Perl, A. J., Schuh, M. P., & Kopan, R. (2022). Regulation of nephron progenitor cell lifespan and nephron endowment. Nature Reviews Nephrology, 18(11), 683-695."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lv, J., Yu, H., Du, S., Xu, P., Zhao, Y., Qi, W., & Wang, X. (2025). Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases. Journal of Translational Medicine, 23(1), 95."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200. Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W3048109548",
+    "W7159738809",
+    "W22640175",
+    "W7124717905",
+    "W812555018",
+    "W3028804515",
+    "W4312771607",
+    "W2086408268",
+    "W2176400172",
+    "W2067918855"
+  ],
+  "slug": "exploring-nephron-repair-embryonic-stem-cells-review-stem-2025",
+  "subfield": "Oncology",
+  "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
+  "topics": [
+    "Kidney Development, Nephrogenesis and Wilms Tumor",
+    "Mesenchymal stem cell research",
+    "Pluripotent Stem Cells Research"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "5",
+  "year": 2025
+}

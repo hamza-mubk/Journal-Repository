@@ -1,0 +1,602 @@
+{
+  "abstract": "Background: The differentiation of monocytes into macrophages is a fundamental process in immune response, governed by various transcription factors, notably PU.1 and IRF8. While both transcription factors have well-established individual roles in chromatin remodeling and gene expression, the precise nature of their cooperative interactions during monocyte-to-macrophage differentiation remains incompletely understood. Methods: A systematic review was conducted following PRISMA guidelines. Studies published between 2015 and 2025 were identified through PubMed, Google Scholar, and Scopus, using keywords such as \"PU.1,\" \"IRF8,\" \"chromatin remodeling,\" and \"macrophage differentiation.\" Studies focusing on experimental approaches like ChIP-sequencing, gene expression profiling, and histone modification were included. Data extraction was performed, and findings were synthesized to assess the roles of PU.1 and IRF8 in macrophage differentiation. Results: This review identifies key findings on the synergistic interaction between PU.1 and IRF8, emphasizing their pivotal roles in modulating chromatin dynamics, enhancing macrophage-specific gene expression, and regulating immune responses. The studies reviewed highlight the impact of these transcription factors on chromatin accessibility and gene activation critical to macrophage differentiation. Conclusions: PU.1 and IRF8 function together to regulate key aspects of macrophage differentiation, with potential therapeutic implications for diseases involving macrophage dysfunction, including chronic inflammation, autoimmune disorders, and cancer. The insights presented here contribute to a deeper understanding of macrophage biology and offer directions for future research aimed at exploiting these transcription factors in therapeutic interventions.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Ninda Devita",
+      "openalex_id": "A5041230261",
+      "orcid": "0000-0002-4122-679X",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 1,
+  "doi": "10.55677/ijcsmr/v5i5-06/2025",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "first_page": null,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "5",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "PU.1",
+    "IRF8",
+    "monocyte-to-macrophage differentiation",
+    "macrophage differentiation",
+    "chromatin regulation",
+    "chromatin remodeling",
+    "transcription factor synergy",
+    "chromatin accessibility",
+    "histone modifications",
+    "chronic inflammation",
+    "autoimmune disease",
+    "cancer"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v5i5-06/2025",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W4410445046",
+  "pdf_mirrored": false,
+  "publication_date": "2025-05-15",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/index.php/ijcsmr/article/download/248/175",
+  "referenced_works": [
+    "W2045157045",
+    "W2054177024",
+    "W2210414257",
+    "W2211837538",
+    "W2228492683",
+    "W2302604202",
+    "W2328864297",
+    "W2341889781",
+    "W2482757689",
+    "W2556702335",
+    "W2809157428",
+    "W2901824420",
+    "W2913645636",
+    "W2915813447",
+    "W2926691411",
+    "W2945218953",
+    "W2948449939",
+    "W2999674525",
+    "W3134311619",
+    "W3140952635",
+    "W4303184314",
+    "W4398246067",
+    "W4403245544",
+    "W4413988834"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Moyra Lawrence",
+        "Sylvain Daujat",
+        "Robert Schneider"
+      ],
+      "doi": "10.1016/j.tig.2015.10.007",
+      "journal": "Trends in Genetics",
+      "openalex_id": "W2211837538",
+      "title": "Lateral Thinking: How Histone Modifications Regulate Gene Expression",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Michael G. Dorrington",
+        "Iain D. C. Fraser"
+      ],
+      "doi": "10.3389/fimmu.2019.00705",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W2926691411",
+      "title": "NF-κB Signaling in Macrophages: Dynamics, Crosstalk, and Signal Integration",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Boris Novakovic",
+        "Ehsan Habibi",
+        "Shuang-Yin Wang",
+        "Rob J.W. Arts",
+        "Robab Davar",
+        "Wout Megchelenbrink",
+        "et al."
+      ],
+      "doi": "10.1016/j.cell.2016.09.034",
+      "journal": "Cell",
+      "openalex_id": "W2556702335",
+      "title": "β-Glucan Reverses the Epigenetic State of LPS-Induced Immunological Tolerance",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Christopher K. Glass",
+        "Gioacchino Natoli"
+      ],
+      "doi": "10.1038/ni.3306",
+      "journal": "Nature Immunology",
+      "openalex_id": "W2210414257",
+      "title": "Molecular control of activation and priming in macrophages",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Ekaterini Platanitis",
+        "Thomas W. Decker"
+      ],
+      "doi": "10.3389/fimmu.2018.02542",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W2901824420",
+      "title": "Regulatory Networks Involving STATs, IRFs, and NFκB in Inflammation",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "David Langlais",
+        "Luis Bruno Barreiro",
+        "Philippe C. Gros"
+      ],
+      "doi": "10.1084/jem.20151764",
+      "journal": "The Journal of Experimental Medicine",
+      "openalex_id": "W2302604202",
+      "title": "The macrophage IRF8/IRF1 regulome is required for protection against infections and is associated with chronic inflammation",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Lian Wang",
+        "Yanghui Zhu",
+        "Nan Zhang",
+        "Yali Xian",
+        "Yu Tang",
+        "Jing Ye",
+        "et al."
+      ],
+      "doi": "10.1038/s41392-024-01980-4",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "openalex_id": "W4403245544",
+      "title": "The multiple roles of interferon regulatory factor family in health and disease",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Aleksandra Antonczyk",
+        "Bart Krist",
+        "Małgorzata Sajek",
+        "Agata Sekrecka",
+        "Anna Piaszyk-Borychowska",
+        "Martyna Plens-Gałąska",
+        "et al."
+      ],
+      "doi": "10.3389/fimmu.2019.01176",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W2945218953",
+      "title": "Direct Inhibition of IRF-Dependent Transcriptional Regulatory Mechanisms Associated With Disease",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Mathieu Quesnel-Vallières",
+        "Manuel Irimia",
+        "Sabine P. Cordes",
+        "Benjamin J. Blencowe"
+      ],
+      "doi": "10.1101/gad.256115.114",
+      "journal": "Genes & Development",
+      "openalex_id": "W2054177024",
+      "title": "Essential roles for the splicing regulator nSR100/SRRM4 during nervous system development",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Alessandra Mancino",
+        "Alberto Termanini",
+        "Iros Barozzi",
+        "Serena Maria Luisa Ghisletti",
+        "Renato Ostuni",
+        "Elena Prosperini",
+        "et al."
+      ],
+      "doi": "10.1101/gad.257592.114",
+      "journal": "Genes & Development",
+      "openalex_id": "W2045157045",
+      "title": "A dual cis -regulatory code links IRF8 to constitutive and inducible gene expression in macrophages",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Ellen V. Rothenberg",
+        "Hiroyuki Hosokawa",
+        "Jonas Ungerbäck"
+      ],
+      "doi": "10.3389/fimmu.2019.00228",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W2915813447",
+      "title": "Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Joslyn M. Albright",
+        "Robert C. Dunn",
+        "Jill A. Shults",
+        "Devin M. Boe",
+        "Majid Afshar",
+        "Elizabeth J. Kovacs"
+      ],
+      "doi": "10.1089/ars.2016.6691",
+      "journal": "Antioxidants and Redox Signaling",
+      "openalex_id": "W2482757689",
+      "title": "Advanced Age Alters Monocyte and Macrophage Responses",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Theodore S. Kapellos",
+        "Asif Jilani Iqbal"
+      ],
+      "doi": "10.1155/2016/6591703",
+      "journal": "Mediators of Inflammation",
+      "openalex_id": "W2328864297",
+      "title": "Epigenetic Control of Macrophage Polarisation and Soluble Mediator Gene Expression during Inflammation",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Hiroyuki Hosokawa",
+        "Jonas Ungerbäck",
+        "Xun Wang",
+        "Masaki Matsumoto",
+        "Keiichi I. Nakayama",
+        "Sarah M Cohen",
+        "et al."
+      ],
+      "doi": "10.1016/j.immuni.2018.04.024",
+      "journal": "Immunity",
+      "openalex_id": "W2809157428",
+      "title": "Transcription Factor PU.1 Represses and Activates Gene Expression in Early T Cells by Redirecting Partner Transcription Factor Binding",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Baisong Lu",
+        "Parisa Javidi-Parsijani",
+        "Vishruti S. Makani",
+        "Farideh Mehraein‐Ghomi",
+        "Walaa Mohamed Sarhan",
+        "Dongjun Sun",
+        "et al."
+      ],
+      "doi": "10.1093/nar/gkz093",
+      "journal": "Nucleic Acids Research",
+      "openalex_id": "W2913645636",
+      "title": "Delivering SaCas9 mRNA by lentivirus-like bionanoparticles for transient expression and efficient genome editing",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Susanne V. Schmidt",
+        "Wolfgang Krebs",
+        "Thomas Ulas",
+        "Jia Xue",
+        "Kevin E. Bassler",
+        "Patrick S. Günther",
+        "et al."
+      ],
+      "doi": "10.1038/cr.2016.1",
+      "journal": "Cell Research",
+      "openalex_id": "W2228492683",
+      "title": "The transcriptional regulator network of human inflammatory macrophages is defined by open chromatin",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Carlos de la Calle‐Fabregat",
+        "Octavio Morante-Palacios",
+        "Esteban Ballestar"
+      ],
+      "doi": "10.3390/genes11010110",
+      "journal": "Genes",
+      "openalex_id": "W2999674525",
+      "title": "Understanding the Relevance of DNA Methylation Changes in Immune Differentiation and Disease",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Koen F. Dekkers",
+        "Annette E. Neele",
+        "J. Wouter Jukema",
+        "Bastiaan T. Heijmans",
+        "Menno P.J. de Winther"
+      ],
+      "doi": "10.1186/s13072-019-0279-4",
+      "journal": "Epigenetics & Chromatin",
+      "openalex_id": "W2948449939",
+      "title": "Human monocyte-to-macrophage differentiation involves highly localized gain and loss of DNA methylation at transcription factor binding sites",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Adolfo B. Frias",
+        "Shannon Kathryn Boi",
+        "Xin Lan",
+        "Ben Youngblood"
+      ],
+      "doi": "10.1111/imr.12943",
+      "journal": "Immunological Reviews",
+      "openalex_id": "W3134311619",
+      "title": "Epigenetic regulation of T cell adaptive immunity",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Yilong Fang",
+        "Weile Chen",
+        "Zhe Li",
+        "Yu Chen",
+        "Xuming Wu",
+        "Xiangling Zhu",
+        "et al."
+      ],
+      "doi": "10.3389/fimmu.2022.1001201",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W4303184314",
+      "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Natalia Pinello",
+        "Renhua Song",
+        "Quintin Lee",
+        "Emilie Calonne",
+        "Kun‐Long Duan",
+        "Emilie Wong",
+        "et al."
+      ],
+      "doi": "10.1007/s00018-024-05261-9",
+      "journal": "Cellular and Molecular Life Sciences",
+      "openalex_id": "W4398246067",
+      "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Takuya Yashiro",
+        "Machiko Yamamoto",
+        "Sanae Araumi",
+        "Mutsuko Hara",
+        "Kyoko Yogo",
+        "Koichiro Uchida",
+        "et al."
+      ],
+      "doi": "10.3389/fimmu.2021.649572",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W3140952635",
+      "title": "PU.1 and IRF8 Modulate Activation of NLRP3 Inflammasome via Regulating Its Expression in Human Macrophages",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Kenta Ishii",
+        "Kazuki Nagata",
+        "Niya Yamashita",
+        "Yuki Yamazaki",
+        "Yuta Akimoto",
+        "Weiting Zhao",
+        "et al."
+      ],
+      "doi": "10.1111/febs.70252",
+      "journal": "FEBS Journal",
+      "openalex_id": "W4413988834",
+      "title": "PU.1 and TGF ‐β signaling activate the cell‐surface expression of CD103 in mast cells and dendritic cells: opposite roles of GATA2 in the expression of mucosal mast cell genes",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Ioana Visan"
+      ],
+      "doi": "10.1038/ni.3453",
+      "journal": "Nature Immunology",
+      "openalex_id": "W2341889781",
+      "title": "Platelet bias with age",
+      "year": 2016
+    }
+  ],
+  "related_works": [
+    "W128711017",
+    "W2032197035",
+    "W2100615561",
+    "W2074025680",
+    "W1966834234",
+    "W1931807888",
+    "W2302604202",
+    "W2054067310",
+    "W106565434",
+    "W2474538858"
+  ],
+  "subfield": "Molecular Biology",
+  "title": "Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation",
+  "topics": [
+    "Genomics and Chromatin Dynamics",
+    "Immune cells in cancer",
+    "Cytokine Signaling Pathways and Interactions"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "5",
+  "year": 2025,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",
+  "pdf_url": null,
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v5i5-06/2025",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "references": [
+    {
+      "text": "Moyra Lawrence, Sylvain Daujat, Robert Schneider (2015). Lateral Thinking: How Histone Modifications Regulate Gene Expression. Trends in Genetics.",
+      "doi": "10.1016/j.tig.2015.10.007",
+      "source": "openalex"
+    },
+    {
+      "text": "Michael G. Dorrington, Iain D. C. Fraser (2019). NF-κB Signaling in Macrophages: Dynamics, Crosstalk, and Signal Integration. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2019.00705",
+      "source": "openalex"
+    },
+    {
+      "text": "Boris Novakovic, Ehsan Habibi, Shuang-Yin Wang, Rob J.W. Arts, Robab Davar, Wout Megchelenbrink, et al. (2016). β-Glucan Reverses the Epigenetic State of LPS-Induced Immunological Tolerance. Cell.",
+      "doi": "10.1016/j.cell.2016.09.034",
+      "source": "openalex"
+    },
+    {
+      "text": "Christopher K. Glass, Gioacchino Natoli (2015). Molecular control of activation and priming in macrophages. Nature Immunology.",
+      "doi": "10.1038/ni.3306",
+      "source": "openalex"
+    },
+    {
+      "text": "Ekaterini Platanitis, Thomas W. Decker (2018). Regulatory Networks Involving STATs, IRFs, and NFκB in Inflammation. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2018.02542",
+      "source": "openalex"
+    },
+    {
+      "text": "David Langlais, Luis Bruno Barreiro, Philippe C. Gros (2016). The macrophage IRF8/IRF1 regulome is required for protection against infections and is associated with chronic inflammation. The Journal of Experimental Medicine.",
+      "doi": "10.1084/jem.20151764",
+      "source": "openalex"
+    },
+    {
+      "text": "Lian Wang, Yanghui Zhu, Nan Zhang, Yali Xian, Yu Tang, Jing Ye, et al. (2024). The multiple roles of interferon regulatory factor family in health and disease. Signal Transduction and Targeted Therapy.",
+      "doi": "10.1038/s41392-024-01980-4",
+      "source": "openalex"
+    },
+    {
+      "text": "Aleksandra Antonczyk, Bart Krist, Małgorzata Sajek, Agata Sekrecka, Anna Piaszyk-Borychowska, Martyna Plens-Gałąska, et al. (2019). Direct Inhibition of IRF-Dependent Transcriptional Regulatory Mechanisms Associated With Disease. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2019.01176",
+      "source": "openalex"
+    },
+    {
+      "text": "Mathieu Quesnel-Vallières, Manuel Irimia, Sabine P. Cordes, Benjamin J. Blencowe (2015). Essential roles for the splicing regulator nSR100/SRRM4 during nervous system development. Genes & Development.",
+      "doi": "10.1101/gad.256115.114",
+      "source": "openalex"
+    },
+    {
+      "text": "Alessandra Mancino, Alberto Termanini, Iros Barozzi, Serena Maria Luisa Ghisletti, Renato Ostuni, Elena Prosperini, et al. (2015). A dual cis -regulatory code links IRF8 to constitutive and inducible gene expression in macrophages. Genes & Development.",
+      "doi": "10.1101/gad.257592.114",
+      "source": "openalex"
+    },
+    {
+      "text": "Ellen V. Rothenberg, Hiroyuki Hosokawa, Jonas Ungerbäck (2019). Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2019.00228",
+      "source": "openalex"
+    },
+    {
+      "text": "Joslyn M. Albright, Robert C. Dunn, Jill A. Shults, Devin M. Boe, Majid Afshar, Elizabeth J. Kovacs (2016). Advanced Age Alters Monocyte and Macrophage Responses. Antioxidants and Redox Signaling.",
+      "doi": "10.1089/ars.2016.6691",
+      "source": "openalex"
+    },
+    {
+      "text": "Theodore S. Kapellos, Asif Jilani Iqbal (2016). Epigenetic Control of Macrophage Polarisation and Soluble Mediator Gene Expression during Inflammation. Mediators of Inflammation.",
+      "doi": "10.1155/2016/6591703",
+      "source": "openalex"
+    },
+    {
+      "text": "Hiroyuki Hosokawa, Jonas Ungerbäck, Xun Wang, Masaki Matsumoto, Keiichi I. Nakayama, Sarah M Cohen, et al. (2018). Transcription Factor PU.1 Represses and Activates Gene Expression in Early T Cells by Redirecting Partner Transcription Factor Binding. Immunity.",
+      "doi": "10.1016/j.immuni.2018.04.024",
+      "source": "openalex"
+    },
+    {
+      "text": "Baisong Lu, Parisa Javidi-Parsijani, Vishruti S. Makani, Farideh Mehraein‐Ghomi, Walaa Mohamed Sarhan, Dongjun Sun, et al. (2019). Delivering SaCas9 mRNA by lentivirus-like bionanoparticles for transient expression and efficient genome editing. Nucleic Acids Research.",
+      "doi": "10.1093/nar/gkz093",
+      "source": "openalex"
+    },
+    {
+      "text": "Susanne V. Schmidt, Wolfgang Krebs, Thomas Ulas, Jia Xue, Kevin E. Bassler, Patrick S. Günther, et al. (2016). The transcriptional regulator network of human inflammatory macrophages is defined by open chromatin. Cell Research.",
+      "doi": "10.1038/cr.2016.1",
+      "source": "openalex"
+    },
+    {
+      "text": "Carlos de la Calle‐Fabregat, Octavio Morante-Palacios, Esteban Ballestar (2020). Understanding the Relevance of DNA Methylation Changes in Immune Differentiation and Disease. Genes.",
+      "doi": "10.3390/genes11010110",
+      "source": "openalex"
+    },
+    {
+      "text": "Koen F. Dekkers, Annette E. Neele, J. Wouter Jukema, Bastiaan T. Heijmans, Menno P.J. de Winther (2019). Human monocyte-to-macrophage differentiation involves highly localized gain and loss of DNA methylation at transcription factor binding sites. Epigenetics & Chromatin.",
+      "doi": "10.1186/s13072-019-0279-4",
+      "source": "openalex"
+    },
+    {
+      "text": "Adolfo B. Frias, Shannon Kathryn Boi, Xin Lan, Ben Youngblood (2021). Epigenetic regulation of T cell adaptive immunity. Immunological Reviews.",
+      "doi": "10.1111/imr.12943",
+      "source": "openalex"
+    },
+    {
+      "text": "Yilong Fang, Weile Chen, Zhe Li, Yu Chen, Xuming Wu, Xiangling Zhu, et al. (2022). The role of a key transcription factor PU.1 in autoimmune diseases. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2022.1001201",
+      "source": "openalex"
+    },
+    {
+      "text": "Natalia Pinello, Renhua Song, Quintin Lee, Emilie Calonne, Kun‐Long Duan, Emilie Wong, et al. (2024). Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation. Cellular and Molecular Life Sciences.",
+      "doi": "10.1007/s00018-024-05261-9",
+      "source": "openalex"
+    },
+    {
+      "text": "Takuya Yashiro, Machiko Yamamoto, Sanae Araumi, Mutsuko Hara, Kyoko Yogo, Koichiro Uchida, et al. (2021). PU.1 and IRF8 Modulate Activation of NLRP3 Inflammasome via Regulating Its Expression in Human Macrophages. Frontiers in Immunology.",
+      "doi": "10.3389/fimmu.2021.649572",
+      "source": "openalex"
+    },
+    {
+      "text": "Kenta Ishii, Kazuki Nagata, Niya Yamashita, Yuki Yamazaki, Yuta Akimoto, Weiting Zhao, et al. (2025). PU.1 and TGF ‐β signaling activate the cell‐surface expression of CD103 in mast cells and dendritic cells: opposite roles of GATA2 in the expression of mucosal mast cell genes. FEBS Journal.",
+      "doi": "10.1111/febs.70252",
+      "source": "openalex"
+    },
+    {
+      "text": "Ioana Visan (2016). Platelet bias with age. Nature Immunology.",
+      "doi": "10.1038/ni.3453",
+      "source": "openalex"
+    }
+  ],
+  "citations": {
+    "apa": "Amelia, V. H., Mubarak, M. H., & Devita, N. (2025). Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research, 5(5). https://doi.org/10.55677/ijcsmr/v5i5-06/2025",
+    "vancouver": "Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research. 2025;5(5). doi:10.55677/ijcsmr/v5i5-06/2025",
+    "mla": "Amelia, Vica Hilda, et al. “Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation.” International Journal of Clinical Science and Medical Research, vol. 5, no. 5, 2025. https://doi.org/10.55677/ijcsmr/v5i5-06/2025.",
+    "harvard": "Amelia, V.H., Mubarak, M.H. and Devita, N. (2025) ‘Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation’, International Journal of Clinical Science and Medical Research, 5(5). doi:10.55677/ijcsmr/v5i5-06/2025.",
+    "bibtex": "@article{Amelia2025review,\n  title = {{Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation}},\n  author = {Amelia, Vica Hilda and Mubarak, Muhammad Hamza and Devita, Ninda},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2025},\n  volume = {5},\n  number = {5},\n  doi = {10.55677/ijcsmr/v5i5-06/2025},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {Background: The differentiation of monocytes into macrophages is a fundamental process in immune response, governed by various transcription factors, notably PU.1 and IRF8. While both transcription factors have well-established individual roles in chromatin remodeling and gene expression, the precise nature of their cooperative interactions during monocyte-to-macrophage differentiation remains incompletely understood. Methods: A systematic review was conducted following PRISMA guidelines. Studies published between 2015 and 2025 were identified through PubMed, Google Scholar, and Scopus, using keywords such as \"PU.1,\" \"IRF8,\" \"chromatin remodeling,\" and \"macrophage differentiation.\" Studies focusing on experimental approaches like ChIP-sequencing, gene expression profiling, and histone modification were included. Data extraction was performed, and findings were synthesized to assess the roles of PU.1 and IRF8 in macrophage differentiation. Results: This review identifies key findings on the synergistic interaction between PU.1 and IRF8, emphasizing their pivotal roles in modulating chromatin dynamics, enhancing macrophage-specific gene expression, and regulating immune responses. The studies reviewed highlight the impact of these transcription factors on chromatin accessibility and gene activation critical to macrophage differentiation. Conclusions: PU.1 and IRF8 function together to regulate key aspects of macrophage differentiation, with potential therapeutic implications for diseases involving macrophage dysfunction, including chronic inflammation, autoimmune disorders, and cancer. The insights presented here contribute to a deeper understanding of macrophage biology and offer directions for future research aimed at exploiting these transcription factors in therapeutic interventions.},\n  keywords = {PU.1, IRF8, monocyte-to-macrophage differentiation, macrophage differentiation, chromatin regulation, chromatin remodeling, transcription factor synergy, chromatin accessibility, histone modifications, chronic inflammation, autoimmune disease, cancer}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Amelia, Vica Hilda\nAU  - Mubarak, Muhammad Hamza\nAU  - Devita, Ninda\nTI  - Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2025\nDA  - 2025/05/15\nVL  - 5\nIS  - 5\nDO  - 10.55677/ijcsmr/v5i5-06/2025\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - Background: The differentiation of monocytes into macrophages is a fundamental process in immune response, governed by various transcription factors, notably PU.1 and IRF8. While both transcription factors have well-established individual roles in chromatin remodeling and gene expression, the precise nature of their cooperative interactions during monocyte-to-macrophage differentiation remains incompletely understood. Methods: A systematic review was conducted following PRISMA guidelines. Studies published between 2015 and 2025 were identified through PubMed, Google Scholar, and Scopus, using keywords such as \"PU.1,\" \"IRF8,\" \"chromatin remodeling,\" and \"macrophage differentiation.\" Studies focusing on experimental approaches like ChIP-sequencing, gene expression profiling, and histone modification were included. Data extraction was performed, and findings were synthesized to assess the roles of PU.1 and IRF8 in macrophage differentiation. Results: This review identifies key findings on the synergistic interaction between PU.1 and IRF8, emphasizing their pivotal roles in modulating chromatin dynamics, enhancing macrophage-specific gene expression, and regulating immune responses. The studies reviewed highlight the impact of these transcription factors on chromatin accessibility and gene activation critical to macrophage differentiation. Conclusions: PU.1 and IRF8 function together to regulate key aspects of macrophage differentiation, with potential therapeutic implications for diseases involving macrophage dysfunction, including chronic inflammation, autoimmune disorders, and cancer. The insights presented here contribute to a deeper understanding of macrophage biology and offer directions for future research aimed at exploiting these transcription factors in therapeutic interventions.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - PU.1\nKW  - IRF8\nKW  - monocyte-to-macrophage differentiation\nKW  - macrophage differentiation\nKW  - chromatin regulation\nKW  - chromatin remodeling\nKW  - transcription factor synergy\nKW  - chromatin accessibility\nKW  - histone modifications\nKW  - chronic inflammation\nKW  - autoimmune disease\nKW  - cancer\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/index.md"
+}

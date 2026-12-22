@@ -1,0 +1,1102 @@
+{
+  "abstract": "The combination of hormone treatment and genetic liabilities in transgender women leads to a complicated situation for breast cancer growth particularly linked to BRCA1 mutations. Gender-affirming treatment relies heavily on estrogen and causes intense cell growth and differentiation in breast tissue driven by estrogen receptor mechanisms. Mutations in BRCA1 lead to weak DNA repair processes which enhance an individual's vulnerability to cancerous changes. Rodestrogens enhance the functioning of proliferative pathways like PI3K/AKT and MAPK pathways in cells with dysfunctional BRCA1. This collaborative action elevates the threats posed by benign growths such as fibroadenomas leading to invasive breast cancer. By affecting the expression of vital regulatory proteins linked to cell proliferation estrogen further compromises the genomic integrity in cells harboring BRCA1 mutations. The hormone environment influenced by exogenous estrogen therapy can shape the tumor microenvironment for better cancer progression and metastasis. Comprehending the relationship between estrogen signaling and pathways related to BRCA1 is important for identifying the enhanced risk of cancer in transgender women using hormone therapy. This detailed study aligns recent discoveries regarding genetic vulnerability and hormonal impacts with cell mechanisms to reveal a detailed insight into breast cancer progression in these individuals. The study emphasizes the necessity for custom-designed cancer screening methods and targeted treatments to help mitigate risks and support transgender care. Understanding these pathways greatly enriches our knowledge of hormone-induced carcinogenesis among those who carry certain genetic markers while also guiding the creation of personalized care for transgender women at enhanced risk of breast cancer.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Muhammad Hamza Mubarak",
+      "given": null,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Muhammad Kharisma",
+      "given": null,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Kharisma",
+      "openalex_id": "A5110515106",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 1,
+  "doi": "10.62951/ijhm.v1i4.97",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "first_page": "134",
+  "is_oa": true,
+  "issn": [
+    "3047-793X",
+    "3047-7948"
+  ],
+  "issn_l": "3047-793X",
+  "issue": "4",
+  "journal": "International Journal of Health and Medicine",
+  "journal_openalex_id": "S4404662850",
+  "keywords": [
+    "estrogen therapy",
+    "BRCA1 mutation",
+    "breast cancer progression",
+    "transgender women",
+    "gender-affirming hormone therapy",
+    "estrogen receptor signaling",
+    "PI3K/Akt signaling",
+    "MAPK signaling",
+    "fibroadenoma",
+    "tumor microenvironment",
+    "metastasis",
+    "cancer screening",
+    "DNA repair"
+  ],
+  "landing_page_url": "https://doi.org/10.62951/ijhm.v1i4.97",
+  "language": "en",
+  "last_page": "155",
+  "license": "cc-by-sa",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "oa_status": "hybrid",
+  "openalex_id": "W4403199676",
+  "pdf_mirrored": false,
+  "publication_date": "2024-10-07",
+  "publisher": "Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia",
+  "publisher_pdf_url": "https://international.arikesi.or.id/index.php/IJHM/article/download/97/171",
+  "referenced_works": [
+    "W2978713168",
+    "W2995618784",
+    "W3001247736",
+    "W3004769006",
+    "W3006498718",
+    "W3007516256",
+    "W3007999894",
+    "W3011721741",
+    "W3022486080",
+    "W3032380737",
+    "W3041699810",
+    "W3048907276",
+    "W3096316283",
+    "W3096511185",
+    "W3107697126",
+    "W3128896168",
+    "W3141716038",
+    "W3145130783",
+    "W3149424710",
+    "W3155357496",
+    "W3157017599",
+    "W3159223748",
+    "W3164807308",
+    "W3174882160",
+    "W3182437170",
+    "W3193638376",
+    "W3200717530",
+    "W4200103461",
+    "W4211266951",
+    "W4221076584",
+    "W4221096261",
+    "W4283014430",
+    "W4283077465",
+    "W4285076881",
+    "W4289516995",
+    "W4300690596",
+    "W4303628693",
+    "W4306642131",
+    "W4310039989",
+    "W4313249073",
+    "W4313472771",
+    "W4322503294",
+    "W4322626660",
+    "W4328129807",
+    "W4362667967",
+    "W4382582416",
+    "W4386996041",
+    "W4400576953",
+    "W4400592814",
+    "W4401664342"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Angela N. Giaquinto",
+        "Hyuna Sung",
+        "Kimberly D. Miller",
+        "Joan L. Kramer",
+        "Lisa Ann Newman",
+        "Adair K. Minihan",
+        "et al."
+      ],
+      "doi": "10.3322/caac.21754",
+      "journal": "CA: A Cancer Journal for Clinicians",
+      "openalex_id": "W4300690596",
+      "title": "Breast Cancer Statistics, 2022",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Ruixue Huang",
+        "Ping‐Kun Zhou"
+      ],
+      "doi": "10.1038/s41392-020-0150-x",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "openalex_id": "W3022486080",
+      "title": "DNA damage response signaling pathways and targets for radiotherapy sensitization in cancer",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Léa Clusan",
+        "François Ferrière",
+        "Gilles Flouriot",
+        "Farzad Pakdel"
+      ],
+      "doi": "10.3390/ijms24076834",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W4362667967",
+      "title": "A Basic Review on Estrogen Receptor Signaling Pathways in Breast Cancer",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Madalena Tarsounas",
+        "Patrick Sung"
+      ],
+      "doi": "10.1038/s41580-020-0218-z",
+      "journal": "Nature Reviews Molecular Cell Biology",
+      "openalex_id": "W3007516256",
+      "title": "The antitumorigenic roles of BRCA1–BARD1 in DNA repair and replication",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Paulina Anna Miziak",
+        "Marzena Teresa Baran",
+        "Ewa Błaszczak",
+        "Alicja Przybyszewska-Podstawka",
+        "Joanna Kałafut",
+        "Jolanta Smok-Kalwat",
+        "et al."
+      ],
+      "doi": "10.3390/cancers15194689",
+      "journal": "Cancers",
+      "openalex_id": "W4386996041",
+      "title": "Estrogen Receptor Signaling in Breast Cancer",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Debra L. Monticciolo",
+        "Sharp F. Malak",
+        "Sarah M. Friedewald",
+        "Peter R. Eby",
+        "Mary S. Newell",
+        "Linda P. Moy",
+        "et al."
+      ],
+      "doi": "10.1016/j.jacr.2021.04.021",
+      "journal": "Journal of the American College of Radiology",
+      "openalex_id": "W3174882160",
+      "title": "Breast Cancer Screening Recommendations Inclusive of All Women at Average Risk: Update from the ACR and Society of Breast Imaging",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Shuai Li",
+        "Valentina Silvestri",
+        "Goska Leslie",
+        "Timothy Richard Rebbeck",
+        "Susan L. Neuhausen",
+        "John Llewelyn Hopper",
+        "et al."
+      ],
+      "doi": null,
+      "journal": "DR-NTU (Nanyang Technological University)",
+      "openalex_id": "W4221096261",
+      "title": "Cancer Risks Associated With BRCA1 and BRCA2 Pathogenic Variants",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Dana Jurkovičová",
+        "Christiana Michael Neophytou",
+        "Ana Čipak Gašparović",
+        "Ana Cristina Gonçalves"
+      ],
+      "doi": "10.3390/ijms232314672",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W4310039989",
+      "title": "DNA Damage Response in Cancer Therapy and Resistance: Challenges and Opportunities",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Shuangying Li",
+        "Liangliang Wang",
+        "Yuanyuan Wang",
+        "Changyi Zhang",
+        "Zhenya Hong",
+        "Zhiqiang Han"
+      ],
+      "doi": "10.1186/s13045-022-01360-x",
+      "journal": "Journal of Hematology & Oncology",
+      "openalex_id": "W4306642131",
+      "title": "The synthetic lethality of targeting cell cycle checkpoints and PARPs in cancer treatment",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Aleksandra Bożyk",
+        "Kamila Wojas‐Krawczyk",
+        "Paweł Adam Krawczyk",
+        "Janusz Milanowski"
+      ],
+      "doi": "10.3390/biology11060929",
+      "journal": "Biology",
+      "openalex_id": "W4283077465",
+      "title": "Tumor Microenvironment—A Short Review of Cellular and Interaction Diversity",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Charu Kothari",
+        "Caroline Diorio",
+        "Francine Durocher"
+      ],
+      "doi": "10.3390/ijms21165760",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3048907276",
+      "title": "The Importance of Breast Adipose Tissue in Breast Cancer",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Volkan Turan",
+        "Kutluk Oktay"
+      ],
+      "doi": "10.1093/humupd/dmz043",
+      "journal": "Human Reproduction Update",
+      "openalex_id": "W2995618784",
+      "title": "BRCA-related ATM-mediated DNA double-strand break repair and ovarian aging",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Yun Song",
+        "William Thomas Barry",
+        "Davinia S. E. Seah",
+        "Nadine Tung",
+        "Judy Ellen Garber",
+        "NU Lin"
+      ],
+      "doi": "10.1002/cncr.32540",
+      "journal": "Cancer",
+      "openalex_id": "W2978713168",
+      "title": "Patterns of recurrence and metastasis in BRCA1/BRCA2‐associated breast cancers",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Negesse Mekonnen",
+        "Hobin Yang",
+        "Young Kee Shin"
+      ],
+      "doi": "10.3389/fonc.2022.880643",
+      "journal": "Frontiers in Oncology",
+      "openalex_id": "W4283014430",
+      "title": "Homologous Recombination Deficiency in Ovarian, Breast, Colorectal, Pancreatic, Non-Small Cell Lung and Prostate Cancers, and the Mechanisms of Resistance to PARP Inhibitors",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Chunling Hu",
+        "Eric C. Polley",
+        "Siddhartha Yadav",
+        "Jenna Lilyquist",
+        "Hermela Shimelis",
+        "Jie Na",
+        "et al."
+      ],
+      "doi": "10.1093/jnci/djaa023",
+      "journal": "JNCI Journal of the National Cancer Institute",
+      "openalex_id": "W3007999894",
+      "title": "The Contribution of Germline Predisposition Gene Mutations to Clinical Subtypes of Invasive Breast Cancer From a Clinical Genetic Testing Cohort",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Tzeh Keong Foo",
+        "Bing Xia"
+      ],
+      "doi": "10.1158/0008-5472.can-22-1535",
+      "journal": "Cancer Research",
+      "openalex_id": "W4285076881",
+      "title": "BRCA1-Dependent and Independent Recruitment of PALB2–BRCA2–RAD51 in the DNA Damage Response and Cancer",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Jack L. Turban",
+        "Brett Dolotina",
+        "Dana S. King",
+        "Alex Sogomon Keuroghlian"
+      ],
+      "doi": "10.1542/peds.2022-056567",
+      "journal": "PEDIATRICS",
+      "openalex_id": "W4289516995",
+      "title": "Sex Assigned at Birth Ratio Among Transgender and Gender Diverse Adolescents in the United States",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Klaudia Katarzyna Brogowska",
+        "Monika Zajkowska",
+        "Barbara Mroczko"
+      ],
+      "doi": "10.3390/jcm12062412",
+      "journal": "Journal of Clinical Medicine",
+      "openalex_id": "W4328129807",
+      "title": "Vascular Endothelial Growth Factor Ligands and Receptors in Breast Cancer",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Dorte Glintborg",
+        "Guy G. T'Sjoen",
+        "Pernille Ravn",
+        "Marianne Andersen"
+      ],
+      "doi": "10.1530/eje-21-0059",
+      "journal": "European Journal of Endocrinology",
+      "openalex_id": "W3164807308",
+      "title": "MANAGEMENT OF ENDOCRINE DISEASE: Optimal feminizing hormone treatment in transgender people",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Aida Dama",
+        "Chiara Baggio",
+        "Carlotta Boscaro",
+        "Mattia Albiero",
+        "Andrea Cignarella"
+      ],
+      "doi": "10.3390/ijms22084254",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3155357496",
+      "title": "Estrogen Receptor Functions and Pathways at the Vascular Immune Interface",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Katarzyna Pogoda",
+        "Anna Niwińska",
+        "Elzbieta A. Sarnowska",
+        "Dorota Nowakowska",
+        "Agnieszka Jagiełło-Gruszfeld",
+        "Janusz Aleksander Siedlecki",
+        "et al."
+      ],
+      "doi": "10.1155/2020/8545643",
+      "journal": "Journal of Oncology",
+      "openalex_id": "W3001247736",
+      "title": "Effects of BRCA Germline Mutations on Triple-Negative Breast Cancer Prognosis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Ioannis A. Voutsadakis",
+        "Athina Stravodimou"
+      ],
+      "doi": "10.21873/anticanres.16241",
+      "journal": "Anticancer Research",
+      "openalex_id": "W4322626660",
+      "title": "Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Tong Yi Jin",
+        "Kyoung Sik Park",
+        "Sang Eun Nam",
+        "Young Bum Yoo",
+        "Won Seo Park",
+        "Ik Jin Yun"
+      ],
+      "doi": "10.3390/ijms23073754",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W4221076584",
+      "title": "BRCA1/2 Serves as a Biomarker for Poor Prognosis in Breast Carcinoma",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Chia-Yu Chou",
+        "Tzu-Tsen Shen",
+        "Wen‐Ching Wang",
+        "Ming‐Ping Wu"
+      ],
+      "doi": "10.1016/j.tjog.2023.11.012",
+      "journal": "Taiwanese Journal of Obstetrics and Gynecology",
+      "openalex_id": "W4400576953",
+      "title": "Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Jia Cao",
+        "Dan Liu",
+        "Shiyun Zhao",
+        "Liwei Yuan",
+        "Yani Huang",
+        "Jingwen Ma",
+        "et al."
+      ],
+      "doi": "10.1590/1414-431x20209794",
+      "journal": "Brazilian Journal of Medical and Biological Research",
+      "openalex_id": "W3041699810",
+      "title": "Estrogen attenuates TGF-β1-induced EMT in intrauterine adhesion by activating Wnt/β-catenin signaling pathway",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jiadong Zhou",
+        "Xiao Albert Zhou",
+        "Ning Zhang",
+        "Jiadong Wang"
+      ],
+      "doi": "10.20892/j.issn.2095-3941.2020.0177",
+      "journal": "Cancer Biology and Medicine",
+      "openalex_id": "W3096511185",
+      "title": "Evolving insights: how DNA repair pathways impact cancer evolution",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Samrat Banerjee",
+        "Sujit Roy"
+      ],
+      "doi": "10.1080/15384101.2021.1966584",
+      "journal": "Cell Cycle",
+      "openalex_id": "W3193638376",
+      "title": "An insight into understanding the coupling between homologous recombination mediated DNA repair and chromatin remodeling mechanisms in plant genome: an update",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Vera Loizzi",
+        "Miriam Dellino",
+        "Marco Cerbone",
+        "Francesca Arezzo",
+        "Gerardo Cazzato",
+        "Gianluca Raffaello Damiani",
+        "et al."
+      ],
+      "doi": "10.3390/ijms24010764",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W4313472771",
+      "title": "The Role of Hormonal Replacement Therapy in BRCA Mutated Patients: Lights and Shadows",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Anna Eleftheriades",
+        "Ermioni Tsarna",
+        "Konstantina Toutoudaki",
+        "Eleni Paschalidou",
+        "Nikolaos Christopoulos",
+        "Ioannis Georgopoulos",
+        "et al."
+      ],
+      "doi": "10.3390/jcm12051855",
+      "journal": "Journal of Clinical Medicine",
+      "openalex_id": "W4322503294",
+      "title": "Giant Juvenile Fibroadenoma: Case Report and Review of the Literature",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Richard J. Santen",
+        "Daniel F. Heitjan",
+        "Anne Gompel",
+        "Mary Ann Lumsden",
+        "JoAnn V. Pinkerton",
+        "Susan R. Davis",
+        "et al."
+      ],
+      "doi": "10.1210/clinem/dgaa073",
+      "journal": "The Journal of Clinical Endocrinology & Metabolism",
+      "openalex_id": "W3006498718",
+      "title": "Underlying Breast Cancer Risk and Menopausal Hormone Therapy",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Ashwin Somasundaram",
+        "Natalie J. Rothenberger",
+        "Laura P. Stabile"
+      ],
+      "doi": "10.1007/978-3-030-50224-9_2",
+      "journal": "Advances in experimental medicine and biology",
+      "openalex_id": "W3096316283",
+      "title": "The Impact of Estrogen in the Tumor Microenvironment",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Liliana Raimundo",
+        "Juliana Calheiros",
+        "Lucília Saraiva"
+      ],
+      "doi": "10.3390/cancers13143438",
+      "journal": "Cancers",
+      "openalex_id": "W3182437170",
+      "title": "Exploiting DNA Damage Repair in Precision Cancer Therapy: BRCA1 as a Prime Therapeutic Target",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Sissel Hauge",
+        "Adrian Eek Mariampillai",
+        "Gro Elise Rødland",
+        "Lilli T. E. Bay",
+        "Helga B. Landsverk",
+        "Randi G. Syljuåsen"
+      ],
+      "doi": "10.1080/09553002.2021.1913529",
+      "journal": "International Journal of Radiation Biology",
+      "openalex_id": "W3157017599",
+      "title": "Expanding roles of cell cycle checkpoint inhibitors in radiation oncology",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Laura Cortesi",
+        "Claudia Piombino",
+        "Angela Toss"
+      ],
+      "doi": "10.3390/jpm11040245",
+      "journal": "Journal of Personalized Medicine",
+      "openalex_id": "W3141716038",
+      "title": "Germline Mutations in Other Homologous Recombination Repair-Related Genes Than BRCA1/2: Predictive or Prognostic Factors?",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "José Peña Guerrero",
+        "Celia Fernández-Rubio",
+        "Alfonso T. García‐Sosa",
+        "Paul Nguewa"
+      ],
+      "doi": "10.3390/pharmaceutics15071839",
+      "journal": "Pharmaceutics",
+      "openalex_id": "W4382582416",
+      "title": "BRCT Domains: Structure, Functions, and Implications in Disease—New Therapeutic Targets for Innovative Drug Discovery against Infections",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Chahat",
+        "Nidhi Nainwal",
+        "Yogesh Murti",
+        "Savita Yadav",
+        "Pramod Rawat",
+        "Sonia Dhiman",
+        "et al."
+      ],
+      "doi": "10.1007/s11030-024-10964-z",
+      "journal": "Molecular Diversity",
+      "openalex_id": "W4401664342",
+      "title": "Advancements in targeting tumor suppressor genes (p53 and BRCA 1/2) in breast cancer therapy",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Arathi Rajan",
+        "Revathy Nadhan",
+        "Neetha Rajan Latha",
+        "Neethu Krishnan",
+        "Arathy V. Warrier",
+        "Priya Srinivas"
+      ],
+      "doi": "10.1016/j.bbcan.2020.188482",
+      "journal": "Biochimica et Biophysica Acta (BBA) - Reviews on Cancer",
+      "openalex_id": "W3107697126",
+      "title": "Deregulated estrogen receptor signaling and DNA damage response in breast tumorigenesis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jake A. Kloeber",
+        "Zhenkun Lou"
+      ],
+      "doi": "10.1016/j.semcancer.2021.04.012",
+      "journal": "Seminars in Cancer Biology",
+      "openalex_id": "W3159223748",
+      "title": "Critical DNA damaging pathways in tumorigenesis",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Svetlana Miklikova",
+        "Lenka Trnkova",
+        "Jana Plavá",
+        "Martin Boháč",
+        "Marcela Kuniaková",
+        "Marina Cihova"
+      ],
+      "doi": "10.3390/cancers13030575",
+      "journal": "Cancers",
+      "openalex_id": "W3128896168",
+      "title": "The Role of BRCA1/2-Mutated Tumor Microenvironment in Breast Cancer",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Dong Xiang",
+        "Jinyu Yang",
+        "Yanjiao Xu",
+        "Lulu Lan",
+        "Guodong Li",
+        "Chengliang Zhang",
+        "et al."
+      ],
+      "doi": "10.1016/j.lfs.2021.119367",
+      "journal": "Life Sciences",
+      "openalex_id": "W3145130783",
+      "title": "Estrogen cholestasis induces gut and liver injury in rats involving in activating PI3K/Akt and MAPK signaling pathways",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Andrea Rabellino",
+        "Kum Kum Khanna"
+      ],
+      "doi": "10.1080/10409238.2020.1738332",
+      "journal": "Critical Reviews in Biochemistry and Molecular Biology",
+      "openalex_id": "W3011721741",
+      "title": "The implication of the SUMOylation pathway in breast cancer pathogenesis and treatment",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Stephanie Histed Chung",
+        "Nina Woldenberg",
+        "Antoinette R. Roth",
+        "Rinat Masamed",
+        "Wendy Conlon",
+        "Joshua Garrett Cohen",
+        "et al."
+      ],
+      "doi": "10.1148/rg.2020190084",
+      "journal": "Radiographics",
+      "openalex_id": "W3004769006",
+      "title": "BRCA and Beyond: Comprehensive Image-rich Review of Hereditary Breast and Gynecologic Cancer Syndromes",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Fanting Zeng",
+        "Yuhang Peng",
+        "Yuefeng Qin",
+        "Jianming Wang",
+        "Guoyun Jiang",
+        "Wenli Feng",
+        "et al."
+      ],
+      "doi": "10.1186/s12964-022-01021-z",
+      "journal": "Cell Communication and Signaling",
+      "openalex_id": "W4313249073",
+      "title": "Wee1 promotes cell proliferation and imatinib resistance in chronic myeloid leukemia via regulating DNA damage repair dependent on ATM-γH2AX-MDC1",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Sung Ryul Lee"
+      ],
+      "doi": "10.1186/s12905-021-01278-5",
+      "journal": "BMC Women's Health",
+      "openalex_id": "W3149424710",
+      "title": "Surgery for fibroadenoma arising from axillary accessory breast",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Lia Yedidia-Aryeh",
+        "Michal Goldberg"
+      ],
+      "doi": "10.3390/cells11193097",
+      "journal": "Cells",
+      "openalex_id": "W4303628693",
+      "title": "The Interplay between the Cellular Response to DNA Double-Strand Breaks and Estrogen",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Aeshah A. Awaji",
+        "Abdulkadir Yusif Maigoro",
+        "Abdullahi Tunde Aborode",
+        "Ashraf Akintayo Akintola",
+        "Dorcas Oladayo Fatoba",
+        "Einass Babikir Idris",
+        "et al."
+      ],
+      "doi": "10.1007/s42764-024-00133-9",
+      "journal": "Genome Instability & Disease",
+      "openalex_id": "W4400592814",
+      "title": "Identification of key molecular pathways and genes in BRCA1 and BRCA2-mutant ovarian cancer: evidence from bioinformatics analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Arathi Rajan",
+        "Geetu Rose Varghese",
+        "Induprabha Yadev",
+        "Jaimie Anandan",
+        "Neetha Rajan Latha",
+        "Dipyaman Patra",
+        "et al."
+      ],
+      "doi": null,
+      "journal": "PubMed Central",
+      "openalex_id": "W4211266951",
+      "title": "Modulation of BRCA1 mediated DNA damage repair by deregulated ER-α signaling in breast cancers.",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Laura Sabiani",
+        "Julien Barrou",
+        "Jérôme Mathis",
+        "François Eisinger",
+        "Marie Bannier",
+        "Éric Lambaudie",
+        "et al."
+      ],
+      "doi": "10.1515/hmbci-2019-0065",
+      "journal": "Hormone Molecular Biology and Clinical Investigation",
+      "openalex_id": "W3032380737",
+      "title": "How to manage BRCA mutation carriers?",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Moe Moe Han",
+        "Miyako Hirakawa",
+        "Motohiro Yamauchi",
+        "Naoki Matsuda"
+      ],
+      "doi": "10.1016/j.bbrc.2021.12.099",
+      "journal": "Biochemical and Biophysical Research Communications",
+      "openalex_id": "W4200103461",
+      "title": "Roles of the SUMO-related enzymes, PIAS1, PIAS4, and RNF4, in DNA double-strand break repair by homologous recombination",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Christopher Humphries",
+        "Danielle Robinson Petty",
+        "Wencheng Li"
+      ],
+      "doi": "10.1177/10668969211035842",
+      "journal": "International Journal of Surgical Pathology",
+      "openalex_id": "W3200717530",
+      "title": "Complex Fibroadenoma with Pronounced Squamous Metaplasia: A Rare Case Report, Differential Diagnostic Considerations, and Associated Breast Cancer Risk",
+      "year": 2021
+    }
+  ],
+  "related_works": [
+    "W4390964948",
+    "W1955135944",
+    "W2042538195",
+    "W2101774988",
+    "W2155668399",
+    "W3107697126",
+    "W2605183969",
+    "W1657664298",
+    "W2916522608"
+  ],
+  "subfield": "Genetics",
+  "title": "Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women",
+  "topics": [
+    "BRCA gene mutations in cancer",
+    "Estrogen and related hormone effects",
+    "Breast Cancer Treatment Studies"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "1",
+  "year": 2024,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",
+  "pdf_url": null,
+  "doi_url": "https://doi.org/10.62951/ijhm.v1i4.97",
+  "license_label": "CC BY-SA",
+  "references": [
+    {
+      "text": "Angela N. Giaquinto, Hyuna Sung, Kimberly D. Miller, Joan L. Kramer, Lisa Ann Newman, Adair K. Minihan, et al. (2022). Breast Cancer Statistics, 2022. CA: A Cancer Journal for Clinicians.",
+      "doi": "10.3322/caac.21754",
+      "source": "openalex"
+    },
+    {
+      "text": "Ruixue Huang, Ping‐Kun Zhou (2020). DNA damage response signaling pathways and targets for radiotherapy sensitization in cancer. Signal Transduction and Targeted Therapy.",
+      "doi": "10.1038/s41392-020-0150-x",
+      "source": "openalex"
+    },
+    {
+      "text": "Léa Clusan, François Ferrière, Gilles Flouriot, Farzad Pakdel (2023). A Basic Review on Estrogen Receptor Signaling Pathways in Breast Cancer. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms24076834",
+      "source": "openalex"
+    },
+    {
+      "text": "Madalena Tarsounas, Patrick Sung (2020). The antitumorigenic roles of BRCA1–BARD1 in DNA repair and replication. Nature Reviews Molecular Cell Biology.",
+      "doi": "10.1038/s41580-020-0218-z",
+      "source": "openalex"
+    },
+    {
+      "text": "Paulina Anna Miziak, Marzena Teresa Baran, Ewa Błaszczak, Alicja Przybyszewska-Podstawka, Joanna Kałafut, Jolanta Smok-Kalwat, et al. (2023). Estrogen Receptor Signaling in Breast Cancer. Cancers.",
+      "doi": "10.3390/cancers15194689",
+      "source": "openalex"
+    },
+    {
+      "text": "Debra L. Monticciolo, Sharp F. Malak, Sarah M. Friedewald, Peter R. Eby, Mary S. Newell, Linda P. Moy, et al. (2021). Breast Cancer Screening Recommendations Inclusive of All Women at Average Risk: Update from the ACR and Society of Breast Imaging. Journal of the American College of Radiology.",
+      "doi": "10.1016/j.jacr.2021.04.021",
+      "source": "openalex"
+    },
+    {
+      "text": "Shuai Li, Valentina Silvestri, Goska Leslie, Timothy Richard Rebbeck, Susan L. Neuhausen, John Llewelyn Hopper, et al. (2022). Cancer Risks Associated With BRCA1 and BRCA2 Pathogenic Variants. DR-NTU (Nanyang Technological University).",
+      "doi": null,
+      "source": "openalex"
+    },
+    {
+      "text": "Dana Jurkovičová, Christiana Michael Neophytou, Ana Čipak Gašparović, Ana Cristina Gonçalves (2022). DNA Damage Response in Cancer Therapy and Resistance: Challenges and Opportunities. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms232314672",
+      "source": "openalex"
+    },
+    {
+      "text": "Shuangying Li, Liangliang Wang, Yuanyuan Wang, Changyi Zhang, Zhenya Hong, Zhiqiang Han (2022). The synthetic lethality of targeting cell cycle checkpoints and PARPs in cancer treatment. Journal of Hematology & Oncology.",
+      "doi": "10.1186/s13045-022-01360-x",
+      "source": "openalex"
+    },
+    {
+      "text": "Aleksandra Bożyk, Kamila Wojas‐Krawczyk, Paweł Adam Krawczyk, Janusz Milanowski (2022). Tumor Microenvironment—A Short Review of Cellular and Interaction Diversity. Biology.",
+      "doi": "10.3390/biology11060929",
+      "source": "openalex"
+    },
+    {
+      "text": "Charu Kothari, Caroline Diorio, Francine Durocher (2020). The Importance of Breast Adipose Tissue in Breast Cancer. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms21165760",
+      "source": "openalex"
+    },
+    {
+      "text": "Volkan Turan, Kutluk Oktay (2019). BRCA-related ATM-mediated DNA double-strand break repair and ovarian aging. Human Reproduction Update.",
+      "doi": "10.1093/humupd/dmz043",
+      "source": "openalex"
+    },
+    {
+      "text": "Yun Song, William Thomas Barry, Davinia S. E. Seah, Nadine Tung, Judy Ellen Garber, NU Lin (2019). Patterns of recurrence and metastasis in BRCA1/BRCA2‐associated breast cancers. Cancer.",
+      "doi": "10.1002/cncr.32540",
+      "source": "openalex"
+    },
+    {
+      "text": "Negesse Mekonnen, Hobin Yang, Young Kee Shin (2022). Homologous Recombination Deficiency in Ovarian, Breast, Colorectal, Pancreatic, Non-Small Cell Lung and Prostate Cancers, and the Mechanisms of Resistance to PARP Inhibitors. Frontiers in Oncology.",
+      "doi": "10.3389/fonc.2022.880643",
+      "source": "openalex"
+    },
+    {
+      "text": "Chunling Hu, Eric C. Polley, Siddhartha Yadav, Jenna Lilyquist, Hermela Shimelis, Jie Na, et al. (2020). The Contribution of Germline Predisposition Gene Mutations to Clinical Subtypes of Invasive Breast Cancer From a Clinical Genetic Testing Cohort. JNCI Journal of the National Cancer Institute.",
+      "doi": "10.1093/jnci/djaa023",
+      "source": "openalex"
+    },
+    {
+      "text": "Tzeh Keong Foo, Bing Xia (2022). BRCA1-Dependent and Independent Recruitment of PALB2–BRCA2–RAD51 in the DNA Damage Response and Cancer. Cancer Research.",
+      "doi": "10.1158/0008-5472.can-22-1535",
+      "source": "openalex"
+    },
+    {
+      "text": "Jack L. Turban, Brett Dolotina, Dana S. King, Alex Sogomon Keuroghlian (2022). Sex Assigned at Birth Ratio Among Transgender and Gender Diverse Adolescents in the United States. PEDIATRICS.",
+      "doi": "10.1542/peds.2022-056567",
+      "source": "openalex"
+    },
+    {
+      "text": "Klaudia Katarzyna Brogowska, Monika Zajkowska, Barbara Mroczko (2023). Vascular Endothelial Growth Factor Ligands and Receptors in Breast Cancer. Journal of Clinical Medicine.",
+      "doi": "10.3390/jcm12062412",
+      "source": "openalex"
+    },
+    {
+      "text": "Dorte Glintborg, Guy G. T'Sjoen, Pernille Ravn, Marianne Andersen (2021). MANAGEMENT OF ENDOCRINE DISEASE: Optimal feminizing hormone treatment in transgender people. European Journal of Endocrinology.",
+      "doi": "10.1530/eje-21-0059",
+      "source": "openalex"
+    },
+    {
+      "text": "Aida Dama, Chiara Baggio, Carlotta Boscaro, Mattia Albiero, Andrea Cignarella (2021). Estrogen Receptor Functions and Pathways at the Vascular Immune Interface. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms22084254",
+      "source": "openalex"
+    },
+    {
+      "text": "Katarzyna Pogoda, Anna Niwińska, Elzbieta A. Sarnowska, Dorota Nowakowska, Agnieszka Jagiełło-Gruszfeld, Janusz Aleksander Siedlecki, et al. (2020). Effects of BRCA Germline Mutations on Triple-Negative Breast Cancer Prognosis. Journal of Oncology.",
+      "doi": "10.1155/2020/8545643",
+      "source": "openalex"
+    },
+    {
+      "text": "Ioannis A. Voutsadakis, Athina Stravodimou (2023). Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies. Anticancer Research.",
+      "doi": "10.21873/anticanres.16241",
+      "source": "openalex"
+    },
+    {
+      "text": "Tong Yi Jin, Kyoung Sik Park, Sang Eun Nam, Young Bum Yoo, Won Seo Park, Ik Jin Yun (2022). BRCA1/2 Serves as a Biomarker for Poor Prognosis in Breast Carcinoma. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms23073754",
+      "source": "openalex"
+    },
+    {
+      "text": "Chia-Yu Chou, Tzu-Tsen Shen, Wen‐Ching Wang, Ming‐Ping Wu (2024). Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures. Taiwanese Journal of Obstetrics and Gynecology.",
+      "doi": "10.1016/j.tjog.2023.11.012",
+      "source": "openalex"
+    },
+    {
+      "text": "Jia Cao, Dan Liu, Shiyun Zhao, Liwei Yuan, Yani Huang, Jingwen Ma, et al. (2020). Estrogen attenuates TGF-β1-induced EMT in intrauterine adhesion by activating Wnt/β-catenin signaling pathway. Brazilian Journal of Medical and Biological Research.",
+      "doi": "10.1590/1414-431x20209794",
+      "source": "openalex"
+    },
+    {
+      "text": "Jiadong Zhou, Xiao Albert Zhou, Ning Zhang, Jiadong Wang (2020). Evolving insights: how DNA repair pathways impact cancer evolution. Cancer Biology and Medicine.",
+      "doi": "10.20892/j.issn.2095-3941.2020.0177",
+      "source": "openalex"
+    },
+    {
+      "text": "Samrat Banerjee, Sujit Roy (2021). An insight into understanding the coupling between homologous recombination mediated DNA repair and chromatin remodeling mechanisms in plant genome: an update. Cell Cycle.",
+      "doi": "10.1080/15384101.2021.1966584",
+      "source": "openalex"
+    },
+    {
+      "text": "Vera Loizzi, Miriam Dellino, Marco Cerbone, Francesca Arezzo, Gerardo Cazzato, Gianluca Raffaello Damiani, et al. (2023). The Role of Hormonal Replacement Therapy in BRCA Mutated Patients: Lights and Shadows. International Journal of Molecular Sciences.",
+      "doi": "10.3390/ijms24010764",
+      "source": "openalex"
+    },
+    {
+      "text": "Anna Eleftheriades, Ermioni Tsarna, Konstantina Toutoudaki, Eleni Paschalidou, Nikolaos Christopoulos, Ioannis Georgopoulos, et al. (2023). Giant Juvenile Fibroadenoma: Case Report and Review of the Literature. Journal of Clinical Medicine.",
+      "doi": "10.3390/jcm12051855",
+      "source": "openalex"
+    },
+    {
+      "text": "Richard J. Santen, Daniel F. Heitjan, Anne Gompel, Mary Ann Lumsden, JoAnn V. Pinkerton, Susan R. Davis, et al. (2020). Underlying Breast Cancer Risk and Menopausal Hormone Therapy. The Journal of Clinical Endocrinology & Metabolism.",
+      "doi": "10.1210/clinem/dgaa073",
+      "source": "openalex"
+    },
+    {
+      "text": "Ashwin Somasundaram, Natalie J. Rothenberger, Laura P. Stabile (2020). The Impact of Estrogen in the Tumor Microenvironment. Advances in experimental medicine and biology.",
+      "doi": "10.1007/978-3-030-50224-9_2",
+      "source": "openalex"
+    },
+    {
+      "text": "Liliana Raimundo, Juliana Calheiros, Lucília Saraiva (2021). Exploiting DNA Damage Repair in Precision Cancer Therapy: BRCA1 as a Prime Therapeutic Target. Cancers.",
+      "doi": "10.3390/cancers13143438",
+      "source": "openalex"
+    },
+    {
+      "text": "Sissel Hauge, Adrian Eek Mariampillai, Gro Elise Rødland, Lilli T. E. Bay, Helga B. Landsverk, Randi G. Syljuåsen (2021). Expanding roles of cell cycle checkpoint inhibitors in radiation oncology. International Journal of Radiation Biology.",
+      "doi": "10.1080/09553002.2021.1913529",
+      "source": "openalex"
+    },
+    {
+      "text": "Laura Cortesi, Claudia Piombino, Angela Toss (2021). Germline Mutations in Other Homologous Recombination Repair-Related Genes Than BRCA1/2: Predictive or Prognostic Factors?. Journal of Personalized Medicine.",
+      "doi": "10.3390/jpm11040245",
+      "source": "openalex"
+    },
+    {
+      "text": "José Peña Guerrero, Celia Fernández-Rubio, Alfonso T. García‐Sosa, Paul Nguewa (2023). BRCT Domains: Structure, Functions, and Implications in Disease—New Therapeutic Targets for Innovative Drug Discovery against Infections. Pharmaceutics.",
+      "doi": "10.3390/pharmaceutics15071839",
+      "source": "openalex"
+    },
+    {
+      "text": "Chahat, Nidhi Nainwal, Yogesh Murti, Savita Yadav, Pramod Rawat, Sonia Dhiman, et al. (2024). Advancements in targeting tumor suppressor genes (p53 and BRCA 1/2) in breast cancer therapy. Molecular Diversity.",
+      "doi": "10.1007/s11030-024-10964-z",
+      "source": "openalex"
+    },
+    {
+      "text": "Arathi Rajan, Revathy Nadhan, Neetha Rajan Latha, Neethu Krishnan, Arathy V. Warrier, Priya Srinivas (2020). Deregulated estrogen receptor signaling and DNA damage response in breast tumorigenesis. Biochimica et Biophysica Acta (BBA) - Reviews on Cancer.",
+      "doi": "10.1016/j.bbcan.2020.188482",
+      "source": "openalex"
+    },
+    {
+      "text": "Jake A. Kloeber, Zhenkun Lou (2021). Critical DNA damaging pathways in tumorigenesis. Seminars in Cancer Biology.",
+      "doi": "10.1016/j.semcancer.2021.04.012",
+      "source": "openalex"
+    },
+    {
+      "text": "Svetlana Miklikova, Lenka Trnkova, Jana Plavá, Martin Boháč, Marcela Kuniaková, Marina Cihova (2021). The Role of BRCA1/2-Mutated Tumor Microenvironment in Breast Cancer. Cancers.",
+      "doi": "10.3390/cancers13030575",
+      "source": "openalex"
+    },
+    {
+      "text": "Dong Xiang, Jinyu Yang, Yanjiao Xu, Lulu Lan, Guodong Li, Chengliang Zhang, et al. (2021). Estrogen cholestasis induces gut and liver injury in rats involving in activating PI3K/Akt and MAPK signaling pathways. Life Sciences.",
+      "doi": "10.1016/j.lfs.2021.119367",
+      "source": "openalex"
+    },
+    {
+      "text": "Andrea Rabellino, Kum Kum Khanna (2020). The implication of the SUMOylation pathway in breast cancer pathogenesis and treatment. Critical Reviews in Biochemistry and Molecular Biology.",
+      "doi": "10.1080/10409238.2020.1738332",
+      "source": "openalex"
+    },
+    {
+      "text": "Stephanie Histed Chung, Nina Woldenberg, Antoinette R. Roth, Rinat Masamed, Wendy Conlon, Joshua Garrett Cohen, et al. (2020). BRCA and Beyond: Comprehensive Image-rich Review of Hereditary Breast and Gynecologic Cancer Syndromes. Radiographics.",
+      "doi": "10.1148/rg.2020190084",
+      "source": "openalex"
+    },
+    {
+      "text": "Fanting Zeng, Yuhang Peng, Yuefeng Qin, Jianming Wang, Guoyun Jiang, Wenli Feng, et al. (2022). Wee1 promotes cell proliferation and imatinib resistance in chronic myeloid leukemia via regulating DNA damage repair dependent on ATM-γH2AX-MDC1. Cell Communication and Signaling.",
+      "doi": "10.1186/s12964-022-01021-z",
+      "source": "openalex"
+    },
+    {
+      "text": "Sung Ryul Lee (2021). Surgery for fibroadenoma arising from axillary accessory breast. BMC Women's Health.",
+      "doi": "10.1186/s12905-021-01278-5",
+      "source": "openalex"
+    },
+    {
+      "text": "Lia Yedidia-Aryeh, Michal Goldberg (2022). The Interplay between the Cellular Response to DNA Double-Strand Breaks and Estrogen. Cells.",
+      "doi": "10.3390/cells11193097",
+      "source": "openalex"
+    },
+    {
+      "text": "Aeshah A. Awaji, Abdulkadir Yusif Maigoro, Abdullahi Tunde Aborode, Ashraf Akintayo Akintola, Dorcas Oladayo Fatoba, Einass Babikir Idris, et al. (2024). Identification of key molecular pathways and genes in BRCA1 and BRCA2-mutant ovarian cancer: evidence from bioinformatics analysis. Genome Instability & Disease.",
+      "doi": "10.1007/s42764-024-00133-9",
+      "source": "openalex"
+    },
+    {
+      "text": "Arathi Rajan, Geetu Rose Varghese, Induprabha Yadev, Jaimie Anandan, Neetha Rajan Latha, Dipyaman Patra, et al. (2022). Modulation of BRCA1 mediated DNA damage repair by deregulated ER-α signaling in breast cancers.. PubMed Central.",
+      "doi": null,
+      "source": "openalex"
+    },
+    {
+      "text": "Laura Sabiani, Julien Barrou, Jérôme Mathis, François Eisinger, Marie Bannier, Éric Lambaudie, et al. (2020). How to manage BRCA mutation carriers?. Hormone Molecular Biology and Clinical Investigation.",
+      "doi": "10.1515/hmbci-2019-0065",
+      "source": "openalex"
+    },
+    {
+      "text": "Moe Moe Han, Miyako Hirakawa, Motohiro Yamauchi, Naoki Matsuda (2021). Roles of the SUMO-related enzymes, PIAS1, PIAS4, and RNF4, in DNA double-strand break repair by homologous recombination. Biochemical and Biophysical Research Communications.",
+      "doi": "10.1016/j.bbrc.2021.12.099",
+      "source": "openalex"
+    },
+    {
+      "text": "Christopher Humphries, Danielle Robinson Petty, Wencheng Li (2021). Complex Fibroadenoma with Pronounced Squamous Metaplasia: A Rare Case Report, Differential Diagnostic Considerations, and Associated Breast Cancer Risk. International Journal of Surgical Pathology.",
+      "doi": "10.1177/10668969211035842",
+      "source": "openalex"
+    }
+  ],
+  "citations": {
+    "apa": "Muhammad Hamza Mubarak, & Muhammad Kharisma (2024). Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women. International Journal of Health and Medicine, 1(4), 134–155. https://doi.org/10.62951/ijhm.v1i4.97",
+    "vancouver": "Muhammad Hamza Mubarak, Muhammad Kharisma. Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women. International Journal of Health and Medicine. 2024;1(4):134-155. doi:10.62951/ijhm.v1i4.97",
+    "mla": "Muhammad Hamza Mubarak, and Muhammad Kharisma. “Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women.” International Journal of Health and Medicine, vol. 1, no. 4, 2024, pp. 134–155. https://doi.org/10.62951/ijhm.v1i4.97.",
+    "harvard": "Muhammad Hamza Mubarak and Muhammad Kharisma (2024) ‘Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women’, International Journal of Health and Medicine, 1(4), pp. 134–155. doi:10.62951/ijhm.v1i4.97.",
+    "bibtex": "@article{MuhammadHamzaMubarak2024impact,\n  title = {{Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women}},\n  author = {Muhammad Hamza Mubarak and Muhammad Kharisma},\n  journal = {International Journal of Health and Medicine},\n  year = {2024},\n  volume = {1},\n  number = {4},\n  pages = {134--155},\n  doi = {10.62951/ijhm.v1i4.97},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/},\n  issn = {3047-793X, 3047-7948},\n  publisher = {Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia},\n  abstract = {The combination of hormone treatment and genetic liabilities in transgender women leads to a complicated situation for breast cancer growth particularly linked to BRCA1 mutations. Gender-affirming treatment relies heavily on estrogen and causes intense cell growth and differentiation in breast tissue driven by estrogen receptor mechanisms. Mutations in BRCA1 lead to weak DNA repair processes which enhance an individual's vulnerability to cancerous changes. Rodestrogens enhance the functioning of proliferative pathways like PI3K/AKT and MAPK pathways in cells with dysfunctional BRCA1. This collaborative action elevates the threats posed by benign growths such as fibroadenomas leading to invasive breast cancer. By affecting the expression of vital regulatory proteins linked to cell proliferation estrogen further compromises the genomic integrity in cells harboring BRCA1 mutations. The hormone environment influenced by exogenous estrogen therapy can shape the tumor microenvironment for better cancer progression and metastasis. Comprehending the relationship between estrogen signaling and pathways related to BRCA1 is important for identifying the enhanced risk of cancer in transgender women using hormone therapy. This detailed study aligns recent discoveries regarding genetic vulnerability and hormonal impacts with cell mechanisms to reveal a detailed insight into breast cancer progression in these individuals. The study emphasizes the necessity for custom-designed cancer screening methods and targeted treatments to help mitigate risks and support transgender care. Understanding these pathways greatly enriches our knowledge of hormone-induced carcinogenesis among those who carry certain genetic markers while also guiding the creation of personalized care for transgender women at enhanced risk of breast cancer.},\n  keywords = {estrogen therapy, BRCA1 mutation, breast cancer progression, transgender women, gender-affirming hormone therapy, estrogen receptor signaling, PI3K/Akt signaling, MAPK signaling, fibroadenoma, tumor microenvironment, metastasis, cancer screening, DNA repair}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Muhammad Hamza Mubarak, \nAU  - Muhammad Kharisma, \nTI  - Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women\nJO  - International Journal of Health and Medicine\nPY  - 2024\nDA  - 2024/10/07\nVL  - 1\nIS  - 4\nSP  - 134\nEP  - 155\nDO  - 10.62951/ijhm.v1i4.97\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/\nPB  - Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia\nAB  - The combination of hormone treatment and genetic liabilities in transgender women leads to a complicated situation for breast cancer growth particularly linked to BRCA1 mutations. Gender-affirming treatment relies heavily on estrogen and causes intense cell growth and differentiation in breast tissue driven by estrogen receptor mechanisms. Mutations in BRCA1 lead to weak DNA repair processes which enhance an individual's vulnerability to cancerous changes. Rodestrogens enhance the functioning of proliferative pathways like PI3K/AKT and MAPK pathways in cells with dysfunctional BRCA1. This collaborative action elevates the threats posed by benign growths such as fibroadenomas leading to invasive breast cancer. By affecting the expression of vital regulatory proteins linked to cell proliferation estrogen further compromises the genomic integrity in cells harboring BRCA1 mutations. The hormone environment influenced by exogenous estrogen therapy can shape the tumor microenvironment for better cancer progression and metastasis. Comprehending the relationship between estrogen signaling and pathways related to BRCA1 is important for identifying the enhanced risk of cancer in transgender women using hormone therapy. This detailed study aligns recent discoveries regarding genetic vulnerability and hormonal impacts with cell mechanisms to reveal a detailed insight into breast cancer progression in these individuals. The study emphasizes the necessity for custom-designed cancer screening methods and targeted treatments to help mitigate risks and support transgender care. Understanding these pathways greatly enriches our knowledge of hormone-induced carcinogenesis among those who carry certain genetic markers while also guiding the creation of personalized care for transgender women at enhanced risk of breast cancer.\nLA  - en\nSN  - 3047-793X\nSN  - 3047-7948\nKW  - estrogen therapy\nKW  - BRCA1 mutation\nKW  - breast cancer progression\nKW  - transgender women\nKW  - gender-affirming hormone therapy\nKW  - estrogen receptor signaling\nKW  - PI3K/Akt signaling\nKW  - MAPK signaling\nKW  - fibroadenoma\nKW  - tumor microenvironment\nKW  - metastasis\nKW  - cancer screening\nKW  - DNA repair\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/index.md"
+}

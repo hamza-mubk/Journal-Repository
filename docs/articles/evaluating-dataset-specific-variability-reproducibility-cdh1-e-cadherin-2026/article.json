@@ -1,0 +1,403 @@
+{
+  "abstract": "Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Salman Ashghar",
+      "given": "Muhammad",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Salman Ashghar",
+      "openalex_id": "A5134707497",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Hamza Mubarak",
+      "given": "Muhammad",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i4-07/2026",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "first_page": null,
+  "fulltext_words": 3457,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "4",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "CDH1",
+    "E-cadherin",
+    "breast cancer",
+    "gene expression",
+    "differential gene expression",
+    "tumor suppressor",
+    "reproducibility",
+    "tumor versus normal tissue comparison"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i4-07/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7155987109",
+  "pdf_bytes": 439126,
+  "pdf_mirrored": true,
+  "publication_date": "2026-04-27",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org//storage/articles/pdf/articles_20260427_064114.pdf",
+  "referenced_works": [
+    "W2978713168",
+    "W2981523059",
+    "W2999699762",
+    "W3018027316",
+    "W3030624375",
+    "W3038926436",
+    "W3049351332",
+    "W3081946433",
+    "W3091227575",
+    "W3133959868",
+    "W4306411819",
+    "W4392284556",
+    "W4394760621",
+    "W4396865901",
+    "W4400978606"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Wassim M. Abida",
+        "Akash Patnaik",
+        "David Colin Campbell",
+        "Jeremy David Shapiro",
+        "Alan Haruo Bryce",
+        "Ray McDermott",
+        "et al."
+      ],
+      "doi": "10.1200/jco.20.01035",
+      "journal": "Journal of Clinical Oncology",
+      "openalex_id": "W3049351332",
+      "title": "Rucaparib in Men With Metastatic Castration-Resistant Prostate Cancer Harboring a BRCA1 or BRCA2 Gene Alteration",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Joshua James Gruber",
+        "Anosheh Afghahi",
+        "Kirsten M. Timms",
+        "Alyssa DeWees",
+        "Wyatt Gross",
+        "Vasily N. Aushev",
+        "et al."
+      ],
+      "doi": "10.1038/s43018-022-00439-1",
+      "journal": "Nature Cancer",
+      "openalex_id": "W4306411819",
+      "title": "A phase II study of talazoparib monotherapy in patients with wild-type BRCA1 and BRCA2 with a mutation in other homologous recombination genes",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Jan Lubiński",
+        "Joanne Kotsopoulos",
+        "Pål Møller",
+        "Tuya Pal",
+        "Andrea F. Eisen",
+        "Larissa Peck",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2023.6944",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4394760621",
+      "title": "MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Yun Song",
+        "William Thomas Barry",
+        "Davinia S. E. Seah",
+        "Nadine Tung",
+        "Judy Ellen Garber",
+        "NU Lin"
+      ],
+      "doi": "10.1002/cncr.32540",
+      "journal": "Cancer",
+      "openalex_id": "W2978713168",
+      "title": "Patterns of recurrence and metastasis in BRCA1/BRCA2‐associated breast cancers",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Marthe M. de Jonge",
+        "Cor Doede de Kroon",
+        "Denise J. Jenner",
+        "Jan Oosting",
+        "Joanne A. de Hullu",
+        "Marian J.E. Mourits",
+        "et al."
+      ],
+      "doi": "10.1093/jnci/djab036",
+      "journal": "JNCI Journal of the National Cancer Institute",
+      "openalex_id": "W3133959868",
+      "title": "Endometrial Cancer Risk in Women With Germline BRCA1 or BRCA2 Mutations: Multicenter Cohort Study",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Heather H. Cheng",
+        "Jeffrey W. Shevach",
+        "Elena Castro",
+        "Fergus J. Couch",
+        "Susan M. Domchek",
+        "Rosalind A. Eeles",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2024.2185",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4400978606",
+      "title": "BRCA1, BRCA2, and Associated Cancer Risks and Management for Male Patients: A Review",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Joanne Kotsopoulos",
+        "Jacek Gronwald",
+        "Tomasz Huzarski",
+        "Pål Møller",
+        "Tuya Pal",
+        "Jeanna Marie McCuaig",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2023.6937",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4392284556",
+      "title": "Bilateral Oophorectomy and All-Cause Mortality in Women With BRCA1 and BRCA2 Sequence Variations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Fatemeh Sadeghi",
+        "Marzieh Asgari",
+        "Mojdeh Matloubi",
+        "Maral Ranjbar",
+        "Nahid Karkhaneh Yousefi",
+        "Tahereh Azari",
+        "et al."
+      ],
+      "doi": "10.1186/s12575-020-00133-5",
+      "journal": "Biological Procedures Online",
+      "openalex_id": "W3091227575",
+      "title": "Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Valentina Silvestri",
+        "Goska Leslie",
+        "Daniel R. Barnes",
+        "and the CIMBA Group",
+        "Bjarni Agnar Agnarsson",
+        "Kristiina Aittomäki",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2020.2134",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W3038926436",
+      "title": "Characterization of the Cancer Spectrum in Men With Germline BRCA1and BRCA2Pathogenic Variants: Results From the Consortium of Investigators of Modifiers of BRCA1/2 (CIMBA)",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jennifer N. Dines",
+        "Brian H. Shirts",
+        "Thomas Paul Slavin",
+        "Tom D. Walsh",
+        "Mary‐Claire King",
+        "Douglas M. Fowler",
+        "et al."
+      ],
+      "doi": "10.1038/s41436-019-0740-6",
+      "journal": "Genetics in Medicine",
+      "openalex_id": "W2999699762",
+      "title": "Systematic misclassification of missense variants in BRCA1 and BRCA2 “coldspots”",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Mark Christopher Markowski",
+        "Emmanuel S. Antonarakis"
+      ],
+      "doi": "10.1200/jco.20.02246",
+      "journal": "Journal of Clinical Oncology",
+      "openalex_id": "W3081946433",
+      "title": "BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike?",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Steven Alexander Narod",
+        "Kelly A. Metcalfe",
+        "Amy Finch",
+        "An‐Wen Chan",
+        "Susan Randall Armel",
+        "Amber M. Aeilts",
+        "et al."
+      ],
+      "doi": "10.1186/s13053-024-00277-5",
+      "journal": "Hereditary Cancer in Clinical Practice",
+      "openalex_id": "W4396865901",
+      "title": "The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Christian Albert",
+        "Michael Haase",
+        "Annemarie Albert",
+        "Siegfried Kropf",
+        "Rinaldo Bellomo",
+        "Sabine Westphal",
+        "et al."
+      ],
+      "doi": "10.3343/alm.2020.40.2.131",
+      "journal": "Annals of Laboratory Medicine",
+      "openalex_id": "W2981523059",
+      "title": "Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Yen-Chien Lee",
+        "Yang-Cheng Lee",
+        "Chung‐Yi Li",
+        "Yang-Cheng Lee",
+        "Bae-Ling Chen"
+      ],
+      "doi": "10.3390/medicina56050212",
+      "journal": "Medicina",
+      "openalex_id": "W3018027316",
+      "title": "BRCA1 and BRCA2 Gene Mutations and Lung Cancer Risk: A Meta-Analysis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Asma S. AL-Gebaly",
+        "Rania Saad Suliman",
+        "Wedad Saeed Al-Qahtani"
+      ],
+      "doi": "10.1007/s12094-020-02385-9",
+      "journal": "Clinical & Translational Oncology",
+      "openalex_id": "W3030624375",
+      "title": "Comprehensive study for BRCA1 and BRCA2 entire coding regions in breast cancer",
+      "year": 2020
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1200/jco.20.01035",
+      "source": "pdf",
+      "text": "Abida, W., Patnaik, A., Campbell, D., Shapiro, J., Bryce, A. H., McDermott, R., Sautois, B., Vogelzang, N. J., Bambury, R. M., Voog, E., Zhang, J., Piulats, J. M., Ryan, C. J., Merseburger, A. S., Daugaard, G., Heidenreich, A., Fizazi, K., Higano, C. S., Krieger, L. E., … Chowdhury, S. (2020). Rucaparib in Men With Metastatic CastrationResistant Prostate Cancer Harboring a BRCA1 or BRCA2 Gene Alteration. Journal of Clinical Oncology, 38(32), 3763–3772. https://doi.org/10.1200/JCO.20.01035"
+    },
+    {
+      "doi": "10.3343/alm.2020.40.2.131",
+      "source": "pdf",
+      "text": "Albert, C., Haase, M., Albert, A., Kropf, S., Bellomo, R., Westphal, S., Westerman, M., BraunDullaeus, R. C., & Haase-Fielitz, A. (2020). Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study. Annals of Laboratory Medicine, 40(2), 131–141. https://doi.org/10.3343/alm.2020.40.2.131 Available at: https://journalofmedical.org/ Muhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R 3. 4. 5. 6. 7. 8. 9."
+    },
+    {
+      "doi": "10.1001/jamaoncol.2023.6944",
+      "source": "pdf",
+      "text": "Lubinski, J., Kotsopoulos, J., Moller, P., Pal, T., Eisen, A., Peck, L., Karlan, B. Y., Aeilts, A., Eng, C., Bordeleau, L., Foulkes, W. D., Tung, N., Couch, F. J., Fruscio, R., Ramon y Cajal, T., Singer, C. F., Neuhausen, S. L., Zakalik, D., Cybulski, C., … Blum, J. (2024). MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations. JAMA Oncology, 10(4), 493. https://doi.org/10.1001/jamaoncol.2023.6944"
+    },
+    {
+      "doi": "10.1200/jco.20.02246",
+      "source": "pdf",
+      "text": "Markowski, M. C., & Antonarakis, E. S. (2020). BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike? Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology, 38(32), 3735–3739. https://doi.org/10.1200/JCO.20.02246"
+    },
+    {
+      "doi": "10.1186/s13053-024-00277-5",
+      "source": "pdf",
+      "text": "Narod, S. A., Metcalfe, K., Finch, A., Chan, A.-W., Armel, S. R., Aeilts, A., Eisen, A., Karlan, B., Bordeleau, L., Tung, N., Foulkes, W. D., Neuhausen, S. L., Eng, C., Olopade, O., Zakalik, D., Couch, F., Cullinane, C., Pal, T., Sun, P., … Cohen, S. (2024). The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations. Hereditary Cancer in Clinical Practice, 22(1), 7. https://doi.org/10.1186/s13053-024-00277-5"
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M., Karkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M. (2020). Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays."
+    },
+    {
+      "doi": "10.1186/s12575-020-00133-5",
+      "source": "pdf",
+      "text": "Biological Procedures Online, 22(1), 23. https://doi.org/10.1186/s12575-020-00133-5"
+    },
+    {
+      "doi": "10.1001/jamaoncol.2020.2134",
+      "source": "pdf",
+      "text": "Silvestri, V., Leslie, G., Barnes, D. R., Agnarsson, B. A., Aittomäki, K., Alducci, E., Andrulis, I. L., Barkardottir, R. B., Barroso, A., Barrowdale, D., Benitez, J., Bonanni, B., Borg, A., Buys, S. S., Caldés, T., Caligo, M. A., Capalbo, C., Campbell, I., Chung, W. K., … Ottini, L. (2020). Characterization of the Cancer Spectrum in Men With Germline BRCA1 and BRCA2 Pathogenic Variants. JAMA Oncology, 6(8), 1218. https://doi.org/10.1001/jamaoncol.2020.2134"
+    },
+    {
+      "doi": "10.1002/cncr.32540",
+      "source": "pdf",
+      "text": "Song, Y., Barry, W. T., Seah, D. S., Tung, N. M., Garber, J. E., & Lin, N. U. (2020). Patterns of recurrence and metastasis in BRCA1/BRCA2 ‐ associated breast cancers. Cancer, 126(2), 271–280. https://doi.org/10.1002/cncr.32540 Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W4389392870",
+    "W4296119696",
+    "W4391925258",
+    "W4230779650",
+    "W2103682222",
+    "W3159950454",
+    "W7168825382",
+    "W3213737518",
+    "W3198975578",
+    "W3168108992"
+  ],
+  "subfield": "Cancer Research",
+  "title": "Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R",
+  "topics": [
+    "Breast Cancer Treatment Studies",
+    "Gene expression and cancer classification",
+    "Mechanisms of cancer metastasis"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf",
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v6i4-07/2026",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "citations": {
+    "apa": "Salman Ashghar, M., & Hamza Mubarak, M. (2026). Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R. International Journal of Clinical Science and Medical Research, 6(4). https://doi.org/10.55677/ijcsmr/v6i4-07/2026",
+    "vancouver": "Salman Ashghar M, Hamza Mubarak M. Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R. International Journal of Clinical Science and Medical Research. 2026;6(4). doi:10.55677/ijcsmr/v6i4-07/2026",
+    "mla": "Salman Ashghar, Muhammad, and Muhammad Hamza Mubarak. “Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R.” International Journal of Clinical Science and Medical Research, vol. 6, no. 4, 2026. https://doi.org/10.55677/ijcsmr/v6i4-07/2026.",
+    "harvard": "Salman Ashghar, M. and Hamza Mubarak, M. (2026) ‘Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R’, International Journal of Clinical Science and Medical Research, 6(4). doi:10.55677/ijcsmr/v6i4-07/2026.",
+    "bibtex": "@article{SalmanAshghar2026evaluating,\n  title = {{Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R}},\n  author = {Salman Ashghar, Muhammad and Hamza Mubarak, Muhammad},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2026},\n  volume = {6},\n  number = {4},\n  doi = {10.55677/ijcsmr/v6i4-07/2026},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.},\n  keywords = {CDH1, E-cadherin, breast cancer, gene expression, differential gene expression, tumor suppressor, reproducibility, tumor versus normal tissue comparison}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Salman Ashghar, Muhammad\nAU  - Hamza Mubarak, Muhammad\nTI  - Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2026\nDA  - 2026/04/27\nVL  - 6\nIS  - 4\nDO  - 10.55677/ijcsmr/v6i4-07/2026\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - CDH1\nKW  - E-cadherin\nKW  - breast cancer\nKW  - gene expression\nKW  - differential gene expression\nKW  - tumor suppressor\nKW  - reproducibility\nKW  - tumor versus normal tissue comparison\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/index.md",
+  "fulltext": "International Journal of Clinical Science and Medical Research\nISSN(print): 2770-5803, ISSN(online): 2770-582X\nVolume 06 Issue 04 April 2026\nDOI: https://doi.org/10.55677/IJCSMR/V6I4-07/2026, Impact Factor: 8.005\nPage No : 119-123\n\nEvaluating Dataset-Specific Variability and Reproducibility of CDH1 (Ecadherin) Expression in Breast Cancer Using GEO2R\nMuhammad Salman Ashghar1, Muhammad Hamza Mubarak2\n1,2\n\nFaculty of Medicine, Universitas Islam Indonesia\n\nABSTRACT\nBreast cancer is a major global health burden, with alterations in gene expression\ncontributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical\nrole in maintaining epithelial integrity, and its loss has been associated with increased\ninvasiveness and metastasis in breast cancer. This study aimed to evaluate the differential\nexpression of CDH1 using the GSE15852 dataset. Gene expression data were obtained\nfrom the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform,\ncomparing tumor and normal samples. Differential expression was assessed based on log\nfold change (logFC) and statistical significance. The analysis revealed that CDH1 is\nsignificantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 ×\n10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and\nstatistically significant reduction in CDH1 expression in tumor tissues. In conclusion,\nCDH1 is markedly downregulated in breast cancer, supporting its role as a tumor\nsuppressor. GEO2R provides a reliable approach for preliminary gene expression analysis;\nhowever, further validation is required to confirm these findings.\nINTRODUCTION\nBreast cancer is one of the most commonly diagnosed\nmalignancies and a leading cause of cancer-related mortality\namong women worldwide. Despite significant advances in\nearly detection and targeted therapies, the heterogeneity of\nbreast cancer continues to pose major challenges in diagnosis,\nprognosis, and treatment selection. At the molecular level,\nbreast cancer is characterized by complex alterations in gene\nexpression that drive tumor initiation, progression, and\nmetastasis. Understanding these gene expression patterns is\nessential for identifying reliable biomarkers and therapeutic\ntargets, particularly in the era of precision medicine (Narod et\nal., 2024).\nCDH1 (cadherin 1) is one of the genes that are involved in the\npathogenesis of breast cancer. CDH1 is a gene that\nproduces E-cadherin, a calcium-dependent transmembrane\nCorresponding Author: Muhammad Salman Ashghar\n*Cite this Article: Ashghar, M.S., Mubarak, M.H. (2026).\nEvaluating Dataset-Specific Variability and Reproducibility\nof CDH1 (E-cadherin) Expression in Breast Cancer Using\nGEO2R. International Journal of Clinical Science and\nMedical\nResearch,\n6(4),\n119-123.\nhttps://doi.org/10.55677/IJCSMR/V6I4-07/2026\n\n119\n\nPublished Online: April 27, 2026\n\nKEYWORDS:\nBreast Cancer, CDH1, Gene\nExpression Analysis, GEO2R,\nDifferential Expression\n\nglycoprotein which ensures cell to cell adhesion and the\nstructure of the tissue in the epithelial cell. E-cadherin is an\nimportant constituent of adherens junctions, which serves to\nstabilize intercellular contact between e-cadherin and\ncatenins to regulate intracellular signaling pathways. The\ncorrect functionality and expression of E-cadherin is critical\nto the integrity of the epithelial tissues. Loss or dysfunction\nof CDH1 interferes with cellular adhesion resulting in\nenhanced cellular motility, invasion as well as metastatic\ndissemination-characteristics\nof\ncancer\nprogression\n(Algebaly et al., 2021).\nIn breast cancer, down-regulation or impaired activity of the\nCDH1 gene has been consistently linked with tumor\naggressiveness specifically in invasive and metastatic disease\nsubtypes. The CDH1 downregulation is linked closely to\nepithelial-mesenchymal transition (EMT) whereby epithelial\ncells lose their polarity and adhesion and develop\nmesenchymal-like properties that enable them to migrate\nmore effectively. This conversion promotes tumor invasion\nand leads to poor clinical outcome. The mechanisms that\nregulate the down-regulation of CDH1 include genetic\nmutations, hypermethylation of promoters, transcriptional\nrepression and post-translational modifications. CDH1 is\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin)\nExpression in Breast Cancer Using GEO2R\nconsidered an important tumor suppressor gene in breast\ncancer since it has a central role in ensuring the integrity of\nthe epithelial cells and inhibiting tumor growth (Dines et al.,\n2020).\nThe development of high-throughput technologies,\nespecially, microarray-based gene expression profiling has\nfacilitated the examination of the expression patterns of a\nlarge number of genes under varying biological conditions.\nThe Gene Expression Omnibus (GEO) is a publicly\naccessible repository of an extensive amount of\ntranscriptomic data produced using disparate experimental\ndesigns and groups of patients. These data provide useful\nprospects of secondary data analysis whereby researchers can\nbe capable of examining the changes in gene expression\nwithout necessarily having to generate primary data.\nNonetheless, inconsistency in datasets (due to sample\nheterogeneity, experimental systems, and data preprocessing) may affect reproducibility and interpretation of\nfindings (Sadeghi et al., 2020).\nTo facilitate accessible analysis of GEO datasets, the GEO2R\nonline tool has been developed as an interactive platform for\ncomparing gene expression between predefined sample\ngroups. GEO2R utilizes statistical methods based on the\nlimma (Linear Models for Microarray Data) framework to\ncalculate differential expression, providing outputs such as\nlog fold change (logFC), p-values, and adjusted p-values. Its\nuser-friendly interface allows researchers to perform\ndifferential gene expression analysis without requiring\nadvanced computational expertise. As a result, GEO2R has\nbecome widely used for preliminary bioinformatics\ninvestigations and hypothesis generation (Silvestri et al.,\n2020).\nEven though tools such as GEO2R are convenient, there are\nstill concerns about the variability and reproducibility of gene\nexpression results among datasets. Inconsistent results can\noccur even in the study of the same gene and related disease\nsituations due to differences in study design, sample\nheterogeneity, and technical reasons. Assessing datasetspecific variability is thus critical to establish the strength of\nobserved patterns of gene expression. Applied to CDH1, the\nevaluation of its levels in individual datasets can help analyze\nits stability as a biomarker and its applicability in a particular\ncohort (Kotsopoulos et al., 2024).\nIn this study, we aim to evaluate the expression profile of\nCDH1 in breast cancer using a GEO2R-based analytical\napproach, focusing on the GSE15852 microarray dataset. By\ncomparing tumor and normal samples within this dataset, we\nseek to determine the direction and significance of CDH1\ndifferential expression. Furthermore, this study highlights the\nimportance of considering dataset-specific factors when\ninterpreting gene expression results derived from public\nrepositories. Through this approach, we aim to contribute to\n\n120\n\nthe understanding of CDH1’s role in breast cancer while\nemphasizing the strengths and limitations of GEO2R-based\nanalyses in bioinformatics research (Gruber et al., 2022).\nCDH1 (cadherin 1) and Breast Cancer:\nBreast cancer is a heterogeneous disease characterized by\ndiverse histopathological and molecular subtypes, making it\na complex condition to diagnose and treat. It accounts for a\nsubstantial proportion of cancer incidence and mortality\nworldwide, with its burden continuing to rise in both\ndeveloped and developing countries. The progression of\nbreast cancer is driven by a combination of genetic,\nepigenetic, and environmental factors that collectively alter\ncellular behavior. Among these, changes in gene expression\nplay a central role in regulating key processes such as cell\nproliferation, differentiation, apoptosis, and metastasis. The\nidentification and analysis of differentially expressed genes\nare therefore essential for understanding the molecular\nmechanisms underlying breast cancer and for discovering\npotential diagnostic and prognostic biomarkers (Albert et al.,\n2020).\nThe gene, CDH1 (cadherin 1) is one of the most important\ngenes in the maintenance of normal epithelial structure and it\nencodes the protein known as E-cadherin. E-cadherin is a\ncalcium-dependent\ncell-cell\nadhesion\nprotein\n(transmembrane glycoprotein) that plays a role in epithelial\ntissues. It is a key constituent of adherens junctions, in which\nit connects with intracellular proteins like 2 -catenin and 2 catenin to stabilize the cytoskeleton and to preserve tissue\nintegrity. These interactions do not only maintain structural\ncohesion, but also engage E-cadherin in intracellular\nsignaling pathways controlling cell growth and\ndifferentiation. E-cadherin expression and localization is thus\ncrucial in preserving normal epithelial functions (Lee et al.,\n2020).\nThe downregulation or loss of CDH1 has been well-known as\na marker of tumor progression in the cancer context,\nespecially breast cancer. The lower level of E-cadherin\nexpression interferes with cellular adhesion and results in\ngrowth of cellular detachment, migration and invasion. This\nde-adhesion is one of the major stages in an epithelialmesenchymal transition (EMT), a biological event during\nwhich epithelial cells gain mesenchymal functions, such as\nincreased motility and anti-apoptotic ability. EMT is closely\nlinked with metastasis of cancer and bad clinical outcomes. A\nloss of CDH1 expression has been commonly reported in\ninvasive ductal carcinoma and lobular carcinoma in breast\ncancer, demonstrating the involvement in facilitating tumor\naggressiveness (Lubinski et al., 2024).\nSeveral molecular pathways are involved in downregulation\nof CDH1 in breast cancer. These comprise genetic mutations\nin the CDH1 gene, epigenetic changes like promoter\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin)\nExpression in Breast Cancer Using GEO2R\nhypermethylation and transcriptional suppression by EMTinducing transcriptional factors, including Snail, Slug, and\nTwist. Also, the E-cadherin functions can be further\nworsened by post-translational modifications and alterations\nin protein trafficking. The combination of the mechanisms\nleads to the down-regulated expression or functional\nsuppression of CDH1, which promotes tumor development\nand spread. Due to its key position in cancer biology, CDH1\nhas been of significant interest with respect to being used as\na prognostic marker and a potential therapeutic target\n(Markowski & Antonarakis, 2020).\nWith the development of methods of high-throughput gene\nexpression, including microarrays, cancer research has been\ntransformed as it has become possible to analyze thousands\nof genes at once. These technologies have generated vast\namounts of transcriptomic data, much of which is publicly\navailable in repositories like the Gene Expression Omnibus\n(GEO). GEO is a useful tool that can be used by the\nresearchers to access the datasets covering a broad spectrum\nof experimental conditions, tissues, and disease states. Using\nthese datasets, researchers are able to conduct secondary\nanalyses, to determine differentially expressed genes and to\nstudy molecular pathways of disease processes (Song et al.,\n2020).\nTo facilitate the analysis of GEO datasets, the GEO2R tool\nhas been developed as an accessible, web-based platform for\ndifferential gene expression analysis. GEO2R allows users to\ncompare predefined groups of samples within a dataset and\ngenerates statistical outputs, including log fold change\n(logFC), p-values, and adjusted p-values. The tool is based on\nthe limma statistical framework, which applies linear models\nand empirical Bayes methods to improve the reliability of\ndifferential expression analysis. Due to its ease of use and\nminimal computational requirements, GEO2R is widely used\nfor preliminary bioinformatics studies and hypothesis\ngeneration (Cheng et al., 2024).\nHowever, despite the advantages of using publicly available\ndatasets and tools like GEO2R, challenges remain in ensuring\nthe reliability and reproducibility of gene expression findings.\nVariability between datasets can arise from differences in\nsample size, patient demographics, experimental design,\nmicroarray platforms, and data processing methods. Such\nvariability may lead to inconsistencies in the identification of\ndifferentially expressed genes, even for well-characterized\ngenes like CDH1. Therefore, careful interpretation of results\nis necessary, particularly when analyses are limited to a single\ndataset (Abida et al., 2020).\nIn this context, analyzing CDH1 expression within a specific\ndataset provides an opportunity to assess its role in breast\ncancer while also highlighting the potential influence of\ndataset-specific factors. By utilizing GEO2R to evaluate\nCDH1 expression in the GSE15852 dataset, this study aims\n\n121\n\nto contribute to the growing body of evidence supporting the\ninvolvement of CDH1 in breast cancer progression. At the\nsame time, it underscores the importance of considering\nvariability and methodological limitations when interpreting\nresults derived from bioinformatics analyses (de Jonge et al.,\n2021).\nMETHODOLOGY\nThis study employed a retrospective bioinformatics design to\nevaluate the differential expression of the CDH1 gene in\nbreast cancer using publicly available microarray data. Gene\nexpression data were obtained from the Gene Expression\nOmnibus (GEO), a repository maintained by the National\nCenter for Biotechnology Information (NCBI). The dataset\nGSE15852 was selected for analysis due to the availability of\nboth breast cancer (tumor) and normal breast tissue samples,\nallowing direct comparison of gene expression profiles.\nRelevant dataset information, including sample classification\nand experimental conditions, was accessed through the GEO\ndatabase interface.\nThe analysis was conducted using the GEO2R online tool, an\ninteractive platform that enables comparison between\npredefined groups within a dataset. Samples in GSE15852\nwere divided into two groups based on their biological status:\ntumor samples and normal control samples. No additional\npreprocessing or normalization steps were performed beyond\nthe default processing integrated within GEO2R, ensuring\nmethodological consistency and reproducibility within a\nGEO2R-only analytical framework.\nDifferential gene expression analysis was performed using\nGEO2R, which is based on the limma (Linear Models for\nMicroarray Data) statistical package. This method applies\nlinear modeling and empirical Bayes moderation to estimate\ngene-wise variance and improve statistical reliability. For\neach gene, including CDH1, GEO2R generated key statistical\nparameters, including log fold change (logFC), p-value,\nadjusted p-value, and t-statistic. The logFC value was used to\ndetermine both the magnitude and direction of gene\nexpression, where negative values indicate downregulation\nand positive values indicate upregulation in tumor samples\nrelative to normal controls. Statistical significance was\nassessed using p-values, while adjusted p-values were\ncalculated using the Benjamini–Hochberg false discovery\nrate (FDR) method to account for multiple comparisons.\nThe gene CDH1 (cadherin 1) was identified within the\nGEO2R output using its official gene symbol and\ncorresponding probe ID (201131_s_at). The associated\nstatistical values, including logFC, p-value, adjusted p-value,\nand t-statistic, were extracted for analysis. Differential\nexpression was interpreted based on standard criteria, with\nstatistical significance defined as a p-value less than 0.05 and\nstrong significance indicated by an adjusted p-value below\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin)\nExpression in Breast Cancer Using GEO2R\n0.05. Additionally, a logFC threshold of ≥1 or ≤−1 was\nconsidered indicative of biologically meaningful changes in\ngene expression.\n\nFigure 01: Expression Profile of CDH1 in GSE15852\nThe results were summarized in tabular form, presenting the\nextracted statistical parameters for CDH1, and supported by\ngraphical visualization to illustrate differences in expression\nbetween tumor and normal samples. As this study was limited\nto a single dataset and relied exclusively on GEO2R for\nanalysis, no external validation or additional computational\nmethods were applied. Consequently, the findings should be\ninterpreted with consideration of potential dataset-specific\nvariability and methodological limitations.\nRESULTS\nDifferential gene expression analysis of the GSE15852\ndataset was performed using the GEO2R platform to compare\nbreast cancer (tumor) samples with normal breast tissue\ncontrols. The analysis identified the CDH1 gene (probe ID:\n201131_s_at) as significantly differentially expressed\nbetween the two groups.\nCDH1 exhibited a log fold change (logFC) of −2.386,\nindicating a marked reduction in expression in tumor samples\nrelative to normal controls. The statistical analysis\ndemonstrated a p-value of 2.72 × 10⁻¹¹, confirming a highly\nsignificant difference in expression. After adjustment for\nmultiple comparisons using the Benjamini–Hochberg false\ndiscovery rate (FDR) method, the adjusted p-value was 3.68\n× 10⁻¹⁴, further supporting the robustness of the result.\nAdditionally, the gene showed a t-statistic of −8.94, reflecting\na strong standardized difference in expression between the\ntwo groups.\nTable 1: Differential Expression of CDH1 in GSE15852\nGene\n\nlogFC\n\npvalue\n\nCDH1\n\n-2.386\n\n2.72 × 3.68 ×\n10⁻¹¹\n10⁻¹⁴\n\n122\n\nadj. pvalue\n\ntstatisti\nc\n\nRegulati\non\n\n-8.94\n\nDownre\ngulated\n\nThe magnitude of downregulation (|logFC| > 2) indicates a\nsubstantial decrease in CDH1 expression in breast cancer\nsamples. Based on the predefined criteria for significance (pvalue < 0.05 and |logFC| ≥ 1), CDH1 meets both statistical\nand biological thresholds for differential expression. These\nfindings confirm that CDH1 is significantly and consistently\ndownregulated in the GSE15852 breast cancer dataset.\nOverall, the results demonstrate a strong and statistically\nsignificant alteration in CDH1 expression, supporting its\npotential role in breast cancer pathology within this dataset.\nCONCLUSION\nCDH1 is significantly downregulated in breast cancer in the\nGSE15852 dataset (logFC = −2.386; adjusted p-value = 3.68\n× 10⁻¹⁴), supporting its role as a tumor suppressor. These\nfindings highlight its potential involvement in tumor\nprogression, although further validation is required.\nREFERENCES\n1. Abida, W., Patnaik, A., Campbell, D., Shapiro, J.,\nBryce, A. H., McDermott, R., Sautois, B.,\nVogelzang, N. J., Bambury, R. M., Voog, E., Zhang,\nJ., Piulats, J. M., Ryan, C. J., Merseburger, A. S.,\nDaugaard, G., Heidenreich, A., Fizazi, K., Higano,\nC. S., Krieger, L. E., … Chowdhury, S. (2020).\nRucaparib in Men With Metastatic CastrationResistant Prostate Cancer Harboring a BRCA1 or\nBRCA2 Gene Alteration. Journal of Clinical\nOncology,\n38(32),\n3763–3772.\nhttps://doi.org/10.1200/JCO.20.01035\n2. Albert, C., Haase, M., Albert, A., Kropf, S.,\nBellomo, R., Westphal, S., Westerman, M., BraunDullaeus, R. C., & Haase-Fielitz, A. (2020). Urinary\nBiomarkers may Complement the Cleveland Score\nfor Prediction of Adverse Kidney Events After\nCardiac Surgery: A Pilot Study. Annals of\nLaboratory\nMedicine,\n40(2),\n131–141.\nhttps://doi.org/10.3343/alm.2020.40.2.131\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin)\nExpression in Breast Cancer Using GEO2R\n3.\n\n4.\n\n5.\n\n6.\n\n7.\n\n8.\n\n9.\n\n123\n\nAlgebaly, A. S., Suliman, R. S., & Al-Qahtani, W.\nS. (2021). Comprehensive study for BRCA1 and\nBRCA2 entire coding regions in breast cancer.\nClinical and Translational Oncology, 23(1), 74–81.\nhttps://doi.org/10.1007/s12094-020-02385-9\nCheng, H. H., Shevach, J. W., Castro, E., Couch, F.\nJ., Domchek, S. M., Eeles, R. A., Giri, V. N., Hall,\nM. J., King, M.-C., Lin, D. W., Loeb, S., Morgan, T.\nM., Offit, K., Pritchard, C. C., Schaeffer, E. M.,\nSzymaniak, B. M., Vassy, J. L., Katona, B. W., &\nMaxwell, K. N. (2024). BRCA1, BRCA2 , and\nAssociated Cancer Risks and Management for Male\nPatients.\nJAMA\nOncology,\n10(9),\n1272.\nhttps://doi.org/10.1001/jamaoncol.2024.2185\nde Jonge, M. M., de Kroon, C. D., Jenner, D. J.,\nOosting, J., de Hullu, J. A., Mourits, M. J. E., Gómez\nGarcia, E. B., Ausems, M. G. E. M., Margriet\nCollée, J., van Engelen, K., van de Beek, I., Smit, V.\nT. H. B. M., Rookus, M. A., de Bock, G. H., van\nLeeuwen, F. E., Bosse, T., Dekkers, O. M., & van\nAsperen, C. J. (2021). Endometrial Cancer Risk in\nWomen With Germline BRCA1 or BRCA2\nMutations: Multicenter Cohort Study. JNCI:\nJournal of the National Cancer Institute, 113(9),\n1203–1211. https://doi.org/10.1093/jnci/djab036\nDines, J. N., Shirts, B. H., Slavin, T. P., Walsh, T.,\nKing, M.-C., Fowler, D. M., & Pritchard, C. C.\n(2020). Systematic misclassification of missense\nvariants in BRCA1 and BRCA2 “coldspots.”\nGenetics\nin\nMedicine,\n22(5),\n825–830.\nhttps://doi.org/10.1038/s41436-019-0740-6\nGruber, J. J., Afghahi, A., Timms, K., DeWees, A.,\nGross, W., Aushev, V. N., Wu, H.-T., Balcioglu, M.,\nSethi, H., Scott, D., Foran, J., McMillan, A., Ford, J.\nM., & Telli, M. L. (2022). A phase II study of\ntalazoparib monotherapy in patients with wild-type\nBRCA1 and BRCA2 with a mutation in other\nhomologous recombination genes. Nature Cancer,\n3(10), 1181–1191. https://doi.org/10.1038/s43018022-00439-1\nKotsopoulos, J., Gronwald, J., Huzarski, T., Møller,\nP., Pal, T., McCuaig, J. M., Singer, C. F., Karlan, B.\nY., Aeilts, A., Eng, C., Eisen, A., Bordeleau, L.,\nFoulkes, W. D., Tung, N., Couch, F. J., Fruscio, R.,\nNeuhausen, S. L., Zakalik, D., Cybulski, C., …\nRastelli, A. (2024). Bilateral Oophorectomy and\nAll-Cause Mortality in Women With BRCA1 and\nBRCA2 Sequence Variations. JAMA Oncology,\n10(4),\n484.\nhttps://doi.org/10.1001/jamaoncol.2023.6937\nLee, Y.-C., Lee, Y.-C., Li, C.-Y., Lee, Y.-L., &\nChen, B.-L. (2020). BRCA1 and BRCA2 Gene\nMutations and Lung Cancer Risk: A Meta-Analysis.\n\nMedicina,\n56(5),\n212.\nhttps://doi.org/10.3390/medicina56050212\n10. Lubinski, J., Kotsopoulos, J., Moller, P., Pal, T.,\nEisen, A., Peck, L., Karlan, B. Y., Aeilts, A., Eng,\nC., Bordeleau, L., Foulkes, W. D., Tung, N., Couch,\nF. J., Fruscio, R., Ramon y Cajal, T., Singer, C. F.,\nNeuhausen, S. L., Zakalik, D., Cybulski, C., …\nBlum, J. (2024). MRI Surveillance and Breast\nCancer Mortality in Women With BRCA1 and\nBRCA2 Sequence Variations. JAMA Oncology,\n10(4),\n493.\nhttps://doi.org/10.1001/jamaoncol.2023.6944\n11. Markowski, M. C., & Antonarakis, E. S. (2020).\nBRCA1 Versus BRCA2 and PARP Inhibitor\nSensitivity in Prostate Cancer: More Different Than\nAlike? Journal of Clinical Oncology : Official\nJournal of the American Society of Clinical\nOncology,\n38(32),\n3735–3739.\nhttps://doi.org/10.1200/JCO.20.02246\n12. Narod, S. A., Metcalfe, K., Finch, A., Chan, A.-W.,\nArmel, S. R., Aeilts, A., Eisen, A., Karlan, B.,\nBordeleau, L., Tung, N., Foulkes, W. D.,\nNeuhausen, S. L., Eng, C., Olopade, O., Zakalik, D.,\nCouch, F., Cullinane, C., Pal, T., Sun, P., … Cohen,\nS. (2024). The risk of skin cancer in women who\ncarry BRCA1 or BRCA2 mutations. Hereditary\nCancer in Clinical Practice, 22(1), 7.\nhttps://doi.org/10.1186/s13053-024-00277-5\n13. Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M.,\nKarkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M.\n(2020). Molecular contribution of BRCA1 and\nBRCA2 to genome instability in breast cancer\npatients: review of radiosensitivity assays.\nBiological Procedures Online, 22(1), 23.\nhttps://doi.org/10.1186/s12575-020-00133-5\n14. Silvestri, V., Leslie, G., Barnes, D. R., Agnarsson,\nB. A., Aittomäki, K., Alducci, E., Andrulis, I. L.,\nBarkardottir, R. B., Barroso, A., Barrowdale, D.,\nBenitez, J., Bonanni, B., Borg, A., Buys, S. S.,\nCaldés, T., Caligo, M. A., Capalbo, C., Campbell, I.,\nChung, W. K., … Ottini, L. (2020). Characterization\nof the Cancer Spectrum in Men With Germline\nBRCA1 and BRCA2 Pathogenic Variants. JAMA\nOncology,\n6(8),\n1218.\nhttps://doi.org/10.1001/jamaoncol.2020.2134\n15. Song, Y., Barry, W. T., Seah, D. S., Tung, N. M.,\nGarber, J. E., & Lin, N. U. (2020). Patterns of\nrecurrence and metastasis in BRCA1/BRCA2 ‐\nassociated breast cancers. Cancer, 126(2), 271–280.\nhttps://doi.org/10.1002/cncr.32540\n\nAvailable at: https://journalofmedical.org/\n\n\f"
+}

@@ -1,0 +1,390 @@
+{
+  "abstract": "Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Salman Ashghar",
+      "given": "Muhammad",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Salman Ashghar",
+      "openalex_id": "A5134707497",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Hamza Mubarak",
+      "given": "Muhammad",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i4-07/2026",
+  "field": "Biochemistry, Genetics and Molecular Biology",
+  "first_page": null,
+  "fulltext_file": "data/fulltext/W7155987109.txt",
+  "fulltext_words": 3457,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "4",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "CDH1",
+    "E-cadherin",
+    "breast cancer",
+    "gene expression",
+    "differential gene expression",
+    "tumor suppressor",
+    "reproducibility",
+    "tumor versus normal tissue comparison"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i4-07/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7155987109",
+  "pdf_bytes": 439126,
+  "pdf_mirrored": true,
+  "publication_date": "2026-04-27",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org//storage/articles/pdf/articles_20260427_064114.pdf",
+  "referenced_works": [
+    "W2978713168",
+    "W2981523059",
+    "W2999699762",
+    "W3018027316",
+    "W3030624375",
+    "W3038926436",
+    "W3049351332",
+    "W3081946433",
+    "W3091227575",
+    "W3133959868",
+    "W4306411819",
+    "W4392284556",
+    "W4394760621",
+    "W4396865901",
+    "W4400978606"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Wassim M. Abida",
+        "Akash Patnaik",
+        "David Colin Campbell",
+        "Jeremy David Shapiro",
+        "Alan Haruo Bryce",
+        "Ray McDermott",
+        "et al."
+      ],
+      "doi": "10.1200/jco.20.01035",
+      "journal": "Journal of Clinical Oncology",
+      "openalex_id": "W3049351332",
+      "title": "Rucaparib in Men With Metastatic Castration-Resistant Prostate Cancer Harboring a BRCA1 or BRCA2 Gene Alteration",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Joshua James Gruber",
+        "Anosheh Afghahi",
+        "Kirsten M. Timms",
+        "Alyssa DeWees",
+        "Wyatt Gross",
+        "Vasily N. Aushev",
+        "et al."
+      ],
+      "doi": "10.1038/s43018-022-00439-1",
+      "journal": "Nature Cancer",
+      "openalex_id": "W4306411819",
+      "title": "A phase II study of talazoparib monotherapy in patients with wild-type BRCA1 and BRCA2 with a mutation in other homologous recombination genes",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Jan Lubiński",
+        "Joanne Kotsopoulos",
+        "Pål Møller",
+        "Tuya Pal",
+        "Andrea F. Eisen",
+        "Larissa Peck",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2023.6944",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4394760621",
+      "title": "MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Yun Song",
+        "William Thomas Barry",
+        "Davinia S. E. Seah",
+        "Nadine Tung",
+        "Judy Ellen Garber",
+        "NU Lin"
+      ],
+      "doi": "10.1002/cncr.32540",
+      "journal": "Cancer",
+      "openalex_id": "W2978713168",
+      "title": "Patterns of recurrence and metastasis in BRCA1/BRCA2‐associated breast cancers",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Marthe M. de Jonge",
+        "Cor Doede de Kroon",
+        "Denise J. Jenner",
+        "Jan Oosting",
+        "Joanne A. de Hullu",
+        "Marian J.E. Mourits",
+        "et al."
+      ],
+      "doi": "10.1093/jnci/djab036",
+      "journal": "JNCI Journal of the National Cancer Institute",
+      "openalex_id": "W3133959868",
+      "title": "Endometrial Cancer Risk in Women With Germline BRCA1 or BRCA2 Mutations: Multicenter Cohort Study",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Heather H. Cheng",
+        "Jeffrey W. Shevach",
+        "Elena Castro",
+        "Fergus J. Couch",
+        "Susan M. Domchek",
+        "Rosalind A. Eeles",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2024.2185",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4400978606",
+      "title": "BRCA1, BRCA2, and Associated Cancer Risks and Management for Male Patients: A Review",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Joanne Kotsopoulos",
+        "Jacek Gronwald",
+        "Tomasz Huzarski",
+        "Pål Møller",
+        "Tuya Pal",
+        "Jeanna Marie McCuaig",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2023.6937",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W4392284556",
+      "title": "Bilateral Oophorectomy and All-Cause Mortality in Women With BRCA1 and BRCA2 Sequence Variations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Fatemeh Sadeghi",
+        "Marzieh Asgari",
+        "Mojdeh Matloubi",
+        "Maral Ranjbar",
+        "Nahid Karkhaneh Yousefi",
+        "Tahereh Azari",
+        "et al."
+      ],
+      "doi": "10.1186/s12575-020-00133-5",
+      "journal": "Biological Procedures Online",
+      "openalex_id": "W3091227575",
+      "title": "Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Valentina Silvestri",
+        "Goska Leslie",
+        "Daniel R. Barnes",
+        "and the CIMBA Group",
+        "Bjarni Agnar Agnarsson",
+        "Kristiina Aittomäki",
+        "et al."
+      ],
+      "doi": "10.1001/jamaoncol.2020.2134",
+      "journal": "JAMA Oncology",
+      "openalex_id": "W3038926436",
+      "title": "Characterization of the Cancer Spectrum in Men With Germline BRCA1and BRCA2Pathogenic Variants: Results From the Consortium of Investigators of Modifiers of BRCA1/2 (CIMBA)",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Jennifer N. Dines",
+        "Brian H. Shirts",
+        "Thomas Paul Slavin",
+        "Tom D. Walsh",
+        "Mary‐Claire King",
+        "Douglas M. Fowler",
+        "et al."
+      ],
+      "doi": "10.1038/s41436-019-0740-6",
+      "journal": "Genetics in Medicine",
+      "openalex_id": "W2999699762",
+      "title": "Systematic misclassification of missense variants in BRCA1 and BRCA2 “coldspots”",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Mark Christopher Markowski",
+        "Emmanuel S. Antonarakis"
+      ],
+      "doi": "10.1200/jco.20.02246",
+      "journal": "Journal of Clinical Oncology",
+      "openalex_id": "W3081946433",
+      "title": "BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike?",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Steven Alexander Narod",
+        "Kelly A. Metcalfe",
+        "Amy Finch",
+        "An‐Wen Chan",
+        "Susan Randall Armel",
+        "Amber M. Aeilts",
+        "et al."
+      ],
+      "doi": "10.1186/s13053-024-00277-5",
+      "journal": "Hereditary Cancer in Clinical Practice",
+      "openalex_id": "W4396865901",
+      "title": "The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Christian Albert",
+        "Michael Haase",
+        "Annemarie Albert",
+        "Siegfried Kropf",
+        "Rinaldo Bellomo",
+        "Sabine Westphal",
+        "et al."
+      ],
+      "doi": "10.3343/alm.2020.40.2.131",
+      "journal": "Annals of Laboratory Medicine",
+      "openalex_id": "W2981523059",
+      "title": "Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Yen-Chien Lee",
+        "Yang-Cheng Lee",
+        "Chung‐Yi Li",
+        "Yang-Cheng Lee",
+        "Bae-Ling Chen"
+      ],
+      "doi": "10.3390/medicina56050212",
+      "journal": "Medicina",
+      "openalex_id": "W3018027316",
+      "title": "BRCA1 and BRCA2 Gene Mutations and Lung Cancer Risk: A Meta-Analysis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Asma S. AL-Gebaly",
+        "Rania Saad Suliman",
+        "Wedad Saeed Al-Qahtani"
+      ],
+      "doi": "10.1007/s12094-020-02385-9",
+      "journal": "Clinical & Translational Oncology",
+      "openalex_id": "W3030624375",
+      "title": "Comprehensive study for BRCA1 and BRCA2 entire coding regions in breast cancer",
+      "year": 2020
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.1200/jco.20.01035",
+      "source": "pdf",
+      "text": "Abida, W., Patnaik, A., Campbell, D., Shapiro, J., Bryce, A. H., McDermott, R., Sautois, B., Vogelzang, N. J., Bambury, R. M., Voog, E., Zhang, J., Piulats, J. M., Ryan, C. J., Merseburger, A. S., Daugaard, G., Heidenreich, A., Fizazi, K., Higano, C. S., Krieger, L. E., … Chowdhury, S. (2020). Rucaparib in Men With Metastatic CastrationResistant Prostate Cancer Harboring a BRCA1 or BRCA2 Gene Alteration. Journal of Clinical Oncology, 38(32), 3763–3772. https://doi.org/10.1200/JCO.20.01035"
+    },
+    {
+      "doi": "10.3343/alm.2020.40.2.131",
+      "source": "pdf",
+      "text": "Albert, C., Haase, M., Albert, A., Kropf, S., Bellomo, R., Westphal, S., Westerman, M., BraunDullaeus, R. C., & Haase-Fielitz, A. (2020). Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study. Annals of Laboratory Medicine, 40(2), 131–141. https://doi.org/10.3343/alm.2020.40.2.131 Available at: https://journalofmedical.org/ Muhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R 3. 4. 5. 6. 7. 8. 9."
+    },
+    {
+      "doi": "10.1001/jamaoncol.2023.6944",
+      "source": "pdf",
+      "text": "Lubinski, J., Kotsopoulos, J., Moller, P., Pal, T., Eisen, A., Peck, L., Karlan, B. Y., Aeilts, A., Eng, C., Bordeleau, L., Foulkes, W. D., Tung, N., Couch, F. J., Fruscio, R., Ramon y Cajal, T., Singer, C. F., Neuhausen, S. L., Zakalik, D., Cybulski, C., … Blum, J. (2024). MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations. JAMA Oncology, 10(4), 493. https://doi.org/10.1001/jamaoncol.2023.6944"
+    },
+    {
+      "doi": "10.1200/jco.20.02246",
+      "source": "pdf",
+      "text": "Markowski, M. C., & Antonarakis, E. S. (2020). BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike? Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology, 38(32), 3735–3739. https://doi.org/10.1200/JCO.20.02246"
+    },
+    {
+      "doi": "10.1186/s13053-024-00277-5",
+      "source": "pdf",
+      "text": "Narod, S. A., Metcalfe, K., Finch, A., Chan, A.-W., Armel, S. R., Aeilts, A., Eisen, A., Karlan, B., Bordeleau, L., Tung, N., Foulkes, W. D., Neuhausen, S. L., Eng, C., Olopade, O., Zakalik, D., Couch, F., Cullinane, C., Pal, T., Sun, P., … Cohen, S. (2024). The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations. Hereditary Cancer in Clinical Practice, 22(1), 7. https://doi.org/10.1186/s13053-024-00277-5"
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M., Karkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M. (2020). Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays."
+    },
+    {
+      "doi": "10.1186/s12575-020-00133-5",
+      "source": "pdf",
+      "text": "Biological Procedures Online, 22(1), 23. https://doi.org/10.1186/s12575-020-00133-5"
+    },
+    {
+      "doi": "10.1001/jamaoncol.2020.2134",
+      "source": "pdf",
+      "text": "Silvestri, V., Leslie, G., Barnes, D. R., Agnarsson, B. A., Aittomäki, K., Alducci, E., Andrulis, I. L., Barkardottir, R. B., Barroso, A., Barrowdale, D., Benitez, J., Bonanni, B., Borg, A., Buys, S. S., Caldés, T., Caligo, M. A., Capalbo, C., Campbell, I., Chung, W. K., … Ottini, L. (2020). Characterization of the Cancer Spectrum in Men With Germline BRCA1 and BRCA2 Pathogenic Variants. JAMA Oncology, 6(8), 1218. https://doi.org/10.1001/jamaoncol.2020.2134"
+    },
+    {
+      "doi": "10.1002/cncr.32540",
+      "source": "pdf",
+      "text": "Song, Y., Barry, W. T., Seah, D. S., Tung, N. M., Garber, J. E., & Lin, N. U. (2020). Patterns of recurrence and metastasis in BRCA1/BRCA2 ‐ associated breast cancers. Cancer, 126(2), 271–280. https://doi.org/10.1002/cncr.32540 Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W4389392870",
+    "W4296119696",
+    "W4391925258",
+    "W4230779650",
+    "W2103682222",
+    "W3159950454",
+    "W7168825382",
+    "W3213737518",
+    "W3198975578",
+    "W3168108992"
+  ],
+  "slug": "evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026",
+  "subfield": "Cancer Research",
+  "title": "Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R",
+  "topics": [
+    "Breast Cancer Treatment Studies",
+    "Gene expression and cancer classification",
+    "Mechanisms of cancer metastasis"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026
+}

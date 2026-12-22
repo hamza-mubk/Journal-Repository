@@ -1,0 +1,410 @@
+{
+  "abstract": "Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Ali",
+      "given": "Mubarak",
+      "institutions": [],
+      "name": "M. Mubarak Ali",
+      "openalex_id": "A5079137317",
+      "orcid": "0000-0003-2809-9666",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hammad",
+      "institutions": [
+        {
+          "name": "Universitas Syiah Kuala",
+          "ror": "https://ror.org/05v4dza81"
+        }
+      ],
+      "name": "Muhammad Hammad Mubarak",
+      "openalex_id": "A5138511404",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i6-10/2026",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_words": 3133,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "6",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "spinal fusion",
+    "bone graft substitutes",
+    "osteobiologics",
+    "allograft",
+    "demineralized bone matrix",
+    "rhBMP-2",
+    "bone marrow aspirate",
+    "growth factor delivery",
+    "lumbar fusion",
+    "graft volume",
+    "fusion rate",
+    "comparative effectiveness"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-10/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7165154286",
+  "pdf_bytes": 311967,
+  "pdf_mirrored": true,
+  "publication_date": "2026-06-18",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/storage/articles/pdf/articles_20260618_103211.pdf",
+  "referenced_works": [
+    "W2593322983",
+    "W3018962770",
+    "W4386913820",
+    "W4387157812",
+    "W4393229604",
+    "W4400117998",
+    "W4400977230",
+    "W4401523232",
+    "W4405469126",
+    "W4412721429"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Luca Ambrosio",
+        "Jordy Schol",
+        "Shota Tamagawa",
+        "Sathish Muthu",
+        "Daisuke Sakai",
+        "Rocco Papalia",
+        "et al."
+      ],
+      "doi": "10.2106/jbjs.24.01205",
+      "journal": "Journal of Bone and Joint Surgery",
+      "openalex_id": "W4412721429",
+      "title": "Efficacy and Safety of Osteobiologics for Lumbar Spinal Fusion: A Systematic Review and Network Meta-Analysis",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Mohamed A. Imam",
+        "Samer S.S. Mahmoud",
+        "James Holton",
+        "Dalia Abouelmaati",
+        "Yasser Mohamed El-Sherbiny",
+        "Martyn Snow"
+      ],
+      "doi": "10.1051/sicotj/2017007",
+      "journal": "SICOT-J",
+      "openalex_id": "W2593322983",
+      "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Evan J. Lytle",
+        "Michael H. Lawless",
+        "Gijong Paik",
+        "Doris W. Tong",
+        "Teck Mun Soo"
+      ],
+      "doi": "10.1016/j.spinee.2020.04.012",
+      "journal": "The Spine Journal",
+      "openalex_id": "W3018962770",
+      "title": "The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: a systematic review and meta-analysis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Mark James Lambrechts",
+        "Tariq Ziad Issa",
+        "Aditya S. Mazmudar",
+        "Yunsoo A. Lee",
+        "Gregory R. Toci",
+        "Nicholas D. D’Antonio",
+        "et al."
+      ],
+      "doi": "10.1177/21925682231205099",
+      "journal": "Global Spine Journal",
+      "openalex_id": "W4387157812",
+      "title": "Cellular Bone Matrix in Spine Surgery – Are They Worth the Risk: A Systematic Review",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Samuel N. Goldman",
+        "Gregory K. Paschal",
+        "Kyle Mani",
+        "Frederik Abel",
+        "Fedan Avrumova",
+        "Andrew A. Sama",
+        "et al."
+      ],
+      "doi": "10.21037/jss-23-142",
+      "journal": "Journal of Spine Surgery",
+      "openalex_id": "W4401523232",
+      "title": "Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion: radiological results & safety",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Christopher Luke Antonacci",
+        "Annabelle P. Davey",
+        "Cameron Kia",
+        "Hanbing Zhou"
+      ],
+      "doi": "10.21037/jss-24-55",
+      "journal": "Journal of Spine Surgery",
+      "openalex_id": "W4405469126",
+      "title": "Use of ceramic synthetic allografts in spine surgery: a narrative review with early basic science and clinic data of novel nanosynthetic bone graft",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Francesca Salamanna",
+        "Deyanira Contartese",
+        "Giuseppe Tedesco",
+        "Alberto Ruffilli",
+        "Marco Manzetti",
+        "Giovanni Viroli",
+        "et al."
+      ],
+      "doi": "10.1002/jsp2.1347",
+      "journal": "JOR Spine",
+      "openalex_id": "W4400117998",
+      "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Todd J. Lansford",
+        "Daniel Kwangwon Park",
+        "Joshua James Wind",
+        "Pierce Dalton Nunley",
+        "Timothy A. Peppers",
+        "Anthony J. Russo",
+        "et al."
+      ],
+      "doi": "10.14444/8612",
+      "journal": "The International Journal of Spine Surgery",
+      "openalex_id": "W4400977230",
+      "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Hyung Rae Lee",
+        "Dong‐Ho Lee",
+        "Sang Yun Seok",
+        "In Hee Kim",
+        "Jae Hwan Cho",
+        "Chang Ju Hwang"
+      ],
+      "doi": "10.1016/j.wneu.2023.09.035",
+      "journal": "World Neurosurgery",
+      "openalex_id": "W4386913820",
+      "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Min cheol Seok",
+        "Hae‐Won Koo",
+        "Je Hoon Jeong",
+        "Myeong Jin Ko",
+        "Byung‐Jou Lee"
+      ],
+      "doi": "10.13004/kjnt.2024.20.e13",
+      "journal": "Korean Journal of Neurotrauma",
+      "openalex_id": "W4393229604",
+      "title": "Bone Substitute Options for Spine Fusion in Patients With Spine Trauma-Part II: The Role of rhBMP",
+      "year": 2024
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of Spine Surgery. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of Spine Surgery. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Khalid, M. U., et al. (2023). Stem cells in degenerative lumbar spine disease: A review. Journal of Spine Surgery, 9, 93–107."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Seok, M. C., et al. (2024). Bone substitute options for spine fusion in patients with spine trauma, part II: The role of recombinant human bone morphogenetic protein-2. Korean Journal of Neurotrauma, 20, 1–17."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Taman, M., et al. (2025). The role of recombinant human bone morphogenetic protein-2 in C1–2 fusion: Institutional experience and systematic review. Journal of Clinical Medicine, 14, 7648."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "U.S. Food and Drug Administration. (2025). Infuse Bone Graft: Instructions for use and approved indications. U.S. Department of Health and Human Services."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "von Benecke, J. P., et al. (2024). A narrative review on recombinant human bone morphogenetic protein2 in spinal fusion. Journal of Spine Surgery, 10, 570–585."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Wang, J. C., et al. (2018). Prospective randomized controlled trial of an anorganic bone mineral with P15 peptide in anterior cervical discectomy and fusion. The Spine Journal, 18, 914–923."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Youssef, J. A., et al. (2019). Current use of biologics in spine surgery. Global Spine Journal, 9(1 Suppl), 7S–13S."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215. Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W2435415123",
+    "W2898367372",
+    "W4312067026",
+    "W2244139540",
+    "W2690922287",
+    "W2957633671",
+    "W2016998324",
+    "W4210999503",
+    "W3000205182",
+    "W2335741967"
+  ],
+  "subfield": "Orthopedics and Sports Medicine",
+  "title": "The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions",
+  "topics": [
+    "Spine and Intervertebral Disc Pathology",
+    "Bone Tissue Engineering Materials",
+    "Spinal Fractures and Fixation Techniques"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026.pdf",
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v6i6-10/2026",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "citations": {
+    "apa": "Mubarak, M. H., Ali, M., & Mubarak, M. H. (2026). The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-10/2026",
+    "vancouver": "Mubarak MH, Ali M, Mubarak MH. The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-10/2026",
+    "mla": "Mubarak, Muhammad Hamza, et al. “The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions.” International Journal of Clinical Science and Medical Research, vol. 6, no. 6, 2026. https://doi.org/10.55677/ijcsmr/v6i6-10/2026.",
+    "harvard": "Mubarak, M.H., Ali, M. and Mubarak, M.H. (2026) ‘The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions’, International Journal of Clinical Science and Medical Research, 6(6). doi:10.55677/ijcsmr/v6i6-10/2026.",
+    "bibtex": "@article{Mubarak2026the,\n  title = {{The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions}},\n  author = {Mubarak, Muhammad Hamza and Ali, Mubarak and Mubarak, Muhammad Hammad},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2026},\n  volume = {6},\n  number = {6},\n  doi = {10.55677/ijcsmr/v6i6-10/2026},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.},\n  keywords = {spinal fusion, bone graft substitutes, osteobiologics, allograft, demineralized bone matrix, rhBMP-2, bone marrow aspirate, growth factor delivery, lumbar fusion, graft volume, fusion rate, comparative effectiveness}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Mubarak, Muhammad Hamza\nAU  - Ali, Mubarak\nAU  - Mubarak, Muhammad Hammad\nTI  - The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2026\nDA  - 2026/06/18\nVL  - 6\nIS  - 6\nDO  - 10.55677/ijcsmr/v6i6-10/2026\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - spinal fusion\nKW  - bone graft substitutes\nKW  - osteobiologics\nKW  - allograft\nKW  - demineralized bone matrix\nKW  - rhBMP-2\nKW  - bone marrow aspirate\nKW  - growth factor delivery\nKW  - lumbar fusion\nKW  - graft volume\nKW  - fusion rate\nKW  - comparative effectiveness\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/index.md",
+  "fulltext": "International Journal of Clinical Science and Medical Research\nISSN(print): 2770-5803, ISSN(online): 2770-582X\nVolume 06 Issue 06 June 2026\nDOI: https://doi.org/10.55677/IJCSMR/V6I6-10/2026, Impact Factor: 8.005\nPage No : 210-215\n\nThe Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current\nEvidence and Future Directions\nMuhammad Hamza Mubarak1, Mubarak Ali2, Muhammad Hammad Mubarak3\n1\n\nFaculty of Medicine, Universitas Islam Indonesia, Indonesia\nDepartment of Surgery, RD Mandaranwala Hospital, Pakistan\n3\nFaculty of Medicine, Universitas Syiah Kuala, Indonesia\n2\n\nABSTRACT\nPublished Online: June 18, 2026\nSuccessful spinal arthrodesis requires a biologically active environment, mechanical stability, and\nsufficient graft material. Autologous iliac crest bone remains the reference standard because it provides\nosteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain,\nlimited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone\ngraft substitutes. This narrative review evaluates current evidence for local autograft, allograft,\ndemineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone\nmatrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant\nhuman bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in\nselected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles\nremain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders KEYWORDS:\nbut generally depend on host biology or an additional osteogenic source. Cellular products and spinal\nfusion,\nautologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous osteobiologics, bone\nand frequently industry associated. Product selection should therefore be individualized according to graft substitute, bone\nfusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. morphogenetic\nFuture progress will depend on lower dose and spatially controlled growth factor delivery, reproducible protein, demineralized\ncell characterization, comparative effectiveness trials, and value-based assessment rather than fusion bone matrix, cellular\nrate alone.\nbone matrix, ceramics\n1. INTRODUCTION\nSpinal fusion is performed to restore stability, correct\ndeformity, and relieve pain in selected degenerative,\ntraumatic, neoplastic, and deformity related conditions. The\nprocedure succeeds only when the mechanical construct and\nlocal biology permit bridging bone to form across the\nintended motion segment. Pseudarthrosis remains clinically\nimportant because it can produce persistent pain, implant\nfailure, deformity progression, and revision surgery.\nSmoking, diabetes, osteoporosis, malnutrition, multilevel\nconstructs, prior nonunion, and large fusion beds further\nincrease biological demand.\nCorresponding Author: Muhammad Hamza Mubarak\n*Cite this Article: Mubarak, M.H., Ali, M., Mubarak, M.H.\n(2026). The Role of Biologics and Bone Graft Substitutes in\nSpinal Fusion: Current Evidence and Future Directions.\nInternational Journal of Clinical Science and Medical\nResearch, 6(6), 210-215.\nhttps://doi.org/10.55677/IJCSMR/V6I6-10/2026\n\n210\n\nAutologous iliac crest bone graft has traditionally been\nregarded as the benchmark because it combines living\nosteogenic cells, osteoinductive proteins, and an\nosteoconductive matrix. Its disadvantages are equally\nfamiliar: limited quantity, harvest time, blood loss, and donor\nsite morbidity. Local bone obtained during decompression\navoids a second surgical site, but volume and quality may be\ninadequate in long constructs or revision settings. These\nlimitations created a large and increasingly complex market\nfor graft extenders, substitutes, and biologic enhancers (Khan\net al., 2023; Cheers et al., 2024).\nThe term osteobiologic covers materials with very different\nmechanisms and levels of evidence. Some products provide\nonly a scaffold. Others supply growth factors, viable cells, or\ncell binding signals. The clinically relevant question is not\nwhether a material is biologically plausible, but whether it\nimproves durable fusion and patient outcomes without\ndisproportionate complications or cost. This review therefore\ncompares major classes of biologics, identifies where\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and\nFuture Directions\nevidence is strongest, and outlines future directions for safer\nand more rational use.\n2. BIOLOGICAL REQUIREMENTS FOR FUSION\nBone formation is commonly described through three\ncomplementary properties. Osteoconduction is the capacity\nof a scaffold to support cellular attachment and vascular\ningrowth. Osteoinduction refers to signals that recruit and\ndirect progenitor cells toward an osteoblastic lineage.\nOsteogenesis requires viable cells capable of producing new\nbone. Autograft can provide all three, whereas most\nsubstitutes supply only one or two. Mechanical stability,\n\nvascularity, surface area, graft containment, and host health\nremain essential regardless of the selected product.\nA useful graft should also handle predictably, resist\nmigration, maintain volume during early healing, and degrade\nat a rate matched to new bone formation. These\ncharacteristics vary not only between material classes but also\nbetween commercial products within the same class.\nConsequently, evidence for one formulation cannot\nautomatically be transferred to another product with a\ndifferent carrier, processing method, cell content, or growth\nfactor concentration.\n\nFigure 1. Biological framework for spinal fusion. Suggested elements: osteogenesis, osteoinduction, osteoconduction,\nvascular supply, mechanical stability, host factors, and graft containment converging on successful arthrodesis.\n3. ESTABLISHED AND COMMONLY USED GRAFT\nOPTIONS\n3.1 Autograft and Allograft\nIliac crest autograft remains a dependable reference material,\nespecially when a high biological burden is anticipated. Local\nautograft is frequently sufficient for short posterior lumbar\nconstructs and avoids harvest morbidity. Structural or\nmorselized allograft expands graft volume and provides an\nosteoconductive framework, but processing reduces viable\ncells and may diminish osteoinductive activity. Incorporation\ncan therefore be slower than with autograft, particularly in\n\n211\n\npoorly vascularized beds. Modern donor screening has made\ndisease transmission uncommon, although it cannot be\nconsidered impossible.\n3.2 Demineralized Bone Matrix\nDemineralized bone matrix consists of processed allograft in\nwhich mineral content is removed to expose collagen and\nendogenous growth factors. It is available as putty, paste,\nfibers, or composite formulations. Demineralized bone\nmatrix is best understood as a graft extender with variable\nosteoinductive potential rather than a reliable stand alone\nsubstitute. Biological activity differs by donor, processing\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and\nFuture Directions\nmethod, carrier, sterilization, and lot. Recent systematic\nreview evidence continues to show acceptable fusion in many\napplications, but product specific data and independent\nrandomized comparisons remain limited (Butler et al., 2026).\n3.3 Synthetic Ceramics and Composite Scaffolds\nCalcium phosphate, hydroxyapatite, beta tricalcium\nphosphate, calcium sulfate, bioactive glass, and related\ncomposites mainly function as osteoconductive scaffolds.\nTheir advantages include unlimited supply, absence of donor\nsite morbidity, ease of storage, and no risk of human disease\ntransmission. Porosity and degradation rate can be\nengineered, although brittle handling, rapid resorption, or\nprolonged persistence may be problematic depending on\nformulation. Reviews support ceramics primarily as\nextenders combined with local autograft or marrow derived\ncells rather than universal replacements for autograft\n(Apaydin et al., 2024; Antonacci et al., 2024).\n4.\nGROWTH\nFACTORS\nAND\nPOTENT\nOSTEOINDUCTIVE AGENTS\n4.1 Recombinant Human Bone Morphogenetic Protein-2\nRecombinant human bone morphogenetic protein-2 (rhBMP2) is the most extensively studied osteoinductive agent in\nspinal fusion. It recruits mesenchymal progenitors and\npromotes osteoblastic differentiation when delivered on an\nabsorbable collagen carrier. Comparative studies and recent\nevidence syntheses generally show high fusion rates and\nreduced need for iliac crest harvest in selected lumbar\n\nprocedures. A 2025 network meta-analysis reported stronger\nevidence for rhBMP-2 than for most alternative\nosteobiologics, while emphasizing that data for other\nproducts remained sparse (Ambrosio et al., 2025).\nClinical benefit is inseparable from dose, location, and\ncontainment. Reported adverse events include inflammatory\nswelling, radiculitis, ectopic bone, osteolysis, seroma, and\napproach specific complications. Cervical use is particularly\nsensitive because soft tissue swelling may compromise the\nairway. Lower dose strategies seek to preserve fusion while\nreducing exposure related complications, and systematic\nreview data indicate that the minimum effective dose may\ndiffer by procedure (Lytle et al., 2020; Lee et al., 2025). The\nUnited States Food and Drug Administration labeling should\nbe reviewed carefully because approved indications are\ndevice and approach specific, while many patterns of use\nremain off label (U.S. Food and Drug Administration, 2025).\n4.2 Other Growth Factors and Peptide Technologies\nPlatelet derived preparations, recombinant platelet derived\ngrowth factor, and peptide enhanced scaffolds have been\ninvestigated as alternatives or adjuncts. Anorganic bone\nmineral combined with the P-15 cell binding peptide has\ndemonstrated clinical utility in cervical fusion and is being\nstudied in lumbar applications. These materials may improve\ncellular attachment without exposing patients to\nsupraphysiologic BMP signaling. However, direct head to\nhead trials, consistent radiographic definitions, and long term\nsurveillance remain less developed than for rhBMP-2.\n\nTable 1. Comparative characteristics of major spinal fusion graft options\nMaterial\n\nPrimary function\n\nPrincipal advantage\n\nIliac crest autograft\n\nOsteogenic,\nosteoinductive,\nosteoconductive\n\nComplete\nprofile\n\nLocal autograft\n\nComplete profile with\nLimited\nNo separate harvest site\nvariable cell viability\nquality\n\nAllograft\n\nMainly osteoconductive\n\nDemineralized\nmatrix\n\nMajor limitation\n\nEvidence position\n\nbiological Harvest morbidity and\nReference standard\nlimited volume\nquantity\n\nand Strong for selected short\nconstructs\n\nAvailable in structural Slower incorporation and\nEstablished adjunct\nand morselized forms\nvariable biology\n\nbone Osteoconductive\nwith Flexible handling and Lot\nand\nvariable osteoinduction graft extension\nvariability\n\nproduct Moderate,\ndependent\n\nproduct\n\nCeramics and bioactive Osteoconductive\nglass\nscaffold\n\nUnlimited supply and no Requires host biology or\nModerate as extender\ndonor morbidity\nadded cells\n\nrhBMP-2\n\nStrong osteoinduction\n\nHigh fusion potential and Dose and site dependent Strongest\navoids graft harvest\ncomplications, cost\nevidence\n\nCellular bone matrix\n\nVariable\ncell\nProposed osteogenic and Ready to use viable cell characterization\nand\nPromising but limited\nosteoconductive activity product\nweak\ncomparative\nevidence\n\nBone marrow aspirate Autologous\nconcentrate\nadjunct\n\n212\n\nsubstitute\n\ncellular Point of care and low Cell yield varies with age\nLow to moderate\nimmunogenicity\nand technique\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and\nFuture Directions\n5. CELLULAR PRODUCTS AND AUTOLOGOUS\nCELL STRATEGIES\n5.1 Cellular Bone Matrices\nCellular bone matrices are cryopreserved or otherwise\nprocessed allografts marketed to retain viable cells within an\nosteoconductive matrix. Their theoretical appeal is\nsubstantial because they aim to deliver osteogenic cells\nwithout autograft harvest. Yet viability at implantation, cell\nphenotype, donor variability, storage conditions, and post\nimplantation survival are difficult to standardize. A\nsystematic review found generally high reported fusion rates\nbut also substantial methodological weakness, industry\ninvolvement, inconsistent definitions, and limited\ncomparative evidence. Rare but serious safety events linked\nto contaminated allograft further reinforce the importance of\ndonor screening and traceability (Lambrechts et al., 2024).\n\ncost, regulatory, and long term safety concerns. At present,\npoint of care marrow derived adjuncts are more clinically\naccessible than culture expanded therapies, yet neither should\nbe assumed to reproduce the biological performance of fresh\niliac crest autograft.\n6. CHOOSING A BIOLOGIC IN CLINICAL\nPRACTICE\nNo single graft is optimal for every fusion. Selection should\nbegin with the baseline probability of nonunion. A healthy\npatient undergoing a short, well instrumented fusion may\nrequire only local bone and an inexpensive extender. A\nsmoker with osteoporosis, prior pseudarthrosis, multilevel\ndeformity, or limited autograft stock presents a different\nbiological problem and may justify a stronger osteoinductive\nstrategy. The anatomic region also matters because the\nconsequences of graft migration, inflammatory swelling, and\nectopic bone differ between cervical, thoracic, and lumbar\nprocedures.\nEconomic value should include acquisition cost, harvest time,\ncomplications, length of stay, revision risk, and the cost of a\nfailed fusion. Higher fusion rates do not automatically\ntranslate into better pain, disability, or quality of life.\nComparative studies should therefore report patient centered\noutcomes and reoperations alongside radiographic fusion.\nCurrent value based reviews caution that several expensive\nproducts entered routine practice before robust independent\nevidence was available (Khan et al., 2023; Lambrechts et al.,\n2024).\n\n5.2 Bone Marrow Aspirate and Concentrate\nBone marrow aspirate provides autologous progenitor cells\nand signaling molecules, usually combined with a ceramic or\nallograft scaffold. Concentration can increase nucleated cell\ncontent, but the number of true mesenchymal stromal cells\nremains low and declines with age. Harvest site, aspiration\nvolume, dilution with peripheral blood, and processing\nmethod influence the final product. Meta-analytic evidence\nsuggests that autologous cells combined with graft substitutes\nmay improve early fusion and patient reported outcomes,\nalthough study heterogeneity and small samples limit\ncertainty (Salamanna et al., 2024).\nExpanded cell products may deliver larger and more\nstandardized populations, but they introduce manufacturing,\nTable 2. Practical framework for selecting an osteobiologic\nClinical domain\n\nQuestions to consider\n\nPatient biology\n\nSmoking, diabetes, osteoporosis, nutrition, Higher risk may\nage, previous nonunion\nosteoinduction and\nmodifiable factors\n\nProcedure\n\nNumber of levels, revision status, fusion Determines graft volume, containment,\nbed, surgical approach\nand complication profile\n\nMaterial properties\n\nCells, signals,\nhandling\n\nEvidence and regulation\n\nApproved indication, independent trials, Avoid extrapolating results\nexternal validity\nproducts or off label settings\n\nSafety\n\nSwelling, ectopic bone, infection, Use the lowest effective exposure and\nmigration, immune or donor risk\ncareful placement\n\nValue\n\nProduct cost, harvest morbidity, revision Choose on total episode value rather than\navoidance, patient outcomes\npurchase price alone\n\n7. FUTURE DIRECTIONS\nThe next generation of osteobiologics will likely focus on\ncontrol rather than simply increasing biological potency.\nSustained and spatially restricted delivery may permit lower\ndoses of growth factors while reducing leakage into neural\n\n213\n\nImplication for selection\n\nscaffold,\n\njustify stronger\noptimization of\n\nresorption, Match product function to the biological\ndeficit\nacross\n\nand soft tissue compartments. Smart scaffolds can be\nengineered for porosity, degradation, vascular ingrowth, and\nsequential release of osteogenic and angiogenic signals.\nThree dimensional printing may also allow patient specific\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and\nFuture Directions\ngraft geometry and improved contact with irregular fusion\nbeds.\nCell based products require clearer potency assays, minimum\nviable cell specifications, and transparent reporting of donor\nand manufacturing variables. Registries and multicenter\npragmatic trials are needed to detect rare adverse events and\nto compare products in real clinical populations. Future\nstudies should use computed tomography based fusion\ncriteria, blinded assessment, standardized follow up, and\nexplicit reporting of conflicts of interest. Patient reported\noutcomes, time to return to function, and revision free\n\nsurvival should be considered co-primary outcomes rather\nthan secondary decorations.\nPredictive analytics may eventually support biologic\nselection by integrating patient risk, bone quality, construct\nfeatures, and procedure type. Such tools should be tested\nprospectively and should not become a new route for\nuncritical product escalation. The most valuable innovation\nmay be a system that identifies patients who need no\nexpensive adjunct just as accurately as it identifies those at\nhigh risk of pseudarthrosis.\n\nFigure 2. Future osteobiologic platform. Suggested elements: patient risk stratification, tailored scaffold architecture,\ncontrolled low dose signaling, vascular support, standardized cell potency, intraoperative delivery, and longitudinal\noutcome monitoring.\n8. CONCLUSION\nBiologics and bone graft substitutes have expanded the\noptions available for spinal fusion, but their evidentiary\nfoundations are not equal. Autograft remains the biological\nbenchmark. Demineralized bone matrix, allograft, and\nsynthetic ceramics are useful extenders, especially when\ncombined with local bone or an osteogenic source.\nRecombinant human bone morphogenetic protein-2 has the\nstrongest evidence for enhancing fusion in selected lumbar\n\n214\n\nsettings, although careful dosing, containment, and adherence\nto indication specific safety principles are essential. Cellular\nbone matrices, marrow derived concentrates, peptide\ntechnologies, and engineered scaffolds are promising, but\nmany require stronger independent comparative trials. Future\npractice should move away from product driven selection\ntoward a patient specific, evidence graded, and value\nconscious strategy that balances fusion biology with safety\nand meaningful clinical outcomes.\n\nAvailable at: https://journalofmedical.org/\n\n\fMuhammad H.M. et al, The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and\nFuture Directions\nREFERENCES\n1. Ambrosio, L., et al. (2025). Efficacy and safety of\nosteobiologics for lumbar spinal fusion: A\nsystematic review and network meta-analysis. The\nSpine Journal. Advance online publication.\n2. Antonacci, C. L., et al. (2024). Use of ceramic\nsynthetic allografts in spine surgery. Journal of\nSpine Surgery. Advance online publication.\n3. Apaydin, A. S., et al. (2024). Synthetic\nosteobiologics in spine surgery: A review. Journal of\nSpine Surgery. Advance online publication.\n4. Biddau, D. T., et al. (2024). Bone graft substitutes\nused in anterior lumbar interbody fusion: A\ncontemporary review. Journal of Spine Surgery, 10,\n687–702.\n5. Butler, M., et al. (2026). Understanding spine\nbiologics: A systematic review of demineralized\nbone matrix in spinal fusion. Global Spine Journal.\nAdvance online publication.\n6. Cheers, G. M., et al. (2024). Advances in implants\nand bone graft types for lumbar spinal fusion. Bone\n& Joint Research, 13, 456–472.\n7. Goldman, S. N., et al. (2024). Efficacy of an\nallograft cellular bone matrix as an alternative to\nautograft in anterior cervical discectomy and fusion.\nJournal of Spine Surgery, 10, 547–559.\n8. Imam, M. A., et al. (2017). A systematic review of\nthe clinical applications and complications of bone\nmarrow aspirate concentrate in orthopaedic surgery.\nSICOT-J, 3, 17.\n9. Khalid, M. U., et al. (2023). Stem cells in\ndegenerative lumbar spine disease: A review.\nJournal of Spine Surgery, 9, 93–107.\n10. Khan, S. N., et al. (2023). Osteobiologics and value\nbased care: Challenges and opportunities. Global\nSpine Journal, 13, 2417–2428.\n11. Lambrechts, M. J., et al. (2024). Cellular bone\nmatrix in spine surgery: Are they worth the risk? A\nsystematic review. Global Spine Journal, 14, 1755–\n1768.\n12. Lansford, T., et al. (2024). High lumbar spinal\nfusion rates using cellular bone allograft in a\nprospective multicenter study. International Journal\nof Spine Surgery, 18, 512–523.\n13. Lee, H. R., et al. (2024). Meta-analysis on efficacy\nand complications of bone morphogenetic protein-2\nin posterior cervical fusion. World Neurosurgery,\n181, e189–e200.\n14. Lee, J. H., et al. (2025). Low-dose bone\nmorphogenetic protein use in spinal fusion: A\nreview of efficacy and safety. Asian Spine Journal.\nAdvance online publication.\n15. Lytle, E. J., et al. (2020). The minimally effective\ndose of bone morphogenetic protein in posterior\n\n215\n\nlumbar interbody fusion: A systematic review and\nmeta-analysis. The Spine Journal, 20(8), 1286–\n1304.\n16. Nabizadeh, N., et al. (2021). Changes in\nrecombinant human bone morphogenetic protein-2\nutilization in posterior lumbar fusion. Global Spine\nJournal, 11, 1127–1134.\n17. Salamanna, F., et al. (2024). Efficacy of using\nautologous cells with graft substitutes for spinal\nfusion: A systematic review and meta-analysis.\nJournal of Orthopaedic Translation, 48, 58–71.\n18. Seok, M. C., et al. (2024). Bone substitute options\nfor spine fusion in patients with spine trauma, part\nII: The role of recombinant human bone\nmorphogenetic protein-2. Korean Journal of\nNeurotrauma, 20, 1–17.\n19. Taman, M., et al. (2025). The role of recombinant\nhuman bone morphogenetic protein-2 in C1–2\nfusion: Institutional experience and systematic\nreview. Journal of Clinical Medicine, 14, 7648.\n20. U.S. Food and Drug Administration. (2025). Infuse\nBone Graft: Instructions for use and approved\nindications. U.S. Department of Health and Human\nServices.\n21. von Benecke, J. P., et al. (2024). A narrative review\non recombinant human bone morphogenetic protein2 in spinal fusion. Journal of Spine Surgery, 10,\n570–585.\n22. Wang, J. C., et al. (2018). Prospective randomized\ncontrolled trial of an anorganic bone mineral with P15 peptide in anterior cervical discectomy and\nfusion. The Spine Journal, 18, 914–923.\n23. Youssef, J. A., et al. (2019). Current use of biologics\nin spine surgery. Global Spine Journal, 9(1 Suppl),\n7S–13S.\n24. Zhang, H., et al. (2021). Bone graft substitutes for\nspinal fusion: A systematic review of clinical\nevidence. European Spine Journal, 30, 2199–2215.\n\nAvailable at: https://journalofmedical.org/\n\n\f"
+}

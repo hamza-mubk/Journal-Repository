@@ -1,0 +1,397 @@
+{
+  "abstract": "Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Ali",
+      "given": "Mubarak",
+      "institutions": [],
+      "name": "M. Mubarak Ali",
+      "openalex_id": "A5079137317",
+      "orcid": "0000-0003-2809-9666",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hammad",
+      "institutions": [
+        {
+          "name": "Universitas Syiah Kuala",
+          "ror": "https://ror.org/05v4dza81"
+        }
+      ],
+      "name": "Muhammad Hammad Mubarak",
+      "openalex_id": "A5138511404",
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v6i6-10/2026",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_file": "data/fulltext/W7165154286.txt",
+  "fulltext_words": 3133,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "6",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "spinal fusion",
+    "bone graft substitutes",
+    "osteobiologics",
+    "allograft",
+    "demineralized bone matrix",
+    "rhBMP-2",
+    "bone marrow aspirate",
+    "growth factor delivery",
+    "lumbar fusion",
+    "graft volume",
+    "fusion rate",
+    "comparative effectiveness"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-10/2026",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W7165154286",
+  "pdf_bytes": 311967,
+  "pdf_mirrored": true,
+  "publication_date": "2026-06-18",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org/storage/articles/pdf/articles_20260618_103211.pdf",
+  "referenced_works": [
+    "W2593322983",
+    "W3018962770",
+    "W4386913820",
+    "W4387157812",
+    "W4393229604",
+    "W4400117998",
+    "W4400977230",
+    "W4401523232",
+    "W4405469126",
+    "W4412721429"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Luca Ambrosio",
+        "Jordy Schol",
+        "Shota Tamagawa",
+        "Sathish Muthu",
+        "Daisuke Sakai",
+        "Rocco Papalia",
+        "et al."
+      ],
+      "doi": "10.2106/jbjs.24.01205",
+      "journal": "Journal of Bone and Joint Surgery",
+      "openalex_id": "W4412721429",
+      "title": "Efficacy and Safety of Osteobiologics for Lumbar Spinal Fusion: A Systematic Review and Network Meta-Analysis",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Mohamed A. Imam",
+        "Samer S.S. Mahmoud",
+        "James Holton",
+        "Dalia Abouelmaati",
+        "Yasser Mohamed El-Sherbiny",
+        "Martyn Snow"
+      ],
+      "doi": "10.1051/sicotj/2017007",
+      "journal": "SICOT-J",
+      "openalex_id": "W2593322983",
+      "title": "A systematic review of the concept and clinical applications of Bone Marrow Aspirate Concentrate in Orthopaedics",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Evan J. Lytle",
+        "Michael H. Lawless",
+        "Gijong Paik",
+        "Doris W. Tong",
+        "Teck Mun Soo"
+      ],
+      "doi": "10.1016/j.spinee.2020.04.012",
+      "journal": "The Spine Journal",
+      "openalex_id": "W3018962770",
+      "title": "The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: a systematic review and meta-analysis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Mark James Lambrechts",
+        "Tariq Ziad Issa",
+        "Aditya S. Mazmudar",
+        "Yunsoo A. Lee",
+        "Gregory R. Toci",
+        "Nicholas D. D’Antonio",
+        "et al."
+      ],
+      "doi": "10.1177/21925682231205099",
+      "journal": "Global Spine Journal",
+      "openalex_id": "W4387157812",
+      "title": "Cellular Bone Matrix in Spine Surgery – Are They Worth the Risk: A Systematic Review",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Samuel N. Goldman",
+        "Gregory K. Paschal",
+        "Kyle Mani",
+        "Frederik Abel",
+        "Fedan Avrumova",
+        "Andrew A. Sama",
+        "et al."
+      ],
+      "doi": "10.21037/jss-23-142",
+      "journal": "Journal of Spine Surgery",
+      "openalex_id": "W4401523232",
+      "title": "Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion: radiological results & safety",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Christopher Luke Antonacci",
+        "Annabelle P. Davey",
+        "Cameron Kia",
+        "Hanbing Zhou"
+      ],
+      "doi": "10.21037/jss-24-55",
+      "journal": "Journal of Spine Surgery",
+      "openalex_id": "W4405469126",
+      "title": "Use of ceramic synthetic allografts in spine surgery: a narrative review with early basic science and clinic data of novel nanosynthetic bone graft",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Francesca Salamanna",
+        "Deyanira Contartese",
+        "Giuseppe Tedesco",
+        "Alberto Ruffilli",
+        "Marco Manzetti",
+        "Giovanni Viroli",
+        "et al."
+      ],
+      "doi": "10.1002/jsp2.1347",
+      "journal": "JOR Spine",
+      "openalex_id": "W4400117998",
+      "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Todd J. Lansford",
+        "Daniel Kwangwon Park",
+        "Joshua James Wind",
+        "Pierce Dalton Nunley",
+        "Timothy A. Peppers",
+        "Anthony J. Russo",
+        "et al."
+      ],
+      "doi": "10.14444/8612",
+      "journal": "The International Journal of Spine Surgery",
+      "openalex_id": "W4400977230",
+      "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Hyung Rae Lee",
+        "Dong‐Ho Lee",
+        "Sang Yun Seok",
+        "In Hee Kim",
+        "Jae Hwan Cho",
+        "Chang Ju Hwang"
+      ],
+      "doi": "10.1016/j.wneu.2023.09.035",
+      "journal": "World Neurosurgery",
+      "openalex_id": "W4386913820",
+      "title": "Meta-Analysis on Efficacy and Complications of Bone Morphogenetic Protein-2 for Posterior Fusion of Cervical Spine",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Min cheol Seok",
+        "Hae‐Won Koo",
+        "Je Hoon Jeong",
+        "Myeong Jin Ko",
+        "Byung‐Jou Lee"
+      ],
+      "doi": "10.13004/kjnt.2024.20.e13",
+      "journal": "Korean Journal of Neurotrauma",
+      "openalex_id": "W4393229604",
+      "title": "Bone Substitute Options for Spine Fusion in Patients With Spine Trauma-Part II: The Role of rhBMP",
+      "year": 2024
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of Spine Surgery. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of Spine Surgery. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Khalid, M. U., et al. (2023). Stem cells in degenerative lumbar spine disease: A review. Journal of Spine Surgery, 9, 93–107."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Seok, M. C., et al. (2024). Bone substitute options for spine fusion in patients with spine trauma, part II: The role of recombinant human bone morphogenetic protein-2. Korean Journal of Neurotrauma, 20, 1–17."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Taman, M., et al. (2025). The role of recombinant human bone morphogenetic protein-2 in C1–2 fusion: Institutional experience and systematic review. Journal of Clinical Medicine, 14, 7648."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "U.S. Food and Drug Administration. (2025). Infuse Bone Graft: Instructions for use and approved indications. U.S. Department of Health and Human Services."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "von Benecke, J. P., et al. (2024). A narrative review on recombinant human bone morphogenetic protein2 in spinal fusion. Journal of Spine Surgery, 10, 570–585."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Wang, J. C., et al. (2018). Prospective randomized controlled trial of an anorganic bone mineral with P15 peptide in anterior cervical discectomy and fusion. The Spine Journal, 18, 914–923."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Youssef, J. A., et al. (2019). Current use of biologics in spine surgery. Global Spine Journal, 9(1 Suppl), 7S–13S."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215. Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W2435415123",
+    "W2898367372",
+    "W4312067026",
+    "W2244139540",
+    "W2690922287",
+    "W2957633671",
+    "W2016998324",
+    "W4210999503",
+    "W3000205182",
+    "W2335741967"
+  ],
+  "slug": "role-biologics-bone-graft-substitutes-spinal-fusion-current-2026",
+  "subfield": "Orthopedics and Sports Medicine",
+  "title": "The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions",
+  "topics": [
+    "Spine and Intervertebral Disc Pathology",
+    "Bone Tissue Engineering Materials",
+    "Spinal Fractures and Fixation Techniques"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "6",
+  "year": 2026
+}

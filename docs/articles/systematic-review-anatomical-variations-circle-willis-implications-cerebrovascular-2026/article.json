@@ -1,0 +1,664 @@
+{
+  "abstract": "Background: The Circle of Willis (CoW) is the principal collateral arterial network at the base of the brain, yet fewer than half of individuals exhibit its textbook complete configuration. Anatomical variation of the CoW has been repeatedly implicated in cerebrovascular risk, stroke topography, and intracranial aneurysm formation, but the evidence remains scattered across heterogeneous case studies and primary research designs. Methods: This scoping review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) framework. PubMed, Google Scholar, Taylor & Francis Online, Scopus, and ScienceDirect were searched for English-language case studies and primary research articles published between 2000 and 2026. Screening and eligibility assessment were conducted in duplicate against predefined inclusion and exclusion criteria. Results: Forty-eight primary studies met inclusion criteria, comprising cadaveric dissections, magnetic resonance and computed tomography angiography cohorts, case-control investigations, and individual case reports. Pooled findings indicate that CoW variation occurs in approximately 50–70% of individuals, with posterior communicating artery hypoplasia/aplasia and anterior communicating artery anomalies being the most frequent configurations. Incomplete configurations were consistently associated with larger infarct volumes, altered stroke topography, and increased odds of anterior communicating and posterior communicating artery aneurysms. Conclusion: CoW anatomical variation is common, clinically consequential, and population-dependent. Standardized preoperative angiographic characterization of the CoW is recommended to guide cerebrovascular risk stratification, stroke management, and neurosurgical or endovascular planning.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Amelia",
+      "given": "Vica Hilda",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Akhmad",
+      "given": "Syaefudin Ali",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Syaefudin Ali Akhmad",
+      "openalex_id": "A5090046025",
+      "orcid": "0000-0001-9554-8578",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.66856/ijmscr.2026.8.3.8034",
+  "field": "Medicine",
+  "first_page": "80",
+  "is_oa": true,
+  "issn": [
+    "2664-7753",
+    "2664-7761"
+  ],
+  "issn_l": "2664-7753",
+  "issue": "3",
+  "journal": "International Journal of Medical Science and Clinical Research",
+  "journal_openalex_id": "S7407058483",
+  "keywords": [
+    "circle of Willis",
+    "anatomical variation",
+    "cerebrovascular risk",
+    "stroke topography",
+    "intracranial aneurysm",
+    "posterior communicating artery hypoplasia",
+    "collateral circulation",
+    "infarct size",
+    "neurosurgical planning"
+  ],
+  "landing_page_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8034",
+  "language": "en",
+  "last_page": "88",
+  "license": null,
+  "oa_status": "bronze",
+  "openalex_id": "W7213462445",
+  "pdf_mirrored": false,
+  "publication_date": "2026-01-01",
+  "publisher": "Royal Publications",
+  "publisher_pdf_url": "https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8034.pdf",
+  "referenced_works": [
+    "W1939892023",
+    "W1981288959",
+    "W2007773048",
+    "W2010822497",
+    "W2025209227",
+    "W2037315842",
+    "W2110496420",
+    "W2116189614",
+    "W2129177890",
+    "W2130604629",
+    "W2137506186",
+    "W2142772399",
+    "W2165969534",
+    "W2788743351",
+    "W2891378911",
+    "W2992775416",
+    "W3045810792",
+    "W3179943121",
+    "W3183925004",
+    "W4232405871",
+    "W4312194830",
+    "W4323975778",
+    "W4385389391",
+    "W4391380785",
+    "W4407859741",
+    "W7128590498",
+    "W7161989208"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Andrea C. Tricco",
+        "Erin Lillie",
+        "Wasifa Zarin",
+        "Kelly Kathleen O’Brien",
+        "Heather L. Colquhoun",
+        "Danielle Elaine Levac",
+        "et al."
+      ],
+      "doi": "10.7326/m18-0850",
+      "journal": "Annals of Internal Medicine",
+      "openalex_id": "W2891378911",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "M J Krabbe-Hartkamp",
+        "Jeroen van der Grond",
+        "Frank‐Erik de Leeuw",
+        "Jan Cees de Groot",
+        "Ale Algra",
+        "Berend Hillen",
+        "et al."
+      ],
+      "doi": "10.1148/radiology.207.1.9530305",
+      "journal": "Radiology",
+      "openalex_id": "W2025209227",
+      "title": "Circle of Willis: morphologic variation on three-dimensional time-of-flight MR angiograms.",
+      "year": 1998
+    },
+    {
+      "authors": [
+        "Kalula Kayembe",
+        "M Sasahara",
+        "Fumitada Hazama"
+      ],
+      "doi": "10.1161/01.str.15.5.846",
+      "journal": "Stroke",
+      "openalex_id": "W2165969534",
+      "title": "Cerebral aneurysms and variations in the circle of Willis.",
+      "year": 1984
+    },
+    {
+      "authors": [
+        "Gino Maguida",
+        "Ashfaq M Shuaib"
+      ],
+      "doi": "10.5853/jos.2022.02936",
+      "journal": "Journal of Stroke",
+      "openalex_id": "W4323975778",
+      "title": "Collateral Circulation in Ischemic Stroke: An Updated Review",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Simon J. Dimmick",
+        "Kenneth Charles Faulder"
+      ],
+      "doi": "10.1148/rg.294085730",
+      "journal": "Radiographics",
+      "openalex_id": "W2116189614",
+      "title": "Normal Variants of the Cerebral Circulation at Multidetector CT Angiography",
+      "year": 2009
+    },
+    {
+      "authors": [
+        "Alexander M. McKinney",
+        "Christopher S. Palmer",
+        "Charles L. Truwit",
+        "Ayşe Tuba Karagülle",
+        "Mehmet Tekşam"
+      ],
+      "doi": "10.3174/ajnr.a0848",
+      "journal": "American Journal of Neuroradiology",
+      "openalex_id": "W2129177890",
+      "title": "Detection of Aneurysms by 64-Section Multidetector CT Angiography in Patients Acutely Suspected of Having an Intracranial Aneurysm and Comparison with Digital Subtraction and 3D Rotational Angiography",
+      "year": 2007
+    },
+    {
+      "authors": [
+        "Showkathali Iqbal"
+      ],
+      "doi": "10.7860/jcdr/2013/6580.3563",
+      "journal": "JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH",
+      "openalex_id": "W2110496420",
+      "title": "A Comprehensive Study of the Anatomical Variations of the Circle of Willis in Adult Human Brains",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Joshua D. Jones",
+        "Pedro Castanho",
+        "Peter J. Bazira",
+        "Katherine A. Sanders"
+      ],
+      "doi": "10.1002/ca.23662",
+      "journal": "Clinical Anatomy",
+      "openalex_id": "W3045810792",
+      "title": "Anatomical variations of the circle of Willis and their prevalence, with a focus on the posterior communicating artery: A literature review and meta‐analysis",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Hideshige Tanaka",
+        "N Fujita",
+        "Takuya Enoki",
+        "K Matsumoto",
+        "Y Watanabe",
+        "Kenya Murase",
+        "et al."
+      ],
+      "doi": null,
+      "journal": "PubMed Central",
+      "openalex_id": "W2142772399",
+      "title": "Relationship between variations in the circle of Willis and flow rates in internal carotid and basilar arteries determined by means of magnetic resonance imaging with semiautomated lumen segmentation: reference data from 125 healthy volunteers.",
+      "year": 2006
+    },
+    {
+      "authors": [
+        "Qi Li",
+        "Jialun Li",
+        "Fajin Lv",
+        "Kewei Li",
+        "Tianyou Luo",
+        "Peng Xie"
+      ],
+      "doi": "10.1016/j.jocn.2010.07.137",
+      "journal": "Journal of Clinical Neuroscience",
+      "openalex_id": "W1981288959",
+      "title": "A multidetector CT angiography study of variations in the circle of Willis in a Chinese population",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Virginija Gaigalaitė",
+        "Augenijus Vilimas",
+        "Jūratė Dementavičienė",
+        "Sonata Varvuolyte",
+        "Inga Slautaitė"
+      ],
+      "doi": "10.3389/fneur.2026.1752669",
+      "journal": "Frontiers in Neurology",
+      "openalex_id": "W7128590498",
+      "title": "Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Marc A. Lazzaro",
+        "Bichun Ouyang",
+        "Michael Chen"
+      ],
+      "doi": "10.1136/jnis.2010.004358",
+      "journal": "Journal of NeuroInterventional Surgery",
+      "openalex_id": "W2130604629",
+      "title": "The role of circle of Willis anomalies in cerebral aneurysm rupture",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Sandhya Arvind Gunnal",
+        "M. S. Farooqui",
+        "Rajendra Namdeo Wabale"
+      ],
+      "doi": "10.1155/2014/687281",
+      "journal": "Neurology Research International",
+      "openalex_id": "W2010822497",
+      "title": "Anatomical Variations of the Circulus Arteriosus in Cadaveric Human Brains",
+      "year": 2014
+    },
+    {
+      "authors": [
+        "Phebe J. Groenheide",
+        "Iris N. Vos",
+        "Mark K. Bakker",
+        "Robin Bülow",
+        "Irene C. van der Schaaf",
+        "Ynte Marije Ruigrok"
+      ],
+      "doi": "10.3174/ajnr.a9428",
+      "journal": "American Journal of Neuroradiology",
+      "openalex_id": "W7161989208",
+      "title": "Anatomic Variations of the Circle of Willis and Their Association with Intracranial Aneurysm Presence and Location",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "K. Ranil D. de Silva",
+        "Rukmal Silva",
+        "W. S. L. Gunasekera",
+        "RW Jayesekera"
+      ],
+      "doi": "10.4103/0972-2327.56314",
+      "journal": "Annals of Indian Academy of Neurology",
+      "openalex_id": "W2007773048",
+      "title": "Prevalence of typical circle of Willis and the variation in the anterior communicating artery: A study of a Sri Lankan population",
+      "year": 2009
+    },
+    {
+      "authors": [
+        "K. Ranil D. de Silva",
+        "Rukmal Silva",
+        "Dhammika Amaratunga",
+        "W. S. L. Gunasekera",
+        "RW Jayesekera"
+      ],
+      "doi": "10.1186/1471-2377-11-5",
+      "journal": "BMC Neurology",
+      "openalex_id": "W2137506186",
+      "title": "Types of the cerebral arterial circle (circle of Willis) in a Sri Lankan Population",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Yu-Ming Chuang",
+        "Lung Chan",
+        "Yen-Jun Lai",
+        "Kuei‐Hong Kuo",
+        "Yih-Hwa Chiou",
+        "Lih-Wen Huang",
+        "et al."
+      ],
+      "doi": "10.1016/j.jcrc.2012.08.018",
+      "journal": "Journal of Critical Care",
+      "openalex_id": "W2037315842",
+      "title": "Configuration of the Circle of Willis is associated with less symptomatic intracerebral hemorrhage in ischemic stroke patients treated with intravenous thrombolysis",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Hashime Meketa Negatie",
+        "Molla Asnake Kebede",
+        "Alemayehu Dagne Abate",
+        "Solyana Haileselassie Admassie",
+        "Adugnaw Bogale Worku",
+        "Hanan Tofiek Ahmed",
+        "et al."
+      ],
+      "doi": "10.1186/s12883-025-04082-y",
+      "journal": "BMC Neurology",
+      "openalex_id": "W4407859741",
+      "title": "Association of circle of willis variants with stroke and aneurysm: insights from a tertiary hospital in Ethiopia",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Bruno Coulier"
+      ],
+      "doi": "10.5334/jbsr.1502",
+      "journal": "Journal of the Belgian Society of Radiology",
+      "openalex_id": "W2788743351",
+      "title": "Duplication of the Posterior Cerebral Artery (PCA) or “True Fetal PCA”: An Extremely Rare Variant",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Mohammad Wasay",
+        "Safia Awan",
+        "Naila Shahbaz",
+        "Sara A. Khan",
+        "Khalid Sher",
+        "Abdul Malik",
+        "et al."
+      ],
+      "doi": "10.1016/j.jns.2023.120754",
+      "journal": "Journal of the Neurological Sciences",
+      "openalex_id": "W4385389391",
+      "title": "Neurological disorders and disability in Pakistan: A cross-sectional multicenter study",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Jer‐Shen Chen",
+        "Jih-Hsin Huang",
+        "Kuan‐Ming Chiu",
+        "Chih-Yao Chiang"
+      ],
+      "doi": "10.3390/jcm11247482",
+      "journal": "Journal of Clinical Medicine",
+      "openalex_id": "W4312194830",
+      "title": "Extent of Left Ventricular Mass Regression and Impact of Global Left Ventricular Afterload on Cardiac Events and Mortality after Aortic Valve Replacement",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Futoshi Eto",
+        "Takeshi Yoshimoto",
+        "Shuhei Okazaki",
+        "Kunihiro Nishimura",
+        "Shiori Ogura",
+        "Eriko Yamaguchi",
+        "et al."
+      ],
+      "doi": "10.3389/fnagi.2021.681743",
+      "journal": "Frontiers in Aging Neuroscience",
+      "openalex_id": "W3179943121",
+      "title": "RNF213 p.R4810K (c.14429G > A) Variant Determines Anatomical Variations of the Circle of Willis in Cerebrovascular Disease",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Alaattin Yurt",
+        "Kubilay Uçar",
+        "Füsun Demirçivi Özer",
+        "İsmail Oran",
+        "Nuri M Arda"
+      ],
+      "doi": "10.4137/ccrep.s918",
+      "journal": "Clinical Medicine: Case Reports",
+      "openalex_id": "W1939892023",
+      "title": "A Rare Embryologic Variation: Anterior Communicating Artery Aneurysm Associated with Carotid–-Anterior Cerebral Artery Anastomosis or Infraoptic Course of the Anterior Cerebral Artery",
+      "year": 2008
+    },
+    {
+      "authors": [
+        "Mehmet Karahan",
+        "Sınan Sabit Kocabeyoğlu",
+        "Ümit Kervan",
+        "Doğan Emre Sert",
+        "Emre Aygün",
+        "Muharrem Tola",
+        "et al."
+      ],
+      "doi": "10.1111/aor.13616",
+      "journal": "Artificial Organs",
+      "openalex_id": "W2992775416",
+      "title": "Effects of continuous‐flow left ventricular assist devices on cerebral hemodynamics",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Aisha Hassan Brohi",
+        "Kevin Joseph Jerome Borges",
+        "Gulraiz Hikmat Yar",
+        "Syed Nudrat Nawaid Shah",
+        "Nuzhat Hassan"
+      ],
+      "doi": "10.51985/jbumdc2018078",
+      "journal": "Journal of Bahria University Medical and Dental College",
+      "openalex_id": "W3183925004",
+      "title": "Configuration of Circle of Willis and Its Clinical Significance",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Tara Tritsch",
+        "Mohammadali M. Shoja",
+        "Andrew Schleffer",
+        "Richard Shane Tubbs"
+      ],
+      "doi": "10.7759/cureus.53321",
+      "journal": "Cureus",
+      "openalex_id": "W4391380785",
+      "title": "Examining Atherosclerosis Patterns in the Circle of Willis: A Case Study of Duplicated Anterior Communicating Artery",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Osamu Sasaki",
+        "Noriaki Hattori",
+        "Hajime Nakahama",
+        "Noriko Inoue",
+        "Satoko Nakamura",
+        "Takashi Inenaga",
+        "et al."
+      ],
+      "doi": "10.1007/s00234-006-0104-1",
+      "journal": "Neuroradiology",
+      "openalex_id": "W4232405871",
+      "title": "Positive correlations between cerebral choline and renal dysfunction in chronic renal failure",
+      "year": 2006
+    }
+  ],
+  "related_works": [
+    "W7167084437",
+    "W6911689988",
+    "W7158851254",
+    "W4205705815",
+    "W7214677774",
+    "W7163079593",
+    "W7222069084",
+    "W3045810792",
+    "W3113749071",
+    "W4200457115"
+  ],
+  "subfield": "Clinical Neurology",
+  "title": "A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning",
+  "topics": [
+    "Intracranial Aneurysms: Treatment and Complications",
+    "Cerebrovascular and Carotid Artery Diseases",
+    "Vascular anomalies and interventions"
+  ],
+  "type": "review",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "8",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
+  "pdf_url": null,
+  "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8034",
+  "license_url": null,
+  "license_label": null,
+  "references": [
+    {
+      "text": "Andrea C. Tricco, Erin Lillie, Wasifa Zarin, Kelly Kathleen O’Brien, Heather L. Colquhoun, Danielle Elaine Levac, et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine.",
+      "doi": "10.7326/m18-0850",
+      "source": "openalex"
+    },
+    {
+      "text": "M J Krabbe-Hartkamp, Jeroen van der Grond, Frank‐Erik de Leeuw, Jan Cees de Groot, Ale Algra, Berend Hillen, et al. (1998). Circle of Willis: morphologic variation on three-dimensional time-of-flight MR angiograms.. Radiology.",
+      "doi": "10.1148/radiology.207.1.9530305",
+      "source": "openalex"
+    },
+    {
+      "text": "Kalula Kayembe, M Sasahara, Fumitada Hazama (1984). Cerebral aneurysms and variations in the circle of Willis.. Stroke.",
+      "doi": "10.1161/01.str.15.5.846",
+      "source": "openalex"
+    },
+    {
+      "text": "Gino Maguida, Ashfaq M Shuaib (2023). Collateral Circulation in Ischemic Stroke: An Updated Review. Journal of Stroke.",
+      "doi": "10.5853/jos.2022.02936",
+      "source": "openalex"
+    },
+    {
+      "text": "Simon J. Dimmick, Kenneth Charles Faulder (2009). Normal Variants of the Cerebral Circulation at Multidetector CT Angiography. Radiographics.",
+      "doi": "10.1148/rg.294085730",
+      "source": "openalex"
+    },
+    {
+      "text": "Alexander M. McKinney, Christopher S. Palmer, Charles L. Truwit, Ayşe Tuba Karagülle, Mehmet Tekşam (2007). Detection of Aneurysms by 64-Section Multidetector CT Angiography in Patients Acutely Suspected of Having an Intracranial Aneurysm and Comparison with Digital Subtraction and 3D Rotational Angiography. American Journal of Neuroradiology.",
+      "doi": "10.3174/ajnr.a0848",
+      "source": "openalex"
+    },
+    {
+      "text": "Showkathali Iqbal (2013). A Comprehensive Study of the Anatomical Variations of the Circle of Willis in Adult Human Brains. JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH.",
+      "doi": "10.7860/jcdr/2013/6580.3563",
+      "source": "openalex"
+    },
+    {
+      "text": "Joshua D. Jones, Pedro Castanho, Peter J. Bazira, Katherine A. Sanders (2020). Anatomical variations of the circle of Willis and their prevalence, with a focus on the posterior communicating artery: A literature review and meta‐analysis. Clinical Anatomy.",
+      "doi": "10.1002/ca.23662",
+      "source": "openalex"
+    },
+    {
+      "text": "Hideshige Tanaka, N Fujita, Takuya Enoki, K Matsumoto, Y Watanabe, Kenya Murase, et al. (2006). Relationship between variations in the circle of Willis and flow rates in internal carotid and basilar arteries determined by means of magnetic resonance imaging with semiautomated lumen segmentation: reference data from 125 healthy volunteers.. PubMed Central.",
+      "doi": null,
+      "source": "openalex"
+    },
+    {
+      "text": "Qi Li, Jialun Li, Fajin Lv, Kewei Li, Tianyou Luo, Peng Xie (2011). A multidetector CT angiography study of variations in the circle of Willis in a Chinese population. Journal of Clinical Neuroscience.",
+      "doi": "10.1016/j.jocn.2010.07.137",
+      "source": "openalex"
+    },
+    {
+      "text": "Virginija Gaigalaitė, Augenijus Vilimas, Jūratė Dementavičienė, Sonata Varvuolyte, Inga Slautaitė (2026). Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA. Frontiers in Neurology.",
+      "doi": "10.3389/fneur.2026.1752669",
+      "source": "openalex"
+    },
+    {
+      "text": "Marc A. Lazzaro, Bichun Ouyang, Michael Chen (2011). The role of circle of Willis anomalies in cerebral aneurysm rupture. Journal of NeuroInterventional Surgery.",
+      "doi": "10.1136/jnis.2010.004358",
+      "source": "openalex"
+    },
+    {
+      "text": "Sandhya Arvind Gunnal, M. S. Farooqui, Rajendra Namdeo Wabale (2014). Anatomical Variations of the Circulus Arteriosus in Cadaveric Human Brains. Neurology Research International.",
+      "doi": "10.1155/2014/687281",
+      "source": "openalex"
+    },
+    {
+      "text": "Phebe J. Groenheide, Iris N. Vos, Mark K. Bakker, Robin Bülow, Irene C. van der Schaaf, Ynte Marije Ruigrok (2026). Anatomic Variations of the Circle of Willis and Their Association with Intracranial Aneurysm Presence and Location. American Journal of Neuroradiology.",
+      "doi": "10.3174/ajnr.a9428",
+      "source": "openalex"
+    },
+    {
+      "text": "K. Ranil D. de Silva, Rukmal Silva, W. S. L. Gunasekera, RW Jayesekera (2009). Prevalence of typical circle of Willis and the variation in the anterior communicating artery: A study of a Sri Lankan population. Annals of Indian Academy of Neurology.",
+      "doi": "10.4103/0972-2327.56314",
+      "source": "openalex"
+    },
+    {
+      "text": "K. Ranil D. de Silva, Rukmal Silva, Dhammika Amaratunga, W. S. L. Gunasekera, RW Jayesekera (2011). Types of the cerebral arterial circle (circle of Willis) in a Sri Lankan Population. BMC Neurology.",
+      "doi": "10.1186/1471-2377-11-5",
+      "source": "openalex"
+    },
+    {
+      "text": "Yu-Ming Chuang, Lung Chan, Yen-Jun Lai, Kuei‐Hong Kuo, Yih-Hwa Chiou, Lih-Wen Huang, et al. (2012). Configuration of the Circle of Willis is associated with less symptomatic intracerebral hemorrhage in ischemic stroke patients treated with intravenous thrombolysis. Journal of Critical Care.",
+      "doi": "10.1016/j.jcrc.2012.08.018",
+      "source": "openalex"
+    },
+    {
+      "text": "Hashime Meketa Negatie, Molla Asnake Kebede, Alemayehu Dagne Abate, Solyana Haileselassie Admassie, Adugnaw Bogale Worku, Hanan Tofiek Ahmed, et al. (2025). Association of circle of willis variants with stroke and aneurysm: insights from a tertiary hospital in Ethiopia. BMC Neurology.",
+      "doi": "10.1186/s12883-025-04082-y",
+      "source": "openalex"
+    },
+    {
+      "text": "Bruno Coulier (2018). Duplication of the Posterior Cerebral Artery (PCA) or “True Fetal PCA”: An Extremely Rare Variant. Journal of the Belgian Society of Radiology.",
+      "doi": "10.5334/jbsr.1502",
+      "source": "openalex"
+    },
+    {
+      "text": "Mohammad Wasay, Safia Awan, Naila Shahbaz, Sara A. Khan, Khalid Sher, Abdul Malik, et al. (2023). Neurological disorders and disability in Pakistan: A cross-sectional multicenter study. Journal of the Neurological Sciences.",
+      "doi": "10.1016/j.jns.2023.120754",
+      "source": "openalex"
+    },
+    {
+      "text": "Jer‐Shen Chen, Jih-Hsin Huang, Kuan‐Ming Chiu, Chih-Yao Chiang (2022). Extent of Left Ventricular Mass Regression and Impact of Global Left Ventricular Afterload on Cardiac Events and Mortality after Aortic Valve Replacement. Journal of Clinical Medicine.",
+      "doi": "10.3390/jcm11247482",
+      "source": "openalex"
+    },
+    {
+      "text": "Futoshi Eto, Takeshi Yoshimoto, Shuhei Okazaki, Kunihiro Nishimura, Shiori Ogura, Eriko Yamaguchi, et al. (2021). RNF213 p.R4810K (c.14429G > A) Variant Determines Anatomical Variations of the Circle of Willis in Cerebrovascular Disease. Frontiers in Aging Neuroscience.",
+      "doi": "10.3389/fnagi.2021.681743",
+      "source": "openalex"
+    },
+    {
+      "text": "Alaattin Yurt, Kubilay Uçar, Füsun Demirçivi Özer, İsmail Oran, Nuri M Arda (2008). A Rare Embryologic Variation: Anterior Communicating Artery Aneurysm Associated with Carotid–-Anterior Cerebral Artery Anastomosis or Infraoptic Course of the Anterior Cerebral Artery. Clinical Medicine: Case Reports.",
+      "doi": "10.4137/ccrep.s918",
+      "source": "openalex"
+    },
+    {
+      "text": "Mehmet Karahan, Sınan Sabit Kocabeyoğlu, Ümit Kervan, Doğan Emre Sert, Emre Aygün, Muharrem Tola, et al. (2020). Effects of continuous‐flow left ventricular assist devices on cerebral hemodynamics. Artificial Organs.",
+      "doi": "10.1111/aor.13616",
+      "source": "openalex"
+    },
+    {
+      "text": "Aisha Hassan Brohi, Kevin Joseph Jerome Borges, Gulraiz Hikmat Yar, Syed Nudrat Nawaid Shah, Nuzhat Hassan (2018). Configuration of Circle of Willis and Its Clinical Significance. Journal of Bahria University Medical and Dental College.",
+      "doi": "10.51985/jbumdc2018078",
+      "source": "openalex"
+    },
+    {
+      "text": "Tara Tritsch, Mohammadali M. Shoja, Andrew Schleffer, Richard Shane Tubbs (2024). Examining Atherosclerosis Patterns in the Circle of Willis: A Case Study of Duplicated Anterior Communicating Artery. Cureus.",
+      "doi": "10.7759/cureus.53321",
+      "source": "openalex"
+    },
+    {
+      "text": "Osamu Sasaki, Noriaki Hattori, Hajime Nakahama, Noriko Inoue, Satoko Nakamura, Takashi Inenaga, et al. (2006). Positive correlations between cerebral choline and renal dysfunction in chronic renal failure. Neuroradiology.",
+      "doi": "10.1007/s00234-006-0104-1",
+      "source": "openalex"
+    }
+  ],
+  "citations": {
+    "apa": "Amelia, V. H., Mubarak, M. H., & Akhmad, S. A. (2026). A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning. International Journal of Medical Science and Clinical Research, 8(3), 80–88. https://doi.org/10.66856/ijmscr.2026.8.3.8034",
+    "vancouver": "Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning. International Journal of Medical Science and Clinical Research. 2026;8(3):80-88. doi:10.66856/ijmscr.2026.8.3.8034",
+    "mla": "Amelia, Vica Hilda, et al. “A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning.” International Journal of Medical Science and Clinical Research, vol. 8, no. 3, 2026, pp. 80–88. https://doi.org/10.66856/ijmscr.2026.8.3.8034.",
+    "harvard": "Amelia, V.H., Mubarak, M.H. and Akhmad, S.A. (2026) ‘A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning’, International Journal of Medical Science and Clinical Research, 8(3), pp. 80–88. doi:10.66856/ijmscr.2026.8.3.8034.",
+    "bibtex": "@article{Amelia2026a,\n  title = {{A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning}},\n  author = {Amelia, Vica Hilda and Mubarak, Muhammad Hamza and Akhmad, Syaefudin Ali},\n  journal = {International Journal of Medical Science and Clinical Research},\n  year = {2026},\n  volume = {8},\n  number = {3},\n  pages = {80--88},\n  doi = {10.66856/ijmscr.2026.8.3.8034},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/},\n  issn = {2664-7753, 2664-7761},\n  publisher = {Royal Publications},\n  abstract = {Background: The Circle of Willis (CoW) is the principal collateral arterial network at the base of the brain, yet fewer than half of individuals exhibit its textbook complete configuration. Anatomical variation of the CoW has been repeatedly implicated in cerebrovascular risk, stroke topography, and intracranial aneurysm formation, but the evidence remains scattered across heterogeneous case studies and primary research designs. Methods: This scoping review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) framework. PubMed, Google Scholar, Taylor \\& Francis Online, Scopus, and ScienceDirect were searched for English-language case studies and primary research articles published between 2000 and 2026. Screening and eligibility assessment were conducted in duplicate against predefined inclusion and exclusion criteria. Results: Forty-eight primary studies met inclusion criteria, comprising cadaveric dissections, magnetic resonance and computed tomography angiography cohorts, case-control investigations, and individual case reports. Pooled findings indicate that CoW variation occurs in approximately 50–70\\% of individuals, with posterior communicating artery hypoplasia/aplasia and anterior communicating artery anomalies being the most frequent configurations. Incomplete configurations were consistently associated with larger infarct volumes, altered stroke topography, and increased odds of anterior communicating and posterior communicating artery aneurysms. Conclusion: CoW anatomical variation is common, clinically consequential, and population-dependent. Standardized preoperative angiographic characterization of the CoW is recommended to guide cerebrovascular risk stratification, stroke management, and neurosurgical or endovascular planning.},\n  keywords = {circle of Willis, anatomical variation, cerebrovascular risk, stroke topography, intracranial aneurysm, posterior communicating artery hypoplasia, collateral circulation, infarct size, neurosurgical planning}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Amelia, Vica Hilda\nAU  - Mubarak, Muhammad Hamza\nAU  - Akhmad, Syaefudin Ali\nTI  - A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning\nJO  - International Journal of Medical Science and Clinical Research\nPY  - 2026\nDA  - 2026/01/01\nVL  - 8\nIS  - 3\nSP  - 80\nEP  - 88\nDO  - 10.66856/ijmscr.2026.8.3.8034\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/\nPB  - Royal Publications\nAB  - Background: The Circle of Willis (CoW) is the principal collateral arterial network at the base of the brain, yet fewer than half of individuals exhibit its textbook complete configuration. Anatomical variation of the CoW has been repeatedly implicated in cerebrovascular risk, stroke topography, and intracranial aneurysm formation, but the evidence remains scattered across heterogeneous case studies and primary research designs. Methods: This scoping review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) framework. PubMed, Google Scholar, Taylor & Francis Online, Scopus, and ScienceDirect were searched for English-language case studies and primary research articles published between 2000 and 2026. Screening and eligibility assessment were conducted in duplicate against predefined inclusion and exclusion criteria. Results: Forty-eight primary studies met inclusion criteria, comprising cadaveric dissections, magnetic resonance and computed tomography angiography cohorts, case-control investigations, and individual case reports. Pooled findings indicate that CoW variation occurs in approximately 50–70% of individuals, with posterior communicating artery hypoplasia/aplasia and anterior communicating artery anomalies being the most frequent configurations. Incomplete configurations were consistently associated with larger infarct volumes, altered stroke topography, and increased odds of anterior communicating and posterior communicating artery aneurysms. Conclusion: CoW anatomical variation is common, clinically consequential, and population-dependent. Standardized preoperative angiographic characterization of the CoW is recommended to guide cerebrovascular risk stratification, stroke management, and neurosurgical or endovascular planning.\nLA  - en\nSN  - 2664-7753\nSN  - 2664-7761\nKW  - circle of Willis\nKW  - anatomical variation\nKW  - cerebrovascular risk\nKW  - stroke topography\nKW  - intracranial aneurysm\nKW  - posterior communicating artery hypoplasia\nKW  - collateral circulation\nKW  - infarct size\nKW  - neurosurgical planning\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/index.md"
+}

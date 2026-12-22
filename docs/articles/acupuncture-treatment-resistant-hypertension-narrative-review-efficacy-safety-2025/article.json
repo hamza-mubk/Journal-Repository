@@ -1,0 +1,545 @@
+{
+  "abstract": "Resistant hypertension (RH) is a critical concern due to persistent uncontrolled blood pressure despite multiple medications, and its association with severe cardiovascular and renal complications. This narrative review aims to critically analyze existing research on acupuncture as an adjunctive treatment for RH, synthesizing evidence on its mechanisms and effects on clinical outcomes like blood pressure control and quality of life. A literature search was conducted from April to May 2025 across Google Scholar, PubMed, and ScienceDirect, using variations of keywords combination: resistant hypertension, acupuncture, electro-acupuncture, management, antihypertension, blood pressure. We found there is limited evidence for acupuncture application for RH management, even application for hypertension has been widely studied. Acupuncture is safety for hypertension management and has limited adverse event. In conclusion, acupuncture is a promising, generally safe complementary treatment for resistant hypertension, offering benefits beyond blood pressure reduction and improving quality of life, particularly for patients facing medication challenges. However, further rigorous, standardized research is needed to fully establish its role alongside conventional therapies.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Pratama",
+      "given": "Yanasta Yudo",
+      "institutions": [
+        {
+          "name": "Yogyakarta State University",
+          "ror": "https://ror.org/05fryw881"
+        }
+      ],
+      "name": "Yanasta Yudo Pratama",
+      "openalex_id": "A5027904771",
+      "orcid": "0000-0002-5933-0042",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Amelia",
+      "given": "Vica Hilda",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Adnan",
+      "given": "Muhammad Luthfi",
+      "institutions": [],
+      "name": "Muhammad Luthfi Adnan",
+      "openalex_id": null,
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 2,
+  "doi": "10.47650/pjphsr.v5i3.2004",
+  "field": "Medicine",
+  "first_page": "392",
+  "fulltext_words": 4213,
+  "is_oa": true,
+  "issn": [
+    "2777-1296"
+  ],
+  "issn_l": "2777-1296",
+  "issue": "3",
+  "journal": "Pancasakti Journal Of Public Health Science And Research",
+  "journal_openalex_id": "S4210190886",
+  "keywords": [
+    "acupuncture",
+    "resistant hypertension",
+    "electroacupuncture",
+    "adjunctive therapy",
+    "blood pressure control",
+    "quality of life",
+    "treatment safety",
+    "adverse events",
+    "complementary therapy"
+  ],
+  "landing_page_url": "https://doi.org/10.47650/pjphsr.v5i3.2004",
+  "language": "en",
+  "last_page": "401",
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "oa_status": "diamond",
+  "openalex_id": "W4415149948",
+  "pdf_bytes": 265263,
+  "pdf_mirrored": true,
+  "publication_date": "2025-09-26",
+  "publisher": "Universitas Pancasakti Makassar",
+  "publisher_pdf_url": "https://journal.unpacti.ac.id/index.php/pjphsr/article/download/2004/1171",
+  "referenced_works": [
+    "W1993304394",
+    "W2020678650",
+    "W2049241688",
+    "W2896865390",
+    "W3163297007",
+    "W3213725597",
+    "W4200275282",
+    "W4210392666",
+    "W4210551171",
+    "W4221006349",
+    "W4306803580",
+    "W4308722349",
+    "W4311858759",
+    "W4311903998",
+    "W4363650488",
+    "W4366332036",
+    "W4377565279",
+    "W4387211148",
+    "W4396605340",
+    "W4397008804",
+    "W4401362436",
+    "W4402692883",
+    "W4403793329",
+    "W4404337393",
+    "W4408167420",
+    "W4409068908"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Robert M. Carey",
+        "David A. Calhoun",
+        "George L. Bakris",
+        "Robert D. Brook",
+        "Stacie L. Daugherty",
+        "Cheryl Dennison Himmelfarb",
+        "et al."
+      ],
+      "doi": "10.1161/hyp.0000000000000084",
+      "journal": "Hypertension",
+      "openalex_id": "W2896865390",
+      "title": "Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement From the American Heart Association",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Ningcen Li",
+        "Yi Guo",
+        "Yinan Gong",
+        "Yue Zhang",
+        "Wen Fan",
+        "Kaifang Yao",
+        "et al."
+      ],
+      "doi": "10.2147/jir.s341581",
+      "journal": "Journal of Inflammation Research",
+      "openalex_id": "W4200275282",
+      "title": "The Anti-Inflammatory Actions and Mechanisms of Acupuncture from Acupoint to Target Organs via Neuro-Immune Regulation",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Yanwei Li",
+        "Wei Li",
+        "Songtao Wang",
+        "Yinan Gong",
+        "Baomin Dou",
+        "Zhongxi Lyu",
+        "et al."
+      ],
+      "doi": "10.3389/fnins.2022.1038945",
+      "journal": "Frontiers in Neuroscience",
+      "openalex_id": "W4311858759",
+      "title": "The autonomic nervous system: A potential link to the efficacy of acupuncture",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Liang Yunshan",
+        "Chengli Xu",
+        "Peiming Zhang",
+        "Quan Haocheng",
+        "Liang Xudong",
+        "Liming Lu"
+      ],
+      "doi": "10.1186/s12938-025-01357-w",
+      "journal": "BioMedical Engineering OnLine",
+      "openalex_id": "W4408167420",
+      "title": "Integrative research on the mechanisms of acupuncture mechanics and interdisciplinary innovation",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Chengqiang Zheng",
+        "Tianxiu Zhou"
+      ],
+      "doi": "10.2147/jpr.s351320",
+      "journal": "Journal of Pain Research",
+      "openalex_id": "W4210551171",
+      "title": "Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function, Stiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Meng Xu",
+        "Chaoqun Yang",
+        "Tao Nian",
+        "Chen Tian",
+        "Liying Zhou",
+        "Yanan Wu",
+        "et al."
+      ],
+      "doi": "10.1186/s13020-023-00743-7",
+      "journal": "Chinese Medicine",
+      "openalex_id": "W4363650488",
+      "title": "Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Chien-Chen Huang",
+        "Kotha Peddanna",
+        "Cheng‐Hao Tu",
+        "Mingcheng Huang",
+        "Yi‐Hung Chen",
+        "Jaung‐Geng Lin"
+      ],
+      "doi": "10.1142/s0192415x24500617",
+      "journal": "The American Journal of Chinese Medicine",
+      "openalex_id": "W4403793329",
+      "title": "Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Julia A. Shanks",
+        "Rohit Ramchandra"
+      ],
+      "doi": "10.3390/ijms222212305",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3213725597",
+      "title": "Angiotensin II and the Cardiac Parasympathetic Nervous System in Hypertension",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Luísa Campos Caldeira Brant",
+        "Luiz Guilherme Passaglia",
+        "Marcelo Martins Pinto Filho",
+        "Fábio Morato de Castilho",
+        "Antônio Luiz Pinho Ribeiro",
+        "Bruno Ramos Nascimento"
+      ],
+      "doi": "10.1007/s11906-022-01173-w",
+      "journal": "Current Hypertension Reports",
+      "openalex_id": "W4210392666",
+      "title": "The Burden of Resistant Hypertension Across the World",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Szilárd Hamvas",
+        "Péter Jenő Hegyi",
+        "Sz. Kiss",
+        "S Lohner",
+        "Daniel McQueen",
+        "Havasi Monika"
+      ],
+      "doi": "10.1016/j.ctim.2022.102905",
+      "journal": "Complementary Therapies in Medicine",
+      "openalex_id": "W4311903998",
+      "title": "Acupuncture increases parasympathetic tone, modulating HRV − Systematic review and meta-analysis",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Xiang Zhou",
+        "Jie Zhou",
+        "Fan Zhang",
+        "Qi Shu",
+        "Yan Wu",
+        "Hui-min Chang",
+        "et al."
+      ],
+      "doi": "10.1016/j.heliyon.2024.e38197",
+      "journal": "Heliyon",
+      "openalex_id": "W4402692883",
+      "title": "Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular diseases: Hypothalamus and autonomic nervous system",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Peng Li",
+        "Stephanie C. Tjen‐A‐Looi",
+        "Zhi‐Ling Guo",
+        "John C. Longhurst"
+      ],
+      "doi": "10.1016/j.autneu.2010.05.006",
+      "journal": "Autonomic Neuroscience",
+      "openalex_id": "W2020678650",
+      "title": "An arcuate-ventrolateral periaqueductal gray reciprocal circuit participates in electroacupuncture cardiovascular inhibition",
+      "year": 2010
+    },
+    {
+      "authors": [
+        "Oluwaremilekun Zeth Tolu-Akinnawo",
+        "David N Ray",
+        "Tiwalade Awosanya",
+        "Chike Magnus Nzerue",
+        "Henry T. Okafor"
+      ],
+      "doi": "10.7759/cureus.66304",
+      "journal": "Cureus",
+      "openalex_id": "W4401362436",
+      "title": "Hypertension and Device-Based Therapies for Resistant Hypertension: An Up-to-Date Review",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Maoxia Fan",
+        "Guohua Dai",
+        "Runmin Li",
+        "Xiaoqi Wu"
+      ],
+      "doi": "10.1155/2023/2722727",
+      "journal": "Cardiovascular Therapeutics",
+      "openalex_id": "W4366332036",
+      "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Tae‐Hun Kim",
+        "Myeong Soo Lee",
+        "Stephen Birch",
+        "Terje Alræk",
+        "Arne Johan Norheim",
+        "Jung Won Kang"
+      ],
+      "doi": "10.1016/j.heliyon.2023.e20577",
+      "journal": "Heliyon",
+      "openalex_id": "W4387211148",
+      "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Annalisa Biffi",
+        "Fosca Quarti‐Trevano",
+        "Jennifer Vanoli",
+        "Raffaella Dell’Oro",
+        "Giovanni Corrao",
+        "Giuseppe Mancia",
+        "et al."
+      ],
+      "doi": "10.1038/s41440-024-01704-9",
+      "journal": "Hypertension Research",
+      "openalex_id": "W4397008804",
+      "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Filip Jacobsson",
+        "Anders Himmelmänn",
+        "Anders Bergbrant",
+        "Anne-Marie Svensson",
+        "Clas Mannheimer"
+      ],
+      "doi": "10.1038/sj.jhh.1001112",
+      "journal": "Journal of Human Hypertension",
+      "openalex_id": "W1993304394",
+      "title": "The effect of transcutaneous electric nerve stimulation in patients with therapy-resistant hypertension",
+      "year": 2000
+    },
+    {
+      "authors": [
+        "Huiling Zhang",
+        "Zheyuan Xia",
+        "Yong‐Jun Liu",
+        "Shuang Yu",
+        "Hui Shuang Shi",
+        "Yahui Meng",
+        "et al."
+      ],
+      "doi": "10.1111/opn.12613",
+      "journal": "International Journal of Older People Nursing",
+      "openalex_id": "W4396605340",
+      "title": "Intervention of hypertension by acupuncture‐related therapies: A network meta‐analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Jonas Silverdal",
+        "Georgios Mourtzinis",
+        "Elisabet Stener‐Victorin",
+        "Clas Mannheimer",
+        "Karin Manhem"
+      ],
+      "doi": "10.3109/08037051.2012.680737",
+      "journal": "Blood Pressure",
+      "openalex_id": "W2049241688",
+      "title": "Antihypertensive effect of low-frequency transcutaneous electrical nerve stimulation (TENS) in comparison with drug treatment",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Kuei‐Yu Huang",
+        "Ching-Hao Chang",
+        "Kai‐Chiang Yu",
+        "Chung-Hua Hsu"
+      ],
+      "doi": "10.1097/md.0000000000029077",
+      "journal": "Medicine",
+      "openalex_id": "W4221006349",
+      "title": "Assessment of quality of life and activities of daily living among elderly patients with hypertension and impaired physical mobility in home health care by antihypertensive drugs plus acupuncture: A CONSORT-compliant, randomized controlled trial",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Xinyin Liu",
+        "Xiaoran Wang",
+        "Hongzhen Ma",
+        "Wen Zhang"
+      ],
+      "doi": "10.3389/fneph.2022.1006506",
+      "journal": "Frontiers in Nephrology",
+      "openalex_id": "W4308722349",
+      "title": "Mechanisms underlying acupuncture therapy in chronic kidney disease: A narrative overview of preclinical studies and clinical trials",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Tawfeek Tawfeek Mahmoud Emara",
+        "Zeinab Mohammed Helmy",
+        "Ahmed Abdelatief",
+        "El-Sayed Essam El-Sayed Felaya"
+      ],
+      "doi": "10.5114/areh.2025.149192",
+      "journal": "Advances in Rehabilitation",
+      "openalex_id": "W4409068908",
+      "title": "Effect of electroacupuncture on blood pressure and quality of life in patients with primary hypertension: a randomised controlled trial",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Luiz Tadeu Giollo-Júnior",
+        "Luciana Neves Cosenso‐Martin",
+        "Valquíria da Silva Lopes",
+        "Manoel Paz Landim",
+        "Letícia Aparecida Barufi Fernandes",
+        "Kleber Aparecido de Oliveira",
+        "et al."
+      ],
+      "doi": "10.2147/vhrm.s408082",
+      "journal": "Vascular Health and Risk Management",
+      "openalex_id": "W4377565279",
+      "title": "The Effect of Transcutaneous Electrical Nerve Stimulation in Peripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case Report",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Lorenzo V. Arvanitis",
+        "Christian Mewaldt",
+        "Anna Katherine Krawisz",
+        "Eric Alexander Secemsky"
+      ],
+      "doi": "10.1007/s11936-024-01062-2",
+      "journal": "Current Treatment Options in Cardiovascular Medicine",
+      "openalex_id": "W4404337393",
+      "title": "Approach to Resistant Hypertension: A Review of Recent Pharmacological Advances",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Clare Foley",
+        "Gerhard Litscher"
+      ],
+      "doi": "10.1089/acu.2022.0050",
+      "journal": "Medical Acupuncture",
+      "openalex_id": "W4306803580",
+      "title": "A Biophysical Model for Cardiovascular Effects of Acupuncture—Underlying Mechanisms Based on First Principles",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Sihan Wang",
+        "Jiatuo Xu",
+        "Xiaojuan Hu",
+        "Ji Cui"
+      ],
+      "doi": "10.1097/md.0000000000026412",
+      "journal": "Medicine",
+      "openalex_id": "W3163297007",
+      "title": "Acupuncture combined with western medicine for the treatment of hypertension: A protocol for an updated systematic review and meta-analysis",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.2147/ijgm.s387490",
+      "source": "pdf",
+      "text": "Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490 Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety Yanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401 diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10."
+    },
+    {
+      "doi": "10.1093/ckj/sfad251",
+      "source": "pdf",
+      "text": "Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251 Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety"
+    }
+  ],
+  "related_works": [
+    "W2799437210",
+    "W1662570506",
+    "W2206545049",
+    "W2905496720",
+    "W7161968776",
+    "W2107409897",
+    "W2372143590",
+    "W1992751298",
+    "W2350611240",
+    "W2920980353"
+  ],
+  "subfield": "Complementary and alternative medicine",
+  "title": "Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety",
+  "topics": [
+    "Acupuncture Treatment Research Studies",
+    "Blood Pressure and Hypertension Studies",
+    "Traditional Chinese Medicine Studies"
+  ],
+  "type": "review",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "5",
+  "year": 2025,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025.pdf",
+  "doi_url": "https://doi.org/10.47650/pjphsr.v5i3.2004",
+  "license_label": "CC BY-NC-SA",
+  "citations": {
+    "apa": "Pratama, Y. Y., Amelia, V. H., Mubarak, M. H., & Adnan, M. L. (2025). Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety. Pancasakti Journal Of Public Health Science And Research, 5(3), 392–401. https://doi.org/10.47650/pjphsr.v5i3.2004",
+    "vancouver": "Pratama YY, Amelia VH, Mubarak MH, Adnan ML. Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety. Pancasakti Journal Of Public Health Science And Research. 2025;5(3):392-401. doi:10.47650/pjphsr.v5i3.2004",
+    "mla": "Pratama, Yanasta Yudo, et al. “Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety.” Pancasakti Journal Of Public Health Science And Research, vol. 5, no. 3, 2025, pp. 392–401. https://doi.org/10.47650/pjphsr.v5i3.2004.",
+    "harvard": "Pratama, Y.Y., Amelia, V.H., Mubarak, M.H. and Adnan, M.L. (2025) ‘Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety’, Pancasakti Journal Of Public Health Science And Research, 5(3), pp. 392–401. doi:10.47650/pjphsr.v5i3.2004.",
+    "bibtex": "@article{Pratama2025acupuncture,\n  title = {{Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety}},\n  author = {Pratama, Yanasta Yudo and Amelia, Vica Hilda and Mubarak, Muhammad Hamza and Adnan, Muhammad Luthfi},\n  journal = {Pancasakti Journal Of Public Health Science And Research},\n  year = {2025},\n  volume = {5},\n  number = {3},\n  pages = {392--401},\n  doi = {10.47650/pjphsr.v5i3.2004},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/},\n  issn = {2777-1296},\n  publisher = {Universitas Pancasakti Makassar},\n  abstract = {Resistant hypertension (RH) is a critical concern due to persistent uncontrolled blood pressure despite multiple medications, and its association with severe cardiovascular and renal complications. This narrative review aims to critically analyze existing research on acupuncture as an adjunctive treatment for RH, synthesizing evidence on its mechanisms and effects on clinical outcomes like blood pressure control and quality of life. A literature search was conducted from April to May 2025 across Google Scholar, PubMed, and ScienceDirect, using variations of keywords combination: resistant hypertension, acupuncture, electro-acupuncture, management, antihypertension, blood pressure. We found there is limited evidence for acupuncture application for RH management, even application for hypertension has been widely studied. Acupuncture is safety for hypertension management and has limited adverse event. In conclusion, acupuncture is a promising, generally safe complementary treatment for resistant hypertension, offering benefits beyond blood pressure reduction and improving quality of life, particularly for patients facing medication challenges. However, further rigorous, standardized research is needed to fully establish its role alongside conventional therapies.},\n  keywords = {acupuncture, resistant hypertension, electroacupuncture, adjunctive therapy, blood pressure control, quality of life, treatment safety, adverse events, complementary therapy}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Pratama, Yanasta Yudo\nAU  - Amelia, Vica Hilda\nAU  - Mubarak, Muhammad Hamza\nAU  - Adnan, Muhammad Luthfi\nTI  - Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\nJO  - Pancasakti Journal Of Public Health Science And Research\nPY  - 2025\nDA  - 2025/09/26\nVL  - 5\nIS  - 3\nSP  - 392\nEP  - 401\nDO  - 10.47650/pjphsr.v5i3.2004\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/\nPB  - Universitas Pancasakti Makassar\nAB  - Resistant hypertension (RH) is a critical concern due to persistent uncontrolled blood pressure despite multiple medications, and its association with severe cardiovascular and renal complications. This narrative review aims to critically analyze existing research on acupuncture as an adjunctive treatment for RH, synthesizing evidence on its mechanisms and effects on clinical outcomes like blood pressure control and quality of life. A literature search was conducted from April to May 2025 across Google Scholar, PubMed, and ScienceDirect, using variations of keywords combination: resistant hypertension, acupuncture, electro-acupuncture, management, antihypertension, blood pressure. We found there is limited evidence for acupuncture application for RH management, even application for hypertension has been widely studied. Acupuncture is safety for hypertension management and has limited adverse event. In conclusion, acupuncture is a promising, generally safe complementary treatment for resistant hypertension, offering benefits beyond blood pressure reduction and improving quality of life, particularly for patients facing medication challenges. However, further rigorous, standardized research is needed to fully establish its role alongside conventional therapies.\nLA  - en\nSN  - 2777-1296\nKW  - acupuncture\nKW  - resistant hypertension\nKW  - electroacupuncture\nKW  - adjunctive therapy\nKW  - blood pressure control\nKW  - quality of life\nKW  - treatment safety\nKW  - adverse events\nKW  - complementary therapy\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/index.md",
+  "fulltext": "Pancasakti Journal of Public Health Science and Research\nVol. 5, No. 3 September 2025: Page. 392–401\nDoi: 10.47650/pjphsr.v5i3.2004\nISSN (Online): 2777-1296\nOJS: http://journal.unpacti.ac.id/index.php/pjphsr\n\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative\nReview of Efficacy and Safety\nYanasta Yudo Pratama1*, Vica Hilda Amelia2, Muhammad Hamza Mubarak2, Muhammad\nLuthfi Adnan3\n1 Universitas Negeri Yogyakarta, Yogyakarta, Indonesia\n2 Universitas Islam Indonesia, Yogyakarta, Indonesia\n3 Nusa Medika Clinic, Indonesia\n*Correspondence Address: yanastayudopratama@uny.ac.id\n\nArticle Info\nArticle History\nReceived: Jun 23, 2025\nRevised: Aug 21, 2025\nAccepted: Sep 15, 2025\n\nKeywords:\nHypertension,\nAcupuncture,\nResistant, Efficacy,\nSafety\n\nABSTRACT\n\nResistant hypertension (RH) is a critical concern due to persistent\nuncontrolled blood pressure despite multiple medications, and its\nassociation with severe cardiovascular and renal complications. This\nnarrative review aims to critically analyze existing research on acupuncture\nas an adjunctive treatment for RH, synthesizing evidence on its mechanisms\nand effects on clinical outcomes like blood pressure control and quality of life.\nA literature search was conducted from April to May 2025 across Google\nScholar, PubMed, and ScienceDirect, using variations of keywords\ncombination: resistant hypertension, acupuncture, electro-acupuncture,\nmanagement, antihypertension, blood pressure. We found there is limited\nevidence for acupuncture application for RH management, even application\nfor hypertension has been widely studied. Acupuncture is safety for\nhypertension management and has limited adverse event. In conclusion,\nacupuncture is a promising, generally safe complementary treatment for\nresistant hypertension, offering benefits beyond blood pressure reduction\nand improving quality of life, particularly for patients facing medication\nchallenges. However, further rigorous, standardized research is needed to\nfully establish its role alongside conventional therapies.\n\nINTRODUCTION\nResistant hypertension (RH) refers to a condition where blood pressure remains\nuncontrolled despite the use of three different classes of antihypertensive drugs, one of which\nis a diuretic, or when four or more medications are required to achieve adequate control (Carey\net al., 2018). This condition is linked to a higher incidence of cardiovascular complications,\nkidney impairment, and increased mortality, making it a critical concern in clinical practice\n(Zoccali et al., 2024). As many as 10 – 20% of the hypertensive population develops RH, but the\ntrue prevalence of RH cannot be determined due to differences in standardization of the exact\ndefinition (Brant et al., 2022) Despite following multi-drug treatment protocols that include\ndiuretics, many patients fail to reach target blood pressure levels and increases the potential\nfor side effects, and low adherence level (Arvanitis et al., 2024). Consequently, conventional\n\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f393\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nstrategies frequently result in poor adherence and not achieve blood pressure target,\nprompting interest in alternative or integrative treatments.\nAcupuncture an essential modality in traditional Chinese medicine (TCM) involves\ninserting thin needles into specific body points to influence physiological processes (Yunshan\net al., 2025). While historically applied for conditions like chronic pain and sleep disturbances,\nacupuncture is now being explored for cardiovascular disease as one of complementary and\nalternative therapy (Wang et al., 2024). Early research indicates it may help regulate blood\npressure by affecting neurohormonal systems and autonomic balance (Wang et al., 2024). Due\nto its relatively low risk profile, acupuncture is increasingly considered as a supportive option\nin hypertension management (Wang et al., 2024). In recent decades, acupuncture has been\nwidely applied in Western medicine in combination with pharmacological therapy in clinical\ntrials for hypertension management, but existing research is limited to essential hypertension\nand primary hypertension, which are the most common types of hypertensions in real-world\nsettings (Wang et al., 2024, 2021).\nCurrently, more updated device-based RH management such as ultrasound renal\ndenervation (RDN) and baroreflex amplification therapy (BAT) are some of the options that\nhave been approved by the Food and Drug Administration, but there are challenges in its global\napplication due to complicated procedures and technological challenges (Tolu-Akinnawo et al.,\n2024). On the other hand, although acupuncture has been generally accepted as a\ncomplementary therapy in the management of cardiovascular disease, its application in RH\nmanagement is still limited due to the small number of studies so that its therapeutic effects are\nlittle discussed. This review aims to provide a critical analysis of existing research regarding\nthe use of acupuncture as an adjunctive treatment for resistant hypertension (Fan et al., 2023).\nBy highlighting current evidence and identifying limitations in the literature, the review also\noutlines future research priorities to help define acupuncture’s role within an integrative\napproach to managing resistant hypertension (Li et al., 2019).\n\nMETHODS\nIn this study, we performed narrative review as limited studies on acupuncture for\nresistant studies. Literature search were performed from April – May 2025 using three\nelectronic databases (Google Scholar, PubMed, ScienceDirect). Search terms included\nvariations of keywords combination: resistant hypertension, acupuncture, electroacupuncture, management, antihypertension, blood pressure. We included any human or\nanimal study which focused on resistant hypertension and performed acupuncture therapy for\nlowering blood pressure. Any available full-text published from 2000 – 2025 were included for\nthis review. Non-available full-text and study were not performed for resistant hypertension or\nhypertension were excluded for this review.\n\nRESULTS\nMechanisms Acupuncture for Lowering Blood Pressure\nAcupuncture significantly influences the autonomic nervous system, a key regulator of\ncardiovascular function (Li et al., 2022) Acupuncture at focused points LI4 and ST36 has\nsignificant effect on increases parasympathetic tone, promoting relaxation and lowering heart\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f394\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nrate, while reducing sympathetic activity to decrease stress hormones like adrenaline (Figure\n1). Targeting specific acupoints promote reestablish the equilibrium between the sympathetic\nand parasympathetic branches, which is often disrupted in resistant hypertension due to\nexcessive sympathetic activity (Foley and Litscher, 2022). Experimental evidence shows that\nacupuncture lowers sympathetic nerve discharge and reduces the release of catecholamines,\nresulting in vasodilation and decreased peripheral resistance (Li et al., 2022). At the same time,\nit enhances parasympathetic activity, slowing the heart rate and improving baroreceptor\nreflexes, which supports effective blood pressure control (Hamvas et al., 2023). These\nautonomic changes have been observed in both animal experiments and clinical settings,\nhighlighting acupuncture’s crucial role in normalizing cardiovascular regulation, especially in\nRH patients with increased sympathetic tone.\n\nFigure 1. Mechanism of Acupuncture on Blood Pressure.\nAcupuncture modulates essential pathways involved in blood pressure control,\nparticularly the renin-angiotensin-aldosterone system (RAAS) and nitric oxide (NO) synthesis,\nboth vital for maintaining vascular tone and fluid homeostasis (Liu et al., 2022). Studies suggest\nacupuncture can inhibit RAAS hyperactivity by lowering plasma renin levels, angiotensin II, and\naldosterone secretion, which helps reduce vasoconstriction and salt retention, primary factors\ncontributing to resistant hypertension (Liu et al., 2022). Concurrently, acupuncture improves\nendothelial function by increasing the production and availability of nitric oxide, a powerful\nvasodilator that enhances blood vessel flexibility and decreases vascular resistance (Liu et al.,\n2022). This combined effect of suppressing RAAS and boosting NO-mediated vasodilation\nworks synergistically to lower blood pressure, underscoring acupuncture’s complex role in\ncardiovascular regulation and its promise as a complementary approach for RH treatment.\nAcupuncture may contribute to enhancing baroreceptor sensitivity, an essential\nmechanism for short-term regulation of blood pressure that is often impaired in resistant\nhypertension (Zhou et al., 2024). Baroreceptors, located in regions such as the carotid sinus and\naortic arch, detect fluctuations in arterial pressure and trigger reflex adjustments in heart rate\nand vascular tone to maintain circulatory stability (Shanks and Ramchandra, 2021). In patients\nwith RH, diminished baroreflex responsiveness leads to persistent sympathetic activation and\nelevated blood pressure. Evidence indicates that stimulation of specific acupuncture points can\nimprove baroreflex function by influencing central autonomic pathways (Biffi et al., 2024). This\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f395\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nenhancement of baroreceptor sensitivity results in better modulation of blood pressure\nvariations, reduced sympathetic nervous system overactivity, and improved cardiovascular\nstability (Biffi et al., 2024). This mechanism is likely a key contributor to the antihypertensive\neffects observed with acupuncture, particularly in cases where autonomic dysregulation is\npresent (Biffi et al., 2024)\nAcupuncture in the Management of Resistant Hypertension\nAlthough the application of acupuncture has been recommended as an alternative in\nlowering blood pressure in hypertensive populations, the existing evidence is still inadequate\ndue to the lack of clinical trials in the RH population (Carey et al., 2018). Based our literature\nsearch, only three studies have tested the effect of acupuncture on RH with results showing\nsignificant effect on lowering blood pressure with one other study being a case report that\nfocused on the application of Transcutaneous electric nerve stimulation in subjects with RH\n(Table 1) (Giollo-Junior et al., 2023; Jacobsson et al., 2000; Li et al., 2010).\nTable 1. Type of Acupuncture Trials on Resistance Hypertension Study.\nSubject\nAuthor\nType of\n(Number of\nAcupoint\nMain result\n(Year)\nacupuncture\nparticipant)\nJacobsson Human (12\nTranscutaneous\nDorsal web between Significant reduction\net al\nsubject with electric nerve\nthe first and second of systolic blood\n(2000)\nRH)\nstimulation (TENS) metacarpal bones\npressure from 161.9 ±\nat two acupoints on and at the proximal 23.2 mmHg to 155.6 ±\nboth fore arms for\nportion of the\n19.9 mmHg and\n30 min twice daily\nbrachioradial\ndiastolic blood\nduring 4 weeks\nmuscle bilater ally\npressure from 102.4 ±\n10.9 mmHg to 99.1 ±\n11.4 mmHg in 4\nweeks\nLi et al\n(2010)\n\nRats (6\nanimals)\n\nElectroacupuncture Nei guan and Jianzhi EA reduce BP less\npoint (located 1.5–\nthan 10 mmHg in each\n2.0 and 2.5–3.0 cm\nanimal.\nabove the wrist\nbetween the\nligaments of the\nflexor carpi radialis\nand the palmaris\nlongus)\n\nGiolloJunior et al\n(2023)\n\nHuman (1\nsubject with\nRH)\n\nTranscutaneous\nelectric nerve\nstimulation (TENS)\n\nCervical-thoracic\nganglion region,\nlocated between the\nvertebral processes\nC7 and T4, three\ntimes a week for 40\nmin for a total\nperiod of 4 weeks.\n\nSignificant reductions\nof the office SBP from\n146.6 mmHg to 126.8\nmmHg and DBP from\n98.3 to 92.7 in 4\nweeks.\n\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f396\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nAlthough existing studies are of limited quality, acupuncture has potential as a\ncomplementary therapy in the management of hypertension. One study by Silverdal et al\n(2012) showed the benefits of Transcutaneous electrical nerve stimulation (TENS) at the LI4\nand LI10 acupuncture points had a blood pressure-lowering effect after four weeks of\nintervention in a population of stage 1 HT with a single anti-HT medication. However, when\ncompared to the group with CCB medication, there was no significant difference in BP reduction\n(Silverdal et al., 2012). Another RCT study by Emara et al (2025) which focused on primary HT\nsubjects with stable treatment showed the benefits of TENS as an additional therapy to reduce\nblood pressure significantly (more than 10% in SBP and 8% in SBP) compared to medication\nalone (Emara et al., 2025).\nAcupuncture Safety and Side Effects in Resistance Hypertension Treatment\nIn comparison with conventional drug therapies for resistant hypertension,\nacupuncture generally shows a better safety margin (Fan et al., 2023). Acupuncture-related\nside effects are mostly minor, localized, and temporary, including slight bruising or discomfort\nat the needle sites, with serious complications being rare when performed by trained\npractitioners (Xu et al., 2023). The most frequent side effects are usually mild and short-lived,\nsuch as minor bruising, slight pain, or discomfort where the needles are inserted, and\noccasionally minor bleeding (Xu et al., 2023). These reactions generally resolve on their own\nwithout any need for additional treatment. Severe complications are uncommon, particularly\nwhen hygienic practices and anatomical knowledge are properly followed (Huang et al., 2024).\nDue to this favorable safety profile, acupuncture is considered a viable complementary option\nfor managing resistant hypertension, especially for patients who cannot tolerate or have\ncontraindications to medication (Fan et al., 2023).\nAlthough acupuncture is mostly safe, serious adverse events can occur, albeit rarely, if\nproper hygiene or technique is neglected (Huang et al., 2024). Possible risks include infections\nat needle insertion points, often caused by the use of non-sterile needles or inadequate skin\npreparation (Kim et al., 2023). More critical complications like pneumothorax a lung collapse\ndue to accidental needle penetration of the chest cavity have been documented, mainly with\ntreatments near the thorax (Kim et al., 2023). Other infrequent complications include nerve\ndamage, excessive bleeding, or allergic reactions to needle materials (Kim et al., 2023). These\nrisks highlight the necessity for acupuncture to be performed by trained professionals who\nfollow strict safety standards (Huang et al., 2024). When applied correctly, serious side effects\nremain very uncommon, supporting acupuncture as a relatively safe adjunct therapy for\nresistant hypertension (Huang et al., 2024).\nWhile acupuncture is generally safe, specific contraindications and cautions must be\nobserved, particularly in patients with resistant hypertension. Absolute contraindications\ninclude bleeding disorders, severe thrombocytopenia, or those on anticoagulant medications\ndue to the increased risk of bleeding or hematoma at needle insertion sites (Huang et al., 2024).\nPatients with implanted electronic devices, such as pacemakers, require caution because\nelectro acupuncture might interfere with device function (Huang et al., 2024). Additionally, for\nRH patients with unstable cardiovascular status or advanced organ damage, close monitoring\nduring acupuncture sessions is crucial to prevent worsening symptoms (Huang et al., 2024). It\nis also important to evaluate for secondary hypertension causes, such as renal artery stenosis\nor pheochromocytoma, which necessitate targeted medical treatment (Zhang et al., 2024).\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f397\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nDISCUSSION\nAcupuncture is gaining recognition as a supportive therapeutic option in cases of\nhypertension that do not respond well to conventional medical treatments (Fan et al., 2023).\nBased on the principles of traditional Chinese medicine, acupuncture aims to stimulate specific\nbody points to restore homeostasis and promote natural healing mechanisms (Li et al., 2021).\nA growing body of research suggests that acupuncture can influence cardiovascular function by\ndampening sympathetic activity and enhancing parasympathetic responses—both of which are\nintegral to the regulation of blood pressure (Li et al., 2021). Moreover, it may aid in the\nmodulation of neurohormonal pathways and improve endothelial function, which together\ncontribute to better vascular tone and lower peripheral resistance (Li et al., 2021). These effects\nmay enhance the efficacy of pharmacologic therapies while potentially allowing for lower\ndosages or fewer medications (Wang et al., 2021). Given its relatively low risk of adverse effects,\nacupuncture represents a promising adjunct in managing difficult-to-control hypertension,\nincluding RH, and merits further examination through high-quality clinical research.\nBeyond its capacity to reduce blood pressure, acupuncture may also improve the quality\nof life and overall health outcomes for patients with resistant hypertension (Huang et al., 2022).\nIndividuals with hypertension often face diminished physical and mental well-being due to\nongoing symptoms, side effects from medications, and the complexity of their treatment\nregimens (Huang et al., 2022). Research has shown that acupuncture can enhance sleep quality,\nreduce stress levels, stabilize mood, and boost general vitality (Zheng and Zhou, 2022). These\nimprovements are thought to result from acupuncture’s influence on autonomic nervous\nsystem modulation and its anti-inflammatory effects, which not only help regulate physiological\nfunctions but also promote emotional and functional wellness (Li et al., 2021). Improved quality\nof life may, in turn, foster better adherence to prescribed treatments, indirectly supporting\nmore favorable clinical results (Zheng and Zhou, 2022). Although evidence regarding long-term\nendpoints such as cardiovascular events or mortality remains limited, current data indicate that\nincorporating acupuncture into RH management may offer holistic benefits that extend beyond\nmere blood pressure control.\nAlthough research on acupuncture’s effects in resistant hypertension shows\nencouraging results, several limitations restrict the broad applicability and robustness of these\nfindings. A notable issue is the small number of participants in many trials, which reduces\nstatistical reliability and increases the chance of false-negative results (Tolu-Akinnawo et al.,\n2024). Additionally, considerable differences exist among studies in acupuncture techniques,\nincluding variations in the acupoints chosen, needling methods, frequency of treatments, and\ntotal duration, making it challenging to compare outcomes and reproduce results. Because\nclinical studies of acupuncture as a treatment option for resistant hypertension are still limited,\nconducting large-scale, rigorously designed randomized controlled trials is essential. While\nexisting data are promising, they suffer from limitations such as small cohorts, insufficient\nblinding, and heterogeneous treatment protocols. Well-powered RCTs are required to precisely\nevaluate acupuncture’s efficacy, ideal dosing regimens, and long-term safety when used\nalongside standard therapies. These studies should implement uniform acupuncture\nprocedures, carefully defined patient populations, and suitable controls like sham interventions\nto minimize biases and placebo influences (Zhou et al., 2022). Incorporating objective\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f398\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nassessments, such as ambulatory blood pressure monitoring and vascular function biomarkers,\nwill further strengthen evidence quality. Generating high-grade clinical evidence through such\ntrials is critical for informing practice guidelines and potentially incorporating acupuncture\ninto routine care for resistant hypertension (Zhou et al., 2022). Future studies on acupuncture\nin resistant hypertension should aim to overcome existing research gaps and deepen insights\ninto its therapeutic mechanisms and clinical value. Longitudinal follow-ups are important to\nevaluate the durability of blood pressure control, impact on cardiovascular events, and patientcentered outcomes like quality of life. Economic evaluations may further support acupuncture’s\ninclusion in standard treatment pathways.\n\nCONCLUSION\nRH incidence still limited reported because difference understanding between\ninternational guideline. RH developed from complex pathophysiology from hormon and\nneuronal imbalance and increase CVD complication. Device-based therapy has been studied for\ntheir effectivity for RH management, including acupuncture. Acupuncture may be a useful\ncomplementary treatment for RH, influencing blood pressure regulation, autonomic balance,\nand reducing inflammation. Even acupuncture has been widely studied as complementary\ntherapy for hypertension, their application on RH management still limited.\nWhile studies show beneficial effects, there is limited studies on acupuncture as\ncomplementary therapy for RH. Lack of quality studies, non-randomization, and limited sample\nof clinical RH population contributed to limited evidence for acupuncture application in RH\nmanagement. Further studies are needed to confirm effectiveness and long-term benefits of\nacupuncture for RH management.\n\nACKNOWLEDGMENTS\nThis review would not have been completed without the valuable contributions and\nsupport from various parties. The authors would like to express their sincere appreciation to\nthe students of the Faculty of Medicine, Universitas Islam Indonesia (FK UII), who actively\nparticipated in collecting articles relevant to the topic of this report. Their dedication and\ncollaboration significantly enriched the depth and quality of the literature used. The authors\nalso extend their gratitude to the Department of Sports and Health, Faculty of Vocational\nStudies, Universitas Negeri Yogyakarta, for the academic guidance and institutional support\nprovided throughout the preparation of this report. Although no specific financial support was\nallocated for the writing of this report, the professional input and institutional encouragement\nreceived have been invaluable.\n\nREFERENCES\nArvanitis, L.V., Mewaldt, C., Krawisz, A., Secemsky, E.A., 2024. Approach to Resistant\nHypertension: A Review of Recent Pharmacological Advances. Curr. Treat. Options\nCardiovasc. Med. 27, 6. https://doi.org/10.1007/s11936-024-01062-2\nBiffi, A., Quarti-Trevano, F., Vanoli, J., Dell’Oro, R., Corrao, G., Mancia, G., Grassi, G., 2024. Effects\nof acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f399\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nuncontrolled hypertension: a systematic review and meta-analysis. Hypertens. Res. 47,\n1962–1969. https://doi.org/10.1038/s41440-024-01704-9\nBrant, L.C.C., Passaglia, L.G., Pinto-Filho, M.M., de Castilho, F.M., Ribeiro, A.L.P., Nascimento, B.R.,\n2022. The Burden of Resistant Hypertension Across the World. Curr. Hypertens. Rep. 24,\n55–66. https://doi.org/10.1007/s11906-022-01173-w\nCarey, R.M., Calhoun, D.A., Bakris, G.L., et.al, 2018. Resistant Hypertension: Detection,\nEvaluation, and Management: A Scientific Statement from the American Heart\nAssociation. Hypertension 72. https://doi.org/10.1161/HYP.0000000000000084\nEmara, T., Helmy, Z., Abdelatief, A., Essam El-Sayed Felaya, E.-S., 2025. Effect of\nelectroacupuncture on blood pressure and quality of life in patients with primary\nhypertension: a randomised controlled trial. Adv. Rehabil. 39, 1–14.\nhttps://doi.org/10.5114/areh.2025.149192\nFan, M., Dai, G., Li, R., Wu, X., 2023. Efficacy of Acupuncture in the Treatment of Essential\nHypertension: An Overview of Systematic Reviews and Meta-Analyses. Cardiovasc. Ther.\n2023, 2722727. https://doi.org/10.1155/2023/2722727\nFoley, C., Litscher, G., 2022. A Biophysical Model for Cardiovascular Effects of Acupuncture—\nUnderlying Mechanisms Based on First Principles. Med. Acupunct. 34, 353–370.\nhttps://doi.org/10.1089/acu.2022.0050\nGiollo-Junior, L.T., Cosenso-Martin, L.N., Da Silva Lopes, V., Paz Landim, M., Barufi Fernandes,\nL.A., Aparecido De Oliveira, K., Spaziani, A.O., Santos, A.P., Silva, M.A., Yugar-Toledo, J.C.,\nVilela-Martin, J.F., 2023. The Effect of Transcutaneous Electrical Nerve Stimulation in\nPeripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case\nReport.\nVasc.\nHealth\nRisk\nManag.\nVolume\n19,\n317–323.\nhttps://doi.org/10.2147/VHRM.S408082\nHamvas, Sz., Hegyi, P., Kiss, Sz., Lohner, Sz., McQueen, D., Havasi, M., 2023. Acupuncture\nincreases parasympathetic tone, modulating HRV − Systematic review and meta-analysis.\nComplement. Ther. Med. 72, 102905. https://doi.org/10.1016/j.ctim.2022.102905\nHuang, C.-C., Kotha, P., Tu, C.-H., Huang, M.-C., Chen, Y.-H., Lin, J.-G., 2024. Acupuncture: A Review\nof the Safety and Adverse Events and the Strategy of Potential Risk Prevention. Am. J. Chin.\nMed. https://doi.org/10.1142/S0192415X24500617\nHuang, K.-Y., Chang, C.-H., Yu, K.-C., Hsu, C.-H., 2022. Assessment of quality of life and activities\nof daily living among elderly patients with hypertension and impaired physical mobility\nin home health care by antihypertensive drugs plus acupuncture: A CONSORT-compliant,\nrandomized\ncontrolled\ntrial.\nMedicine\n(Baltimore)\n101,\ne29077.\nhttps://doi.org/10.1097/MD.0000000000029077\nJacobsson, F., Himmelmann, A., Bergbrant, A., Svensson, A., Mannheimer, C., 2000. The effect of\ntranscutaneous electric nerve stimulation in patients with therapy-resistant\nhypertension. J. Hum. Hypertens. 14, 795–798. https://doi.org/10.1038/sj.jhh.1001112\nKim, T.-H., Lee, M.S., Birch, S., Alræk, T., Norheim, A.J., Kang, J.W., 2023. Publication status and\nreporting quality of case reports on acupuncture-related adverse events: A systematic\nreviews of case studies. Heliyon 9. https://doi.org/10.1016/j.heliyon.2023.e20577\nLi, N., Guo, Y., Gong, Y., Zhang, Y., Fan, W., Yao, K., Chen, Zhihan, Dou, B., Lin, X., Chen, B., Chen,\nZelin, Xu, Z., Lyu, Z., 2021. The Anti-Inflammatory Actions and Mechanisms of\nAcupuncture from Acupoint to Target Organs via Neuro-Immune Regulation. J. Inflamm.\nRes.\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f400\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\nLi, P., Tjen-A-Looi, S.C., Guo, Z.-L., Longhurst, J.C., 2010. An arcuate-ventrolateral periaqueductal\ngray reciprocal circuit participates in electroacupuncture cardiovascular inhibition.\nAuton. Neurosci. 158, 13–23. https://doi.org/10.1016/j.autneu.2010.05.006\nLi, Y.-W., Li, W., Wang, S.-T., Gong, Y.-N., Dou, B.-M., Lyu, Z.-X., Ulloa, L., Wang, S.-J., Xu, Z.-F., Guo,\nY., 2022. The autonomic nervous system: A potential link to the efficacy of acupuncture.\nFront. Neurosci. 16. https://doi.org/10.3389/fnins.2022.1038945\nLiu, X., Wang, X., Ma, H., Zhang, W., 2022. Mechanisms underlying acupuncture therapy in\nchronic kidney disease: A narrative overview of preclinical studies and clinical trials.\nFront. Nephrol. 2. https://doi.org/10.3389/fneph.2022.1006506\nShanks, J., Ramchandra, R., 2021. Angiotensin II and the Cardiac Parasympathetic Nervous\nSystem\nin\nHypertension.\nInt.\nJ.\nMol.\nSci.\n22,\n12305.\nhttps://doi.org/10.3390/ijms222212305\nSilverdal, J., Mourtzinis, G., Stener-Victorin, E., Mannheimer, C., Manhem, K., 2012.\nAntihypertensive effect of low-frequency transcutaneous electrical nerve stimulation\n(TENS) in comparison with drug treatment. Blood Press. 21, 306–310.\nhttps://doi.org/10.3109/08037051.2012.680737\nTolu-Akinnawo, O., Ray, D.N., Awosanya, T., Nzerue, C., Okafor, H., 2024. Hypertension and\nDevice-Based Therapies for Resistant Hypertension: An Up-to-Date Review. Cureus.\nhttps://doi.org/10.7759/cureus.66304\nWang, S., Fang, R., Huang, L., Zhou, L., Liu, H., Cai, M., Sha’aban, A., Yu, C., Akkaif, M.A., 2024.\nAcupuncture in Traditional Chinese Medicine: A Complementary Approach for\nCardiovascular\nHealth.\nJ.\nMultidiscip.\nHealthc.\n17,\n3459–3473.\nhttps://doi.org/10.2147/JMDH.S476319\nWang, S.-H., Xu, J.-T., Hu, X.-J., Cui, J., 2021. Acupuncture combined with western medicine for\nthe treatment of hypertension: A protocol for an updated systematic review and metaanalysis.\nMedicine\n(Baltimore)\n100,\ne26412.\nhttps://doi.org/10.1097/MD.0000000000026412\nXu, M., Yang, C., Nian, T., Tian, C., Zhou, L., Wu, Y., Li, Y., Deng, X., Li, X., Yang, K., 2023. Adverse\neffects associated with acupuncture therapies: An evidence mapping from 535 systematic\nreviews. Chin. Med. 18, 38. https://doi.org/10.1186/s13020-023-00743-7\nYunshan, L., Chengli, X., Peiming, Z., Haocheng, Q., Xudong, L., Liming, L., 2025. Integrative\nresearch on the mechanisms of acupuncture mechanics and interdisciplinary innovation.\nBiomed. Eng. OnLine 24, 30. https://doi.org/10.1186/s12938-025-01357-w\nZhang, H., Xia, Z., Liu, Y., Yu, S., Shi, H., Meng, Y., Wu, X., 2024. Intervention of hypertension by\nacupuncture-related therapies: A network meta-analysis. Int. J. Older People Nurs. 19,\ne12613. https://doi.org/10.1111/opn.12613\nZheng, C., Zhou, T., 2022. Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function,\nStiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis.\nJ. Pain Res.\nZhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of\nSystematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen.\nMed. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490\nZhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets\nof signal transduction neural mechanisms in acupuncture treatment of cardiovascular\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f401\nYanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401\n\ndiseases: Hypothalamus and autonomic\nhttps://doi.org/10.1016/j.heliyon.2024.e38197\n\nnervous\n\nsystem.\n\nHeliyon\n\n10.\n\nZoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension:\nmixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251\n\nAcupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety\n\n\f"
+}

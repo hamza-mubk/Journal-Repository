@@ -1,1 +1,693 @@
-[]
+[
+  {
+    "id": "Mubarak2026the",
+    "type": "article-journal",
+    "title": "The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions",
+    "author": [
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Ali",
+        "given": "Mubarak"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hammad"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          18
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "6",
+    "DOI": "10.55677/ijcsmr/v6i6-10/2026",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.",
+    "language": "en",
+    "keyword": "spinal fusion, bone graft substitutes, osteobiologics, allograft, demineralized bone matrix, rhBMP-2, bone marrow aspirate, growth factor delivery, lumbar fusion, graft volume, fusion rate, comparative effectiveness"
+  },
+  {
+    "id": "Mubarak2026artificial",
+    "type": "article-journal",
+    "title": "Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles",
+    "author": [
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Waleed",
+        "given": "Muhammad"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          18
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "6",
+    "DOI": "10.55677/ijcsmr/v6i6-11/2026",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "Modern glioma diagnosis depends on molecular alterations that cannot be determined reliably from conventional imaging alone. Radiomics and machine learning attempt to bridge this gap by transforming magnetic resonance images into quantitative signatures associated with isocitrate dehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter methylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the principal workflows, reported performance, methodological limitations, and translational priorities of artificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of isocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA methyltransferase are promising but less stable across institutions. Handcrafted radiomics offers interpretability and modest data requirements, whereas deep learning can learn hierarchical spatial patterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical adoption will require harmonized imaging, reproducible segmentation, transparent reporting, prospective multicenter validation, calibration analysis, and workflows that preserve tissue-based diagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative decision support and sampling tool rather than a replacement for neuropathology.",
+    "language": "en",
+    "keyword": "glioma, radiogenomics, radiomics, machine learning, IDH mutation, 1p/19q codeletion, MGMT promoter methylation, ATRX loss, magnetic resonance imaging, deep learning, neuropathology, overfitting"
+  },
+  {
+    "id": "Asghar2026impact",
+    "type": "article-journal",
+    "title": "Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus",
+    "author": [
+      {
+        "family": "Asghar",
+        "given": "Muhammad Salman"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hammad"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          11
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "6",
+    "DOI": "10.55677/ijcsmr/v6i6-08/2026",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies worldwide, with a five-year survival rate below 12%, largely attributable to the absence of effective early detection strategies and the near-universal resistance to conventional systemic therapies. Activating mutations in the KRAS proto-oncogene—particularly KRASᴳ¹²ᴰ and KRASᴳ¹²ᵝ—are detected in over 90% of PDAC cases and represent the earliest and most defining molecular events in pancreatic carcinogenesis. Concurrently, diabetes mellitus (DM) and high dietary sugar intake have emerged as significant risk factors for PDAC, with diabetic patients carrying approximately two to three times the risk of developing PDAC compared to non-diabetic individuals. Crucially, recent mechanistic evidence has established a direct molecular link between high-glucose environments and the preferential induction of de novo KRAS mutations in pancreatic cells. In high-glucose conditions, cellular O-linked N-acetylglucosamine (O-GlcNAc) modification is dramatically elevated due to upregulation of the hexosamine biosynthesis pathway (HBP). This O-GlcNAcylation specifically targets ribonucleotide reductase subunit 1 (RRM1/RNR), impairing its enzymatic activity, depleting deoxynucleotide triphosphate (dNTP) pools, and inducing genomic instability that preferentially generates KRASᴳ¹²ᴰ mutations in pancreatic cells. Once established, oncogenic KRAS drives comprehensive metabolic reprogramming including enhanced aerobic glycolysis (Warburg effect), activation of the HBP and pentose phosphate pathway (PPP), glutamine scavenging, and lipid biogenesis—all of which are further amplified by the hyperglycemic milieu of DM. Hyperinsulinemia, a hallmark of type 2 DM, independently accelerates pancreatic intraepithelial neoplasia (PanIN) progression through insulin receptor–mediated activation of PI3K/AKT and RAF/MEK/ERK cascades in acinar cells. High fructose intake, increasingly prevalent through consumption of high-fructose corn syrup and sucrose-rich diets, amplifies KRAS-MAPK signaling through ketohexokinase C (KHK-C) and mTORC1 co-activation. This review provides a comprehensive synthesis of the epidemiological, molecular, and preclinical evidence linking high sugar intake and DM to KRAS-mediated pancreatic carcinogenesis, examines the downstream oncogenic signaling networks, the consequent desmoplastic tumor microenvironment, and explores the translational implications for prevention and targeted therapy.",
+    "language": "en",
+    "keyword": "pancreatic ductal adenocarcinoma, KRAS mutation, KRAS G12D, KRAS G12V, diabetes mellitus, high fructose corn syrup, pancreatic carcinogenesis, O-GlcNAcylation, hexosamine biosynthetic pathway, genomic instability, metabolic reprogramming, aerobic glycolysis, pentose phosphate pathway, hyperinsulinemia, pancreatic intraepithelial neoplasia, desmoplasia, tumor microenvironment"
+  },
+  {
+    "id": "SalmanAshghar2026evaluating",
+    "type": "article-journal",
+    "title": "Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R",
+    "author": [
+      {
+        "family": "Salman Ashghar",
+        "given": "Muhammad"
+      },
+      {
+        "family": "Hamza Mubarak",
+        "given": "Muhammad"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          27
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "4",
+    "DOI": "10.55677/ijcsmr/v6i4-07/2026",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "Breast cancer is a major global health burden, with alterations in gene expression contributing to tumor progression. The CDH1 gene, encoding E-cadherin, plays a critical role in maintaining epithelial integrity, and its loss has been associated with increased invasiveness and metastasis in breast cancer. This study aimed to evaluate the differential expression of CDH1 using the GSE15852 dataset. Gene expression data were obtained from the Gene Expression Omnibus (GEO) and analyzed using the GEO2R platform, comparing tumor and normal samples. Differential expression was assessed based on log fold change (logFC) and statistical significance. The analysis revealed that CDH1 is significantly downregulated in breast cancer, with a logFC of −2.386, a p-value of 2.72 × 10⁻¹¹, and an adjusted p-value of 3.68 × 10⁻¹⁴. These findings indicate a substantial and statistically significant reduction in CDH1 expression in tumor tissues. In conclusion, CDH1 is markedly downregulated in breast cancer, supporting its role as a tumor suppressor. GEO2R provides a reliable approach for preliminary gene expression analysis; however, further validation is required to confirm these findings.",
+    "language": "en",
+    "keyword": "CDH1, E-cadherin, breast cancer, gene expression, differential gene expression, tumor suppressor, reproducibility, tumor versus normal tissue comparison"
+  },
+  {
+    "id": "Amelia2026wastewaterbased",
+    "type": "article-journal",
+    "title": "Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026)",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Jeem",
+        "given": "Yaltafit Abror"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "43-56",
+    "DOI": "10.66856/ijmscr.2026.8.3.8027",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Antimicrobial resistance (AMR) is projected to remain one of the defining public health threats of this century, yet clinical surveillance in low- and middle-income countries (LMICs) continues to capture only a fraction of the true resistance burden. Wastewater-based epidemiology (WBE), long associated with poliovirus and SARS-CoV-2 tracking, has re-emerged as a population-level complement to clinical AMR surveillance because it is culture-independent, requires no individual consent for sample collection, and can capture asymptomatic carriage and community-level transmission dynamics that clinical sampling frames tend to miss. This narrative review synthesizes evidence published largely between 2019 and 2026 on the methodological maturation of wastewater-based AMR surveillance, its uneven geographic deployment, and the structural barriers that continue to limit its scale-up in resource-constrained settings. Methodologically, the field has moved from culture-based indicator organisms toward quantitative PCR gene panels, shotgun and long-read metagenomics, and, more recently, machine-learning-assisted signal interpretation, each carrying distinct trade-offs in sensitivity, cost, and infrastructure demand. Evidence from LMIC catchments in sub-Saharan Africa, South Asia, and the Middle East demonstrates technical feasibility even under constrained conditions, yet these programmes remain donor-dependent, methodologically heterogeneous, and rarely linked to national AMR action plans. Four interlocking barriers are identified: inadequate sanitation and sewer infrastructure, limited laboratory and bioinformatics capacity, fragile and non-recurrent financing, and weak governance mandates for translating signals into policy response. The review also examines unresolved ethical tensions around community-level data, stigma, and consent, and considers how justice-oriented governance frameworks might be adapted to environmental AMR surveillance. It concludes that wastewater-based AMR surveillance holds genuine promise for closing LMIC-specific gaps in the Global Antimicrobial Resistance and Use Surveillance System, but only if methodological harmonization, sustainable financing, and community-centred governance are pursued as a single, coordinated agenda rather than as separate technical, financial, and ethical projects.",
+    "language": "en",
+    "keyword": "wastewater-based epidemiology, antimicrobial resistance surveillance, low- and middle-income countries, sentinel surveillance, environmental surveillance, metagenomics, stigma, implementation barriers, equity"
+  },
+  {
+    "id": "Amelia2026the",
+    "type": "article-journal",
+    "title": "The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Fidianingsih",
+        "given": "Ika"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "32-42",
+    "DOI": "10.66856/ijmscr.2026.8.3.8028",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Chronic obstructive pulmonary disease (COPD) remains one of the leading causes of morbidity and mortality worldwide, with its defining lesion, the COPD lung, shaped by a convergence of chronic inhalational injury, dysregulated repair, and persistent inflammation. This narrative review synthesizes contemporary evidence on the structural and cellular pathology of the COPD lung, including emphysematous alveolar destruction, small-airway fibrosis, and vascular remodeling, alongside the innate and adaptive immune circuits, oxidative stress pathways, and cellular senescence programs that sustain disease progression. Genetic susceptibility, notably alpha-1 antitrypsin deficiency, and environmental exposures such as tobacco and household biomass smoke are discussed as complementary drivers of phenotypic heterogeneity. The review further examines diagnostic advances, including quantitative computed tomography phenotyping and circulating and airway biomarkers, the growing recognition of COPD as a systemic disease with cardiovascular, musculoskeletal, and metabolic comorbidities, and the expanding pharmacological armamentarium spanning bronchodilators, inhaled corticosteroids, triple combination therapy, and the newly approved biologic agents dupilumab and mepolizumab for eosinophilic COPD. Non-pharmacological interventions, particularly pulmonary rehabilitation, are considered within a treatable-traits framework. Collectively, the evidence points toward a precision-medicine paradigm in which endotype-directed therapy, earlier detection through imaging and biomarker panels, and integrated management of comorbidities may finally begin to alter the historically relentless trajectory of the COPD lung.",
+    "language": "en",
+    "keyword": "chronic obstructive pulmonary disease, emphysema, small airway fibrosis, vascular remodeling, oxidative stress, cellular senescence, alpha-1 antitrypsin deficiency, tobacco smoke, airway biomarkers, circulating biomarkers, systemic comorbidities, cardiovascular comorbidity, eosinophilic COPD, dupilumab, mepolizumab, triple combination therapy, pulmonary rehabilitation, treatable traits, precision medicine, endotypes"
+  },
+  {
+    "id": "Mubarak2026religiosity",
+    "type": "article-journal",
+    "title": "Religiosity and the formation of bioethical reasoning: A comparative review of ethical attitudes and professional conduct among religious and non-religious Medical students",
+    "author": [
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Kharisma",
+        "given": "Muhammad"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "105-110",
+    "DOI": "10.66856/ijmscr.2026.8.3.8036",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Background: Ethical competence is a core outcome of medical education, yet the degree to which personal religiosity shapes moral reasoning, professional conduct, and bioethical judgment among medical students remains contested. Objective: This narrative review synthesizes empirical and theoretical literature (2015–2026) comparing religious and non-religious medical students across four bioethical domains: end-of-life decision-making, academic and professional honesty, empathy and moral sensitivity, and attitudes toward curricular integration of religious values. Methods: A structured search of PubMed/MEDLINE, Scopus, Google Scholar, and ScienceDirect yielded 777 records; after de-duplication and eligibility screening, 52 sources were retained, spanning cross-sectional surveys, qualitative interview studies, systematic reviews, and normative bioethics scholarship, with particular attention to Islamic bioethical frameworks relevant to the Indonesian context. Results: Religious students consistently reported more restrictive positions on withdrawal of life-sustaining treatment and medically assisted death, lower self-reported academic dishonesty in several but not all samples, and stronger endorsement of faith-based ethics instruction, while empathy and moral-sensitivity scores showed comparatively weak or inconsistent associations with religiosity. Institutional culture, gender, and year of training frequently moderated these relationships as strongly as religiosity itself. Conclusion: Religiosity functions as one of several interacting determinants of ethical reasoning rather than a uniform predictor of \"better\" or \"worse\" professionalism. Medical curricula, particularly in pluralistic and faith-affiliated institutions, should integrate secular principlism with religiously grounded virtue ethics to cultivate reflective, context-sensitive moral reasoning rather than privileging either tradition in isolation.",
+    "language": "en",
+    "keyword": "religiosity, medical students, medical professionalism, end-of-life decisions, withdrawal of life-sustaining treatment, assisted dying, academic dishonesty, empathy, moral sensitivity, virtue ethics, Islamic bioethics, institutional culture"
+  },
+  {
+    "id": "Asghar2026from",
+    "type": "article-journal",
+    "title": "From NAFLD to MASLD: A narrative review of the nomenclature paradigm shift and its practical implications for internal medicine",
+    "author": [
+      {
+        "family": "Asghar",
+        "given": "Muhammad Salman"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "8-15",
+    "DOI": "10.66856/ijmscr.2026.8.3.8025",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "For nearly three decades, the hepatic manifestation of metabolic syndrome was described by the exclusionary and stigmatizing term nonalcoholic fatty liver disease. In 2023, an international consensus process replaced it with metabolic dysfunction-associated steatotic liver disease (MASLD), a diagnosis anchored directly in cardiometabolic risk. This narrative review synthesizes the rationale for that change and translates it into a practical framework for internists, covering diagnostic criteria, genetic and epidemiologic context, special populations, non-invasive fibrosis risk stratification, hepatocellular carcinoma surveillance, and the expanding pharmacologic landscape. MASLD is diagnosed when hepatic steatosis coexists with at least one of five cardiometabolic risk factors, in the absence of excessive alcohol intake. The fibrosis-4 index remains the recommended first-line tool for risk stratification in non-specialist settings. Since 2024, resmetirom and semaglutide have become the first two pharmacologic agents approved for steatohepatitis with fibrosis. Internists occupy a pivotal position across this care pathway, from opportunistic case finding to coordination of multidisciplinary management, making familiarity with the updated framework essential to timely and effective care.",
+    "language": "en",
+    "keyword": "non-alcoholic fatty liver disease, nomenclatural changes, metabolic syndrome, cardiometabolic risk, hepatic steatosis, FIB-4, HCC surveillance, resmetirom, semaglutide, steatohepatitis, internal medicine management"
+  },
+  {
+    "id": "Asghar2026cadaveric",
+    "type": "article-journal",
+    "title": "Cadaveric bioethics and professionalism: A narrative review of ethical comportment, donor dignity, and professional identity formation among medical students during anatomical dissection",
+    "author": [
+      {
+        "family": "Asghar",
+        "given": "Muhammad Salman"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Nugraha",
+        "given": "Zainuri Sabta"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "97-104",
+    "DOI": "10.66856/ijmscr.2026.8.3.8037",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Background: Cadaveric dissection remains a cornerstone of preclinical medical education, providing not only anatomical knowledge but also a formative environment for bioethical reasoning and professional identity formation. However, the ethical foundations underpinning cadaver use — informed consent, donor dignity, non-maleficence, and justice in body procurement — are unevenly understood and inconsistently taught across medical curricula worldwide. Objective: This narrative review synthesizes contemporary literature on the bioethical dimensions of cadaveric anatomical education and examines how professionalism is cultivated, challenged, and assessed among medical students in the dissection laboratory. Methods: A narrative synthesis was conducted using peer-reviewed articles, task-force reports, and institutional guidelines indexed in Scopus, PubMed, and Google Scholar, published predominantly between 2015 and 2026, supplemented by foundational bioethics literature. Thematic analysis focused on four domains: historical-ethical evolution of body procurement, the four-principle bioethical framework as applied to donor use, pedagogical strategies for professionalism development, and religious/cultural perspectives, with particular attention to Islamic bioethical discourse relevant to Muslim-majority educational contexts. Results: The reviewed literature demonstrates a clear historical trajectory from coercive and non-consensual body procurement toward donor-based, consent-driven anatomical gift programs, though unclaimed-body practices persist in several low- and middle-income countries. Structured interventions — including cadaveric oaths, memorial ceremonies, donor narratives, and reflective writing — are consistently associated with improved empathy, gratitude, and professional identity formation. Digital and virtual alternatives complement but do not fully replicate the affective and ethical learning generated by direct cadaveric engagement. Lapses in professionalism, particularly social-media-related misconduct, remain a persistent concern requiring explicit institutional policy. Conclusion: Bioethical professionalism in anatomical education is best cultivated through an integrated curriculum that couples technical dissection skills with explicit ethics instruction, ritualized respect practices, and culturally and religiously congruent donor engagement frameworks. Institutions, particularly in pluralistic and Muslim-majority settings such as Indonesia, should formalize bioethics instruction as a core competency parallel to anatomical knowledge.",
+    "language": "en",
+    "keyword": "cadaveric dissection, anatomy education, bioethics, professionalism, informed consent, professional identity formation, Islamic bioethics, commemorative ceremony, virtual dissection, medical students"
+  },
+  {
+    "id": "Amelia2026auditory",
+    "type": "article-journal",
+    "title": "Auditory modulation of consciousness during awake craniotomy: Neurophysiological perspectives on meaningful auditory stimulation and the potential role of Quranic Recitation",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Akhmad",
+        "given": "Syaefudin Ali"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "69-79",
+    "DOI": "10.66856/ijmscr.2026.8.3.8033",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Awake craniotomy requires patients to remain partially conscious and cooperative while undergoing intracranial surgery, a state in which the auditory channel remains one of the few reliable routes for communication, reassurance, and emotional regulation. Evidence from auditory evoked potential studies, event-related potential research, and investigations in disorders of consciousness indicates that auditory processing persists, at least at a subcortical and often at a cortical level, across a wide range of arousal states, including sedation and general anesthesia. This persistence carries both risk, in the form of implicit distressing memories, and opportunity, in the form of therapeutic auditory input that can modulate autonomic tone, cortical arousal, and subjective experience. This review synthesizes neurophysiological literature on auditory processing under altered consciousness, the psychological burden associated with awake craniotomy, and the growing body of clinical evidence on music- and voice-based interventions in the perioperative setting. It then examines Quranic recitation as a culturally and spiritually salient auditory stimulus, drawing on electroencephalographic, autonomic, and endocrine studies that report increased alpha-band activity, reduced cortisol and adrenocorticotropic hormone levels, and lower self-reported anxiety among Muslim listeners across multiple clinical contexts. A conceptual neurophysiological model is proposed to explain how a semantically and emotionally meaningful auditory stimulus such as Quranic recitation could, in principle, be integrated into the auditory environment of awake craniotomy to support autonomic stability, reduce psychological distress, and preserve the cooperative state required for intraoperative brain mapping, while respecting the technical constraints of language and motor testing. Gaps in direct evidence, methodological limitations of the existing literature, and priorities for future controlled research are discussed.",
+    "language": "en",
+    "keyword": "awake craniotomy, Quranic recitation, intraoperative communication, auditory evoked potentials, event-related potentials, disorders of consciousness, perioperative anxiety, cortisol, ACTH, alpha activity, autonomic stability, intraoperative brain mapping, neurophysiological model"
+  },
+  {
+    "id": "Amelia2026a",
+    "type": "article-journal",
+    "title": "A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Akhmad",
+        "given": "Syaefudin Ali"
+      }
+    ],
+    "container-title": "International Journal of Medical Science and Clinical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "3",
+    "page": "80-88",
+    "DOI": "10.66856/ijmscr.2026.8.3.8034",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
+    "ISSN": "2664-7753",
+    "publisher": "Royal Publications",
+    "abstract": "Background: The Circle of Willis (CoW) is the principal collateral arterial network at the base of the brain, yet fewer than half of individuals exhibit its textbook complete configuration. Anatomical variation of the CoW has been repeatedly implicated in cerebrovascular risk, stroke topography, and intracranial aneurysm formation, but the evidence remains scattered across heterogeneous case studies and primary research designs. Methods: This scoping review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) framework. PubMed, Google Scholar, Taylor & Francis Online, Scopus, and ScienceDirect were searched for English-language case studies and primary research articles published between 2000 and 2026. Screening and eligibility assessment were conducted in duplicate against predefined inclusion and exclusion criteria. Results: Forty-eight primary studies met inclusion criteria, comprising cadaveric dissections, magnetic resonance and computed tomography angiography cohorts, case-control investigations, and individual case reports. Pooled findings indicate that CoW variation occurs in approximately 50–70% of individuals, with posterior communicating artery hypoplasia/aplasia and anterior communicating artery anomalies being the most frequent configurations. Incomplete configurations were consistently associated with larger infarct volumes, altered stroke topography, and increased odds of anterior communicating and posterior communicating artery aneurysms. Conclusion: CoW anatomical variation is common, clinically consequential, and population-dependent. Standardized preoperative angiographic characterization of the CoW is recommended to guide cerebrovascular risk stratification, stroke management, and neurosurgical or endovascular planning.",
+    "language": "en",
+    "keyword": "circle of Willis, anatomical variation, cerebrovascular risk, stroke topography, intracranial aneurysm, posterior communicating artery hypoplasia, collateral circulation, infarct size, neurosurgical planning"
+  },
+  {
+    "id": "Amelia2025exploring",
+    "type": "article-journal",
+    "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Yazid",
+        "given": "Riyas Hasan"
+      },
+      {
+        "family": "Fidianingsih",
+        "given": "Ika"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          28
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "10",
+    "DOI": "10.55677/ijcsmr/v5i10-08/2025",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "The nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and secretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to pathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney injury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although current therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms of renal failure, there is no curative treatment to restore native nephron function. Recent advances in regenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown promising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to differentiate into various renal cell types, including podocytes, proximal tubular cells, and renal endothelial cells, all of which are vital components for nephron regeneration. Studies have demonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating into injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of renal function in various experimental models. Nevertheless, significant obstacles remain, including immune compatibility, the refinement of differentiation techniques, and the assurance of long-term stability and functionality of regenerated nephron units. This review critically examines recent progress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate nephron lineage commitment, advancements achieved in both experimental and translational studies, and the emerging therapeutic prospects for chronic kidney disease. The continued exploration of ESC-based therapies for nephron regeneration holds transformative potential for the future of nephrology, offering a novel approach to restoring renal function in patients with nephron loss.",
+    "language": "en",
+    "keyword": "nephron regeneration, embryonic stem cells, kidney regeneration, stem cell therapy, renal progenitor cells, podocytes, proximal tubular epithelial cells, renal endothelial cells, diabetic nephropathy, glomerulonephritis, acute kidney injury, chronic kidney disease, end-stage renal disease, immunocompatibility, pluripotency"
+  },
+  {
+    "id": "Pratama2025acupuncture",
+    "type": "article-journal",
+    "title": "Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety",
+    "author": [
+      {
+        "family": "Pratama",
+        "given": "Yanasta Yudo"
+      },
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Adnan",
+        "given": "Muhammad Luthfi"
+      }
+    ],
+    "container-title": "Pancasakti Journal Of Public Health Science And Research",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          26
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "3",
+    "page": "392-401",
+    "DOI": "10.47650/pjphsr.v5i3.2004",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
+    "ISSN": "2777-1296",
+    "publisher": "Universitas Pancasakti Makassar",
+    "abstract": "Resistant hypertension (RH) is a critical concern due to persistent uncontrolled blood pressure despite multiple medications, and its association with severe cardiovascular and renal complications. This narrative review aims to critically analyze existing research on acupuncture as an adjunctive treatment for RH, synthesizing evidence on its mechanisms and effects on clinical outcomes like blood pressure control and quality of life. A literature search was conducted from April to May 2025 across Google Scholar, PubMed, and ScienceDirect, using variations of keywords combination: resistant hypertension, acupuncture, electro-acupuncture, management, antihypertension, blood pressure. We found there is limited evidence for acupuncture application for RH management, even application for hypertension has been widely studied. Acupuncture is safety for hypertension management and has limited adverse event. In conclusion, acupuncture is a promising, generally safe complementary treatment for resistant hypertension, offering benefits beyond blood pressure reduction and improving quality of life, particularly for patients facing medication challenges. However, further rigorous, standardized research is needed to fully establish its role alongside conventional therapies.",
+    "language": "en",
+    "keyword": "acupuncture, resistant hypertension, electroacupuncture, adjunctive therapy, blood pressure control, quality of life, treatment safety, adverse events, complementary therapy"
+  },
+  {
+    "id": "Amelia2025review",
+    "type": "article-journal",
+    "title": "Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation",
+    "author": [
+      {
+        "family": "Amelia",
+        "given": "Vica Hilda"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad Hamza"
+      },
+      {
+        "family": "Devita",
+        "given": "Ninda"
+      }
+    ],
+    "container-title": "International Journal of Clinical Science and Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          15
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "5",
+    "DOI": "10.55677/ijcsmr/v5i5-06/2025",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",
+    "ISSN": "2770-5803",
+    "publisher": "International Journal of Clinical Science and Medical Research",
+    "abstract": "Background: The differentiation of monocytes into macrophages is a fundamental process in immune response, governed by various transcription factors, notably PU.1 and IRF8. While both transcription factors have well-established individual roles in chromatin remodeling and gene expression, the precise nature of their cooperative interactions during monocyte-to-macrophage differentiation remains incompletely understood. Methods: A systematic review was conducted following PRISMA guidelines. Studies published between 2015 and 2025 were identified through PubMed, Google Scholar, and Scopus, using keywords such as \"PU.1,\" \"IRF8,\" \"chromatin remodeling,\" and \"macrophage differentiation.\" Studies focusing on experimental approaches like ChIP-sequencing, gene expression profiling, and histone modification were included. Data extraction was performed, and findings were synthesized to assess the roles of PU.1 and IRF8 in macrophage differentiation. Results: This review identifies key findings on the synergistic interaction between PU.1 and IRF8, emphasizing their pivotal roles in modulating chromatin dynamics, enhancing macrophage-specific gene expression, and regulating immune responses. The studies reviewed highlight the impact of these transcription factors on chromatin accessibility and gene activation critical to macrophage differentiation. Conclusions: PU.1 and IRF8 function together to regulate key aspects of macrophage differentiation, with potential therapeutic implications for diseases involving macrophage dysfunction, including chronic inflammation, autoimmune disorders, and cancer. The insights presented here contribute to a deeper understanding of macrophage biology and offer directions for future research aimed at exploiting these transcription factors in therapeutic interventions.",
+    "language": "en",
+    "keyword": "PU.1, IRF8, monocyte-to-macrophage differentiation, macrophage differentiation, chromatin regulation, chromatin remodeling, transcription factor synergy, chromatin accessibility, histone modifications, chronic inflammation, autoimmune disease, cancer"
+  },
+  {
+    "id": "MuhammadHamzaMubarak2025a",
+    "type": "article-journal",
+    "title": "A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration",
+    "author": [
+      {
+        "family": "Muhammad Hamza Mubarak",
+        "given": ""
+      },
+      {
+        "family": "Evy Sulistyoningrum",
+        "given": ""
+      }
+    ],
+    "container-title": "Jurnal Ilmu Kedokteran dan Kesehatan Indonesia",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          30
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "322-334",
+    "DOI": "10.55606/jikki.v5i1.7238",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/",
+    "ISSN": "2827-797X",
+    "publisher": "Politeknik Pratama Purwokerto",
+    "abstract": "Cedera tulang belakang (Spinal Cord Injury/SCI) merupakan kondisi neurologis serius yang menyebabkan gangguan fungsional jangka panjang dan penurunan kualitas hidup secara signifikan. Keterbatasan mekanisme regeneratif dalam sistem saraf pusat (CNS) menjadikan pemulihan SCI sebagai tantangan besar dalam dunia medis. Neural Stem Cells (NSCs) muncul sebagai terapi potensial karena kemampuannya berdiferensiasi menjadi berbagai jenis sel saraf dan berintegrasi dengan jaringan yang rusak. Studi ini bertujuan untuk memetakan lanskap riset terkini terkait penggunaan NSCs dalam regenerasi jaringan saraf akibat SCI melalui metode scoping review. Kajian ini dilakukan berdasarkan pedoman PRISMA-ScR, dengan pencarian literatur dari tahun 2015 hingga 2025 melalui database PubMed dan Google Scholar menggunakan kata kunci terkait “Neural Stem Cells” dan “Spinal Cord Injury”. Sebanyak 145 studi memenuhi kriteria inklusi, terdiri dari 88% studi praklinis dan 12% uji klinis. Mayoritas penelitian menyoroti keberhasilan transplantasi NSCs pada model hewan SCI, dengan 60% di antaranya melaporkan peningkatan signifikan dalam fungsi motorik dan sensorik. NSCs terbukti dapat berdiferensiasi menjadi neuron, oligodendrosit, dan astrosit, serta memperbaiki jaringan yang rusak. Meskipun hasil praklinis menunjukkan harapan tinggi, penerapan klinis masih menghadapi hambatan seperti rendahnya tingkat kelangsungan hidup sel, metode transplantasi yang belum optimal, dan isu etik. Oleh karena itu, penelitian lebih lanjut diperlukan untuk mengatasi tantangan tersebut, termasuk perluasan uji klinis dengan populasi lebih besar guna mengevaluasi efektivitas dan keamanan terapi NSC dalam pengobatan SCI.",
+    "language": "id",
+    "keyword": "neural stem cells, spinal cord injury, neural tissue regeneration, cell transplantation, cell differentiation, sensorimotor recovery, oligodendrocytes, astrocyte activation, cell survival, clinical translation"
+  },
+  {
+    "id": "MuhammadHamzaMubarak2024impact",
+    "type": "article-journal",
+    "title": "Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women",
+    "author": [
+      {
+        "family": "Muhammad Hamza Mubarak",
+        "given": ""
+      },
+      {
+        "family": "Muhammad Kharisma",
+        "given": ""
+      }
+    ],
+    "container-title": "International Journal of Health and Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          7
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "4",
+    "page": "134-155",
+    "DOI": "10.62951/ijhm.v1i4.97",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",
+    "ISSN": "3047-793X",
+    "publisher": "Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia",
+    "abstract": "The combination of hormone treatment and genetic liabilities in transgender women leads to a complicated situation for breast cancer growth particularly linked to BRCA1 mutations. Gender-affirming treatment relies heavily on estrogen and causes intense cell growth and differentiation in breast tissue driven by estrogen receptor mechanisms. Mutations in BRCA1 lead to weak DNA repair processes which enhance an individual's vulnerability to cancerous changes. Rodestrogens enhance the functioning of proliferative pathways like PI3K/AKT and MAPK pathways in cells with dysfunctional BRCA1. This collaborative action elevates the threats posed by benign growths such as fibroadenomas leading to invasive breast cancer. By affecting the expression of vital regulatory proteins linked to cell proliferation estrogen further compromises the genomic integrity in cells harboring BRCA1 mutations. The hormone environment influenced by exogenous estrogen therapy can shape the tumor microenvironment for better cancer progression and metastasis. Comprehending the relationship between estrogen signaling and pathways related to BRCA1 is important for identifying the enhanced risk of cancer in transgender women using hormone therapy. This detailed study aligns recent discoveries regarding genetic vulnerability and hormonal impacts with cell mechanisms to reveal a detailed insight into breast cancer progression in these individuals. The study emphasizes the necessity for custom-designed cancer screening methods and targeted treatments to help mitigate risks and support transgender care. Understanding these pathways greatly enriches our knowledge of hormone-induced carcinogenesis among those who carry certain genetic markers while also guiding the creation of personalized care for transgender women at enhanced risk of breast cancer.",
+    "language": "en",
+    "keyword": "estrogen therapy, BRCA1 mutation, breast cancer progression, transgender women, gender-affirming hormone therapy, estrogen receptor signaling, PI3K/Akt signaling, MAPK signaling, fibroadenoma, tumor microenvironment, metastasis, cancer screening, DNA repair"
+  },
+  {
+    "id": "Liang2024incidence",
+    "type": "article-journal",
+    "title": "Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "Jeff"
+      },
+      {
+        "family": "Rastegar",
+        "given": "Ryan"
+      },
+      {
+        "family": "El Helou",
+        "given": "Mohamad"
+      },
+      {
+        "family": "Mathur",
+        "given": "Kushagra"
+      },
+      {
+        "family": "Larson",
+        "given": "Brent K."
+      },
+      {
+        "family": "Waters",
+        "given": "Kevin"
+      },
+      {
+        "family": "Vasireddy",
+        "given": "Anila"
+      },
+      {
+        "family": "Randhawa",
+        "given": "Navikran"
+      },
+      {
+        "family": "Mubarak",
+        "given": "Muhammad"
+      },
+      {
+        "family": "Advani",
+        "given": "Rashmi"
+      },
+      {
+        "family": "Osipov",
+        "given": "Arsen"
+      },
+      {
+        "family": "Gong",
+        "given": "Jun"
+      },
+      {
+        "family": "Hendifar",
+        "given": "Andrew"
+      },
+      {
+        "family": "Liu",
+        "given": "Quin"
+      },
+      {
+        "family": "Park",
+        "given": "Kenneth H."
+      },
+      {
+        "family": "Watson",
+        "given": "Rabindra"
+      },
+      {
+        "family": "Pandol",
+        "given": "Stephen J."
+      },
+      {
+        "family": "Lo",
+        "given": "Simon"
+      },
+      {
+        "family": "Gaddam",
+        "given": "Srinivas"
+      }
+    ],
+    "container-title": "The American Journal of Gastroenterology",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          3
+        ]
+      ]
+    },
+    "volume": "120",
+    "issue": "4",
+    "page": "890-904",
+    "DOI": "10.14309/ajg.0000000000003068",
+    "URL": "https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/",
+    "ISSN": "0002-9270",
+    "publisher": "Lippincott Williams & Wilkins",
+    "abstract": "INTRODUCTION: Upper gastrointestinal (UGI) cancers, comprising malignancies of the esophagus, stomach, duodenum, pancreas, liver, biliary tract, and gallbladder, are the second leading cause of cancer-related mortality in the United States and are associated with significant comorbidities. Recent studies show a disproportionate rise in pancreatic and stomach cancer among young adults. This study aims to use a nationwide, population-based cohort to (i) evaluate the trend of all UGI cancer as an aggregate and (ii) examine the role of demographics, histology, and tumor stage in UGI cancer incidence among young adults. METHODS: Individuals diagnosed with UGI cancer in the United States from 2001 to 2019 were identified and obtained from the Surveillance, Epidemiology, and End Results-National Program of Cancer Registries database. The primary outcomes were incidence rates of UGI cancer (calculated per 100,000, age-adjusted to the year 2000 US population), stratified by sex and age (< 55 years for young adults and ≥ 55 years for older adults). Trends, annual percentage change, and average annual percentage change were calculated using the parametric method. Sensitivity analysis was performed according to primary site and histology; further analysis examining race and cancer stage was performed in the young adult subgroup. RESULTS: A total of 2,333,161 patients with UGI cancer were identified. Most cases were male, and 14.3% were < 55 years of age. Incidence of UGI cancer increased most in women younger than 55 years, driven primarily by pancreatic and stomach cancers, as well as neuroendocrine tumor and gastrointestinal stromal tumor histology. African American race and localized tumors and malignancy with distant spread are also contributing to the disparate increase among young women. UGI mortality rates have not changed significantly in young adults. DISCUSSION: The overall incidence rate of upper gastrointestinal cancer is increasing significantly in young women compared with men. Increased endoscopic procedures and disparate exposure to risk factors are likely contributing to these trends.",
+    "language": "en",
+    "keyword": "upper gastrointestinal cancer, cancer incidence trends, young adults, young women, pancreatic cancer, gastric cancer, neuroendocrine tumors, gastrointestinal stromal tumor, racial disparities, African American women, tumor stage, cancer mortality, sex differences"
+  }
+]

@@ -1,0 +1,533 @@
+{
+  "abstract": "Resistant hypertension (RH) is a critical concern due to persistent uncontrolled blood pressure despite multiple medications, and its association with severe cardiovascular and renal complications. This narrative review aims to critically analyze existing research on acupuncture as an adjunctive treatment for RH, synthesizing evidence on its mechanisms and effects on clinical outcomes like blood pressure control and quality of life. A literature search was conducted from April to May 2025 across Google Scholar, PubMed, and ScienceDirect, using variations of keywords combination: resistant hypertension, acupuncture, electro-acupuncture, management, antihypertension, blood pressure. We found there is limited evidence for acupuncture application for RH management, even application for hypertension has been widely studied. Acupuncture is safety for hypertension management and has limited adverse event. In conclusion, acupuncture is a promising, generally safe complementary treatment for resistant hypertension, offering benefits beyond blood pressure reduction and improving quality of life, particularly for patients facing medication challenges. However, further rigorous, standardized research is needed to fully establish its role alongside conventional therapies.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "family": "Pratama",
+      "given": "Yanasta Yudo",
+      "institutions": [
+        {
+          "name": "Yogyakarta State University",
+          "ror": "https://ror.org/05fryw881"
+        }
+      ],
+      "name": "Yanasta Yudo Pratama",
+      "openalex_id": "A5027904771",
+      "orcid": "0000-0002-5933-0042",
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "family": "Amelia",
+      "given": "Vica Hilda",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "family": "Adnan",
+      "given": "Muhammad Luthfi",
+      "institutions": [],
+      "name": "Muhammad Luthfi Adnan",
+      "openalex_id": null,
+      "orcid": null,
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 2,
+  "doi": "10.47650/pjphsr.v5i3.2004",
+  "field": "Medicine",
+  "first_page": "392",
+  "fulltext_file": "data/fulltext/W4415149948.txt",
+  "fulltext_words": 4213,
+  "is_oa": true,
+  "issn": [
+    "2777-1296"
+  ],
+  "issn_l": "2777-1296",
+  "issue": "3",
+  "journal": "Pancasakti Journal Of Public Health Science And Research",
+  "journal_openalex_id": "S4210190886",
+  "keywords": [
+    "acupuncture",
+    "resistant hypertension",
+    "electroacupuncture",
+    "adjunctive therapy",
+    "blood pressure control",
+    "quality of life",
+    "treatment safety",
+    "adverse events",
+    "complementary therapy"
+  ],
+  "landing_page_url": "https://doi.org/10.47650/pjphsr.v5i3.2004",
+  "language": "en",
+  "last_page": "401",
+  "license": "cc-by-nc-sa",
+  "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+  "oa_status": "diamond",
+  "openalex_id": "W4415149948",
+  "pdf_bytes": 265263,
+  "pdf_mirrored": true,
+  "publication_date": "2025-09-26",
+  "publisher": "Universitas Pancasakti Makassar",
+  "publisher_pdf_url": "https://journal.unpacti.ac.id/index.php/pjphsr/article/download/2004/1171",
+  "referenced_works": [
+    "W1993304394",
+    "W2020678650",
+    "W2049241688",
+    "W2896865390",
+    "W3163297007",
+    "W3213725597",
+    "W4200275282",
+    "W4210392666",
+    "W4210551171",
+    "W4221006349",
+    "W4306803580",
+    "W4308722349",
+    "W4311858759",
+    "W4311903998",
+    "W4363650488",
+    "W4366332036",
+    "W4377565279",
+    "W4387211148",
+    "W4396605340",
+    "W4397008804",
+    "W4401362436",
+    "W4402692883",
+    "W4403793329",
+    "W4404337393",
+    "W4408167420",
+    "W4409068908"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Robert M. Carey",
+        "David A. Calhoun",
+        "George L. Bakris",
+        "Robert D. Brook",
+        "Stacie L. Daugherty",
+        "Cheryl Dennison Himmelfarb",
+        "et al."
+      ],
+      "doi": "10.1161/hyp.0000000000000084",
+      "journal": "Hypertension",
+      "openalex_id": "W2896865390",
+      "title": "Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement From the American Heart Association",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Ningcen Li",
+        "Yi Guo",
+        "Yinan Gong",
+        "Yue Zhang",
+        "Wen Fan",
+        "Kaifang Yao",
+        "et al."
+      ],
+      "doi": "10.2147/jir.s341581",
+      "journal": "Journal of Inflammation Research",
+      "openalex_id": "W4200275282",
+      "title": "The Anti-Inflammatory Actions and Mechanisms of Acupuncture from Acupoint to Target Organs via Neuro-Immune Regulation",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Yanwei Li",
+        "Wei Li",
+        "Songtao Wang",
+        "Yinan Gong",
+        "Baomin Dou",
+        "Zhongxi Lyu",
+        "et al."
+      ],
+      "doi": "10.3389/fnins.2022.1038945",
+      "journal": "Frontiers in Neuroscience",
+      "openalex_id": "W4311858759",
+      "title": "The autonomic nervous system: A potential link to the efficacy of acupuncture",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Liang Yunshan",
+        "Chengli Xu",
+        "Peiming Zhang",
+        "Quan Haocheng",
+        "Liang Xudong",
+        "Liming Lu"
+      ],
+      "doi": "10.1186/s12938-025-01357-w",
+      "journal": "BioMedical Engineering OnLine",
+      "openalex_id": "W4408167420",
+      "title": "Integrative research on the mechanisms of acupuncture mechanics and interdisciplinary innovation",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Chengqiang Zheng",
+        "Tianxiu Zhou"
+      ],
+      "doi": "10.2147/jpr.s351320",
+      "journal": "Journal of Pain Research",
+      "openalex_id": "W4210551171",
+      "title": "Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function, Stiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Meng Xu",
+        "Chaoqun Yang",
+        "Tao Nian",
+        "Chen Tian",
+        "Liying Zhou",
+        "Yanan Wu",
+        "et al."
+      ],
+      "doi": "10.1186/s13020-023-00743-7",
+      "journal": "Chinese Medicine",
+      "openalex_id": "W4363650488",
+      "title": "Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Chien-Chen Huang",
+        "Kotha Peddanna",
+        "Cheng‐Hao Tu",
+        "Mingcheng Huang",
+        "Yi‐Hung Chen",
+        "Jaung‐Geng Lin"
+      ],
+      "doi": "10.1142/s0192415x24500617",
+      "journal": "The American Journal of Chinese Medicine",
+      "openalex_id": "W4403793329",
+      "title": "Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Julia A. Shanks",
+        "Rohit Ramchandra"
+      ],
+      "doi": "10.3390/ijms222212305",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3213725597",
+      "title": "Angiotensin II and the Cardiac Parasympathetic Nervous System in Hypertension",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Luísa Campos Caldeira Brant",
+        "Luiz Guilherme Passaglia",
+        "Marcelo Martins Pinto Filho",
+        "Fábio Morato de Castilho",
+        "Antônio Luiz Pinho Ribeiro",
+        "Bruno Ramos Nascimento"
+      ],
+      "doi": "10.1007/s11906-022-01173-w",
+      "journal": "Current Hypertension Reports",
+      "openalex_id": "W4210392666",
+      "title": "The Burden of Resistant Hypertension Across the World",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Szilárd Hamvas",
+        "Péter Jenő Hegyi",
+        "Sz. Kiss",
+        "S Lohner",
+        "Daniel McQueen",
+        "Havasi Monika"
+      ],
+      "doi": "10.1016/j.ctim.2022.102905",
+      "journal": "Complementary Therapies in Medicine",
+      "openalex_id": "W4311903998",
+      "title": "Acupuncture increases parasympathetic tone, modulating HRV − Systematic review and meta-analysis",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Xiang Zhou",
+        "Jie Zhou",
+        "Fan Zhang",
+        "Qi Shu",
+        "Yan Wu",
+        "Hui-min Chang",
+        "et al."
+      ],
+      "doi": "10.1016/j.heliyon.2024.e38197",
+      "journal": "Heliyon",
+      "openalex_id": "W4402692883",
+      "title": "Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular diseases: Hypothalamus and autonomic nervous system",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Peng Li",
+        "Stephanie C. Tjen‐A‐Looi",
+        "Zhi‐Ling Guo",
+        "John C. Longhurst"
+      ],
+      "doi": "10.1016/j.autneu.2010.05.006",
+      "journal": "Autonomic Neuroscience",
+      "openalex_id": "W2020678650",
+      "title": "An arcuate-ventrolateral periaqueductal gray reciprocal circuit participates in electroacupuncture cardiovascular inhibition",
+      "year": 2010
+    },
+    {
+      "authors": [
+        "Oluwaremilekun Zeth Tolu-Akinnawo",
+        "David N Ray",
+        "Tiwalade Awosanya",
+        "Chike Magnus Nzerue",
+        "Henry T. Okafor"
+      ],
+      "doi": "10.7759/cureus.66304",
+      "journal": "Cureus",
+      "openalex_id": "W4401362436",
+      "title": "Hypertension and Device-Based Therapies for Resistant Hypertension: An Up-to-Date Review",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Maoxia Fan",
+        "Guohua Dai",
+        "Runmin Li",
+        "Xiaoqi Wu"
+      ],
+      "doi": "10.1155/2023/2722727",
+      "journal": "Cardiovascular Therapeutics",
+      "openalex_id": "W4366332036",
+      "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Tae‐Hun Kim",
+        "Myeong Soo Lee",
+        "Stephen Birch",
+        "Terje Alræk",
+        "Arne Johan Norheim",
+        "Jung Won Kang"
+      ],
+      "doi": "10.1016/j.heliyon.2023.e20577",
+      "journal": "Heliyon",
+      "openalex_id": "W4387211148",
+      "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Annalisa Biffi",
+        "Fosca Quarti‐Trevano",
+        "Jennifer Vanoli",
+        "Raffaella Dell’Oro",
+        "Giovanni Corrao",
+        "Giuseppe Mancia",
+        "et al."
+      ],
+      "doi": "10.1038/s41440-024-01704-9",
+      "journal": "Hypertension Research",
+      "openalex_id": "W4397008804",
+      "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Filip Jacobsson",
+        "Anders Himmelmänn",
+        "Anders Bergbrant",
+        "Anne-Marie Svensson",
+        "Clas Mannheimer"
+      ],
+      "doi": "10.1038/sj.jhh.1001112",
+      "journal": "Journal of Human Hypertension",
+      "openalex_id": "W1993304394",
+      "title": "The effect of transcutaneous electric nerve stimulation in patients with therapy-resistant hypertension",
+      "year": 2000
+    },
+    {
+      "authors": [
+        "Huiling Zhang",
+        "Zheyuan Xia",
+        "Yong‐Jun Liu",
+        "Shuang Yu",
+        "Hui Shuang Shi",
+        "Yahui Meng",
+        "et al."
+      ],
+      "doi": "10.1111/opn.12613",
+      "journal": "International Journal of Older People Nursing",
+      "openalex_id": "W4396605340",
+      "title": "Intervention of hypertension by acupuncture‐related therapies: A network meta‐analysis",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Jonas Silverdal",
+        "Georgios Mourtzinis",
+        "Elisabet Stener‐Victorin",
+        "Clas Mannheimer",
+        "Karin Manhem"
+      ],
+      "doi": "10.3109/08037051.2012.680737",
+      "journal": "Blood Pressure",
+      "openalex_id": "W2049241688",
+      "title": "Antihypertensive effect of low-frequency transcutaneous electrical nerve stimulation (TENS) in comparison with drug treatment",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Kuei‐Yu Huang",
+        "Ching-Hao Chang",
+        "Kai‐Chiang Yu",
+        "Chung-Hua Hsu"
+      ],
+      "doi": "10.1097/md.0000000000029077",
+      "journal": "Medicine",
+      "openalex_id": "W4221006349",
+      "title": "Assessment of quality of life and activities of daily living among elderly patients with hypertension and impaired physical mobility in home health care by antihypertensive drugs plus acupuncture: A CONSORT-compliant, randomized controlled trial",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Xinyin Liu",
+        "Xiaoran Wang",
+        "Hongzhen Ma",
+        "Wen Zhang"
+      ],
+      "doi": "10.3389/fneph.2022.1006506",
+      "journal": "Frontiers in Nephrology",
+      "openalex_id": "W4308722349",
+      "title": "Mechanisms underlying acupuncture therapy in chronic kidney disease: A narrative overview of preclinical studies and clinical trials",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Tawfeek Tawfeek Mahmoud Emara",
+        "Zeinab Mohammed Helmy",
+        "Ahmed Abdelatief",
+        "El-Sayed Essam El-Sayed Felaya"
+      ],
+      "doi": "10.5114/areh.2025.149192",
+      "journal": "Advances in Rehabilitation",
+      "openalex_id": "W4409068908",
+      "title": "Effect of electroacupuncture on blood pressure and quality of life in patients with primary hypertension: a randomised controlled trial",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Luiz Tadeu Giollo-Júnior",
+        "Luciana Neves Cosenso‐Martin",
+        "Valquíria da Silva Lopes",
+        "Manoel Paz Landim",
+        "Letícia Aparecida Barufi Fernandes",
+        "Kleber Aparecido de Oliveira",
+        "et al."
+      ],
+      "doi": "10.2147/vhrm.s408082",
+      "journal": "Vascular Health and Risk Management",
+      "openalex_id": "W4377565279",
+      "title": "The Effect of Transcutaneous Electrical Nerve Stimulation in Peripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case Report",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Lorenzo V. Arvanitis",
+        "Christian Mewaldt",
+        "Anna Katherine Krawisz",
+        "Eric Alexander Secemsky"
+      ],
+      "doi": "10.1007/s11936-024-01062-2",
+      "journal": "Current Treatment Options in Cardiovascular Medicine",
+      "openalex_id": "W4404337393",
+      "title": "Approach to Resistant Hypertension: A Review of Recent Pharmacological Advances",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Clare Foley",
+        "Gerhard Litscher"
+      ],
+      "doi": "10.1089/acu.2022.0050",
+      "journal": "Medical Acupuncture",
+      "openalex_id": "W4306803580",
+      "title": "A Biophysical Model for Cardiovascular Effects of Acupuncture—Underlying Mechanisms Based on First Principles",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Sihan Wang",
+        "Jiatuo Xu",
+        "Xiaojuan Hu",
+        "Ji Cui"
+      ],
+      "doi": "10.1097/md.0000000000026412",
+      "journal": "Medicine",
+      "openalex_id": "W3163297007",
+      "title": "Acupuncture combined with western medicine for the treatment of hypertension: A protocol for an updated systematic review and meta-analysis",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.2147/ijgm.s387490",
+      "source": "pdf",
+      "text": "Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490 Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety Yanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401 diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10."
+    },
+    {
+      "doi": "10.1093/ckj/sfad251",
+      "source": "pdf",
+      "text": "Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251 Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety"
+    }
+  ],
+  "related_works": [
+    "W2799437210",
+    "W1662570506",
+    "W2206545049",
+    "W2905496720",
+    "W7161968776",
+    "W2107409897",
+    "W2372143590",
+    "W1992751298",
+    "W2350611240",
+    "W2920980353"
+  ],
+  "slug": "acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025",
+  "subfield": "Complementary and alternative medicine",
+  "title": "Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety",
+  "topics": [
+    "Acupuncture Treatment Research Studies",
+    "Blood Pressure and Hypertension Studies",
+    "Traditional Chinese Medicine Studies"
+  ],
+  "type": "review",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "5",
+  "year": 2025
+}

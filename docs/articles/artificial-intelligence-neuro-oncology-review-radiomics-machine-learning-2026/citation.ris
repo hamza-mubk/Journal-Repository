@@ -1,0 +1,30 @@
+TY  - JOUR
+AU  - Mubarak, Muhammad Hamza
+AU  - Waleed, Muhammad
+TI  - Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles
+JO  - International Journal of Clinical Science and Medical Research
+PY  - 2026
+DA  - 2026/06/18
+VL  - 6
+IS  - 6
+DO  - 10.55677/ijcsmr/v6i6-11/2026
+UR  - https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/
+PB  - International Journal of Clinical Science and Medical Research
+AB  - Modern glioma diagnosis depends on molecular alterations that cannot be determined reliably from conventional imaging alone. Radiomics and machine learning attempt to bridge this gap by transforming magnetic resonance images into quantitative signatures associated with isocitrate dehydrogenase mutation, 1p/19q codeletion, O6-methylguanine-DNA methyltransferase promoter methylation, ATRX loss, and other clinically relevant profiles. This narrative review summarizes the principal workflows, reported performance, methodological limitations, and translational priorities of artificial intelligence in glioma radiogenomics. Evidence is strongest for noninvasive prediction of isocitrate dehydrogenase status, while results for 1p/19q and O6-methylguanine-DNA methyltransferase are promising but less stable across institutions. Handcrafted radiomics offers interpretability and modest data requirements, whereas deep learning can learn hierarchical spatial patterns but is more vulnerable to hidden confounding, scanner variation, and overfitting. Clinical adoption will require harmonized imaging, reproducible segmentation, transparent reporting, prospective multicenter validation, calibration analysis, and workflows that preserve tissue-based diagnosis as the reference standard. Artificial intelligence is therefore best viewed as a preoperative decision support and sampling tool rather than a replacement for neuropathology.
+LA  - en
+SN  - 2770-5803
+SN  - 2770-582X
+KW  - glioma
+KW  - radiogenomics
+KW  - radiomics
+KW  - machine learning
+KW  - IDH mutation
+KW  - 1p/19q codeletion
+KW  - MGMT promoter methylation
+KW  - ATRX loss
+KW  - magnetic resonance imaging
+KW  - deep learning
+KW  - neuropathology
+KW  - overfitting
+L1  - https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf
+ER  - 

@@ -1,0 +1,669 @@
+{
+  "abstract": "The nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and secretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to pathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney injury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although current therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms of renal failure, there is no curative treatment to restore native nephron function. Recent advances in regenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown promising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to differentiate into various renal cell types, including podocytes, proximal tubular cells, and renal endothelial cells, all of which are vital components for nephron regeneration. Studies have demonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating into injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of renal function in various experimental models. Nevertheless, significant obstacles remain, including immune compatibility, the refinement of differentiation techniques, and the assurance of long-term stability and functionality of regenerated nephron units. This review critically examines recent progress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate nephron lineage commitment, advancements achieved in both experimental and translational studies, and the emerging therapeutic prospects for chronic kidney disease. The continued exploration of ESC-based therapies for nephron regeneration holds transformative potential for the future of nephrology, offering a novel approach to restoring renal function in patients with nephron loss.",
+  "added": "2026-12-22T04:37:51Z",
+  "authors": [
+    {
+      "corresponding": true,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Vica Hilda Amelia",
+      "openalex_id": "A5117572423",
+      "orcid": null,
+      "position": "first"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": "0000-0001-5329-4442",
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Riyas Hasan Yazid",
+      "openalex_id": "A5117760800",
+      "orcid": null,
+      "position": "middle"
+    },
+    {
+      "corresponding": false,
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Ika Fidianingsih",
+      "openalex_id": "A5039658425",
+      "orcid": "0000-0002-1270-4545",
+      "position": "last"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.55677/ijcsmr/v5i10-08/2025",
+  "field": "Medicine",
+  "first_page": null,
+  "fulltext_words": 5097,
+  "is_oa": true,
+  "issn": [
+    "2770-5803",
+    "2770-582X"
+  ],
+  "issn_l": "2770-5803",
+  "issue": "10",
+  "journal": "International Journal of Clinical Science and Medical Research",
+  "journal_openalex_id": "S4387285388",
+  "keywords": [
+    "nephron regeneration",
+    "embryonic stem cells",
+    "kidney regeneration",
+    "stem cell therapy",
+    "renal progenitor cells",
+    "podocytes",
+    "proximal tubular epithelial cells",
+    "renal endothelial cells",
+    "diabetic nephropathy",
+    "glomerulonephritis",
+    "acute kidney injury",
+    "chronic kidney disease",
+    "end-stage renal disease",
+    "immunocompatibility",
+    "pluripotency"
+  ],
+  "landing_page_url": "https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
+  "language": "en",
+  "last_page": null,
+  "license": "cc-by",
+  "oa_status": "diamond",
+  "openalex_id": "W4415611744",
+  "pdf_bytes": 467838,
+  "pdf_mirrored": true,
+  "publication_date": "2025-10-28",
+  "publisher": "International Journal of Clinical Science and Medical Research",
+  "publisher_pdf_url": "https://journalofmedical.org//storage/articles/pdf/articles_20251028_085651.pdf",
+  "referenced_works": [
+    "W1651083567",
+    "W1760215417",
+    "W1856303224",
+    "W2017464991",
+    "W2029706942",
+    "W2075683218",
+    "W2176400172",
+    "W2258798113",
+    "W2601325510",
+    "W2737090018",
+    "W2776878927",
+    "W2889136988",
+    "W2988832808",
+    "W3037432949",
+    "W3174537929",
+    "W3209474273",
+    "W4211210745",
+    "W4211223405",
+    "W4232195731",
+    "W4295786332",
+    "W4360774541",
+    "W4395040385",
+    "W4396229026",
+    "W4406642623",
+    "W4411411630",
+    "W6940276858",
+    "W7028791372"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Jian Xu",
+        "Samy Lamouille",
+        "Rik Derynck"
+      ],
+      "doi": "10.1038/cr.2009.5",
+      "journal": "Cell Research",
+      "openalex_id": "W1760215417",
+      "title": "TGF-β-induced epithelial to mesenchymal transition",
+      "year": 2009
+    },
+    {
+      "authors": [
+        "John A. Kellum",
+        "Paola Romagnani",
+        "Gloria Ashuntantang",
+        "Claudio Ronco",
+        "Alexander Zarbock",
+        "Hans‐Joachim Anders"
+      ],
+      "doi": "10.1038/s41572-021-00284-z",
+      "journal": "Nature Reviews Disease Primers",
+      "openalex_id": "W4211223405",
+      "title": "Acute kidney injury",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Paola Romagnani",
+        "Giuseppe Remuzzi",
+        "Richard J. Glassock",
+        "Adeera Levin",
+        "Kitty J. Jager",
+        "Marcello A. Tonelli",
+        "et al."
+      ],
+      "doi": "10.1038/nrdp.2017.88",
+      "journal": "Nature Reviews Disease Primers",
+      "openalex_id": "W4211210745",
+      "title": "Chronic kidney disease",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Minoru Takasato",
+        "Pei Xuan Er",
+        "Melissa Becroft",
+        "Jessica May Vanslambrouck",
+        "Edouard G. Stanley",
+        "Andrew G. Elefanty",
+        "et al."
+      ],
+      "doi": "10.1038/ncb2894",
+      "journal": "Nature Cell Biology",
+      "openalex_id": "W2029706942",
+      "title": "Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney",
+      "year": 2013
+    },
+    {
+      "authors": [
+        "Roland Schmitt",
+        "Anette Melk"
+      ],
+      "doi": "10.1016/j.kint.2017.02.036",
+      "journal": "Kidney International",
+      "openalex_id": "W2737090018",
+      "title": "Molecular mechanisms of renal aging",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Christina Lauren Tamargo",
+        "Mohamad A. Hanouneh",
+        "Carmen Elena Cervantes"
+      ],
+      "doi": "10.3390/jcm13092455",
+      "journal": "Journal of Clinical Medicine",
+      "openalex_id": "W4395040385",
+      "title": "Treatment of Acute Kidney Injury: A Review of Current Approaches and Emerging Innovations",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Andrzej S. Królewski",
+        "Jan K. Skupien",
+        "Peter R Rossing",
+        "James H. Warram"
+      ],
+      "doi": "10.1016/j.kint.2016.10.046",
+      "journal": "Kidney International",
+      "openalex_id": "W2601325510",
+      "title": "Fast renal decline to end-stage renal disease: an unrecognized feature of nephropathy in diabetes",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Yongping Wang",
+        "Chengji J. Zhou",
+        "Youhua Liu"
+      ],
+      "doi": "10.1016/bs.pmbts.2017.11.019",
+      "journal": "Progress in molecular biology and translational science",
+      "openalex_id": "W2776878927",
+      "title": "Wnt Signaling in Kidney Development and Disease",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Evgenii Gusev",
+        "Л. В. Соломатина",
+        "Yulia A. Zhuravleva",
+        "Alexey Sarapultsev"
+      ],
+      "doi": "10.3390/ijms222111453",
+      "journal": "International Journal of Molecular Sciences",
+      "openalex_id": "W3209474273",
+      "title": "The Pathogenesis of End-Stage Renal Disease from the Standpoint of the Theory of General Pathological Processes of Inflammation",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Hyunsoo Kim",
+        "Hyonchol Jang",
+        "Tae Wan Kim",
+        "Byung-Hee Kang",
+        "Sang Eun Lee",
+        "Yoon Kyung Jeon",
+        "et al."
+      ],
+      "doi": "10.1002/stem.2073",
+      "journal": "Stem Cells",
+      "openalex_id": "W1651083567",
+      "title": "Core Pluripotency Factors Directly Regulate Metabolism in Embryonic Stem Cell to Maintain Pluripotency",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Dongwei Liu",
+        "Fei Cheng",
+        "Shaokang Pan",
+        "Zhangsuo Liu"
+      ],
+      "doi": "10.1186/s13287-020-01751-2",
+      "journal": "Stem Cell Research & Therapy",
+      "openalex_id": "W3037432949",
+      "title": "Stem cells: a potential treatment option for kidney diseases",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Malini Mukherjee",
+        "Eric Fogarty",
+        "Madhusudhana R. Janga",
+        "Kameswaran Surendran"
+      ],
+      "doi": "10.3390/biom9110692",
+      "journal": "Biomolecules",
+      "openalex_id": "W2988832808",
+      "title": "Notch Signaling in Kidney Development, Maintenance, and Disease",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Alison J. Perl",
+        "Meredith Posner Schuh",
+        "Raphael Kopan"
+      ],
+      "doi": "10.1038/s41581-022-00620-w",
+      "journal": "Nature Reviews Nephrology",
+      "openalex_id": "W4295786332",
+      "title": "Regulation of nephron progenitor cell lifespan and nephron endowment",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Jiao Lv",
+        "Haiying Yu",
+        "Sasa Du",
+        "Pengyu Xu",
+        "Yunyun Zhao",
+        "Wenxiu Qi",
+        "et al."
+      ],
+      "doi": "10.1186/s12967-025-06076-3",
+      "journal": "Journal of Translational Medicine",
+      "openalex_id": "W4406642623",
+      "title": "Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Benedetta Bussolati",
+        "Giovanni Camussi"
+      ],
+      "doi": "10.1038/nrneph.2015.126",
+      "journal": "Nature Reviews Nephrology",
+      "openalex_id": "W1856303224",
+      "title": "Therapeutic use of human renal progenitor cells for kidney regeneration",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Beat Trüeb",
+        "Ruth Amann",
+        "Simon D. Gerber"
+      ],
+      "doi": "10.1007/s00018-012-1189-9",
+      "journal": "Cellular and Molecular Life Sciences",
+      "openalex_id": "W2017464991",
+      "title": "Role of FGFRL1 and other FGF signaling proteins in early kidney development",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Atsuhiro Taguchi",
+        "Ryuichi Nishinakamura"
+      ],
+      "doi": "10.1038/ki.2014.358",
+      "journal": "Kidney International",
+      "openalex_id": "W2075683218",
+      "title": "Nephron reconstitution from pluripotent stem cells",
+      "year": 2014
+    },
+    {
+      "authors": [
+        "Alan James Davidson",
+        "Paula M. Lewis",
+        "Aneta J. Przepiorski",
+        "Veronika Sander"
+      ],
+      "doi": "10.1016/j.semcdb.2018.08.016",
+      "journal": "Seminars in Cell and Developmental Biology",
+      "openalex_id": "W2889136988",
+      "title": "Turning mesoderm into kidney",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Elena A. Gantsova",
+        "Oxana V. Serova",
+        "Polina Vishnyakova",
+        "I. E. Deyev",
+        "Andrey V. Elchaninov",
+        "Timur Fatkhudinov"
+      ],
+      "doi": "10.7717/peerj.17316",
+      "journal": "PeerJ",
+      "openalex_id": "W4396229026",
+      "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Charlotta G. Lebedenko",
+        "Ipsita A. Banerjee"
+      ],
+      "doi": "10.3390/biomimetics6020040",
+      "journal": "Biomimetics",
+      "openalex_id": "W3174537929",
+      "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Hamid Hosseinzadeh"
+      ],
+      "doi": "10.1007/978-3-031-74085-5_17",
+      "journal": "Springer eBooks",
+      "openalex_id": "W4411411630",
+      "title": "Urinary System",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Chiara Mari",
+        "Paul J. D. Winyard"
+      ],
+      "doi": "10.5966/sctm.2015-0104",
+      "journal": "Stem Cells Translational Medicine",
+      "openalex_id": "W2176400172",
+      "title": "Concise Review: Understanding the Renal Progenitor Cell Niche In Vivo to Recapitulate Nephrogenesis In Vitro",
+      "year": 2015
+    },
+    {
+      "authors": [
+        "Melanie P. Hoenig",
+        "Gerald A. Hladik"
+      ],
+      "doi": "10.1016/b978-0-323-47794-9.00001-9",
+      "journal": "Elsevier eBooks",
+      "openalex_id": "W4360774541",
+      "title": "Overview of Kidney Structure and Function",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Ryuichi Nishinakamura",
+        "Sazia Sharmin",
+        "Atsuhiro Taguchi"
+      ],
+      "doi": "10.1007/s00467-016-3339-z",
+      "journal": "Pediatric Nephrology",
+      "openalex_id": "W2258798113",
+      "title": "Induction of nephron progenitors and glomeruli from human pluripotent stem cells",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "George J. Schwartz",
+        "Megan Rashid"
+      ],
+      "doi": "10.1007/978-3-030-53363-2_29",
+      "journal": "Springer eBooks",
+      "openalex_id": "W4232195731",
+      "title": "Overview, Structure, and Function of the Nephron",
+      "year": 2021
+    }
+  ],
+  "references": [
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lebedenko, C. G., & Banerjee, I. A. (2021)."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Schwartz, G. J., & Rashid, M. (2021). Overview, structure, and function of the nephron. In Pediatric Critical Care: Text and Study Guide (pp. 863-909). Cham: Springer International Publishing."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Hoenig, M. P., & Hladik, G. A. (2018). Overview of kidney structure and function. In National Kidney Foundation's Primer on Kidney Diseases (pp. 2-18). Elsevier."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Koeppen, B. M., & Stanton, B. A. (2018). Renal Physiology E-Book: Renal Physiology E-Book."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Elsevier Health Sciences."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Hosseinzadeh, H. (2025). Urinary System. In Fundamentals of Medicine for Biomedical Engineering (pp. 695-742). Cham: Springer Nature Switzerland."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Valinsky, W. C. (2017). Functional characterization of transient receptor potential melastatin 7 (TRPM7) and renal epithelial anion currents. McGill University (Canada)."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Kim, H., Jang, H., Kim, T. W., Kang, B. H., Lee, S. E., Jeon, Y. K., ... & Youn, H. D. (2015). Core pluripotency factors directly regulate metabolism in embryonic stem cell to maintain pluripotency. Stem cells, 33(9), 2699-2711."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Bussolati, B., & Camussi, G. (2015). Therapeutic use of human renal progenitor cells for kidney regeneration. Nature Reviews Nephrology, 11(12), 695-706."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Mari, C., & Winyard, P. (2015). Concise review: understanding the renal progenitor cell niche in vivo to recapitulate nephrogenesis in vitro. Stem cells translational medicine, 4(12), 1463-1471."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Tamargo, C., Hanouneh, M., & Cervantes, C. E. (2024). Treatment of acute kidney injury: a review of current approaches and emerging innovations. Journal of Clinical Medicine, 13(9), 2455."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Takasato, M., Er, P. X., Becroft, M., Vanslambrouck, J. M., Stanley, E. G., Elefanty, A. G., & Little, M. H. (2014). Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney. Nature cell biology, 16(1), 118-126."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Wang, Y., Zhou, C. J., & Liu, Y. (2018). Wnt signaling in kidney development and disease. Progress in molecular biology and translational science, 153, 181-207."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Perl, A. J., Schuh, M. P., & Kopan, R. (2022). Regulation of nephron progenitor cell lifespan and nephron endowment. Nature Reviews Nephrology, 18(11), 683-695."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Lv, J., Yu, H., Du, S., Xu, P., Zhao, Y., Qi, W., & Wang, X. (2025). Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases. Journal of Translational Medicine, 23(1), 95."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells."
+    },
+    {
+      "doi": null,
+      "source": "pdf",
+      "text": "Pediatric Nephrology, 32(2), 195-200. Available at: https://journalofmedical.org/"
+    }
+  ],
+  "related_works": [
+    "W3048109548",
+    "W7159738809",
+    "W22640175",
+    "W7124717905",
+    "W812555018",
+    "W3028804515",
+    "W4312771607",
+    "W2086408268",
+    "W2176400172",
+    "W2067918855"
+  ],
+  "subfield": "Oncology",
+  "title": "Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies",
+  "topics": [
+    "Kidney Development, Nephrogenesis and Wilms Tumor",
+    "Mesenchymal stem cell research",
+    "Pluripotent Stem Cells Research"
+  ],
+  "type": "article",
+  "updated": "2026-12-22T04:37:51Z",
+  "volume": "5",
+  "year": 2025,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf",
+  "doi_url": "https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_label": "CC BY",
+  "citations": {
+    "apa": "Amelia, V. H., Mubarak, M. H., Yazid, R. H., & Fidianingsih, I. (2025). Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research, 5(10). https://doi.org/10.55677/ijcsmr/v5i10-08/2025",
+    "vancouver": "Amelia VH, Mubarak MH, Yazid RH, Fidianingsih I. Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research. 2025;5(10). doi:10.55677/ijcsmr/v5i10-08/2025",
+    "mla": "Amelia, Vica Hilda, et al. “Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies.” International Journal of Clinical Science and Medical Research, vol. 5, no. 10, 2025. https://doi.org/10.55677/ijcsmr/v5i10-08/2025.",
+    "harvard": "Amelia, V.H., Mubarak, M.H., Yazid, R.H. and Fidianingsih, I. (2025) ‘Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies’, International Journal of Clinical Science and Medical Research, 5(10). doi:10.55677/ijcsmr/v5i10-08/2025.",
+    "bibtex": "@article{Amelia2025exploring,\n  title = {{Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies}},\n  author = {Amelia, Vica Hilda and Mubarak, Muhammad Hamza and Yazid, Riyas Hasan and Fidianingsih, Ika},\n  journal = {International Journal of Clinical Science and Medical Research},\n  year = {2025},\n  volume = {5},\n  number = {10},\n  doi = {10.55677/ijcsmr/v5i10-08/2025},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/},\n  issn = {2770-5803, 2770-582X},\n  publisher = {International Journal of Clinical Science and Medical Research},\n  abstract = {The nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and secretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to pathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney injury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although current therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms of renal failure, there is no curative treatment to restore native nephron function. Recent advances in regenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown promising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to differentiate into various renal cell types, including podocytes, proximal tubular cells, and renal endothelial cells, all of which are vital components for nephron regeneration. Studies have demonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating into injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of renal function in various experimental models. Nevertheless, significant obstacles remain, including immune compatibility, the refinement of differentiation techniques, and the assurance of long-term stability and functionality of regenerated nephron units. This review critically examines recent progress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate nephron lineage commitment, advancements achieved in both experimental and translational studies, and the emerging therapeutic prospects for chronic kidney disease. The continued exploration of ESC-based therapies for nephron regeneration holds transformative potential for the future of nephrology, offering a novel approach to restoring renal function in patients with nephron loss.},\n  keywords = {nephron regeneration, embryonic stem cells, kidney regeneration, stem cell therapy, renal progenitor cells, podocytes, proximal tubular epithelial cells, renal endothelial cells, diabetic nephropathy, glomerulonephritis, acute kidney injury, chronic kidney disease, end-stage renal disease, immunocompatibility, pluripotency}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Amelia, Vica Hilda\nAU  - Mubarak, Muhammad Hamza\nAU  - Yazid, Riyas Hasan\nAU  - Fidianingsih, Ika\nTI  - Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies\nJO  - International Journal of Clinical Science and Medical Research\nPY  - 2025\nDA  - 2025/10/28\nVL  - 5\nIS  - 10\nDO  - 10.55677/ijcsmr/v5i10-08/2025\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/\nPB  - International Journal of Clinical Science and Medical Research\nAB  - The nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and secretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to pathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney injury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although current therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms of renal failure, there is no curative treatment to restore native nephron function. Recent advances in regenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown promising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to differentiate into various renal cell types, including podocytes, proximal tubular cells, and renal endothelial cells, all of which are vital components for nephron regeneration. Studies have demonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating into injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of renal function in various experimental models. Nevertheless, significant obstacles remain, including immune compatibility, the refinement of differentiation techniques, and the assurance of long-term stability and functionality of regenerated nephron units. This review critically examines recent progress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate nephron lineage commitment, advancements achieved in both experimental and translational studies, and the emerging therapeutic prospects for chronic kidney disease. The continued exploration of ESC-based therapies for nephron regeneration holds transformative potential for the future of nephrology, offering a novel approach to restoring renal function in patients with nephron loss.\nLA  - en\nSN  - 2770-5803\nSN  - 2770-582X\nKW  - nephron regeneration\nKW  - embryonic stem cells\nKW  - kidney regeneration\nKW  - stem cell therapy\nKW  - renal progenitor cells\nKW  - podocytes\nKW  - proximal tubular epithelial cells\nKW  - renal endothelial cells\nKW  - diabetic nephropathy\nKW  - glomerulonephritis\nKW  - acute kidney injury\nKW  - chronic kidney disease\nKW  - end-stage renal disease\nKW  - immunocompatibility\nKW  - pluripotency\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/index.md",
+  "fulltext": "International Journal of Clinical Science and Medical Research\nISSN(print): 2770-5803, ISSN(online): 2770-582X\nVolume 05 Issue 10 October 2025\nDOI: https://doi.org/10.55677/IJCSMR/V5I10-08/2025, Impact Factor: 8.005\nPage No : 264-271\n\nExploring Nephron Repair via Embryonic Stem Cells: A Review of Stem CellBased Kidney Therapies\nVica Hilda Amelia1, Muhammad Hamza Mubarak2, Riyas Hasan Yazid3, Ika Fidianingsih4\n1,2,3\n4\n\nFaculty of medicine, Universitas Islam Indonesia, Indonesia\nDepartment of Histology, Universitas Islam Indonesia, Indonesia\nABSTRACT\n\nPublished Online: October 28, 2025\n\nThe nephron, the functional unit of the kidney, is responsible for filtration, reabsorption, and\nsecretion, critical processes for maintaining systemic homeostasis. Damage to nephrons due to\npathological conditions such as diabetic nephropathy, glomerulonephritis, and ischemic acute kidney\ninjury can lead to irreversible renal dysfunction and progression to end-stage renal disease. Although\ncurrent therapeutic options such as dialysis and kidney transplantation have alleviated the symptoms\nof renal failure, there is no curative treatment to restore native nephron function. Recent advances in\nregenerative medicine, particularly through the use of embryonic stem cells (ESCs), have shown\npromising potential in nephron repair. ESCs, due to their pluripotency, possess the ability to\ndifferentiate into various renal cell types, including podocytes, proximal tubular cells, and renal\nendothelial cells, all of which are vital components for nephron regeneration. Studies have\ndemonstrated that renal progenitor cells derived from embryonic stem cells are capable of integrating\ninto injured nephron structures, facilitating tissue repair, and contributing to the partial recovery of\nrenal function in various experimental models. Nevertheless, significant obstacles remain, including\nimmune compatibility, the refinement of differentiation techniques, and the assurance of long-term\nstability and functionality of regenerated nephron units. This review critically examines recent\nprogress in ESC-mediated nephron regeneration, focusing on the molecular mechanisms that regulate\nnephron lineage commitment, advancements achieved in both experimental and translational studies,\nand the emerging therapeutic prospects for chronic kidney disease. The continued exploration of\nESC-based therapies for nephron regeneration holds transformative potential for the future of\nnephrology, offering a novel approach to restoring renal function in patients with nephron loss.\nINTRODUCTION\nThe nephron, a critical functional unit of the kidney, plays a\ncrucial role in maintaining overall bodily homeostasis. It\nregulates fluid levels, electrolyte balance, acid-base\nequilibrium, and waste elimination through processes like\nfiltration and reabsorption. The nephron is composed of\nmultiple segments, such as the glomerulus, proximal and\ndistal convoluted tubules, the loop of Henle, and collecting\nducts, all of which collectively support the kidney's essential\nCorresponding Author: Vica Hilda Amelia\n*Cite this Article: Vica Hilda Amelia, Muhammad Hamza\nMubarak, Riyas Hasan Yazid, Ika Fidianingsih (2025).\nExploring Nephron Repair via Embryonic Stem Cells: A\nReview of Stem Cell-Based Kidney Therapies.\nInternational Journal of Clinical Science and Medical\nResearch, 5(10), 264-271\n\n264\n\nKEYWORDS:\nEmbryonic\nStem\nCells,\nNephrons,\nKidney\nDiseases,\nRegenerative\nMedicine,\nCell\nDifferentiation\n\nfunctions. These functions include blood filtration, blood\npressure regulation, and metabolic equilibrium (Gantsova et\nal., 2024). However, when the nephrons are damaged, the\nkidney's ability to perform these tasks is compromised,\nleading to a range of systemic complications. Conditions\nlike diabetic nephropathy, glomerulonephritis, hypertensive\nnephropathy, and acute kidney injury (AKI) often result in\nnephron loss, which is a significant factor in the progression\nof chronic renal failure. These diseases cause irreversible\ndamage to nephron structures, and if left untreated, can lead\nto end-stage renal disease (ESRD) (Gusev et al., 2021). The\ngradual loss of nephron function is reflected in a decrease in\nglomerular filtration rate (GFR), which may eventually\nrequire interventions such as dialysis or a kidney transplant.\nDespite these interventions, they are not curative and\npresent their own set of challenges, including high costs,\nrisk of infections, and complications related to organ\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\nrejection in transplantation. In recent years, regenerative\nmedicine has become a candidate treatment modality for\novercoming the constraints of current kidney therapies.\nBecause of their pluripotency, Embryonic Stem Cells\n(ESCs) are an ideal candidate for nephron regeneration.\nESCs can differentiate into almost any cell type and it has\nbeen suggested that ESC-derived renal progenitor cells may\nbe used to regenerate, replace, or repair injured nephron\nstructures. Therapies with ESCs offer the potential to\nregenerate functional nephrons and achieve restoration of\nkidney function, as differentiated cells of the renal lineage\nlike podocytes, proximal tubular and endothelial cells are\nresponsible for maintaining the architecture and physiology\nof a nephron (Liu et al., 2020).\nMoreover, advances in ESC differentiation protocols and\ntissue engineering have allowed for the development of\nstrategies that may enable the integration of ESC-derived\nnephron cells into damaged renal tissue, promoting tissue\nrepair and functional recovery. However, despite the\nencouraging preclinical results, the translation of ESCbased therapies into clinical practice faces several\nchallenges, including immune rejection, ethical concerns,\nand\nthe\noptimization\nof\ncell\ndifferentiation\nprotocols.Therefore, the purpose of this review is to provide\na comprehensive evaluation of current progress in ESCbased nephron regeneration, elucidate the underlying\nmolecular mechanisms of nephron lineage differentiation,\nand discuss the translational potential and future directions\nof this emerging therapeutic approach in renal medicine.\n(Liu et al., 2020).\nAnatomy and Function of the Nephron\nThe basic unit of kidney action is the nephron, which is a\ncomponent in the normalization of the body internal\nenvironment. It makes it easier to filter blood, remove waste\nproducts, and preserve the functioning of the vital processes,\nincluding electrolytes, fluid balance, and acid-base balance.\nEvery kidney contains about one million nephrons and\nevery nephron consists of two main components: the renal\ncorpuscle and the renal tubule. All these parts act in\nharmony to make sure that there is appropriate filtration,\nselective reabsorption and secretion, which is vital in\nensuring homeostasis (Schwartz & Rashid, 2021).\nThe initial structure that is involved in the process of blood\nfiltration is the renal corpuscle which is made up of the\nglomerulus and Bowman's capsule. The glomerulus\ncomprises a tangle of capillaries by which the blood enters\nthrough the afferent arteriole. Blood is filtered in the\nglomerulus as it flows into the glomerulus, the small\nmolecules like water, glucose and waste products are\nfiltered and eliminated in Bowman's capsule which is a cup\nshaped structure that wraps around the glomerulus. The\nfiltration barrier consists of fenestrated endothelial cells, the\n\n265\n\nbasement membrane, and podocytes and only certain\nsubstances such as water, ions, and small molecules can pass\nthrough it and larger substances such as proteins and blood\ncells are retained in the bloodstream (Hoenig & Hladik,\n2018).\nOnce the filtrate enters Bowman's capsule, it travels into the\nproximal convoluted tubule (PCT), the first part of the renal\ntubule. The PCT is responsible for reabsorbing a significant\nportion of the filtered substances back into the bloodstream.\nAround 65-70% of water, sodium, chloride, glucose, amino\nacids, and bicarbonate are reabsorbed in this section, using\nboth passive diffusion and active transport. The PCT’s walls\nare lined with microvilli, which increase surface area to\nmaximize reabsorption efficiency. In addition to\nreabsorption, the PCT also secretes waste products like\nhydrogen ions and certain drugs into the filtrate,\ncontributing to acid-base balance and detoxification\n(Koeppen & Stanton, 2018).\nThe U shaped structure that follows the PCT is the loop of\nHenle which is vital in development of concentration\ngradients in the renal medulla that is vital to the capacity of\nthe kidney to concentrate urine and retain water. The lower\nlimb of the loop is permeable to water but impermeable to\nsolutes resulting in reabsorption of water into the tissue\nsurrounding it, raising the osmolarity of the filtrate. The\nascending limb on the other hand actively pushes sodium,\npotassium and chloride ions out of the filtrate and is\nimpermeable to water, thereby diluting the filtrate. It is a\nprocess that creates a hyperosmolar environment in the\nmedulla which helps in the reabsorption of water in the\nnephron later. The loop of Henle is a countercurrent\nmultiplier system that is necessary in the ability of the\nkidney to concentrate urine and fluid balance\n(Hosseinzadeh, 2025).\nThe distal convoluted tubule (DCT) is the vapor that finetunes the electrolyte and fluid balance by specifically\nreabsorbing sodium, calcium and chloride ions, which are\nregulated by hormones including the aldosterone and\nparathyroid hormone. It is also important in the maintenance\nof acid base balance whereby it reabsorbs bicarbonate and\nreleases hydrogen ions to the filtrate. Moreover, DCT\nparticipates in the release of potassium ions and waste\nproducts, which is why the nephron completes its task of\nmaintaining the fluid and electrolytes and waste removal.\nThis fine balance is what makes the environment in the body\nnot to be affected by the external conditions (Valinsky,\n2017).\nPathophysiology of Nephron Damage\nThe key features of numerous renal pathologies and the\nleading causes of renal dysfunction are nephron damage.\nDamage of the nephron causes kidney failure, which causes\npoor filtration, electrolyte imbalance and build-up of waste\nproducts. Understanding the pathophysiological processes\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\nunderlying nephron damage is crucial for developing\ntherapeutic options that facilitate renal regeneration and\nimprove patient outcomes in renal diseases (Romagnani et\nal., 2017).\nOne of the most common causes of end-stage renal disease\n(ESRD) and chronic kidney disease (CKD) is diabetic\nnephropathy. Advanced glycation end-products (AGEs)\naccumulated as a result of chronic hyperglycemia in\ndiabetes cause inflammation, fibrosis, and glomerular\ninjury. The changes cause thickening of the glomerular\nbasement membrane, mesangio-expansion and podocyte\ndamage that cause proteinuria and progressive nephron loss.\nContinuous destruction of nephrons in diabetic nephropathy\nhastens loss of renal functions and also leads to kidney\nfailure (Krolewski et al., 2017).\nCKD is defined as progressive damage of kidney functions,\ni.e., loss of glomerular filtration rate (GFR) and / or markers\nof kidney damage (e.g., albuminuria) over a period of more\nthan 3 months. The reasons behind CKD are diverse and\n\nthey encompass high blood pressure, nephritis of the\nglomeruli, polycystic kidney disease, and obstructive\nnephropathy. In the long run, CKD causes nephron loss,\ninterstitial fibrosis and vascular damage that further worsens\nthe deterioration of kidney function. The end result of the\nprogressive CKD is a loss of kidney activity and the\nnecessity of dialysis or transplantation (Romagnani et al.,\n2017).\nAlso referred to as acute renal failure, Acute Kidney Injury\n(AKI) is a condition of sudden loss in kidney functions in a\nperiod of hours to days. It may be prerenal, intrinsic and\npostrenal. Intrinsic causes of AKI are often ischemia\n(because of hypoperfusion), nephrotoxic injury\n(nonsteroidal\nanti-inflammatory\ndrugs\n[NSAIDs],\nantibiotics,\nor\ncontrast\nagents),\nand\nacute\nglomerulonephritis. The nephron damage in AKI frequently\nincludes tubular necrosis, thereby disrupting reabsorption\nand secretion, causing electrolyte disequilibrium, fluid\nretention, and accumulation of waste (Kellum et al., 2021).\n\nFigure 01: The aging kidney loses nephrons (Schmitt & Melk, 2017)\nFigure 01 illustrates the complex mechanisms underlying\nage-related renal degeneration and the interplay between\ncellular senescence, inflammation, and vascular injury.\nAging induces a gradual loss of nephrons and renal mass,\nleading to compensatory nephron hypertrophy. Over time,\nsenescent renal cells undergo a state of permanent cell-cycle\narrest and secrete a variety of inflammatory mediators\ncollectively known as the senescence-associated secretory\nphenotype (SASP). These factors drive a state of chronic\nlow-grade\ninflammation,\nalso\nreferred\nto\nas\n\n266\n\n“inflammaging,” which promotes glomerulosclerosis (GS)\nand interstitial fibrosis with tubular atrophy (IF/TA)—two\nmajor histopathological features of chronic kidney disease.\nConcurrently, microvascular rarefaction, or the progressive\nloss of renal capillaries, exacerbates tissue hypoxia and\naccelerates fibrotic remodeling. The decline in pericyte\nfunction and the imbalance between pro- and antiangiogenic signals further compromise vascular integrity,\nreducing oxygen delivery to renal parenchyma. Podocyte\nhypertrophy, a compensatory response to nephron loss,\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\neventually results in structural stress and glomerular\ndysfunction. Collectively, these interconnected processes\nculminate in regenerative failure, persistent inflammation,\nand progressive decline in renal function observed with\naging.\nHypertension is an important risk that can cause kidney\ndamage and development of CKD. Chronic hypertension\nresults in enhanced mechanical strain on the glomeruli\nresulting in endothelial dysfunction, glomerulosclerosis and\ntubulointerstitial fibrosis. This leads to the destruction of\nnephrons in the long run. Moreover, hypertensive\nnephropathy usually worsens the existing conditions like\ndiabetes and atherosclerosis and increases the rate of kidney\ndisease. The damage to nephrons leads to the loss of\nnephron function leading to the impaired kidney functioning\nand clinical manifestation of renal disease. The filtration and\nhomeostasis functions of the kidneys are impaired and result\nin a number of prominent characteristics of renal failure:\nReduced Glomerular Filtration Rate (GFR), As nephron\ndamage advances, GFR reduces, which is the major measure\nof kidney activity. The reduction in GFR causes the buildup of waste products, including urea, creatinine, and uric\nacid, in the blood, which may cause uremia and related\nsymptoms, including nausea, fatigue, and confusion. The\nleakage of proteins, especially albumin, into the urine is\ncaused by damages to the glomerular filtration barrier,\nespecially the podocytes. One of the key symptoms of\nkidney disease progression is proteinuria, which is usually\nan early sign of glomerular injury. Continuous proteinuria is\nlinked to a poor prognosis in CKD and diabetic\nnephropathy. The damage on the nephrons interferes with\nthe kidney and makes them unable to regulate electrolytes,\nwhich results in imbalances. In the example of AKI and\nCKD, hyperkalemia (elevated potassium) and hyponatremia\n(low sodium) are typical because of the lack of tubular\nfunctionality. There can also be disruptions in the calcium\nand phosphate metabolism, especially in CKD, that results\nin secondary hyperparathyroidism and bone mineral\ndisease. The kidney is very important in maintaining the\nblood pH level by releasing hydrogen ion and reabsorbing\nbicarbonate. This is affected by nephron damage resulting\nin metabolic acidosis, especially when CKD or AKI\nadvanced. Damaged nephrons are not able to effectively\nexcrete excess fluid which causes fluid retention and edema.\nThis may lead to swelling of the extremities, congestion of\nthe lungs (in severe cases) and high blood pressure (Schmitt\n& Melk, 2017).\nEmbryonic Stem Cells (ESCs) & Pluripotency of ESCs:\nEmbryonic stem cells (ESCs) are pluripotent cells that are\nformed as the inner cell mass of the blastocyst during early\nembryonic development. The distinctive property of these\ncells is that they can be self-renewed and transformed into\nany body cell type and hence make them a potent\n\n267\n\nregenerative medicine tool. Their pluripotency and\ndevelopmental plasticity can distinguish them compared to\nother classes of stem cells, which are more limited in their\ndifferentiation potential, e.g. adult stem cells. The fact that\nESCs can produce a broad spectrum of cell types has\ngenerated significant interest in their potential role in\ntreating several degenerative diseases, such as kidney\ndiseases, by providing a source of cells that can regenerate\ndamaged tissues. Under certain conditions, ESCs can be\ngrown and cloned in vitro without losing its pluripotent state\nand induced to develop into specialized cell types to treat\ndiseases. The identifying characteristic of ESCs is\npluripotency, i.e., the ability to develop into all three\nprimary germ layers, i.e., ectoderm, mesoderm, and\nendoderm. This capability enables them to produce any\nform of cell in the body virtually and some of these cells\ninclude those in the heart, liver, lungs, and kidneys.\nEctoderm, Differentiation This tissue forms skin, neurons,\nand sensory organs. Mesoderm, Precursor of muscle, bone,\nblood cells and kidney cells. Endoderm, Forms inner organs,\nlike the pancreas, liver, and gastrointestinal tract (Kim et al.,\n2015).\nESCs have demonstrated potential in nephron regeneration\nas they have the capacity to differentiate into renal\nprogenitor cells, capable of differentiating into the various\ncomponents of the nephron, including podocytes, tubular\ncells and renal endothelial cells. This differentiation ability\nto form cell types that are kidney specific is an important\nfeature of their promise in kidney disease treatment, in\nwhich nephron loss or dysfunction is the main pathology\n(Bussolati & Camussi, 2015).\nDirecting ESCs to develop into particular renal cell types,\nincluding podocytes, proximal tubular cells, and endothelial\ncells is a major process in kidney regenerative therapy. This\ndifferentiation process is associated with different signaling\npathways and transcription factors. As an example: Wnt/bcatenin signaling, Plays a crucial role in the differentiation\nof ESCs into renal progenitor cells, and their further\ndifferentiation into nephron structures. Notch signaling,\nControls cell fate choice in nephron differentiation,\ndetermined the development of particular renal cells. BMP\n(Bone Morphogenetic Protein) signaling, Relevant to the\ninduction of nephron progenitors of ESCs (Nishinakamura\net al., 2017).\nIn vitro differentiation studies have been undertaken to\nrecapitulate the developmental signals of nephrogenesis to\nenable ESCs to differentiate into functional renal\nprogenitors, which can be further used to transplant or\nregenerate tissue. Nevertheless, there are still certain\nobstacles in attaining effective differentiation and sustaining\nthe functionality of the derived renal cells along with the\nappropriate combination into harmed kidney tissue (Mari &\nWinyard, 2015).\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\nRegenerative medicine using ESCs has the potential to\nrevolutionize the treatment of chronic kidney diseases\n(CKD) and acute kidney injury (AKI). ESC-based therapies\ncould restore damaged nephron components, regenerate\nfunctional nephrons, and ultimately improve kidney\nfunction. Potential applications of ESCs in nephrology\ninclude: Nephron Regeneration, ESCs can potentially\nregenerate damaged nephrons by differentiating into renal\nprogenitor cells, which can then repair or replace\ndysfunctional\nnephrons.\nCell-based\nTherapies,\nTransplantation of ESC-derived nephron cells, such as\npodocytes or proximal tubular cells, into damaged kidneys\ncould restore renal function, particularly in conditions such\nas diabetic nephropathy, glomerulonephritis, and AKI.\nKidney Disease Models, ESCs can be used to create in vitro\nor in vivo models of kidney disease for drug testing and\nresearch, facilitating the development of new therapies. The\nability to derive large quantities of renal cells from ESCs\nalso holds promise for generating autologous tissues or for\ntreating patients with renal failure who do not have access\nto suitable kidney donors for transplantation (Tamargo et al.,\n2024).\nMechanisms of Nephron Differentiation from ESCs\nEmbryonic stem cell (ESC) differentiation into nephron\ncomponents is a highly coordinated process that is\nstimulated by particular molecular signaling pathways and\ntranscriptional factors. These signaling pathways control the\ndevelopment of ESCs, which become renal progenitors that\ncan develop into podocytes, proximal tubular cells,\nendothelial cells, and other essential nephron parts. The\nknowledge of these differentiation mechanisms will be\nimportant in the development of effective nephron\nregeneration strategies and treatment of kidney diseases.\n\nNephron differentiation of ESCs follows a close\ndevelopmental trajectory to that followed during kidney\ndevelopment in the embryo. ESCs differentiate into renal\nprogenitor cells, and various signaling pathways play a\ncentral role in the process of cell fate regulation and\nmorphogenesis (Takasato et al., 2014). These pathways\ninclude:\nThe Wnt signaling is a crucial pathway in the development\nof kidneys, especially in the differentiation of nephrons. In\nthe initial phases of ESC differentiation, the renal\nprogenitors are induced by the Wnt/b-catenin signal. Wnt\nligands stimulate the activation of the b-catenin pathway\nresulting in the expression of transcription factors specific\nto kidneys such as Pax2 and Six2 that are necessary in the\nspecification of the nephron progenitor cells. The\nstimulation of Wnt signaling induces the differentiation of\nintermediate mesoderm, the predecessor of nephron cells\n(Wang et al., 2018).\nNotch signaling controls cell fate choices during nephron\nformation, particularly during podocyte and tubular cell\nformation. Notch signaling is known to sustain the\nprogenitor pool and at the same time induce differentiation\ninto lineages of particular nephrons. Notch signaling can be\nused to stimulate the development of podocytes and\nmesangial cells, which are important glomerular\nconstituents, in ESC differentiation protocols. The\ndifferentiation of ESCs to renal progenitor requires FGF\nsignaling (Mukherjee et al., 2019).\nThe FGF2, FGF7 and other FGF family members play a role\nin early nephrogenesis, which stimulates the creation of\nmetanephric mesenchyme, the precursor of nephron cells.\nThe FGF signaling assists in maintaining nephron\nprogenitor self-renewal and formation of renal epithelial\ncells (Trueb et al., 2013).\n\nFigure 02: Novel model of directed differentiation of pluripotent stem cells toward the metanephric mesenchyme (Taguchi\n& Nishinakamura, 2015)\nBMP signaling, particularly BMP7, is critical for the\ninduction of nephron progenitors during ESC\ndifferentiation. BMP signaling helps establish the anterior-\n\n268\n\nposterior axis of the developing kidney and promotes the\ndifferentiation of ESCs into specific nephron cell types.\nBMP7 has been shown to induce the formation of renal\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\ntubules and promote nephron formation from ESCs in\nculture (Sallam, 2021).\nTGF-β signaling is crucial for the epithelial-tomesenchymal transition (EMT), a process that is essential\nfor the formation of nephron cells, particularly in the\ndevelopment of the renal tubular epithelium. TGF-β can\nalso influence fibrosis in damaged kidneys, and\nmanipulating this pathway in ESC differentiation protocols\nmay help enhance renal cell differentiation while limiting\nexcessive fibrotic responses (Xu et al., 2009).\nESC nephron differentiation procedure is generally a\nprogression of distinct phases which are comparable to the\nembryonic kidney development. These stages include:\nStage 1: Nephron Progenitor Specification and Mesoderm\nFormation, The first phase in nephron differentiation is the\nspecification of mesodermal progenitors of ESCs. Signaling\npathways including Wnt/b-catenin and FGF induce this. The\nmesodermal progenitors then develop nephron progenitor\ncells characterized by the expression of transcription factors\nsuch as Pax2 and Six2. Such progenitors will become\nnephron components (Davidson et al., 2019).\nStage 2: Nephron Progenitor Induction, The nephron\nprogenitors are further differentiated to become committed\nto particular nephron lineages. The WT1 and Lmx1b\nexpression is the indicator of the formation of podocytes,\nand Cux1 is connected with the formation of tubular\nepithelial cells. BMP and FGF signaling also play an\nimportant role during this phase in facilitating\ndifferentiation of renal progenitors to mature nephron cells\n(Nishinakamura et al., 2017).\nStage 3: Nephron Maturation, At this stage, the nephron\nprogenitor cells become specialized into the types of\nnephron cells, such as podocytes, proximal tubule cells and\nrenal endothelial cells. The development of the glomerulus\nand the setting of the renal tubules are some of the most\nimportant occurrences in the maturation of the nephron. At\nthis stage, the cells start to take their ultimate structural and\nfunctional forms in the process of filtration, reabsorption, as\nwell as secretion (Perl et al., 2022).\nStage 4: Functional Integration, The last differentiation\nstage is functional integration where the differentiated cells\nof the nephron are incorporated into functional renal\nstructures. The cells have to form appropriate cell-cell\njunctions, create filtration barriers (in podocytes) and start\nperforming their physiological roles, including ionic\ntransport, waste filtration, and fluid homeostasis at this stage\n(Lv et al., 2025).\nThe process of differentiation of ESCs into nephron\nprogenitors and nephron cells is a complex one and is\nregulated by a system of molecular signaling pathways and\ntranscription factors. A clear comprehension of these\nprocesses is essential in the creation of effective stem cellbased therapeutic interventions on the nephron regeneration\nin kidney diseases. Although considerable improvements\n\n269\n\nhave been made in the optimization of ESC differentiation\nprotocols, there are still difficulties to attain efficient\ndifferentiation, the functionality of the obtained renal cells\nand the integration of these cells into damaged kidney\ntissue. Future studies on such molecular pathways will be\nthe basis of future therapeutic interventions to restore\nkidney functions in patients who have lost their nephrons\n(Nishinakamura et al., 2017).\nFurthermore, advances in ESC-centered preclinical and\nemerging clinical studies have expanded the understanding\nof nephron regeneration. These studies demonstrate that\nESC-derived renal progenitor cells can reconstruct nephron\nstructures, enhance tissue repair, and improve renal function\nin experimental models of kidney injury. Collectively, these\nfindings highlight the translational potential of ESC-based\nnephron repair as a promising strategy to reverse renal\ndamage and restore kidney function in chronic kidney\ndisease.\nCONCLUSION\nThe potential for embryonic stem cells (ESCs) to regenerate\ndamaged nephrons and restore kidney function represents a\ngroundbreaking advancement in regenerative medicine.\nThrough their pluripotency and ability to differentiate into\nvarious nephron components, ESCs offer a promising\nsolution for addressing kidney diseases that result in\nnephron loss, such as diabetic nephropathy, acute kidney\ninjury (AKI), and chronic kidney disease (CKD). The\nintricate molecular signaling pathways, including Wnt/βcatenin, Notch, BMP, and FGF, govern the differentiation of\nESCs into renal progenitor cells and specialized nephron\ncell types, including podocytes, proximal tubular cells, and\nendothelial cells. Understanding fyuui0[]these pathways\nhas allowed for the development of differentiation protocols\nthat closely mimic embryonic kidney development. Despite\nsignificant progress in the field, several challenges remain\nin translating ESC-based therapies into clinical practice.\nKey hurdles include optimizing differentiation protocols,\nensuring the functionality and survival of differentiated\ncells post-transplantation, addressing immune rejection, and\nminimizing tumorigenicity risks. Furthermore, scalability,\ncost-effectiveness, and long-term safety remain major\nconcerns in clinical implementation. While ESC-based\nregenerative therapies hold immense potential, they are still\nin the experimental phase, requiring further research and\nrigorous testing to establish their safety and efficacy in\nhuman patients. With continued advancements in stem cell\nbiology, gene editing, and immunomodulation, ESC-based\nnephron regeneration may soon become a viable therapeutic\noption for patients with kidney failure, offering a promising\nalternative to dialysis and organ transplantation.\nEthical Consideration:\nEthical clearance was not required for this study.\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\nAcknowledgement:\nWe would like to express our gratitude to the Faculty of\nMedicine at Universitas Islam Indonesia for its support in\ncompleting this article.\nREFERENCES\n1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev,\nI., Elchaninov, A., & Fatkhudinov, T. (2024).\nMechanisms and physiological relevance of acidbase exchange in functional units of the kidney.\nPeerJ, 12, e17316.\n2. Gusev, E., Solomatina, L., Zhuravleva, Y., &\nSarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the\ntheory of general pathological processes of\ninflammation. International journal of molecular\nsciences, 22(21), 11453.\n3. Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem\ncells: a potential treatment option for kidney\ndiseases. Stem cell research & therapy, 11(1), 249.\n4. Lebedenko, C. G., & Banerjee, I. A. (2021).\nEnhancing Kidney vasculature in tissue\nengineering—Current trends and approaches: A\nReview. Biomimetics, 6(2), 40.\n5. Schwartz, G. J., & Rashid, M. (2021). Overview,\nstructure, and function of the nephron. In Pediatric\nCritical Care: Text and Study Guide (pp. 863-909).\nCham: Springer International Publishing.\n6. Hoenig, M. P., & Hladik, G. A. (2018). Overview\nof kidney structure and function. In National\nKidney Foundation's Primer on Kidney Diseases\n(pp. 2-18). Elsevier.\n7. Koeppen, B. M., & Stanton, B. A. (2018). Renal\nPhysiology E-Book: Renal Physiology E-Book.\nElsevier Health Sciences.\n8. Hosseinzadeh, H. (2025). Urinary System. In\nFundamentals of Medicine for Biomedical\nEngineering (pp. 695-742). Cham: Springer Nature\nSwitzerland.\n9. Valinsky,\nW.\nC.\n(2017).\nFunctional\ncharacterization of transient receptor potential\nmelastatin 7 (TRPM7) and renal epithelial anion\ncurrents. McGill University (Canada).\n10. Romagnani, P., Remuzzi, G., Glassock, R., Levin,\nA., Jager, K. J., Tonelli, M., ... & Anders, H. J.\n(2017). Chronic kidney disease. Nature reviews\nDisease primers, 3(1), 1-24.\n11. Krolewski, A. S., Skupien, J., Rossing, P., &\nWarram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of\nnephropathy in diabetes. Kidney international,\n91(6), 1300-1311.\n12. Romagnani, P., Remuzzi, G., Glassock, R., Levin,\nA., Jager, K. J., Tonelli, M., ... & Anders, H. J.\n\n270\n\n(2017). Chronic kidney disease. Nature reviews\nDisease primers, 3(1), 1-24.\n13. Kellum, J. A., Romagnani, P., Ashuntantang, G.,\nRonco, C., Zarbock, A., & Anders, H. J. (2021).\nAcute kidney injury. Nature reviews Disease\nprimers, 7(1), 52.\n14. Schmitt, R., & Melk, A. (2017). Molecular\nmechanisms of renal aging. Kidney international,\n92(3), 569-579.\n15. Kim, H., Jang, H., Kim, T. W., Kang, B. H., Lee,\nS. E., Jeon, Y. K., ... & Youn, H. D. (2015). Core\npluripotency factors directly regulate metabolism\nin embryonic stem cell to maintain pluripotency.\nStem cells, 33(9), 2699-2711.\n16. Bussolati, B., & Camussi, G. (2015). Therapeutic\nuse of human renal progenitor cells for kidney\nregeneration. Nature Reviews Nephrology, 11(12),\n695-706.\n17. Nishinakamura, R., Sharmin, S., & Taguchi, A.\n(2017). Induction of nephron progenitors and\nglomeruli from human pluripotent stem cells.\nPediatric Nephrology, 32(2), 195-200.\n18. Mari, C., & Winyard, P. (2015). Concise review:\nunderstanding the renal progenitor cell niche in\nvivo to recapitulate nephrogenesis in vitro. Stem\ncells translational medicine, 4(12), 1463-1471.\n19. Tamargo, C., Hanouneh, M., & Cervantes, C. E.\n(2024). Treatment of acute kidney injury: a review\nof current approaches and emerging innovations.\nJournal of Clinical Medicine, 13(9), 2455.\n20. Takasato, M., Er, P. X., Becroft, M.,\nVanslambrouck, J. M., Stanley, E. G., Elefanty, A.\nG., & Little, M. H. (2014). Directing human\nembryonic stem cell differentiation towards a renal\nlineage generates a self-organizing kidney. Nature\ncell biology, 16(1), 118-126.\n21. Wang, Y., Zhou, C. J., & Liu, Y. (2018). Wnt\nsignaling in kidney development and disease.\nProgress in molecular biology and translational\nscience, 153, 181-207.\n22. Mukherjee, M., Fogarty, E., Janga, M., &\nSurendran, K. (2019). Notch signaling in kidney\ndevelopment,\nmaintenance,\nand\ndisease.\nBiomolecules, 9(11), 692.\n23. Trueb, B., Amann, R., & Gerber, S. D. (2013). Role\nof FGFRL1 and other FGF signaling proteins in\nearly kidney development. Cellular and molecular\nlife sciences, 70(14), 2505-2518.\n24. Taguchi, A., & Nishinakamura, R. (2015).\nNephron reconstitution from pluripotent stem\ncells. Kidney international, 87(5), 894-900.\n25. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and\n\nAvailable at: https://journalofmedical.org/\n\n\fVica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney\nTherapies\ndeveloping methods to connect them to host\nkidneys in culture.\n26. Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition.\nCell research, 19(2), 156-172.\n27. Davidson, A. J., Lewis, P., Przepiorski, A., &\nSander, V. (2019, July). Turning mesoderm into\nkidney. In Seminars in cell & developmental\nbiology (Vol. 91, pp. 86-93). Academic Press.\n28. Nishinakamura, R., Sharmin, S., & Taguchi, A.\n(2017). Induction of nephron progenitors and\nglomeruli from human pluripotent stem cells.\nPediatric Nephrology, 32(2), 195-200.\n29. Perl, A. J., Schuh, M. P., & Kopan, R. (2022).\nRegulation of nephron progenitor cell lifespan and\nnephron endowment. Nature Reviews Nephrology,\n18(11), 683-695.\n30. Lv, J., Yu, H., Du, S., Xu, P., Zhao, Y., Qi, W., &\nWang, X. (2025). Targeting endoplasmic reticulum\nstress: an innovative therapeutic strategy for\npodocyte-related kidney diseases. Journal of\nTranslational Medicine, 23(1), 95.\n31. Nishinakamura, R., Sharmin, S., & Taguchi, A.\n(2017). Induction of nephron progenitors and\nglomeruli from human pluripotent stem cells.\nPediatric Nephrology, 32(2), 195-200.\n\n271\n\nAvailable at: https://journalofmedical.org/\n\n\f"
+}
