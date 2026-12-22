@@ -407,6 +407,43 @@ def manual_pdf(rec: dict) -> Path | None:
     return None
 
 
+def pdf_matches(data: bytes, title: str) -> bool:
+    """True when the PDF's text contains most words of the article title."""
+    if not data or not data[:5].startswith(b"%PDF") or not shutil.which("pdftotext"):
+        return False
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        src, out = Path(td) / "a.pdf", Path(td) / "a.txt"
+        src.write_bytes(data)
+        try:
+            subprocess.run(["pdftotext", "-l", "2", "-enc", "UTF-8", str(src), str(out)], check=True, timeout=60)
+        except Exception:
+            return False
+        text = re.sub(r"\s+", " ", out.read_text(encoding="utf-8", errors="ignore").lower())
+    words = [w for w in re.findall(r"[a-z]{4,}", title.lower())]
+    return bool(words) and sum(1 for w in words if w in text) / len(words) >= 0.8
+
+
+def find_publisher_pdf(rec: dict) -> None:
+    """Try the journal's own PDF address pattern (config) and keep it only if the PDF really is this article."""
+    if rec.get("publisher_pdf_url") or not rec.get("doi"):
+        return
+    pats = CONFIG.get("pdf_url_patterns", {}).get(rec.get("journal_openalex_id") or "", [])
+    fields = {"year": rec.get("year") or "", "volume": rec.get("volume") or "", "issue": rec.get("issue") or "",
+              "doi": rec["doi"], "doi_last": re.split(r"[./]", rec["doi"])[-1]}
+    for pat in pats:
+        try:
+            url = pat.format(**fields)
+        except Exception:
+            continue
+        data = http_get(url, accept="application/pdf,*/*", raw=True, tries=1, max_bytes=20000000)
+        if pdf_matches(data, rec.get("title") or ""):
+            rec["publisher_pdf_url"] = url
+            rec["publisher_pdf_checked"] = True
+            log("  found the publisher PDF at", url)
+            return
+
+
 def read_references_only(rec: dict, pdf_url: str) -> None:
     """Read a free PDF only to extract its reference list; the PDF and its text are not published."""
     if not shutil.which("pdftotext"):
@@ -599,6 +636,7 @@ def main() -> int:
             for r in rec["references"]:
                 if r["text"] in prev and prev[r["text"]].get("resolved") is not None:
                     r.update({k: prev[r["text"]][k] for k in ("resolved", "metadata", "doi") if k in prev[r["text"]]})
+        find_publisher_pdf(rec)
         mirror_pdf(rec)
         if not rec.get("references") and rec.get("referenced_works_resolved"):
             rec["references"] = [{"text": "%s (%s). %s. %s." % (", ".join(r.get("authors") or []), r.get("year") or "n.d.", r.get("title") or "", r.get("journal") or ""),

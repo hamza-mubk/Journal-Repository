@@ -55,5 +55,10 @@
     "mirror_open_licences_only": true,
     "max_bytes": 5000000,
     "read_references_from_free_pdfs": true
+  },
+  "pdf_url_patterns": {
+    "S7407058483": [
+      "https://www.journalofmedical.com/assets/archives/{year}/vol{volume}issue{issue}/{doi_last}.pdf"
+    ]
   }
 }

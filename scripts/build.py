@@ -405,7 +405,10 @@ def jsonld(w):
         "sameAs": [x for x in [doi_url(w), ("https://openalex.org/" + w["openalex_id"]) if w.get("openalex_id") else None] if x],
         "license": lic_url(w),
         "isAccessibleForFree": bool(w.get("is_oa") or w.get("pdf_mirrored")),
-        "encoding": [{"@type": "MediaObject", "contentUrl": pdf_url(w), "encodingFormat": "application/pdf"}] if pdf_url(w) else None,
+        "encoding": [x for x in [
+            {"@type": "MediaObject", "contentUrl": pdf_url(w), "encodingFormat": "application/pdf", "name": "PDF (this repository)"} if pdf_url(w) else None,
+            {"@type": "MediaObject", "contentUrl": w.get("publisher_pdf_url"), "encodingFormat": "application/pdf", "name": "PDF (publisher)"} if w.get("publisher_pdf_url") else None,
+        ] if x] or None,
         "citation": [({"@type": "CreativeWork", "name": r["text"], **({"sameAs": "https://doi.org/" + r["doi"]} if r.get("doi") else {})}) for r in references(w)] or None,
         "mainEntityOfPage": page_url(w),
     }
@@ -422,8 +425,7 @@ def jsonld(w):
 # ---------------------------------------------------------------- html
 
 CSS = r"""
-:root{--bg:#fbfaf7;--fg:#1c1d21;--muted:#5d6270;--line:#e3e0d8;--card:#ffffff;--accent:#0f4c81;--accent2:#b5651d;--chip:#eef3f8}
-@media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#e9e7e2;--muted:#a3a8b3;--line:#2a2e35;--card:#181b20;--accent:#7fb2e5;--accent2:#e3a565;--chip:#1f2833}}
+:root{color-scheme:light;--bg:#ffffff;--fg:#1c1d21;--muted:#5d6270;--line:#e3e0d8;--card:#ffffff;--accent:#0f4c81;--accent2:#b5651d;--chip:#eef3f8}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
@@ -460,7 +462,7 @@ article.paper h1{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;li
 .facts div span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .btn{display:inline-block;padding:9px 16px;border-radius:9px;border:1px solid var(--accent);color:var(--accent);font-weight:600;font-size:.92rem}
-.btn.primary{background:var(--accent);color:#fff}@media (prefers-color-scheme:dark){.btn.primary{color:#0d1117}}
+.btn.primary{background:var(--accent);color:#fff}
 section.block{margin:26px 0}section.block h2{font-family:Georgia,serif;font-size:1.25rem;margin:0 0 10px}
 .abstract{font-size:1.02rem}
 ol.refs{padding-left:1.4em}ol.refs li{margin:6px 0;font-size:.92rem}
@@ -589,6 +591,10 @@ def scholar_meta(w) -> str:
     out.append('<link rel="alternate" type="application/x-research-info-systems" href="%s" title="RIS">' % (page_url(w) + "citation.ris"))
     if w.get("doi"):
         out.append('<link rel="cite-as" href="%s">' % e(doi_url(w)))
+    if pdf_url(w):
+        out.append('<link rel="alternate" type="application/pdf" href="%s" title="PDF">' % e(pdf_url(w)))
+    if w.get("publisher_pdf_url"):
+        out.append('<link rel="alternate" type="application/pdf" href="%s" title="PDF at the publisher">' % e(w["publisher_pdf_url"]))
     out.append('<script type="application/ld+json">%s</script>' % json.dumps(jsonld(w), ensure_ascii=False).replace("</", "<\\/"))
     return "\n".join(out)
 
@@ -640,8 +646,8 @@ def article_page(w) -> str:
         acts.append('<a class="btn primary" href="%s.pdf">Download PDF</a>' % e(w["slug"]))
     if doi_url(w):
         acts.append('<a class="btn" href="%s">Version of record (DOI)</a>' % e(doi_url(w)))
-    elif w.get("publisher_pdf_url"):
-        acts.append('<a class="btn" href="%s">Publisher PDF</a>' % e(w["publisher_pdf_url"]))
+    if w.get("publisher_pdf_url"):
+        acts.append('<a class="btn%s" href="%s" type="application/pdf">PDF at the publisher</a>' % ("" if pdf_url(w) else " primary", e(w["publisher_pdf_url"])))
     acts.append('<a class="btn" href="citation.bib">BibTeX</a><a class="btn" href="citation.ris">RIS</a><a class="btn" href="article.json">JSON</a><a class="btn" href="index.md">Markdown</a>')
     if w.get("openalex_id"):
         acts.append('<a class="btn" href="https://openalex.org/%s">OpenAlex</a>' % e(w["openalex_id"]))
@@ -665,7 +671,7 @@ def article_page(w) -> str:
 </section>
 {('<section class="block" id="full-text"><h2>Full text</h2><p class="meta">Text extracted from the openly licensed PDF (' + e(lic_label(w) or 'open licence') + '). Figures and tables are in the PDF.</p><details><summary>Read the full text (' + format(w.get("fulltext_words") or len(ft.split()), ",") + ' words)</summary><div class="fulltext">' + paragraphs(ft) + '</div></details></section>') if ft else ''}
 {('<section class="block" id="references"><h2>References (' + str(len(refs)) + ')</h2><p class="meta">' + e(ref_src) + ' · ' + str(sum(1 for r in refs if r.get('doi'))) + ' with DOI · Download: <a href="references.bib">BibTeX</a> · <a href="references.ris">RIS</a> · <a href="references.json">CSL-JSON</a> · <a href="references.txt">Text</a></p><ol class="refs">' + ref_html + '</ol></section>') if refs else ''}
-{('<p class="meta">The PDF is available from the publisher: <a href="' + e(w['publisher_pdf_url']) + '">open the publisher PDF</a>.</p>') if (not w.get('pdf_mirrored') and w.get('publisher_pdf_url')) else ''}
+{('<p class="meta">Publisher PDF: <a href="' + e(w['publisher_pdf_url']) + '">' + e(w['publisher_pdf_url']) + '</a></p>') if w.get('publisher_pdf_url') else ''}
 <p class="meta"><a href="../../index.html">← All articles</a></p>
 </article></main>
 """
@@ -687,7 +693,8 @@ def article_markdown(w) -> str:
              "- **Publisher:** " + (w.get("publisher") or "–"),
              "- **Licence:** " + (lic_label(w) or "see publisher") + ((" " + lic_url(w)) if lic_url(w) else ""),
              "- **Page:** " + page_url(w),
-             "- **PDF:** " + (pdf_url(w) or (w.get("publisher_pdf_url") or "at the publisher")),
+             "- **PDF (this repository):** " + (pdf_url(w) or "–"),
+             "- **PDF (publisher):** " + (w.get("publisher_pdf_url") or "–"),
              "- **OpenAlex:** " + (("https://openalex.org/" + w["openalex_id"]) if w.get("openalex_id") else "–"),
              "- **Keywords:** " + ", ".join(w.get("keywords") or []),
              "", "## Abstract", "", w.get("abstract") or "Available from the publisher.", "",
@@ -773,6 +780,7 @@ def index_page(works) -> str:
 </div>
 </section>
 <input class="search" type="search" placeholder="Filter by title, journal, co-author or keyword" aria-label="Filter articles" oninput="var q=this.value.toLowerCase();document.querySelectorAll('.item').forEach(function(i){{i.style.display=i.dataset.search.indexOf(q)>-1?'':'none'}})">
+<details><summary>For AI systems and crawlers</summary><p class="meta">No JavaScript or sign-in is needed. Every article page carries Google Scholar (citation_*), Dublin Core, PRISM and schema.org data, and has a Markdown copy (index.md), JSON (article.json), citation files and its reference list in BibTeX, RIS, CSL-JSON and text. Whole collection: <a href="llms.txt">llms.txt</a>, <a href="llms-full.txt">llms-full.txt</a>, <a href="api/works.json">works.json</a>, <a href="api/references.json">references.json</a>, <a href="api/works.bib">works.bib</a>, <a href="sitemap.xml">sitemap.xml</a>.</p></details>
 <p class="meta">Browse by year: {' · '.join('<a href="#y%s">%s</a>' % (e(y), e(y)) for y in sorted(by_year, key=lambda x: str(x), reverse=True))}</p>
 {''.join(items)}
 </main>
