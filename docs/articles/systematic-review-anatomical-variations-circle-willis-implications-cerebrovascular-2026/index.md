@@ -1,6 +1,6 @@
 # A systematic review of anatomical variations of the circle of willis: Implications for cerebrovascular risk, stroke patterns and neurosurgical planning
 
-- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Syaefudin Ali Akhmad (ORCID 0000-0001-9554-8578)
+- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak, Syaefudin Ali Akhmad (ORCID 0000-0001-9554-8578)
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

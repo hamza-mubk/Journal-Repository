@@ -1,6 +1,6 @@
 # Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies
 
-- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Riyas Hasan Yazid, Ika Fidianingsih (ORCID 0000-0002-1270-4545)
+- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak, Riyas Hasan Yazid, Ika Fidianingsih (ORCID 0000-0002-1270-4545)
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 28 October 2025

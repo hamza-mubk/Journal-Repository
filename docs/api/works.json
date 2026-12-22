@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-22T04:38:39Z",
+  "generated": "2026-12-22T04:42:24Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -11,11 +11,12 @@
     "affiliation": "Faculty of Medicine, Universitas Islam Indonesia",
     "affiliation_ror": "https://ror.org/000pmrk50",
     "location": "Yogyakarta, Indonesia",
-    "orcid": "0000-0001-5329-4442",
+    "orcid": "",
     "openalex_id": "A5071742215",
-    "researchgate": "https://www.researchgate.net/profile/Muhammad-Hamza-Mubarak"
+    "researchgate": "https://www.researchgate.net/profile/Muhammad-Hamza-Mubarak",
+    "orcid_note": "Add your own ORCID iD here when you have one. 0000-0001-5329-4442 belongs to a different Muhammad Mubarak and is ignored."
   },
-  "count": 17,
+  "count": 16,
   "works": [
     {
       "abstract": "Successful spinal arthrodesis requires a biologically active environment, mechanical stability, and sufficient graft material. Autologous iliac crest bone remains the reference standard because it provides osteogenic cells, osteoinductive signals, and an osteoconductive scaffold, but harvest related pain, limited volume, and additional operative morbidity have accelerated the use of osteobiologics and bone graft substitutes. This narrative review evaluates current evidence for local autograft, allograft, demineralized bone matrix, ceramics, recombinant human bone morphogenetic protein-2, cellular bone matrices, bone marrow aspirate, peptide enhanced grafts, and emerging delivery systems. Recombinant human bone morphogenetic protein-2 has the strongest comparative evidence for improving fusion in selected lumbar procedures, although dose, containment, surgical approach, and adverse event profiles remain central concerns. Demineralized bone matrix and synthetic ceramics are useful graft extenders but generally depend on host biology or an additional osteogenic source. Cellular products and autologous cell concentrates are conceptually attractive, yet supporting studies remain heterogeneous and frequently industry associated. Product selection should therefore be individualized according to fusion risk, anatomic site, graft volume, regulatory status, cost, and the quality of clinical evidence. Future progress will depend on lower dose and spatially controlled growth factor delivery, reproducible cell characterization, comparative effectiveness trials, and value-based assessment rather than fusion rate alone.",
@@ -33,8 +34,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "first"
+          "orcid": null,
+          "position": "first",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -44,7 +46,8 @@
           "name": "M. Mubarak Ali",
           "openalex_id": "A5079137317",
           "orcid": "0000-0003-2809-9666",
-          "position": "middle"
+          "position": "middle",
+          "raw_name": "Mubarak Ali"
         },
         {
           "corresponding": false,
@@ -59,7 +62,8 @@
           "name": "Muhammad Hammad Mubarak",
           "openalex_id": "A5138511404",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Hammad Mubarak"
         }
       ],
       "cited_by_count": 0,
@@ -408,7 +412,7 @@
         "Spinal Fractures and Fixation Techniques"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
@@ -443,8 +447,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "first"
+          "orcid": null,
+          "position": "first",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -459,7 +464,8 @@
           "name": "Muhammad Waleed",
           "openalex_id": "A5138962543",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Waleed"
         }
       ],
       "cited_by_count": 0,
@@ -995,7 +1001,7 @@
         "Brain Tumor Detection and Classification"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
@@ -1031,7 +1037,8 @@
           "name": "Muhammad Salman Asghar",
           "openalex_id": "A5101191781",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Muhammad Salman Asghar"
         },
         {
           "corresponding": false,
@@ -1045,8 +1052,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -1061,7 +1069,8 @@
           "name": "Muhammad Hammad Mubarak",
           "openalex_id": "A5138511404",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Hammad Mubarak"
         }
       ],
       "cited_by_count": 0,
@@ -1860,7 +1869,7 @@
         "Cancer, Lipids, and Metabolism"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
@@ -1896,7 +1905,8 @@
           "name": "Muhammad Salman Ashghar",
           "openalex_id": "A5134707497",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Muhammad Salman Ashghar"
         },
         {
           "corresponding": false,
@@ -1910,8 +1920,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "last"
+          "orcid": null,
+          "position": "last",
+          "raw_name": "Muhammad Hamza Mubarak"
         }
       ],
       "cited_by_count": 0,
@@ -2263,7 +2274,7 @@
         "Mechanisms of cancer metastasis"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",
@@ -2294,7 +2305,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -2303,8 +2315,9 @@
           "institutions": [],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -2314,7 +2327,8 @@
           "name": "Yaltafit Abror Jeem",
           "openalex_id": "A5057980629",
           "orcid": "0000-0003-1388-2922",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Yaltafit Abror Jeem"
         }
       ],
       "cited_by_count": 0,
@@ -2372,7 +2386,7 @@
         "Antibiotic Resistance in Bacteria"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
@@ -2403,7 +2417,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -2412,8 +2427,9 @@
           "institutions": [],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -2423,7 +2439,8 @@
           "name": "Ika Fidianingsih",
           "openalex_id": "A5039658425",
           "orcid": "0000-0002-1270-4545",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Ika Fidianingsih"
         }
       ],
       "cited_by_count": 0,
@@ -2492,7 +2509,7 @@
         "Cystic Fibrosis Research Advances"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
@@ -2522,8 +2539,9 @@
           "institutions": [],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "first"
+          "orcid": null,
+          "position": "first",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -2533,7 +2551,8 @@
           "name": "Muhammad Kharisma",
           "openalex_id": "A5152318536",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Kharisma"
         }
       ],
       "cited_by_count": 0,
@@ -2943,7 +2962,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
@@ -3100,7 +3119,8 @@
           "name": "Muhammad Salman Asghar",
           "openalex_id": "A5101191781",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Muhammad Salman Asghar"
         },
         {
           "corresponding": false,
@@ -3109,8 +3129,9 @@
           "institutions": [],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "last"
+          "orcid": null,
+          "position": "last",
+          "raw_name": "Muhammad Hamza Mubarak"
         }
       ],
       "cited_by_count": 0,
@@ -3170,7 +3191,7 @@
         "Liver Diseases and Immunity"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
@@ -3201,7 +3222,8 @@
           "name": "Muhammad Salman Asghar",
           "openalex_id": "A5101191781",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Muhammad Salman Asghar"
         },
         {
           "corresponding": false,
@@ -3210,8 +3232,9 @@
           "institutions": [],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -3221,7 +3244,8 @@
           "name": "Zainuri Sabta Nugraha",
           "openalex_id": "A5029685901",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Zainuri Sabta Nugraha"
         }
       ],
       "cited_by_count": 0,
@@ -3725,7 +3749,7 @@
         "Organ Donation and Transplantation"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
@@ -3922,7 +3946,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -3936,8 +3961,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -3952,7 +3978,8 @@
           "name": "Syaefudin Ali Akhmad",
           "openalex_id": "A5090046025",
           "orcid": "0000-0001-9554-8578",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Syaefudin Ali Akhmad"
         }
       ],
       "cited_by_count": 0,
@@ -4509,7 +4536,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",
@@ -4721,7 +4748,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -4735,8 +4763,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -4751,7 +4780,8 @@
           "name": "Syaefudin Ali Akhmad",
           "openalex_id": "A5090046025",
           "orcid": "0000-0001-9554-8578",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Syaefudin Ali Akhmad"
         }
       ],
       "cited_by_count": 0,
@@ -5213,7 +5243,7 @@
         "Vascular anomalies and interventions"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/",
@@ -5383,7 +5413,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -5395,8 +5426,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -5409,7 +5441,8 @@
           "name": "Riyas Hasan Yazid",
           "openalex_id": "A5117760800",
           "orcid": null,
-          "position": "middle"
+          "position": "middle",
+          "raw_name": "Riyas Hasan Yazid"
         },
         {
           "corresponding": false,
@@ -5422,7 +5455,8 @@
           "name": "Ika Fidianingsih",
           "openalex_id": "A5039658425",
           "orcid": "0000-0002-1270-4545",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Ika Fidianingsih"
         }
       ],
       "cited_by_count": 0,
@@ -6018,7 +6052,7 @@
         "Pluripotent Stem Cells Research"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
@@ -6054,7 +6088,8 @@
           "name": "Yanasta Yudo Pratama",
           "openalex_id": "A5027904771",
           "orcid": "0000-0002-5933-0042",
-          "position": "first"
+          "position": "first",
+          "raw_name": "Yanasta Yudo Pratama"
         },
         {
           "corresponding": false,
@@ -6069,7 +6104,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "middle"
+          "position": "middle",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -6083,8 +6119,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -6094,7 +6131,8 @@
           "name": "Muhammad Luthfi Adnan",
           "openalex_id": null,
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Luthfi Adnan"
         }
       ],
       "cited_by_count": 2,
@@ -6564,7 +6602,7 @@
         "Traditional Chinese Medicine Studies"
       ],
       "type": "review",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
@@ -6597,7 +6635,8 @@
           "name": "Vica Hilda Amelia",
           "openalex_id": "A5117572423",
           "orcid": null,
-          "position": "first"
+          "position": "first",
+          "raw_name": "Vica Hilda Amelia"
         },
         {
           "corresponding": false,
@@ -6609,8 +6648,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
+          "orcid": null,
+          "position": "middle",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -6623,7 +6663,8 @@
           "name": "Ninda Devita",
           "openalex_id": "A5041230261",
           "orcid": "0000-0002-4122-679X",
-          "position": "last"
+          "position": "last",
+          "raw_name": "Ninda Devita"
         }
       ],
       "cited_by_count": 1,
@@ -7044,7 +7085,7 @@
         "Cytokine Signaling Pathways and Interactions"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",
@@ -7200,8 +7241,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "first"
+          "orcid": null,
+          "position": "first",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -7216,7 +7258,8 @@
           "name": "Evy Sulistyoningrum",
           "openalex_id": "A5118825529",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Evy Sulistyoningrum"
         }
       ],
       "cited_by_count": 0,
@@ -7683,7 +7726,7 @@
         "Neurogenesis and neuroplasticity mechanisms"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/",
@@ -7858,8 +7901,9 @@
           ],
           "name": "Muhammad Hamza Mubarak",
           "openalex_id": "A5071742215",
-          "orcid": "0000-0001-5329-4442",
-          "position": "first"
+          "orcid": null,
+          "position": "first",
+          "raw_name": "Muhammad Hamza Mubarak"
         },
         {
           "corresponding": false,
@@ -7874,7 +7918,8 @@
           "name": "Muhammad Kharisma",
           "openalex_id": "A5110515106",
           "orcid": null,
-          "position": "last"
+          "position": "last",
+          "raw_name": "Muhammad Kharisma"
         }
       ],
       "cited_by_count": 1,
@@ -8675,7 +8720,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
+      "updated": "2026-12-22T04:41:45Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",
@@ -8943,1177 +8988,6 @@
         "ris": "TY  - JOUR\nAU  - Muhammad Hamza Mubarak, \nAU  - Muhammad Kharisma, \nTI  - Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women\nJO  - International Journal of Health and Medicine\nPY  - 2024\nDA  - 2024/10/07\nVL  - 1\nIS  - 4\nSP  - 134\nEP  - 155\nDO  - 10.62951/ijhm.v1i4.97\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/\nPB  - Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia\nAB  - The combination of hormone treatment and genetic liabilities in transgender women leads to a complicated situation for breast cancer growth particularly linked to BRCA1 mutations. Gender-affirming treatment relies heavily on estrogen and causes intense cell growth and differentiation in breast tissue driven by estrogen receptor mechanisms. Mutations in BRCA1 lead to weak DNA repair processes which enhance an individual's vulnerability to cancerous changes. Rodestrogens enhance the functioning of proliferative pathways like PI3K/AKT and MAPK pathways in cells with dysfunctional BRCA1. This collaborative action elevates the threats posed by benign growths such as fibroadenomas leading to invasive breast cancer. By affecting the expression of vital regulatory proteins linked to cell proliferation estrogen further compromises the genomic integrity in cells harboring BRCA1 mutations. The hormone environment influenced by exogenous estrogen therapy can shape the tumor microenvironment for better cancer progression and metastasis. Comprehending the relationship between estrogen signaling and pathways related to BRCA1 is important for identifying the enhanced risk of cancer in transgender women using hormone therapy. This detailed study aligns recent discoveries regarding genetic vulnerability and hormonal impacts with cell mechanisms to reveal a detailed insight into breast cancer progression in these individuals. The study emphasizes the necessity for custom-designed cancer screening methods and targeted treatments to help mitigate risks and support transgender care. Understanding these pathways greatly enriches our knowledge of hormone-induced carcinogenesis among those who carry certain genetic markers while also guiding the creation of personalized care for transgender women at enhanced risk of breast cancer.\nLA  - en\nSN  - 3047-793X\nSN  - 3047-7948\nKW  - estrogen therapy\nKW  - BRCA1 mutation\nKW  - breast cancer progression\nKW  - transgender women\nKW  - gender-affirming hormone therapy\nKW  - estrogen receptor signaling\nKW  - PI3K/Akt signaling\nKW  - MAPK signaling\nKW  - fibroadenoma\nKW  - tumor microenvironment\nKW  - metastasis\nKW  - cancer screening\nKW  - DNA repair\nER  - \n"
       },
       "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/index.md"
-    },
-    {
-      "abstract": "INTRODUCTION: Upper gastrointestinal (UGI) cancers, comprising malignancies of the esophagus, stomach, duodenum, pancreas, liver, biliary tract, and gallbladder, are the second leading cause of cancer-related mortality in the United States and are associated with significant comorbidities. Recent studies show a disproportionate rise in pancreatic and stomach cancer among young adults. This study aims to use a nationwide, population-based cohort to (i) evaluate the trend of all UGI cancer as an aggregate and (ii) examine the role of demographics, histology, and tumor stage in UGI cancer incidence among young adults. METHODS: Individuals diagnosed with UGI cancer in the United States from 2001 to 2019 were identified and obtained from the Surveillance, Epidemiology, and End Results-National Program of Cancer Registries database. The primary outcomes were incidence rates of UGI cancer (calculated per 100,000, age-adjusted to the year 2000 US population), stratified by sex and age (< 55 years for young adults and ≥ 55 years for older adults). Trends, annual percentage change, and average annual percentage change were calculated using the parametric method. Sensitivity analysis was performed according to primary site and histology; further analysis examining race and cancer stage was performed in the young adult subgroup. RESULTS: A total of 2,333,161 patients with UGI cancer were identified. Most cases were male, and 14.3% were < 55 years of age. Incidence of UGI cancer increased most in women younger than 55 years, driven primarily by pancreatic and stomach cancers, as well as neuroendocrine tumor and gastrointestinal stromal tumor histology. African American race and localized tumors and malignancy with distant spread are also contributing to the disparate increase among young women. UGI mortality rates have not changed significantly in young adults. DISCUSSION: The overall incidence rate of upper gastrointestinal cancer is increasing significantly in young women compared with men. Increased endoscopic procedures and disparate exposure to risk factors are likely contributing to these trends.",
-      "added": "2026-12-22T04:37:51Z",
-      "authors": [
-        {
-          "corresponding": false,
-          "family": "Liang",
-          "given": "Jeff",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Jeff Liang",
-          "openalex_id": "A5091809546",
-          "orcid": "0009-0005-7902-6936",
-          "position": "first"
-        },
-        {
-          "corresponding": false,
-          "family": "Rastegar",
-          "given": "Ryan",
-          "institutions": [
-            {
-              "name": "University of California, Los Angeles",
-              "ror": "https://ror.org/046rm7j60"
-            }
-          ],
-          "name": "Ryan Rastegar",
-          "openalex_id": "A5109620895",
-          "orcid": null,
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "El Helou",
-          "given": "Mohamad",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            },
-            {
-              "name": "Michigan State University",
-              "ror": "https://ror.org/05hs6h993"
-            }
-          ],
-          "name": "Mohamad Othman El Helou",
-          "openalex_id": "A5070497854",
-          "orcid": "0000-0003-3576-9066",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Mathur",
-          "given": "Kushagra",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Kushagra Mathur",
-          "openalex_id": "A5041517952",
-          "orcid": null,
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Larson",
-          "given": "Brent K.",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Brent K. Larson",
-          "openalex_id": "A5056335583",
-          "orcid": "0000-0002-8116-1089",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Waters",
-          "given": "Kevin",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Kevin M. Waters",
-          "openalex_id": "A5063828775",
-          "orcid": "0000-0003-2140-3514",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Vasireddy",
-          "given": "Anila",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Anila Vasireddy",
-          "openalex_id": "A5057128065",
-          "orcid": "0000-0002-7348-4013",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Randhawa",
-          "given": "Navikran",
-          "institutions": [
-            {
-              "name": "Augusta University",
-              "ror": "https://ror.org/012mef835"
-            },
-            {
-              "name": "Franciscan Health",
-              "ror": "https://ror.org/01hbes477"
-            }
-          ],
-          "name": "Navikran Randhawa",
-          "openalex_id": "A5111314477",
-          "orcid": null,
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Mubarak",
-          "given": "Muhammad",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Muhammad Mubarak",
-          "openalex_id": null,
-          "orcid": "0000-0001-5329-4442",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Advani",
-          "given": "Rashmi",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Rashmi Advani",
-          "openalex_id": "A5104327755",
-          "orcid": "0000-0003-2716-5131",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Osipov",
-          "given": "Arsen",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            },
-            {
-              "name": "Augusta University",
-              "ror": "https://ror.org/012mef835"
-            }
-          ],
-          "name": "Arsen Osipov",
-          "openalex_id": "A5005658250",
-          "orcid": "0000-0002-9000-7040",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Gong",
-          "given": "Jun",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            },
-            {
-              "name": "Augusta University",
-              "ror": "https://ror.org/012mef835"
-            }
-          ],
-          "name": "Jun Gong",
-          "openalex_id": "A5101977319",
-          "orcid": "0000-0001-8713-1406",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Hendifar",
-          "given": "Andrew",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            },
-            {
-              "name": "Augusta University",
-              "ror": "https://ror.org/012mef835"
-            }
-          ],
-          "name": "Andrew Eugene Hendifar",
-          "openalex_id": "A5027630636",
-          "orcid": "0000-0002-2079-9177",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Liu",
-          "given": "Quin",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Quin Y. Liu",
-          "openalex_id": "A5043469843",
-          "orcid": "0000-0002-3880-8027",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Park",
-          "given": "Kenneth H.",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Kenneth H. Park",
-          "openalex_id": "A5026142893",
-          "orcid": "0000-0002-5019-4339",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Watson",
-          "given": "Rabindra",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Rabindra R. Watson",
-          "openalex_id": "A5058601116",
-          "orcid": "0000-0002-1429-7381",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Pandol",
-          "given": "Stephen J.",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Stephen Jacob Pandol",
-          "openalex_id": "A5053893604",
-          "orcid": "0000-0003-0818-6017",
-          "position": "middle"
-        },
-        {
-          "corresponding": false,
-          "family": "Lo",
-          "given": "Simon",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Simon K. Lo",
-          "openalex_id": "A5106132156",
-          "orcid": null,
-          "position": "middle"
-        },
-        {
-          "corresponding": true,
-          "family": "Gaddam",
-          "given": "Srinivas",
-          "institutions": [
-            {
-              "name": "Cedars-Sinai Medical Center",
-              "ror": "https://ror.org/02pammg90"
-            }
-          ],
-          "name": "Srinivas Gaddam",
-          "openalex_id": "A5072357635",
-          "orcid": "0000-0001-6818-6305",
-          "position": "last"
-        }
-      ],
-      "cited_by_count": 10,
-      "doi": "10.14309/ajg.0000000000003068",
-      "field": "Medicine",
-      "first_page": "890",
-      "is_oa": true,
-      "issn": [
-        "0002-9270",
-        "1572-0241"
-      ],
-      "issn_l": "0002-9270",
-      "issue": "4",
-      "journal": "The American Journal of Gastroenterology",
-      "journal_openalex_id": "S66441642",
-      "keywords": [
-        "upper gastrointestinal cancer",
-        "cancer incidence trends",
-        "young adults",
-        "young women",
-        "pancreatic cancer",
-        "gastric cancer",
-        "neuroendocrine tumors",
-        "gastrointestinal stromal tumor",
-        "racial disparities",
-        "African American women",
-        "tumor stage",
-        "cancer mortality",
-        "sex differences"
-      ],
-      "landing_page_url": "https://doi.org/10.14309/ajg.0000000000003068",
-      "language": "en",
-      "last_page": "904",
-      "license": null,
-      "oa_status": "green",
-      "openalex_id": "W4402207364",
-      "pdf_mirrored": false,
-      "publication_date": "2024-09-03",
-      "publisher": "Lippincott Williams & Wilkins",
-      "publisher_pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134371/pdf/nihms-2165114.pdf",
-      "referenced_works": [
-        "W1989010736",
-        "W2026697625",
-        "W2062004184",
-        "W2068329398",
-        "W2081457097",
-        "W2101095530",
-        "W2142878960",
-        "W2160828835",
-        "W2314540303",
-        "W2532008737",
-        "W2608160487",
-        "W2732575637",
-        "W2762208322",
-        "W2770572899",
-        "W2790771128",
-        "W2792178736",
-        "W2808524416",
-        "W2809871933",
-        "W2895840820",
-        "W2896212447",
-        "W2897031692",
-        "W2917968491",
-        "W2963911944",
-        "W2966019641",
-        "W2973153606",
-        "W2980676500",
-        "W3013311028",
-        "W3014713533",
-        "W3083603863",
-        "W3090640228",
-        "W3127832007",
-        "W3128646645",
-        "W3176964769",
-        "W3209288009",
-        "W3217108808",
-        "W4206841660",
-        "W4224217056",
-        "W4319985743"
-      ],
-      "referenced_works_resolved": [
-        {
-          "authors": [
-            "Hyuna Sung",
-            "Adalberto Miranda‐Filho",
-            "Mathieu Laversanne",
-            "Jacques Ferlay",
-            "Rebecca L. Siegel",
-            "Isabelle Soerjomataram",
-            "et al."
-          ],
-          "doi": "10.3322/caac.70090",
-          "journal": "CA: A Cancer Journal for Clinicians",
-          "openalex_id": "W3128646645",
-          "title": "Global Cancer Statistics 2020: GLOBOCAN Estimates of Incidence and Mortality Worldwide for 36 Cancers in 185 Countries",
-          "year": 2021
-        },
-        {
-          "authors": [
-            "Rebecca L. Siegel",
-            "Kimberly D. Miller",
-            "Hannah E. Fuchs",
-            "Ahmedin Jemal"
-          ],
-          "doi": "10.3322/caac.21708",
-          "journal": "CA: A Cancer Journal for Clinicians",
-          "openalex_id": "W4206841660",
-          "title": "Cancer statistics, 2022",
-          "year": 2022
-        },
-        {
-          "authors": [
-            "Arvind N. Dasari",
-            "Chan Shen",
-            "Daniel M. Halperin",
-            "Bo Zhao",
-            "Shouhao Zhou",
-            "Ying Xu",
-            "et al."
-          ],
-          "doi": "10.1001/jamaoncol.2017.0589",
-          "journal": "JAMA Oncology",
-          "openalex_id": "W2608160487",
-          "title": "Trends in the Incidence, Prevalence, and Survival Outcomes in Patients With Neuroendocrine Tumors in the United States",
-          "year": 2017
-        },
-        {
-          "authors": [
-            "Jesper Lagergren",
-            "Reinhold Bergström",
-            "Anders Lindgren",
-            "Olof Nyrén"
-          ],
-          "doi": "10.1056/nejm199903183401101",
-          "journal": "New England Journal of Medicine",
-          "openalex_id": "W2314540303",
-          "title": "Symptomatic Gastroesophageal Reflux as a Risk Factor for Esophageal Adenocarcinoma",
-          "year": 1999
-        },
-        {
-          "authors": [
-            "Melina Arnold",
-            "Christian C. Abnet",
-            "Rachel Ε. Neale",
-            "Jérôme Vignat",
-            "Edward L. Giovannucci",
-            "Katherine A. McGlynn",
-            "et al."
-          ],
-          "doi": "10.1053/j.gastro.2020.02.068",
-          "journal": "Gastroenterology",
-          "openalex_id": "W3014713533",
-          "title": "Global Burden of 5 Major Types of Gastrointestinal Cancer",
-          "year": 2020
-        },
-        {
-          "authors": [
-            "Craig M. Hales",
-            "Cheryl D. Fryar",
-            "Margaret D. Carroll",
-            "David S. Freedman",
-            "Cynthia L. Ogden"
-          ],
-          "doi": "10.1001/jama.2018.3060",
-          "journal": "JAMA",
-          "openalex_id": "W2792178736",
-          "title": "Trends in Obesity and Severe Obesity Prevalence in US Youth and Adults by Sex and Age, 2007-2008 to 2015-2016",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Anne F. Peery",
-            "Seth D. Crockett",
-            "Caitlin C. Murphy",
-            "Jennifer Leigh Lund",
-            "Evan S. Dellon",
-            "J. Lucas Williams",
-            "et al."
-          ],
-          "doi": "10.1053/j.gastro.2018.08.063",
-          "journal": "Gastroenterology",
-          "openalex_id": "W2897031692",
-          "title": "Burden and Cost of Gastrointestinal, Liver, and Pancreatic Diseases in the United States: Update 2018",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Aaron P. Thrift",
-            "Hashem B. El‐Serag"
-          ],
-          "doi": "10.1016/j.cgh.2019.07.045",
-          "journal": "Clinical Gastroenterology and Hepatology",
-          "openalex_id": "W2966019641",
-          "title": "Burden of Gastric Cancer",
-          "year": 2019
-        },
-        {
-          "authors": [
-            "Melina Arnold",
-            "Mark J. Rutherford",
-            "Aude Bardot",
-            "Jacques Ferlay",
-            "Therese M.-L. Andersson",
-            "Tor Åge Myklebust",
-            "et al."
-          ],
-          "doi": "10.1016/s1470-2045(19)30456-5",
-          "journal": "The Lancet Oncology",
-          "openalex_id": "W2973153606",
-          "title": "Progress in cancer survival, mortality, and incidence in seven high-income countries 1995–2014 (ICBP SURVMARK-2): a population-based study",
-          "year": 2019
-        },
-        {
-          "authors": [
-            "Karl Y. Bilimoria",
-            "David J. Bentrem",
-            "Jeffrey D. Wayne",
-            "Clifford Y. Ko",
-            "Charles Lee Bennett",
-            "Mark S. Talamonti"
-          ],
-          "doi": "10.1097/sla.0b013e31818e4641",
-          "journal": "Annals of Surgery",
-          "openalex_id": "W2081457097",
-          "title": "Small Bowel Cancer in the United States: Changes in Epidemiology, Treatment, and Survival Over the Last 20 Years",
-          "year": 2008
-        },
-        {
-          "authors": [
-            "Frank A. Sinicrope"
-          ],
-          "doi": "10.1056/nejmra2200869",
-          "journal": "New England Journal of Medicine",
-          "openalex_id": "W4224217056",
-          "title": "Increasing Incidence of Early-Onset Colorectal Cancer",
-          "year": 2022
-        },
-        {
-          "authors": [
-            "Tim N Slade",
-            "Cath Chapman",
-            "Wendy Swift",
-            "Katherine M. Keyes",
-            "Zoe Tonks",
-            "Maree Teesson"
-          ],
-          "doi": "10.1136/bmjopen-2016-011827",
-          "journal": "BMJ Open",
-          "openalex_id": "W2532008737",
-          "title": "Birth cohort trends in the global epidemiology of alcohol use and alcohol-related harms in men and women: systematic review and metaregression",
-          "year": 2016
-        },
-        {
-          "authors": [
-            "William F. Anderson",
-            "M Constanza Camargo",
-            "Joseph F Fraumeni",
-            "Pelayo Correa",
-            "Philip S Rosenberg",
-            "Charles S. Rabkin"
-          ],
-          "doi": "10.1001/jama.2010.496",
-          "journal": "JAMA",
-          "openalex_id": "W2062004184",
-          "title": "Age-Specific Trends in Incidence of Noncardia Gastric Cancer in US Adults",
-          "year": 2010
-        },
-        {
-          "authors": [
-            "Heiko Pohl",
-            "Brenda Sirovich",
-            "H. Gilbert Welch"
-          ],
-          "doi": "10.1158/1055-9965.epi-10-0012",
-          "journal": "Cancer Epidemiology Biomarkers & Prevention",
-          "openalex_id": "W2101095530",
-          "title": "Esophageal Adenocarcinoma Incidence: Are We Reaching the Peak?",
-          "year": 2010
-        },
-        {
-          "authors": [
-            "C. Brooke Steele",
-            "Cheryll C. Thomas",
-            "S. Jane Henley",
-            "Greta M. Massetti",
-            "Deborah A. Galuska",
-            "Tanya Agurs‐Collins",
-            "et al."
-          ],
-          "doi": "10.15585/mmwr.mm6639e1",
-          "journal": "MMWR Morbidity and Mortality Weekly Report",
-          "openalex_id": "W2762208322",
-          "title": "Vital Signs: Trends in Incidence of Cancers Associated with Overweight and Obesity — United States, 2005–2014",
-          "year": 2017
-        },
-        {
-          "authors": [
-            "Sean F. Altekruse",
-            "S. Jane Henley",
-            "James E. Cucinelli",
-            "Katherine A. McGlynn"
-          ],
-          "doi": "10.1038/ajg.2014.11",
-          "journal": "The American Journal of Gastroenterology",
-          "openalex_id": "W2026697625",
-          "title": "Changing Hepatocellular Carcinoma Incidence and Liver Cancer Mortality Rates in the United States",
-          "year": 2014
-        },
-        {
-          "authors": [
-            "Eric O. Then",
-            "Michell Lopez",
-            "Saad Saleem",
-            "Vijay Bhaskar Reddy Gayam",
-            "Tagore Sunkara",
-            "Andrea N. Culliford",
-            "et al."
-          ],
-          "doi": "10.14740/wjon1254",
-          "journal": "World Journal of Oncology",
-          "openalex_id": "W3013311028",
-          "title": "Esophageal Cancer: An Updated Surveillance Epidemiology and End Results Database Analysis",
-          "year": 2020
-        },
-        {
-          "authors": [
-            "REACCT Collaborative",
-            "Alexandra M. Zaborowski",
-            "Ahmed Abdile",
-            "Michel Adamina",
-            "Felix Aigner",
-            "Laura d’Allens",
-            "et al."
-          ],
-          "doi": "10.1001/jamasurg.2021.2380",
-          "journal": "JAMA Surgery",
-          "openalex_id": "W3176964769",
-          "title": "Characteristics of Early-Onset vs Late-Onset Colorectal Cancer: A Review",
-          "year": 2021
-        },
-        {
-          "authors": [
-            "Anas M. Saad",
-            "Tarek Turk",
-            "Muneer J. Al‐Husseini",
-            "Omar Mohammed Abdel-Rahman"
-          ],
-          "doi": "10.1186/s12885-018-4610-4",
-          "journal": "BMC Cancer",
-          "openalex_id": "W2809871933",
-          "title": "Trends in pancreatic adenocarcinoma incidence and mortality in the United States in the last four decades; a SEER-based study",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Jessica L. Barrington‐Trimis",
-            "Jessica L. Braymiller",
-            "Jennifer Beth Unger",
-            "Rob McConnell",
-            "Andrew Stokes",
-            "Adam Matthew Leventhal",
-            "et al."
-          ],
-          "doi": "10.1001/jamanetworkopen.2020.19022",
-          "journal": "JAMA Network Open",
-          "openalex_id": "W3090640228",
-          "title": "Trends in the Age of Cigarette Smoking Initiation Among Young Adults in the US From 2002 to 2018",
-          "year": 2020
-        },
-        {
-          "authors": [
-            "Vanessa Gordon-Dseagu",
-            "Susan S. Devesa",
-            "Michael G. Goggins",
-            "Rachael Z. Stolzenberg‐Solomon"
-          ],
-          "doi": "10.1093/ije/dyx232",
-          "journal": "International Journal of Epidemiology",
-          "openalex_id": "W2770572899",
-          "title": "Pancreatic cancer incidence trends: evidence from the Surveillance, Epidemiology and End Results (SEER) population-based data",
-          "year": 2017
-        },
-        {
-          "authors": [
-            "Takahisa Yamasaki",
-            "Colin Hemond",
-            "Mohamed Eisa",
-            "Stephen J. Ganocy",
-            "Ronnie Fass"
-          ],
-          "doi": "10.5056/jnm18140",
-          "journal": "Journal of Neurogastroenterology and Motility",
-          "openalex_id": "W2895840820",
-          "title": "The Changing Epidemiology of Gastroesophageal Reflux Disease: Are Patients Getting Younger?",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Srinivas Gaddam",
-            "Yazan Abboud",
-            "Janice Eunsoo Oh",
-            "Jamil S. Samaan",
-            "Nicholas N. Nissen",
-            "Shelly Chi-Loo Lu",
-            "et al."
-          ],
-          "doi": "10.1001/jama.2021.18859",
-          "journal": "JAMA",
-          "openalex_id": "W3209288009",
-          "title": "Incidence of Pancreatic Cancer by Age and Sex in the US, 2000-2018",
-          "year": 2021
-        },
-        {
-          "authors": [
-            "John R. Bergquist",
-            "Jennifer L. Leiting",
-            "Elizabeth Butzer Habermann",
-            "Sean Patrick Cleary",
-            "Michael L. Kendrick",
-            "Rory L. Smoot",
-            "et al."
-          ],
-          "doi": "10.1016/j.surg.2019.04.036",
-          "journal": "Surgery",
-          "openalex_id": "W2963911944",
-          "title": "Early-onset gastric cancer is a distinct disease with worrisome trends and oncogenic features",
-          "year": 2019
-        },
-        {
-          "authors": [
-            "Farhad Islami",
-            "Carol E. Desantis",
-            "Ahmedin Jemal"
-          ],
-          "doi": "10.1016/j.cgh.2018.05.044",
-          "journal": "Clinical Gastroenterology and Hepatology",
-          "openalex_id": "W2808524416",
-          "title": "Incidence Trends of Esophageal and Gastric Cancer Subtypes by Race, Ethnicity, and Age in the United States, 1997–2014",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Yazan Abboud",
-            "Jamil S. Samaan",
-            "Janice Eunsoo Oh",
-            "Yi Jiang",
-            "Navkiran Randhawa",
-            "Daniel Lew",
-            "et al."
-          ],
-          "doi": "10.1053/j.gastro.2023.01.022",
-          "journal": "Gastroenterology",
-          "openalex_id": "W4319985743",
-          "title": "Increasing Pancreatic Cancer Incidence in Young Women in the United States: A Population-Based Time-Trend Analysis, 2001–2018",
-          "year": 2023
-        },
-        {
-          "authors": [
-            "Henry Soo-Min Park",
-            "Shane A. J. Lloyd",
-            "Roy H. Decker",
-            "Lynn D. Wilson",
-            "James B. Yu"
-          ],
-          "doi": "10.1016/j.currproblcancer.2012.03.011",
-          "journal": "Current Problems in Cancer",
-          "openalex_id": "W2068329398",
-          "title": "Limitations and Biases of the Surveillance, Epidemiology, and End Results Database",
-          "year": 2012
-        },
-        {
-          "authors": [
-            "Margaret R. Bauer",
-            "Emma E. Bright",
-            "James John MacDonald",
-            "Elizabeth H. Cleary",
-            "Oscar Joe Hines",
-            "Annette L. Stanton"
-          ],
-          "doi": "10.1097/mpa.0000000000001025",
-          "journal": "Pancreas",
-          "openalex_id": "W2790771128",
-          "title": "Quality of Life in Patients With Pancreatic Cancer and Their Caregivers: A Systematic Review",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Luke V. Selby",
-            "Emily Vertosick",
-            "Daniel D. Sjoberg",
-            "Mark Andrew Schattner",
-            "Yelena Yuriy Janjigian",
-            "Murray F. Brennan",
-            "et al."
-          ],
-          "doi": "10.1016/j.jamcollsurg.2015.01.058",
-          "journal": "Journal of the American College of Surgeons",
-          "openalex_id": "W2160828835",
-          "title": "Morbidity after Total Gastrectomy: Analysis of 238 Patients",
-          "year": 2015
-        },
-        {
-          "authors": [
-            "Nicolas Patel",
-            "Bikramjit Benipal"
-          ],
-          "doi": "10.7759/cureus.4120",
-          "journal": "Cureus",
-          "openalex_id": "W2917968491",
-          "title": "Incidence of Gastrointestinal Stromal Tumors in the United States from 2001-2015: A United States Cancer Statistics Analysis of 50 States",
-          "year": 2019
-        },
-        {
-          "authors": [
-            "Li Jiao",
-            "Debra T. Silverman",
-            "Catherine Schairer",
-            "Anne C. M. Thiébaut",
-            "A. R. Hollenbeck",
-            "Michael Fred Leitzmann",
-            "et al."
-          ],
-          "doi": "10.1093/aje/kwp034",
-          "journal": "American Journal of Epidemiology",
-          "openalex_id": "W2142878960",
-          "title": "Alcohol Use and Risk of Pancreatic Cancer: The NIH-AARP Diet and Health Study",
-          "year": 2009
-        },
-        {
-          "authors": [
-            "Anthony F. Milano"
-          ],
-          "doi": "10.17849/insm-48-1-1-19.1",
-          "journal": "Journal of Insurance Medicine",
-          "openalex_id": "W2980676500",
-          "title": "20-Year Comparative Survival and Mortality of Cancer of the Stomach by Age, Sex, Race, Stage, Grade, Cohort Entry Time-Period, Disease Duration & Selected ICD-O-3 Oncologic Phenotypes: A Systematic Review of 157,258 Cases for Diagnosis Years 1973-2014: (SEER*Stat 8.3.4)",
-          "year": 2019
-        },
-        {
-          "authors": [
-            "Veeravich Jaruvongvanich",
-            "Ju Dong Yang",
-            "Thoetchai Bee Peeraphatdit",
-            "Lewis Rowland Roberts"
-          ],
-          "doi": "10.1097/cej.0000000000000402",
-          "journal": "European Journal of Cancer Prevention",
-          "openalex_id": "W2732575637",
-          "title": "The incidence rates and survival of gallbladder cancer in the USA",
-          "year": 2017
-        },
-        {
-          "authors": [
-            "Donghee Kim",
-            "Peter Konyn",
-            "George T. Cholankeril",
-            "Clark Andrew Bonham",
-            "Aijaz Ahmed"
-          ],
-          "doi": "10.14309/ajg.0000000000001151",
-          "journal": "The American Journal of Gastroenterology",
-          "openalex_id": "W3127832007",
-          "title": "Trends in the Mortality of Biliary Tract Cancers Based on Their Anatomical Site in the United States From 2009 to 2018",
-          "year": 2021
-        },
-        {
-          "authors": [
-            "Madhav Desai",
-            "David A. Lieberman",
-            "Kevin F. Kennedy",
-            "Nour Hamade",
-            "Prashanthi Nagavenkata Thota",
-            "Sravanthi Parasa",
-            "et al."
-          ],
-          "doi": "10.1016/j.gie.2018.09.041",
-          "journal": "Gastrointestinal Endoscopy",
-          "openalex_id": "W2896212447",
-          "title": "Increasing prevalence of high-grade dysplasia and adenocarcinoma on index endoscopy in Barrett’s esophagus over the past 2 decades: data from a multicenter U.S. consortium",
-          "year": 2018
-        },
-        {
-          "authors": [
-            "Frank James Branicki",
-            "Simon Ying-Kit Law",
-            "Manson Fok",
-            "Roonie T. P. Poon",
-            "Kent‐Man Chu",
-            "John Wong"
-          ],
-          "doi": "10.1001/archsurg.133.3.316",
-          "journal": "Archives of Surgery",
-          "openalex_id": "W1989010736",
-          "title": "Quality of Life in Patients With Cancer of the Esophagus and Gastric Cardia: A Case for Palliative Resection",
-          "year": 1998
-        },
-        {
-          "authors": [
-            "Romy M. van Amelsfoort",
-            "Karen van der Sluis",
-            "Winnie Schats",
-            "Edwin P. M. Jansen",
-            "Johanna Wilhelmina van Sandick",
-            "Marcel Verheij",
-            "et al."
-          ],
-          "doi": "10.3390/cancers13235934",
-          "journal": "Cancers",
-          "openalex_id": "W3217108808",
-          "title": "Health-Related Quality of Life in Locally Advanced Gastric Cancer: A Systematic Review",
-          "year": 2021
-        },
-        {
-          "authors": [
-            "Elisabetta Malangone-Monaco",
-            "Yunes Doleh",
-            "Ashley L. Cole",
-            "Virginia Noxon",
-            "Giovanni Antico",
-            "Michael Jon Pishvaian"
-          ],
-          "doi": "10.1016/j.pan.2020.09.002",
-          "journal": "Pancreatology",
-          "openalex_id": "W3083603863",
-          "title": "The economic burden of metastatic pancreatic cancer",
-          "year": 2020
-        }
-      ],
-      "references": [
-        {
-          "doi": null,
-          "source": "crossref",
-          "text": "Sung, Global cancer statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries, CA Cancer J Clin, 2021"
-        },
-        {
-          "doi": null,
-          "source": "crossref",
-          "text": "Siegel, Cancer statistics, 2022, CA Cancer J Clin, 2022"
-        },
-        {
-          "doi": "10.14309/ajg.0000000000001151",
-          "source": "crossref",
-          "text": "Kim, Trends in the mortality of biliary tract cancers based on their anatomical site in the United States from 2009 to 2018, Am J Gastroenterol, 2021"
-        },
-        {
-          "doi": "10.1097/cej.0000000000000402",
-          "source": "crossref",
-          "text": "Jaruvongvanich, The incidence rates and survival of gallbladder cancer in the USA, Eur J Cancer Prev, 2019"
-        },
-        {
-          "doi": "10.14740/wjon1254",
-          "source": "crossref",
-          "text": "Then, Esophageal cancer: An updated surveillance epidemiology and end results database analysis, World J Oncol, 2020"
-        },
-        {
-          "doi": "10.1016/j.cgh.2019.07.045",
-          "source": "crossref",
-          "text": "Thrift, Burden of gastric cancer, Clin Gastroenterol Hepatol, 2020"
-        },
-        {
-          "doi": "10.1016/j.jamcollsurg.2015.01.058",
-          "source": "crossref",
-          "text": "Selby, Morbidity after total gastrectomy: Analysis of 238 patients, J Am Coll Surg, 2015"
-        },
-        {
-          "doi": "10.1097/mpa.0000000000001025",
-          "source": "crossref",
-          "text": "Bauer, Quality of life in patients with pancreatic cancer and their caregivers: A systematic review, Pancreas, 2018"
-        },
-        {
-          "doi": "10.1001/archsurg.133.3.316",
-          "source": "crossref",
-          "text": "Branicki, Quality of life in patients with cancer of the esophagus and gastric cardia: A case for palliative resection, Arch Surg, 1998"
-        },
-        {
-          "doi": "10.3390/cancers13235934",
-          "source": "crossref",
-          "text": "van Amelsfoort, Health-related quality of life in locally advanced gastric cancer: A systematic review, Cancers (Basel), 2021"
-        },
-        {
-          "doi": "10.1038/ajg.2014.11",
-          "source": "crossref",
-          "text": "Altekruse, Changing hepatocellular carcinoma incidence and liver cancer mortality rates in the United States, Am J Gastroenterol, 2014"
-        },
-        {
-          "doi": "10.1001/jamaoncol.2017.0589",
-          "source": "crossref",
-          "text": "Dasari, Trends in the incidence, prevalence, and survival outcomes in patients with neuroendocrine tumors in the United States, JAMA Oncol, 2017"
-        },
-        {
-          "doi": "10.1097/sla.0b013e31818e4641",
-          "source": "crossref",
-          "text": "Bilimoria, Small bowel cancer in the United States: Changes in epidemiology, treatment, and survival over the last 20 years, Ann Surg, 2009"
-        },
-        {
-          "doi": "10.1016/s1470-2045(19)30456-5",
-          "source": "crossref",
-          "text": "Arnold, Progress in cancer survival, mortality, and incidence in seven high-income countries 1995–2014 (ICBP SURVMARK-2): A population-based study, Lancet Oncol, 2019"
-        },
-        {
-          "doi": "10.17849/insm-48-1-1-19.1",
-          "source": "crossref",
-          "text": "Milano, 20-year comparative survival and mortality of cancer of the stomach by age, sex, race, stage, grade, cohort entry time-period, disease duration & selected ICD-O-3 oncologic phenotypes: A systematic review of 157,258 cases for diagnosis years 1973-2014: (SEER*Stat 8.3.4), J Insur Med, 2019"
-        },
-        {
-          "doi": "10.1158/1055-9965.epi-10-0012",
-          "source": "crossref",
-          "text": "Pohl, Esophageal adenocarcinoma incidence: Are we reaching the peak?, Cancer Epidemiol Biomarkers Prev, 2010"
-        },
-        {
-          "doi": "10.1053/j.gastro.2020.02.068",
-          "source": "crossref",
-          "text": "Arnold, Global burden of 5 major types of gastrointestinal cancer, Gastroenterology, 2020"
-        },
-        {
-          "doi": "10.1001/jama.2010.496",
-          "source": "crossref",
-          "text": "Anderson, Age-specific trends in incidence of noncardia gastric cancer in US adults, JAMA, 2010"
-        },
-        {
-          "doi": null,
-          "source": "crossref",
-          "text": "Patel, Incidence of gastrointestinal stromal tumors in the United States from 2001-2015: A United States cancer statistics analysis of 50 states, Cureus, 2019"
-        },
-        {
-          "doi": "10.1053/j.gastro.2018.08.063",
-          "source": "crossref",
-          "text": "Peery, Burden and cost of gastrointestinal, liver, and pancreatic diseases in the United States: Update 2018, Gastroenterology, 2019"
-        },
-        {
-          "doi": "10.1001/jama.2021.18859",
-          "source": "crossref",
-          "text": "Gaddam, Incidence of pancreatic cancer by age and sex in the US, 2000-2018, JAMA, 2021"
-        },
-        {
-          "doi": "10.1053/j.gastro.2023.01.022",
-          "source": "crossref",
-          "text": "Abboud, Increasing pancreatic cancer incidence in young women in the United States: A population-based time-trend analysis, 2001–2018, Gastroenterology, 2023"
-        },
-        {
-          "doi": "10.1056/nejmra2200869",
-          "source": "crossref",
-          "text": "Sinicrope, Increasing incidence of early-onset colorectal cancer, New Engl J Med, 2022"
-        },
-        {
-          "doi": "10.1001/jamasurg.2021.2380",
-          "source": "crossref",
-          "text": "Zaborowski, Characteristics of early-onset vs late-onset colorectal cancer: A review, JAMA Surg, 2021"
-        },
-        {
-          "doi": "10.1016/j.pan.2020.09.002",
-          "source": "crossref",
-          "text": "Malangone-Monaco, The economic burden of metastatic pancreatic cancer, Pancreatology, 2020"
-        },
-        {
-          "doi": null,
-          "source": "crossref",
-          "text": "Joinpoint regression program, version 5.0.1, 2022"
-        },
-        {
-          "doi": "10.1186/s12885-018-4610-4",
-          "source": "crossref",
-          "text": "Saad, Trends in pancreatic adenocarcinoma incidence and mortality in the United States in the last four decades; a SEER-based study, BMC Cancer, 2018"
-        },
-        {
-          "doi": "10.1093/ije/dyx232",
-          "source": "crossref",
-          "text": "Gordon-Dseagu, Pancreatic cancer incidence trends: Evidence from the surveillance, epidemiology and End results (SEER) population-based data, Int J Epidemiol, 2018"
-        },
-        {
-          "doi": "10.1016/j.cgh.2018.05.044",
-          "source": "crossref",
-          "text": "Islami, Incidence trends of esophageal and gastric cancer subtypes by race, ethnicity, and age in the United States, 1997–2014, Clin Gastroenterol Hepatol, 2019"
-        },
-        {
-          "doi": "10.1016/j.gie.2018.09.041",
-          "source": "crossref",
-          "text": "Desai, Increasing prevalence of high-grade dysplasia and adenocarcinoma on index endoscopy in Barrett's esophagus over the past 2 decades: Data from a multicenter U.S. Consortium, Gastrointest Endosc, 2019"
-        },
-        {
-          "doi": "10.5056/jnm18140",
-          "source": "crossref",
-          "text": "Yamasaki, The changing epidemiology of gastroesophageal reflux disease: Are patients getting younger?, J Neurogastroenterol Motil, 2018"
-        },
-        {
-          "doi": "10.1056/nejm199903183401101",
-          "source": "crossref",
-          "text": "Lagergren, Symptomatic gastroesophageal reflux as a risk factor for esophageal adenocarcinoma, New Engl J Med, 1999"
-        },
-        {
-          "doi": "10.15585/mmwr.mm6639e1",
-          "source": "crossref",
-          "text": "Steele, Vital signs: Trends in incidence of cancers associated with overweight and obesity—United States, 2005–2014, MMWR Morb Mortal Wkly Rep, 2017"
-        },
-        {
-          "doi": "10.1136/bmjopen-2016-011827",
-          "source": "crossref",
-          "text": "Slade, Birth cohort trends in the global epidemiology of alcohol use and alcohol-related harms in men and women: Systematic review and metaregression, BMJ Open, 2016"
-        },
-        {
-          "doi": "10.1093/aje/kwp034",
-          "source": "crossref",
-          "text": "Jiao, Alcohol use and risk of pancreatic cancer: The NIH-AARP diet and health study, Am J Epidemiol, 2009"
-        },
-        {
-          "doi": "10.1001/jama.2018.3060",
-          "source": "crossref",
-          "text": "Hales, Trends in obesity and severe obesity prevalence in US youth and adults by sex and age, 2007-2008 to 2015-2016, JAMA, 2018"
-        },
-        {
-          "doi": "10.1001/jamanetworkopen.2020.19022",
-          "source": "crossref",
-          "text": "Barrington-Trimis, Trends in the age of cigarette smoking initiation among young adults in the US from 2002 to 2018, JAMA Netw Open, 2020"
-        },
-        {
-          "doi": "10.1016/j.surg.2019.04.036",
-          "source": "crossref",
-          "text": "Bergquist, Early-onset gastric cancer is a distinct disease with worrisome trends and oncogenic features, Surgery, 2019"
-        },
-        {
-          "doi": "10.1016/j.currproblcancer.2012.03.011",
-          "source": "crossref",
-          "text": "Park, Limitations and biases of the surveillance, epidemiology, and end results database, Curr Probl Cancer, 2012"
-        }
-      ],
-      "related_works": [
-        "W7162682245",
-        "W3026708459",
-        "W4406869961",
-        "W3027323755",
-        "W7162664231",
-        "W4317877746",
-        "W4319985743",
-        "W4380078523",
-        "W4399879831",
-        "W7155723205"
-      ],
-      "subfield": "Oncology",
-      "title": "Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases",
-      "topics": [
-        "Global Cancer Incidence and Screening",
-        "Esophageal Cancer Research and Treatment",
-        "Gastric Cancer Management and Outcomes"
-      ],
-      "type": "article",
-      "updated": "2026-12-22T04:37:51Z",
-      "volume": "120",
-      "year": 2024,
-      "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/",
-      "pdf_url": null,
-      "doi_url": "https://doi.org/10.14309/ajg.0000000000003068",
-      "license_url": null,
-      "license_label": null,
-      "citations": {
-        "apa": "Liang, J., Rastegar, R., El Helou, M., Mathur, K., Larson, B. K., Waters, K., Vasireddy, A., Randhawa, N., Mubarak, M., Advani, R., Osipov, A., Gong, J., Hendifar, A., Liu, Q., Park, K. H., Watson, R., Pandol, S. J., Lo, S., & Gaddam, S. (2024). Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases. The American Journal of Gastroenterology, 120(4), 890–904. https://doi.org/10.14309/ajg.0000000000003068",
-        "vancouver": "Liang J, Rastegar R, El Helou M, Mathur K, Larson BK, Waters K, et al. Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases. The American Journal of Gastroenterology. 2024;120(4):890-904. doi:10.14309/ajg.0000000000003068",
-        "mla": "Liang, Jeff, et al. “Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases.” The American Journal of Gastroenterology, vol. 120, no. 4, 2024, pp. 890–904. https://doi.org/10.14309/ajg.0000000000003068.",
-        "harvard": "Liang, J., Rastegar, R., El Helou, M., Mathur, K., Larson, B.K., Waters, K., Vasireddy, A., Randhawa, N., Mubarak, M., Advani, R., Osipov, A., Gong, J., Hendifar, A., Liu, Q., Park, K.H., Watson, R., Pandol, S.J., Lo, S. and Gaddam, S. (2024) ‘Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases’, The American Journal of Gastroenterology, 120(4), pp. 890–904. doi:10.14309/ajg.0000000000003068.",
-        "bibtex": "@article{Liang2024incidence,\n  title = {{Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases}},\n  author = {Liang, Jeff and Rastegar, Ryan and El Helou, Mohamad and Mathur, Kushagra and Larson, Brent K. and Waters, Kevin and Vasireddy, Anila and Randhawa, Navikran and Mubarak, Muhammad and Advani, Rashmi and Osipov, Arsen and Gong, Jun and Hendifar, Andrew and Liu, Quin and Park, Kenneth H. and Watson, Rabindra and Pandol, Stephen J. and Lo, Simon and Gaddam, Srinivas},\n  journal = {The American Journal of Gastroenterology},\n  year = {2024},\n  volume = {120},\n  number = {4},\n  pages = {890--904},\n  doi = {10.14309/ajg.0000000000003068},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/},\n  issn = {0002-9270, 1572-0241},\n  publisher = {Lippincott Williams & Wilkins},\n  abstract = {INTRODUCTION: Upper gastrointestinal (UGI) cancers, comprising malignancies of the esophagus, stomach, duodenum, pancreas, liver, biliary tract, and gallbladder, are the second leading cause of cancer-related mortality in the United States and are associated with significant comorbidities. Recent studies show a disproportionate rise in pancreatic and stomach cancer among young adults. This study aims to use a nationwide, population-based cohort to (i) evaluate the trend of all UGI cancer as an aggregate and (ii) examine the role of demographics, histology, and tumor stage in UGI cancer incidence among young adults. METHODS: Individuals diagnosed with UGI cancer in the United States from 2001 to 2019 were identified and obtained from the Surveillance, Epidemiology, and End Results-National Program of Cancer Registries database. The primary outcomes were incidence rates of UGI cancer (calculated per 100,000, age-adjusted to the year 2000 US population), stratified by sex and age (< 55 years for young adults and ≥ 55 years for older adults). Trends, annual percentage change, and average annual percentage change were calculated using the parametric method. Sensitivity analysis was performed according to primary site and histology; further analysis examining race and cancer stage was performed in the young adult subgroup. RESULTS: A total of 2,333,161 patients with UGI cancer were identified. Most cases were male, and 14.3\\% were < 55 years of age. Incidence of UGI cancer increased most in women younger than 55 years, driven primarily by pancreatic and stomach cancers, as well as neuroendocrine tumor and gastrointestinal stromal tumor histology. African American race and localized tumors and malignancy with distant spread are also contributing to the disparate increase among young women. UGI mortality rates have not changed significantly in young adults. DISCUSSION: The overall incidence rate of upper gastrointestinal cancer is increasing significantly in young women compared with men. Increased endoscopic procedures and disparate exposure to risk factors are likely contributing to these trends.},\n  keywords = {upper gastrointestinal cancer, cancer incidence trends, young adults, young women, pancreatic cancer, gastric cancer, neuroendocrine tumors, gastrointestinal stromal tumor, racial disparities, African American women, tumor stage, cancer mortality, sex differences}\n}\n",
-        "ris": "TY  - JOUR\nAU  - Liang, Jeff\nAU  - Rastegar, Ryan\nAU  - El Helou, Mohamad\nAU  - Mathur, Kushagra\nAU  - Larson, Brent K.\nAU  - Waters, Kevin\nAU  - Vasireddy, Anila\nAU  - Randhawa, Navikran\nAU  - Mubarak, Muhammad\nAU  - Advani, Rashmi\nAU  - Osipov, Arsen\nAU  - Gong, Jun\nAU  - Hendifar, Andrew\nAU  - Liu, Quin\nAU  - Park, Kenneth H.\nAU  - Watson, Rabindra\nAU  - Pandol, Stephen J.\nAU  - Lo, Simon\nAU  - Gaddam, Srinivas\nTI  - Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases\nJO  - The American Journal of Gastroenterology\nPY  - 2024\nDA  - 2024/09/03\nVL  - 120\nIS  - 4\nSP  - 890\nEP  - 904\nDO  - 10.14309/ajg.0000000000003068\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/\nPB  - Lippincott Williams & Wilkins\nAB  - INTRODUCTION: Upper gastrointestinal (UGI) cancers, comprising malignancies of the esophagus, stomach, duodenum, pancreas, liver, biliary tract, and gallbladder, are the second leading cause of cancer-related mortality in the United States and are associated with significant comorbidities. Recent studies show a disproportionate rise in pancreatic and stomach cancer among young adults. This study aims to use a nationwide, population-based cohort to (i) evaluate the trend of all UGI cancer as an aggregate and (ii) examine the role of demographics, histology, and tumor stage in UGI cancer incidence among young adults. METHODS: Individuals diagnosed with UGI cancer in the United States from 2001 to 2019 were identified and obtained from the Surveillance, Epidemiology, and End Results-National Program of Cancer Registries database. The primary outcomes were incidence rates of UGI cancer (calculated per 100,000, age-adjusted to the year 2000 US population), stratified by sex and age (< 55 years for young adults and ≥ 55 years for older adults). Trends, annual percentage change, and average annual percentage change were calculated using the parametric method. Sensitivity analysis was performed according to primary site and histology; further analysis examining race and cancer stage was performed in the young adult subgroup. RESULTS: A total of 2,333,161 patients with UGI cancer were identified. Most cases were male, and 14.3% were < 55 years of age. Incidence of UGI cancer increased most in women younger than 55 years, driven primarily by pancreatic and stomach cancers, as well as neuroendocrine tumor and gastrointestinal stromal tumor histology. African American race and localized tumors and malignancy with distant spread are also contributing to the disparate increase among young women. UGI mortality rates have not changed significantly in young adults. DISCUSSION: The overall incidence rate of upper gastrointestinal cancer is increasing significantly in young women compared with men. Increased endoscopic procedures and disparate exposure to risk factors are likely contributing to these trends.\nLA  - en\nSN  - 0002-9270\nSN  - 1572-0241\nKW  - upper gastrointestinal cancer\nKW  - cancer incidence trends\nKW  - young adults\nKW  - young women\nKW  - pancreatic cancer\nKW  - gastric cancer\nKW  - neuroendocrine tumors\nKW  - gastrointestinal stromal tumor\nKW  - racial disparities\nKW  - African American women\nKW  - tumor stage\nKW  - cancer mortality\nKW  - sex differences\nER  - \n"
-      },
-      "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/index.md"
     }
   ]
 }

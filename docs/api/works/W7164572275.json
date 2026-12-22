@@ -15,7 +15,8 @@
       "name": "Muhammad Salman Asghar",
       "openalex_id": "A5101191781",
       "orcid": null,
-      "position": "first"
+      "position": "first",
+      "raw_name": "Muhammad Salman Asghar"
     },
     {
       "corresponding": false,
@@ -29,8 +30,9 @@
       ],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "middle"
+      "orcid": null,
+      "position": "middle",
+      "raw_name": "Muhammad Hamza Mubarak"
     },
     {
       "corresponding": false,
@@ -45,7 +47,8 @@
       "name": "Muhammad Hammad Mubarak",
       "openalex_id": "A5138511404",
       "orcid": null,
-      "position": "last"
+      "position": "last",
+      "raw_name": "Muhammad Hammad Mubarak"
     }
   ],
   "cited_by_count": 0,
@@ -844,7 +847,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",

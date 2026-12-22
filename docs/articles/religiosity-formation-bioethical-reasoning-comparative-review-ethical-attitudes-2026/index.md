@@ -1,6 +1,6 @@
 # Religiosity and the formation of bioethical reasoning: A comparative review of ethical attitudes and professional conduct among religious and non-religious Medical students
 
-- **Authors:** Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Muhammad Kharisma
+- **Authors:** Muhammad Hamza Mubarak, Muhammad Kharisma
 - **Affiliations:** 
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

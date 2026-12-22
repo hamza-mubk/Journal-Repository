@@ -1,6 +1,6 @@
 # The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review
 
-- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Ika Fidianingsih (ORCID 0000-0002-1270-4545)
+- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak, Ika Fidianingsih (ORCID 0000-0002-1270-4545)
 - **Affiliations:** 
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

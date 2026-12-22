@@ -1,6 +1,6 @@
 # Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety
 
-- **Authors:** Yanasta Yudo Pratama (ORCID 0000-0002-5933-0042), Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Muhammad Luthfi Adnan
+- **Authors:** Yanasta Yudo Pratama (ORCID 0000-0002-5933-0042), Vica Hilda Amelia, Muhammad Hamza Mubarak, Muhammad Luthfi Adnan
 - **Affiliations:** Universitas Islam Indonesia; Yogyakarta State University
 - **Journal:** Pancasakti Journal Of Public Health Science And Research
 - **Published:** 26 September 2025

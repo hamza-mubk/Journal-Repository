@@ -15,7 +15,8 @@
       "name": "Muhammad Salman Ashghar",
       "openalex_id": "A5134707497",
       "orcid": null,
-      "position": "first"
+      "position": "first",
+      "raw_name": "Muhammad Salman Ashghar"
     },
     {
       "corresponding": false,
@@ -29,8 +30,9 @@
       ],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "last"
+      "orcid": null,
+      "position": "last",
+      "raw_name": "Muhammad Hamza Mubarak"
     }
   ],
   "cited_by_count": 0,
@@ -382,7 +384,7 @@
     "Mechanisms of cancer metastasis"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",

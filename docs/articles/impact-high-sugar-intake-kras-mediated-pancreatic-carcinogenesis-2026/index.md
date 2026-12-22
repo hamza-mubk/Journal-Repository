@@ -1,6 +1,6 @@
 # Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus
 
-- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Muhammad Hammad Mubarak
+- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak, Muhammad Hammad Mubarak
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 11 June 2026

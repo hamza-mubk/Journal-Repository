@@ -1,6 +1,6 @@
 # Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation
 
-- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Ninda Devita (ORCID 0000-0002-4122-679X)
+- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak, Ninda Devita (ORCID 0000-0002-4122-679X)
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 15 May 2025

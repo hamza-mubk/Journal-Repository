@@ -1,6 +1,6 @@
 # Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026)
 
-- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Yaltafit Abror Jeem (ORCID 0000-0003-1388-2922)
+- **Authors:** Vica Hilda Amelia, Muhammad Hamza Mubarak, Yaltafit Abror Jeem (ORCID 0000-0003-1388-2922)
 - **Affiliations:** 
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

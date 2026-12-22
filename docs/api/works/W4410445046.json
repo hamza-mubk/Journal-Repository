@@ -13,7 +13,8 @@
       "name": "Vica Hilda Amelia",
       "openalex_id": "A5117572423",
       "orcid": null,
-      "position": "first"
+      "position": "first",
+      "raw_name": "Vica Hilda Amelia"
     },
     {
       "corresponding": false,
@@ -25,8 +26,9 @@
       ],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "middle"
+      "orcid": null,
+      "position": "middle",
+      "raw_name": "Muhammad Hamza Mubarak"
     },
     {
       "corresponding": false,
@@ -39,7 +41,8 @@
       "name": "Ninda Devita",
       "openalex_id": "A5041230261",
       "orcid": "0000-0002-4122-679X",
-      "position": "last"
+      "position": "last",
+      "raw_name": "Ninda Devita"
     }
   ],
   "cited_by_count": 1,
@@ -460,7 +463,7 @@
     "Cytokine Signaling Pathways and Interactions"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "5",
   "year": 2025,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",

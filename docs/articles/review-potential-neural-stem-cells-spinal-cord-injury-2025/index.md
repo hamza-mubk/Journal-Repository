@@ -1,6 +1,6 @@
 # A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration
 
-- **Authors:** Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Evy Sulistyoningrum
+- **Authors:** Muhammad Hamza Mubarak, Evy Sulistyoningrum
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** Jurnal Ilmu Kedokteran dan Kesehatan Indonesia
 - **Published:** 30 March 2025

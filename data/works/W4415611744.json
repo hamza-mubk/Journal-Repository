@@ -13,7 +13,8 @@
       "name": "Vica Hilda Amelia",
       "openalex_id": "A5117572423",
       "orcid": null,
-      "position": "first"
+      "position": "first",
+      "raw_name": "Vica Hilda Amelia"
     },
     {
       "corresponding": false,
@@ -25,8 +26,9 @@
       ],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "middle"
+      "orcid": null,
+      "position": "middle",
+      "raw_name": "Muhammad Hamza Mubarak"
     },
     {
       "corresponding": false,
@@ -39,7 +41,8 @@
       "name": "Riyas Hasan Yazid",
       "openalex_id": "A5117760800",
       "orcid": null,
-      "position": "middle"
+      "position": "middle",
+      "raw_name": "Riyas Hasan Yazid"
     },
     {
       "corresponding": false,
@@ -52,7 +55,8 @@
       "name": "Ika Fidianingsih",
       "openalex_id": "A5039658425",
       "orcid": "0000-0002-1270-4545",
-      "position": "last"
+      "position": "last",
+      "raw_name": "Ika Fidianingsih"
     }
   ],
   "cited_by_count": 0,
@@ -650,7 +654,7 @@
     "Pluripotent Stem Cells Research"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "5",
   "year": 2025
 }

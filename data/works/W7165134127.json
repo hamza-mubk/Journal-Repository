@@ -14,8 +14,9 @@
       ],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "first"
+      "orcid": null,
+      "position": "first",
+      "raw_name": "Muhammad Hamza Mubarak"
     },
     {
       "corresponding": false,
@@ -30,7 +31,8 @@
       "name": "Muhammad Waleed",
       "openalex_id": "A5138962543",
       "orcid": null,
-      "position": "last"
+      "position": "last",
+      "raw_name": "Muhammad Waleed"
     }
   ],
   "cited_by_count": 0,
@@ -568,7 +570,7 @@
     "Brain Tumor Detection and Classification"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "6",
   "year": 2026
 }

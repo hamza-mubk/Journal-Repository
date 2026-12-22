@@ -1,6 +1,6 @@
 # Cadaveric bioethics and professionalism: A narrative review of ethical comportment, donor dignity, and professional identity formation among medical students during anatomical dissection
 
-- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Zainuri Sabta Nugraha
+- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak, Zainuri Sabta Nugraha
 - **Affiliations:** 
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

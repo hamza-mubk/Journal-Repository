@@ -1,6 +1,6 @@
 # From NAFLD to MASLD: A narrative review of the nomenclature paradigm shift and its practical implications for internal medicine
 
-- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442)
+- **Authors:** Muhammad Salman Asghar, Muhammad Hamza Mubarak
 - **Affiliations:** 
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026

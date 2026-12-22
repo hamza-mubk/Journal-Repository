@@ -1,6 +1,6 @@
 # The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions
 
-- **Authors:** Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), M. Mubarak Ali (ORCID 0000-0003-2809-9666), Muhammad Hammad Mubarak
+- **Authors:** Muhammad Hamza Mubarak, M. Mubarak Ali (ORCID 0000-0003-2809-9666), Muhammad Hammad Mubarak
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026

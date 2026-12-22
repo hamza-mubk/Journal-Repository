@@ -1,6 +1,6 @@
 # Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R
 
-- **Authors:** Muhammad Salman Ashghar, Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442)
+- **Authors:** Muhammad Salman Ashghar, Muhammad Hamza Mubarak
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 27 April 2026

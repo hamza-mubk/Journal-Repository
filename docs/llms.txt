@@ -2,7 +2,7 @@
 
 > Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.
 
-Author: Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Faculty of Medicine, Universitas Islam Indonesia.
+Author: Muhammad Hamza Mubarak (ORCID ), Faculty of Medicine, Universitas Islam Indonesia.
 All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12-22.
 
 ## Data
@@ -29,4 +29,3 @@ All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12
 - [Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation](https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/index.md): Vica Hilda Amelia, Muhammad Hamza Mubarak, Ninda Devita. International Journal of Clinical Science and Medical Research, 15 May 2025. DOI 10.55677/ijcsmr/v5i5-06/2025
 - [A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration](https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/index.md): Muhammad Hamza Mubarak, Evy Sulistyoningrum. Jurnal Ilmu Kedokteran dan Kesehatan Indonesia, 30 March 2025. DOI 10.55606/jikki.v5i1.7238
 - [Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women](https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/index.md): Muhammad Hamza Mubarak, Muhammad Kharisma. International Journal of Health and Medicine, 7 October 2024. DOI 10.62951/ijhm.v1i4.97
-- [Incidence Trends in Upper Gastrointestinal Cancer in Young Adults: A Nationwide Time-Trend Analysis Using 2001–2019 US Cancer Statistics Databases](https://hamza-mubk.github.io/Journal-Repository/articles/incidence-trends-upper-gastrointestinal-cancer-young-adults-nationwide-2024/index.md): Jeff Liang, Ryan Rastegar, Mohamad Othman El Helou, Kushagra Mathur, Brent K. Larson, Kevin M. Waters, Anila Vasireddy, Navikran Randhawa, Muhammad Mubarak, Rashmi Advani, Arsen Osipov, Jun Gong, Andrew Eugene Hendifar, Quin Y. Liu, Kenneth H. Park, Rabindra R. Watson, Stephen Jacob Pandol, Simon K. Lo, Srinivas Gaddam. The American Journal of Gastroenterology, 3 September 2024. DOI 10.14309/ajg.0000000000003068

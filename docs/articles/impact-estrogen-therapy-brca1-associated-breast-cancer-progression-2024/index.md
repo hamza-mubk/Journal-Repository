@@ -1,6 +1,6 @@
 # Impact of Estrogen Therapy on BRCA1-Associated Breast Cancer Progression in Transgender Women
 
-- **Authors:** Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Muhammad Kharisma
+- **Authors:** Muhammad Hamza Mubarak, Muhammad Kharisma
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Health and Medicine
 - **Published:** 7 October 2024

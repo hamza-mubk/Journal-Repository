@@ -1,6 +1,6 @@
 # Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles
 
-- **Authors:** Muhammad Hamza Mubarak (ORCID 0000-0001-5329-4442), Muhammad Waleed
+- **Authors:** Muhammad Hamza Mubarak, Muhammad Waleed
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026

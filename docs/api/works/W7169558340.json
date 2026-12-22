@@ -10,7 +10,8 @@
       "name": "Muhammad Salman Asghar",
       "openalex_id": "A5101191781",
       "orcid": null,
-      "position": "first"
+      "position": "first",
+      "raw_name": "Muhammad Salman Asghar"
     },
     {
       "corresponding": false,
@@ -19,8 +20,9 @@
       "institutions": [],
       "name": "Muhammad Hamza Mubarak",
       "openalex_id": "A5071742215",
-      "orcid": "0000-0001-5329-4442",
-      "position": "last"
+      "orcid": null,
+      "position": "last",
+      "raw_name": "Muhammad Hamza Mubarak"
     }
   ],
   "cited_by_count": 0,
@@ -80,7 +82,7 @@
     "Liver Diseases and Immunity"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:37:51Z",
+  "updated": "2026-12-22T04:41:45Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/",
