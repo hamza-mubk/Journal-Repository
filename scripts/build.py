@@ -459,7 +459,7 @@ article.paper h1{font-family:Georgia,"Times New Roman",serif;font-size:1.9rem;li
 .author-list{font-size:1rem;margin:0 0 4px}.author-list sup{color:var(--muted)}
 .affils{color:var(--muted);font-size:.88rem;margin:0 0 14px}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
-.facts div span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.facts div{overflow-wrap:anywhere}.facts div span{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
 .btn{display:inline-block;padding:9px 16px;border-radius:9px;border:1px solid var(--accent);color:var(--accent);font-weight:600;font-size:.92rem}
 .btn.primary{background:var(--accent);color:#fff}
@@ -633,7 +633,13 @@ def article_page(w) -> str:
     aff_html = "<br>".join("<sup>%d</sup> %s" % (i + 1, e(x)) for i, x in enumerate(affs))
     refs = references(w)
     ref_src = {"crossref": "as deposited with Crossref", "pdf": "as printed in the article PDF", "openalex": "matched by OpenAlex"}.get((refs[0].get("source") if refs else ""), "")
-    ref_html = "".join("<li>%s%s</li>" % (e(r["text"]), (' <a href="https://doi.org/%s">doi:%s</a>' % (e(r["doi"]), e(r["doi"]))) if r.get("doi") and r["doi"] not in r["text"].lower() else (' <a href="https://doi.org/%s">link</a>' % e(r["doi"]) if r.get("doi") else "")) for r in refs)
+    def ref_link(r):
+        if not r.get("doi"):
+            return ""
+        label = "doi:%s" % e(r["doi"]) if r["doi"] not in r["text"].lower() else "link"
+        note = ' <span class="meta">(matched via Crossref)</span>' if r.get("doi_source") == "matched" else ""
+        return ' <a href="https://doi.org/%s">%s</a>%s' % (e(r["doi"]), label, note)
+    ref_html = "".join("<li>%s%s</li>" % (e(r["text"]), ref_link(r)) for r in refs)
     ft = fulltext(w)
     facts = [("Journal", e(w.get("journal") or "")), ("Published", e(nice_date(w))),
              ("Volume / issue", e(" / ".join(x for x in (w.get("volume"), w.get("issue")) if x) or "–")),

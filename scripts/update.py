@@ -553,7 +553,36 @@ def crossref_meta(item: dict) -> dict:
     }
 
 
+def _years(text: str) -> set[int]:
+    return {int(y) for y in re.findall(r"(?<!\d)(19\d{2}|20\d{2})(?!\d)", text or "")}
+
+
+def match_ok(ref_text: str, hit: dict | None) -> bool:
+    """A Crossref match counts only if its title is in the reference and its year agrees."""
+    if not hit or not hit.get("title"):
+        return False
+    tt = _tokens(hit["title"])
+    if len(tt) < 3 or len(tt & _tokens(ref_text)) / len(tt) < 0.85:
+        return False
+    ys = _years(ref_text)
+    if ys and hit.get("year") and not any(abs(int(hit["year"]) - y) <= 1 for y in ys):
+        return False
+    return True
+
+
+def doi_printed(ref: dict) -> bool:
+    d = (ref.get("doi") or "").lower()
+    return bool(d) and d in ref.get("text", "").lower().replace(" ", "")
+
+
 def enrich_reference(ref: dict) -> None:
+    if ref.get("doi") and not ref.get("doi_source"):
+        ref["doi_source"] = "printed" if (doi_printed(ref) or ref.get("source") in ("crossref", "openalex")) else "matched"
+    if ref.get("doi_source") == "matched" and not match_ok(ref["text"], ref.get("metadata")):
+        for k in ("doi", "metadata", "doi_source"):
+            ref.pop(k, None)
+        ref["resolved"] = False
+        return
     if ref.get("resolved") is not None:
         return
     key = ref.get("doi") or re.sub(r"\s+", " ", ref["text"]).strip()[:400]
@@ -577,11 +606,19 @@ def enrich_reference(ref: dict) -> None:
                 overlap = len(tt & _tokens(ref["text"])) / max(1, len(tt))
                 if it.get("score", 0) >= 50 and overlap >= 0.8 and len(tt) >= 3:
                     hit = crossref_meta(it)
+                    if not match_ok(ref["text"], hit):
+                        hit = None
         REFCACHE[key] = hit
         time.sleep(0.2)
+    if hit and not ref.get("doi") and not match_ok(ref["text"], hit):
+        hit = None
     if hit:
         ref["resolved"] = True
-        ref["doi"] = ref.get("doi") or hit.get("doi")
+        if not ref.get("doi"):
+            ref["doi"] = hit.get("doi")
+            ref["doi_source"] = "matched"
+        else:
+            ref.setdefault("doi_source", "printed")
         ref["metadata"] = hit
     else:
         ref["resolved"] = False
@@ -644,7 +681,7 @@ def main() -> int:
             prev = {r["text"]: r for r in old["references"]}
             for r in rec["references"]:
                 if r["text"] in prev and prev[r["text"]].get("resolved") is not None:
-                    r.update({k: prev[r["text"]][k] for k in ("resolved", "metadata", "doi") if k in prev[r["text"]]})
+                    r.update({k: prev[r["text"]][k] for k in ("resolved", "metadata", "doi", "doi_source") if k in prev[r["text"]]})
         find_publisher_pdf(rec)
         mirror_pdf(rec)
         if not rec.get("references") and rec.get("referenced_works_resolved"):
