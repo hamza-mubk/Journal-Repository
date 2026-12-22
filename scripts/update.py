@@ -407,6 +407,28 @@ def manual_pdf(rec: dict) -> Path | None:
     return None
 
 
+def read_references_only(rec: dict, pdf_url: str) -> None:
+    """Read a free PDF only to extract its reference list; the PDF and its text are not published."""
+    if not shutil.which("pdftotext"):
+        return
+    data = http_get(pdf_url, accept="application/pdf,*/*", raw=True, max_bytes=20000000)
+    if not data or not data[:5].startswith(b"%PDF"):
+        return
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        src, out = Path(td) / "a.pdf", Path(td) / "a.txt"
+        src.write_bytes(data)
+        try:
+            subprocess.run(["pdftotext", "-enc", "UTF-8", str(src), str(out)], check=True, timeout=120)
+        except Exception as e:
+            log("  ! pdftotext failed", e)
+            return
+        refs = parse_references(out.read_text(encoding="utf-8", errors="ignore"))
+    if refs:
+        rec["references"] = refs
+        log("  read %d references from the publisher PDF (PDF not stored)" % len(refs))
+
+
 def mirror_pdf(rec: dict) -> None:
     lic = rec.get("license") or rec.get("license_url")
     pdf_url = rec.get("publisher_pdf_url")
@@ -425,6 +447,8 @@ def mirror_pdf(rec: dict) -> None:
         return
     if not own and CONFIG["pdf"].get("mirror_open_licences_only", True) and not is_open_licence(lic):
         rec["pdf_note"] = "Not mirrored: no open licence found. Read it at the publisher."
+        if not rec.get("references") and CONFIG["pdf"].get("read_references_from_free_pdfs", True):
+            read_references_only(rec, pdf_url)
         return
     target_dir = DOCS / "articles" / rec["slug"]
     target = target_dir / (rec["slug"] + ".pdf")
@@ -454,6 +478,78 @@ def mirror_pdf(rec: dict) -> None:
             refs = parse_references(text)
             if refs:
                 rec["references"] = refs
+
+
+# ---------------------------------------------------------------- reference enrichment
+
+REFCACHE_PATH = DATA / "refcache.json"
+REFCACHE = json.loads(REFCACHE_PATH.read_text(encoding="utf-8")) if REFCACHE_PATH.exists() else {}
+
+
+def _tokens(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]{3,}", (s or "").lower())}
+
+
+def crossref_meta(item: dict) -> dict:
+    issued = (item.get("issued") or {}).get("date-parts") or [[None]]
+    return {
+        "doi": norm_doi(item.get("DOI")),
+        "title": (item.get("title") or [None])[0],
+        "authors": [" ".join(x for x in (a.get("given"), a.get("family")) if x) or a.get("name") for a in item.get("author", [])][:30],
+        "authors_structured": [{"given": a.get("given"), "family": a.get("family") or a.get("name")} for a in item.get("author", [])][:30],
+        "year": issued[0][0] if issued and issued[0] else None,
+        "journal": (item.get("container-title") or [None])[0],
+        "volume": item.get("volume"),
+        "issue": item.get("issue"),
+        "pages": item.get("page"),
+        "type": item.get("type"),
+        "publisher": item.get("publisher"),
+    }
+
+
+def enrich_reference(ref: dict) -> None:
+    if ref.get("resolved") is not None:
+        return
+    key = ref.get("doi") or re.sub(r"\s+", " ", ref["text"]).strip()[:400]
+    if key in REFCACHE:
+        hit = REFCACHE[key]
+    else:
+        hit = None
+        if ref.get("doi"):
+            res = http_get("https://api.crossref.org/works/" + urllib.parse.quote(ref["doi"], safe="/"), tries=2)
+            if res and res.get("message"):
+                hit = crossref_meta(res["message"])
+        else:
+            q = urllib.parse.urlencode({"query.bibliographic": ref["text"][:600], "rows": 1,
+                                        "select": "DOI,title,author,issued,container-title,volume,issue,page,type,publisher,score"})
+            res = http_get("https://api.crossref.org/works?" + q, tries=2)
+            items = ((res or {}).get("message") or {}).get("items") or []
+            if items:
+                it = items[0]
+                title = (it.get("title") or [""])[0]
+                tt = _tokens(title)
+                overlap = len(tt & _tokens(ref["text"])) / max(1, len(tt))
+                if it.get("score", 0) >= 50 and overlap >= 0.8 and len(tt) >= 3:
+                    hit = crossref_meta(it)
+        REFCACHE[key] = hit
+        time.sleep(0.2)
+    if hit:
+        ref["resolved"] = True
+        ref["doi"] = ref.get("doi") or hit.get("doi")
+        ref["metadata"] = hit
+    else:
+        ref["resolved"] = False
+
+
+def enrich_references(rec: dict) -> None:
+    refs = rec.get("references") or []
+    for r in refs:
+        try:
+            enrich_reference(r)
+        except Exception as e:
+            log("  ! reference lookup failed", e)
+    if refs:
+        log("  references: %d, with DOI: %d" % (len(refs), sum(1 for r in refs if r.get("doi"))))
 
 
 # ---------------------------------------------------------------- main
@@ -498,7 +594,16 @@ def main() -> int:
         for k in ("references", "fulltext_file", "fulltext_words"):
             if not rec.get(k) and (old or {}).get(k):
                 rec[k] = old[k]
+        if old and old.get("references") and rec.get("references") and old["references"] is not rec["references"]:
+            prev = {r["text"]: r for r in old["references"]}
+            for r in rec["references"]:
+                if r["text"] in prev and prev[r["text"]].get("resolved") is not None:
+                    r.update({k: prev[r["text"]][k] for k in ("resolved", "metadata", "doi") if k in prev[r["text"]]})
         mirror_pdf(rec)
+        if not rec.get("references") and rec.get("referenced_works_resolved"):
+            rec["references"] = [{"text": "%s (%s). %s. %s." % (", ".join(r.get("authors") or []), r.get("year") or "n.d.", r.get("title") or "", r.get("journal") or ""),
+                                  "doi": r.get("doi"), "source": "openalex"} for r in rec["referenced_works_resolved"]]
+        enrich_references(rec)
         rec["updated"] = now
         name = (rec.get("openalex_id") or rec["slug"]) + ".json"
         new_text = json.dumps(rec, ensure_ascii=False, indent=2, sort_keys=True)
@@ -513,6 +618,7 @@ def main() -> int:
                 continue
         path.write_text(new_text + "\n", encoding="utf-8")
         kept += 1
+    REFCACHE_PATH.write_text(json.dumps(REFCACHE, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     log("records written or unchanged:", kept)
     return 0
 

@@ -129,6 +129,8 @@ def lic_label(w):
 
 
 def type_label(w):
+    if w.get("type") == "article" and re.search(r"\breview\b", w.get("title") or "", re.I):
+        return "Review article"
     return {"review": "Review article", "article": "Research article", "letter": "Letter", "editorial": "Editorial",
             "preprint": "Preprint", "book-chapter": "Book chapter", "conference-paper": "Conference paper"}.get(w.get("type"), "Article")
 
@@ -147,6 +149,76 @@ def references(w) -> list[dict]:
             txt = "%s (%s). %s. %s." % (", ".join(r.get("authors") or []), r.get("year") or "n.d.", r.get("title") or "", r.get("journal") or "")
             refs.append({"text": re.sub(r"\s+\.", ".", txt).strip(), "doi": r.get("doi"), "source": "openalex"})
     return refs
+
+
+# ---------------------------------------------------------------- reference formats
+
+def ref_meta(r):
+    return r.get("metadata") or {}
+
+
+def ref_csl(r, i):
+    m = ref_meta(r)
+    if m.get("title"):
+        item = {"id": "ref%d" % i, "type": "article-journal" if (m.get("type") in (None, "journal-article")) else (m.get("type") or "article"),
+                "title": m.get("title"), "author": [a for a in (m.get("authors_structured") or []) if a.get("family")],
+                "container-title": m.get("journal"), "issued": {"date-parts": [[m["year"]]]} if m.get("year") else None,
+                "volume": m.get("volume"), "issue": m.get("issue"), "page": m.get("pages"), "DOI": r.get("doi"),
+                "URL": ("https://doi.org/" + r["doi"]) if r.get("doi") else None, "publisher": m.get("publisher"), "note": r["text"]}
+    else:
+        item = {"id": "ref%d" % i, "type": "article", "title": r["text"], "DOI": r.get("doi"),
+                "URL": ("https://doi.org/" + r["doi"]) if r.get("doi") else None, "note": "Unstructured reference as printed"}
+    return {k: v for k, v in item.items() if v not in (None, "", [])}
+
+
+def ref_bib(r, i, citing):
+    m = ref_meta(r)
+    def esc(s):
+        return str(s).replace("{", "").replace("}", "").replace("&", "\\&").replace("%", "\\%")
+    key = "%s_ref%d" % (citing, i)
+    if m.get("title"):
+        names = " and ".join(("%s, %s" % (a.get("family"), a.get("given")) if a.get("given") else a.get("family")) for a in (m.get("authors_structured") or []) if a.get("family"))
+        fields = [("title", "{%s}" % esc(m["title"])), ("author", esc(names)), ("journal", esc(m.get("journal") or "")), ("year", m.get("year")),
+                  ("volume", m.get("volume")), ("number", m.get("issue")), ("pages", (m.get("pages") or "").replace("-", "--") or None), ("doi", r.get("doi"))]
+        body = ",\n".join("  %s = {%s}" % (k, v) for k, v in fields if v not in (None, ""))
+        return "@article{%s,\n%s\n}\n" % (key, body)
+    fields = [("note", esc(r["text"])), ("doi", r.get("doi"))]
+    return "@misc{%s,\n%s\n}\n" % (key, ",\n".join("  %s = {%s}" % (k, v) for k, v in fields if v))
+
+
+def ref_ris(r):
+    m = ref_meta(r)
+    if m.get("title"):
+        lines = ["TY  - JOUR"] + ["AU  - %s, %s" % (a.get("family"), a.get("given") or "") for a in (m.get("authors_structured") or []) if a.get("family")]
+        lines += ["TI  - " + m["title"]]
+        for k, v in (("JO", m.get("journal")), ("PY", m.get("year")), ("VL", m.get("volume")), ("IS", m.get("issue")), ("DO", r.get("doi"))):
+            if v:
+                lines.append("%s  - %s" % (k, v))
+        if m.get("pages"):
+            pp = re.split(r"[-–]", m["pages"])
+            lines.append("SP  - " + pp[0])
+            if len(pp) > 1:
+                lines.append("EP  - " + pp[1])
+    else:
+        lines = ["TY  - GEN", "TI  - " + r["text"]] + (["DO  - " + r["doi"]] if r.get("doi") else [])
+    lines.append("N1  - As printed: " + r["text"])
+    lines.append("ER  - ")
+    return "\n".join(lines) + "\n"
+
+
+def ref_highwire(r):
+    """citation_reference content in the key=value form many publishers use."""
+    m = ref_meta(r)
+    if not m.get("title"):
+        return r["text"] + ((" doi:" + r["doi"]) if r.get("doi") and r["doi"] not in r["text"].lower() else "")
+    parts = ["citation_title=" + m["title"]]
+    parts += ["citation_author=" + a for a in (m.get("authors") or [])[:20] if a]
+    for k, v in (("citation_journal_title", m.get("journal")), ("citation_volume", m.get("volume")), ("citation_issue", m.get("issue")),
+                 ("citation_firstpage", re.split(r"[-–]", m.get("pages") or "")[0] or None), ("citation_publication_date", m.get("year")),
+                 ("citation_doi", r.get("doi"))):
+        if v:
+            parts.append("%s=%s" % (k, v))
+    return "; ".join(str(x).replace(";", ",") if not str(x).startswith("citation_") else str(x) for x in parts)
 
 
 # ---------------------------------------------------------------- citation formats
@@ -435,7 +507,7 @@ def footer(depth=0):
     rel = "../" * depth
     return f"""<footer><div class="wrap">
 <p>Updated automatically on {NOW.strftime('%d %B %Y, %H:%M UTC')} from OpenAlex, Crossref and ORCID. Each article links to its version of record through its DOI; please cite the published version.</p>
-<p class="machine">Machine-readable: <a href="{rel}api/works.json">works.json</a><a href="{rel}api/works.jsonl">works.jsonl</a><a href="{rel}api/works.bib">BibTeX</a><a href="{rel}api/works.ris">RIS</a><a href="{rel}api/works.csl.json">CSL-JSON</a><a href="{rel}feed.xml">Atom feed</a><a href="{rel}llms.txt">llms.txt</a><a href="{rel}llms-full.txt">llms-full.txt</a><a href="{rel}sitemap.xml">sitemap.xml</a></p>
+<p class="machine">Machine-readable: <a href="{rel}api/works.json">works.json</a><a href="{rel}api/references.json">references.json</a><a href="{rel}api/works.jsonl">works.jsonl</a><a href="{rel}api/works.bib">BibTeX</a><a href="{rel}api/works.ris">RIS</a><a href="{rel}api/works.csl.json">CSL-JSON</a><a href="{rel}feed.xml">Atom feed</a><a href="{rel}llms.txt">llms.txt</a><a href="{rel}llms-full.txt">llms-full.txt</a><a href="{rel}sitemap.xml">sitemap.xml</a></p>
 <p><a href="{e(SITE['repository_url'])}">Source on GitHub</a></p>
 </div></footer>
 </body></html>
@@ -497,7 +569,7 @@ def scholar_meta(w) -> str:
     if fulltext(w):
         tags.append(("citation_fulltext_html_url", page_url(w) + "#full-text"))
     for r in references(w)[:300]:
-        tags.append(("citation_reference", r["text"] + ((" doi:" + r["doi"]) if r.get("doi") and r["doi"] not in r["text"].lower() else "")))
+        tags.append(("citation_reference", ref_highwire(r)))
     # Dublin Core and PRISM as fall-backs for other harvesters
     tags += [("DC.title", w["title"])] + [("DC.creator", a.get("name")) for a in w["authors"]]
     tags += [("DC.date", w.get("publication_date")), ("DC.identifier", ("doi:" + w["doi"]) if w.get("doi") else None),
@@ -592,7 +664,7 @@ def article_page(w) -> str:
 <details><summary>RIS</summary><pre>{e(ris(w))}</pre></details>
 </section>
 {('<section class="block" id="full-text"><h2>Full text</h2><p class="meta">Text extracted from the openly licensed PDF (' + e(lic_label(w) or 'open licence') + '). Figures and tables are in the PDF.</p><details><summary>Read the full text (' + format(w.get("fulltext_words") or len(ft.split()), ",") + ' words)</summary><div class="fulltext">' + paragraphs(ft) + '</div></details></section>') if ft else ''}
-{('<section class="block" id="references"><h2>References (' + str(len(refs)) + ')</h2><p class="meta">' + e(ref_src) + '</p><ol class="refs">' + ref_html + '</ol></section>') if refs else ''}
+{('<section class="block" id="references"><h2>References (' + str(len(refs)) + ')</h2><p class="meta">' + e(ref_src) + ' · ' + str(sum(1 for r in refs if r.get('doi'))) + ' with DOI · Download: <a href="references.bib">BibTeX</a> · <a href="references.ris">RIS</a> · <a href="references.json">CSL-JSON</a> · <a href="references.txt">Text</a></p><ol class="refs">' + ref_html + '</ol></section>') if refs else ''}
 {('<p class="meta">The PDF is available from the publisher: <a href="' + e(w['publisher_pdf_url']) + '">open the publisher PDF</a>.</p>') if (not w.get('pdf_mirrored') and w.get('publisher_pdf_url')) else ''}
 <p class="meta"><a href="../../index.html">← All articles</a></p>
 </article></main>
@@ -734,7 +806,9 @@ def data_page(works) -> str:
             ("llms.txt", "Short index of the site for language models."),
             ("llms-full.txt", "Every article's metadata, abstract, references and open full text in one plain-text file."),
             ("sitemap.xml", "All pages and PDFs for crawlers."),
-            ("articles/{slug}/index.md", "Each article as Markdown.")]
+            ("articles/{slug}/index.md", "Each article as Markdown."),
+            ("api/references.json", "Every cited reference across all articles, as CSL-JSON with DOIs where found."),
+            ("articles/{slug}/references.bib", "Each article's reference list as BibTeX, RIS, CSL-JSON and plain text.")]
     tr = "".join('<div class="cite"><span><a href="%s">%s</a></span>%s</div>' % (e(p if "{" not in p else "api/works.json"), e(p), e(d)) for p, d in rows)
     body = f"""<main class="wrap"><article class="paper">
 <h1>Data &amp; API</h1>
@@ -872,6 +946,7 @@ def main():
     (DOCS / ".nojekyll").write_text("")
     (DOCS / "assets" / "style.css").write_text(CSS.strip() + "\n", encoding="utf-8")
     records = []
+    all_refs = []
     for w in works:
         d = DOCS / "articles" / w["slug"]
         d.mkdir(parents=True, exist_ok=True)
@@ -879,6 +954,13 @@ def main():
         (d / "index.md").write_text(article_markdown(w), encoding="utf-8")
         (d / "citation.bib").write_text(bibtex(w), encoding="utf-8")
         (d / "citation.ris").write_text(ris(w), encoding="utf-8")
+        refs = references(w)
+        if refs:
+            (d / "references.json").write_text(json.dumps([ref_csl(r, i + 1) for i, r in enumerate(refs)], ensure_ascii=False, indent=2), encoding="utf-8")
+            (d / "references.bib").write_text("\n".join(ref_bib(r, i + 1, bib_key(w)) for i, r in enumerate(refs)), encoding="utf-8")
+            (d / "references.ris").write_text("\n".join(ref_ris(r) for r in refs), encoding="utf-8")
+            (d / "references.txt").write_text("\n".join("%d. %s%s" % (i + 1, r["text"], ((" https://doi.org/" + r["doi"]) if r.get("doi") and r["doi"] not in r["text"].lower() else "")) for i, r in enumerate(refs)) + "\n", encoding="utf-8")
+            all_refs.extend({"citing_doi": w.get("doi"), "citing_title": w["title"], "citing_page": page_url(w), "position": i + 1, **ref_csl(r, i + 1)} for i, r in enumerate(refs))
         rec = public_record(w)
         ft = fulltext(w)
         if ft:
@@ -893,6 +975,7 @@ def main():
     (DOCS / "api" / "works.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in records), encoding="utf-8")
     (DOCS / "api" / "works.bib").write_text("\n".join(bibtex(w) for w in works), encoding="utf-8")
     (DOCS / "api" / "works.ris").write_text("\n".join(ris(w) for w in works), encoding="utf-8")
+    (DOCS / "api" / "references.json").write_text(json.dumps({"description": "Every reference cited by the articles in this repository, as CSL-JSON with the citing article.", "count": len(all_refs), "references": all_refs}, ensure_ascii=False, indent=2), encoding="utf-8")
     (DOCS / "api" / "works.csl.json").write_text(json.dumps([csl(w) for w in works], ensure_ascii=False, indent=2), encoding="utf-8")
     (DOCS / "index.html").write_text(index_page(works), encoding="utf-8")
     (DOCS / "about.html").write_text(about_page(works), encoding="utf-8")
