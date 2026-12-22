@@ -405,6 +405,15 @@ def parse_references(text: str) -> list[dict]:
     return out[:400]
 
 
+def manual_pdf(rec: dict) -> Path | None:
+    """A PDF the owner put in data/pdfs/, named by OpenAlex id or by DOI with / replaced by _."""
+    folder = DATA / "pdfs"
+    for n in (rec.get("openalex_id"), (rec.get("doi") or "").replace("/", "_")):
+        if n and (folder / (n + ".pdf")).exists():
+            return folder / (n + ".pdf")
+    return None
+
+
 def pdf_matches(data: bytes, title: str) -> bool:
     """True when the PDF's text contains most words of the article title."""
     if not data or not data[:5].startswith(b"%PDF") or not shutil.which("pdftotext"):
