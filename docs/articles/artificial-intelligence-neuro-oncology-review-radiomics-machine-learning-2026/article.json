@@ -410,141 +410,1469 @@
   "references": [
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Akkus, Z., Ali, I., Sedlar, J., Kline, T. L., Agrawal, J. P., Parney, I. F., Giannini, C., & Erickson, B. J. (2017). Predicting 1p/19q chromosomal deletion of low-grade gliomas from MR images using deep learning. Journal of Digital Imaging, 30(4), 469– 476."
     },
     {
-      "doi": null,
+      "doi": "10.3892/mi.2024.164",
+      "metadata": {
+        "authors": [
+          "Adham Al‑Rahbi",
+          "Omar Al-Mahrouqi",
+          "Tariq Al‑Saadi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al‑Rahbi",
+            "given": "Adham"
+          },
+          {
+            "family": "Al-Mahrouqi",
+            "given": "Omar"
+          },
+          {
+            "family": "Al‑Saadi",
+            "given": "Tariq"
+          }
+        ],
+        "doi": "10.3892/mi.2024.164",
+        "issue": "4",
+        "journal": "Medicine International",
+        "pages": null,
+        "publisher": "Spandidos Publications",
+        "title": "Uses of artificial intelligence in glioma: A systematic review",
+        "type": "journal-article",
+        "volume": "4",
+        "year": 2024
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Al-Rahbi, A., et al. (2024). Uses of artificial intelligence in glioma: A systematic review. Sultan Qaboos University Medical Journal, 24, 3–18."
     },
     {
-      "doi": null,
+      "doi": "10.1038/sdata.2017.117",
+      "metadata": {
+        "authors": [
+          "Spyridon Bakas",
+          "Hamed Akbari",
+          "Aristeidis Sotiras",
+          "Michel Bilello",
+          "Martin Rozycki",
+          "Justin S. Kirby",
+          "John B. Freymann",
+          "Keyvan Farahani",
+          "Christos Davatzikos"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bakas",
+            "given": "Spyridon"
+          },
+          {
+            "family": "Akbari",
+            "given": "Hamed"
+          },
+          {
+            "family": "Sotiras",
+            "given": "Aristeidis"
+          },
+          {
+            "family": "Bilello",
+            "given": "Michel"
+          },
+          {
+            "family": "Rozycki",
+            "given": "Martin"
+          },
+          {
+            "family": "Kirby",
+            "given": "Justin S."
+          },
+          {
+            "family": "Freymann",
+            "given": "John B."
+          },
+          {
+            "family": "Farahani",
+            "given": "Keyvan"
+          },
+          {
+            "family": "Davatzikos",
+            "given": "Christos"
+          }
+        ],
+        "doi": "10.1038/sdata.2017.117",
+        "issue": "1",
+        "journal": "Scientific Data",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features",
+        "type": "journal-article",
+        "volume": "4",
+        "year": 2017
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Bakas, S., Akbari, H., Sotiras, A., Bilello, M., Rozycki, M., Kirby, J. S., Freymann, J. B., Farahani, K., & Davatzikos, C. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Scientific Data, 4, 170117."
     },
     {
-      "doi": null,
+      "doi": "10.1158/1078-0432.ccr-17-2236",
+      "metadata": {
+        "authors": [
+          "Ken Chang",
+          "Harrison X. Bai",
+          "Hao Zhou",
+          "Chang Su",
+          "Wenya Linda Bi",
+          "Ena Agbodza",
+          "Vasileios K. Kavouridis",
+          "Joeky T. Senders",
+          "Alessandro Boaro",
+          "Andrew Beers",
+          "Biqi Zhang",
+          "Alexandra Capellini",
+          "Weihua Liao",
+          "Qin Shen",
+          "Xuejun Li",
+          "Bo Xiao",
+          "Jane Cryan",
+          "Shakti Ramkissoon",
+          "Lori Ramkissoon",
+          "Keith Ligon",
+          "Patrick Y. Wen",
+          "Ranjit S. Bindra",
+          "John Woo",
+          "Omar Arnaout",
+          "Elizabeth R. Gerstner",
+          "Paul J. Zhang",
+          "Bruce R. Rosen",
+          "Li Yang",
+          "Raymond Y. Huang",
+          "Jayashree Kalpathy-Cramer"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chang",
+            "given": "Ken"
+          },
+          {
+            "family": "Bai",
+            "given": "Harrison X."
+          },
+          {
+            "family": "Zhou",
+            "given": "Hao"
+          },
+          {
+            "family": "Su",
+            "given": "Chang"
+          },
+          {
+            "family": "Bi",
+            "given": "Wenya Linda"
+          },
+          {
+            "family": "Agbodza",
+            "given": "Ena"
+          },
+          {
+            "family": "Kavouridis",
+            "given": "Vasileios K."
+          },
+          {
+            "family": "Senders",
+            "given": "Joeky T."
+          },
+          {
+            "family": "Boaro",
+            "given": "Alessandro"
+          },
+          {
+            "family": "Beers",
+            "given": "Andrew"
+          },
+          {
+            "family": "Zhang",
+            "given": "Biqi"
+          },
+          {
+            "family": "Capellini",
+            "given": "Alexandra"
+          },
+          {
+            "family": "Liao",
+            "given": "Weihua"
+          },
+          {
+            "family": "Shen",
+            "given": "Qin"
+          },
+          {
+            "family": "Li",
+            "given": "Xuejun"
+          },
+          {
+            "family": "Xiao",
+            "given": "Bo"
+          },
+          {
+            "family": "Cryan",
+            "given": "Jane"
+          },
+          {
+            "family": "Ramkissoon",
+            "given": "Shakti"
+          },
+          {
+            "family": "Ramkissoon",
+            "given": "Lori"
+          },
+          {
+            "family": "Ligon",
+            "given": "Keith"
+          },
+          {
+            "family": "Wen",
+            "given": "Patrick Y."
+          },
+          {
+            "family": "Bindra",
+            "given": "Ranjit S."
+          },
+          {
+            "family": "Woo",
+            "given": "John"
+          },
+          {
+            "family": "Arnaout",
+            "given": "Omar"
+          },
+          {
+            "family": "Gerstner",
+            "given": "Elizabeth R."
+          },
+          {
+            "family": "Zhang",
+            "given": "Paul J."
+          },
+          {
+            "family": "Rosen",
+            "given": "Bruce R."
+          },
+          {
+            "family": "Yang",
+            "given": "Li"
+          },
+          {
+            "family": "Huang",
+            "given": "Raymond Y."
+          },
+          {
+            "family": "Kalpathy-Cramer",
+            "given": "Jayashree"
+          }
+        ],
+        "doi": "10.1158/1078-0432.ccr-17-2236",
+        "issue": "5",
+        "journal": "Clinical Cancer Research",
+        "pages": "1073-1081",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "Residual Convolutional Neural Network for the Determination of\n                    <i>IDH</i>\n                    Status in Low- and High-Grade Gliomas from MR Imaging",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2018
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Chang, K., Bai, H. X., Zhou, H., Su, C., Bi, W. L., Agbodza, E., Kavouridis, V. K., Senders, J. T., Boaro, A., Beers, A., Zhang, B., Capellini, A., Liao, W., Shen, Q., Li, X., Xiao, B., Cryan, J., Ramkissoon, S., Ramkissoon, L., ... Huang, R. Y. (2018). Residual convolutional neural network for the determination of IDH status in low and high grade gliomas from MR imaging. Clinical Cancer Research, 24(5), 1073–1081."
     },
     {
-      "doi": null,
+      "doi": "10.3390/jcm11123445",
+      "metadata": {
+        "authors": [
+          "Sixuan Chen",
+          "Yue Xu",
+          "Meiping Ye",
+          "Yang Li",
+          "Yu Sun",
+          "Jiawei Liang",
+          "Jiaming Lu",
+          "Zhengge Wang",
+          "Zhengyang Zhu",
+          "Xin Zhang",
+          "Bing Zhang"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chen",
+            "given": "Sixuan"
+          },
+          {
+            "family": "Xu",
+            "given": "Yue"
+          },
+          {
+            "family": "Ye",
+            "given": "Meiping"
+          },
+          {
+            "family": "Li",
+            "given": "Yang"
+          },
+          {
+            "family": "Sun",
+            "given": "Yu"
+          },
+          {
+            "family": "Liang",
+            "given": "Jiawei"
+          },
+          {
+            "family": "Lu",
+            "given": "Jiaming"
+          },
+          {
+            "family": "Wang",
+            "given": "Zhengge"
+          },
+          {
+            "family": "Zhu",
+            "given": "Zhengyang"
+          },
+          {
+            "family": "Zhang",
+            "given": "Xin"
+          },
+          {
+            "family": "Zhang",
+            "given": "Bing"
+          }
+        ],
+        "doi": "10.3390/jcm11123445",
+        "issue": "12",
+        "journal": "Journal of Clinical Medicine",
+        "pages": "3445",
+        "publisher": "MDPI AG",
+        "title": "Predicting MGMT Promoter Methylation in Diffuse Gliomas Using Deep Learning with Radiomics",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Chen, S., et al. (2022). Predicting MGMT promoter methylation in diffuse gliomas using deep learning with MRI: A systematic review and meta-analysis."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "European Radiology, 32, 2496–2508."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Chen, X., et al. (2024). Diagnostic accuracy of machine learning based radiomics for prediction of IDH mutation in glioma: A systematic review and meta-analysis. Frontiers in Oncology, 14, 1376228."
     },
     {
-      "doi": null,
+      "doi": "10.7326/m14-0697",
+      "metadata": {
+        "authors": [
+          "Gary S. Collins",
+          "Johannes B. Reitsma",
+          "Douglas G. Altman",
+          "Karel G.M. Moons"
+        ],
+        "authors_structured": [
+          {
+            "family": "Collins",
+            "given": "Gary S."
+          },
+          {
+            "family": "Reitsma",
+            "given": "Johannes B."
+          },
+          {
+            "family": "Altman",
+            "given": "Douglas G."
+          },
+          {
+            "family": "Moons",
+            "given": "Karel G.M."
+          }
+        ],
+        "doi": "10.7326/m14-0697",
+        "issue": "1",
+        "journal": "Annals of Internal Medicine",
+        "pages": "55-63",
+        "publisher": "American College of Physicians",
+        "title": "Transparent Reporting of a multivariable prediction model for Individual Prognosis Or Diagnosis (TRIPOD): The TRIPOD Statement",
+        "type": "journal-article",
+        "volume": "162",
+        "year": 2015
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Collins, G. S., Reitsma, J. B., Altman, D. G., & Moons, K. G. M. (2015). Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis: The TRIPOD statement. Annals of Internal Medicine, 162(1), 55–63."
     },
     {
-      "doi": null,
+      "doi": "10.1186/s40644-024-00682-y",
+      "metadata": {
+        "authors": [
+          "Haiqing Fan",
+          "Yilin Luo",
+          "Fang Gu",
+          "Bin Tian",
+          "Yongqin Xiong",
+          "Guipeng Wu",
+          "Xin Nie",
+          "Jing Yu",
+          "Juan Tong",
+          "Xin Liao"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fan",
+            "given": "Haiqing"
+          },
+          {
+            "family": "Luo",
+            "given": "Yilin"
+          },
+          {
+            "family": "Gu",
+            "given": "Fang"
+          },
+          {
+            "family": "Tian",
+            "given": "Bin"
+          },
+          {
+            "family": "Xiong",
+            "given": "Yongqin"
+          },
+          {
+            "family": "Wu",
+            "given": "Guipeng"
+          },
+          {
+            "family": "Nie",
+            "given": "Xin"
+          },
+          {
+            "family": "Yu",
+            "given": "Jing"
+          },
+          {
+            "family": "Tong",
+            "given": "Juan"
+          },
+          {
+            "family": "Liao",
+            "given": "Xin"
+          }
+        ],
+        "doi": "10.1186/s40644-024-00682-y",
+        "issue": "1",
+        "journal": "Cancer Imaging",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Artificial intelligence-based MRI radiomics and radiogenomics in glioma",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2024
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Fan, H., et al. (2024). Artificial intelligence based MRI radiomics and radiogenomics in glioma."
     },
     {
-      "doi": null,
+      "doi": "10.3390/cancers13143611",
+      "metadata": {
+        "authors": [
+          "Risa K. Kawaguchi",
+          "Masamichi Takahashi",
+          "Mototaka Miyake",
+          "Manabu Kinoshita",
+          "Satoshi Takahashi",
+          "Koichi Ichimura",
+          "Ryuji Hamamoto",
+          "Yoshitaka Narita",
+          "Jun Sese"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kawaguchi",
+            "given": "Risa K."
+          },
+          {
+            "family": "Takahashi",
+            "given": "Masamichi"
+          },
+          {
+            "family": "Miyake",
+            "given": "Mototaka"
+          },
+          {
+            "family": "Kinoshita",
+            "given": "Manabu"
+          },
+          {
+            "family": "Takahashi",
+            "given": "Satoshi"
+          },
+          {
+            "family": "Ichimura",
+            "given": "Koichi"
+          },
+          {
+            "family": "Hamamoto",
+            "given": "Ryuji"
+          },
+          {
+            "family": "Narita",
+            "given": "Yoshitaka"
+          },
+          {
+            "family": "Sese",
+            "given": "Jun"
+          }
+        ],
+        "doi": "10.3390/cancers13143611",
+        "issue": "14",
+        "journal": "Cancers",
+        "pages": "3611",
+        "publisher": "MDPI AG",
+        "title": "Assessing Versatile Machine Learning Models for Glioma Radiogenomic Studies across Hospitals",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2021
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Kawaguchi, R. K., et al. (2021). Assessing versatile machine learning models for glioma radiogenomic studies across hospitals. Cancers, 13(14), 3611."
     },
     {
-      "doi": null,
+      "doi": "10.1148/radiol.2016160845",
+      "metadata": {
+        "authors": [
+          "Philipp Kickingereder",
+          "Sina Burth",
+          "Antje Wick",
+          "Michael Götz",
+          "Oliver Eidel",
+          "Heinz-Peter Schlemmer",
+          "Klaus H. Maier-Hein",
+          "Wolfgang Wick",
+          "Martin Bendszus",
+          "Alexander Radbruch",
+          "David Bonekamp"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kickingereder",
+            "given": "Philipp"
+          },
+          {
+            "family": "Burth",
+            "given": "Sina"
+          },
+          {
+            "family": "Wick",
+            "given": "Antje"
+          },
+          {
+            "family": "Götz",
+            "given": "Michael"
+          },
+          {
+            "family": "Eidel",
+            "given": "Oliver"
+          },
+          {
+            "family": "Schlemmer",
+            "given": "Heinz-Peter"
+          },
+          {
+            "family": "Maier-Hein",
+            "given": "Klaus H."
+          },
+          {
+            "family": "Wick",
+            "given": "Wolfgang"
+          },
+          {
+            "family": "Bendszus",
+            "given": "Martin"
+          },
+          {
+            "family": "Radbruch",
+            "given": "Alexander"
+          },
+          {
+            "family": "Bonekamp",
+            "given": "David"
+          }
+        ],
+        "doi": "10.1148/radiol.2016160845",
+        "issue": "3",
+        "journal": "Radiology",
+        "pages": "880-889",
+        "publisher": "Radiological Society of North America (RSNA)",
+        "title": "Radiomic Profiling of Glioblastoma: Identifying an Imaging Predictor of Patient Survival with Improved Performance over Established Clinical and Radiologic Risk Models",
+        "type": "journal-article",
+        "volume": "280",
+        "year": 2016
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889."
     },
     {
-      "doi": null,
+      "doi": "10.3389/fncom.2019.00052",
+      "metadata": {
+        "authors": [
+          "Donnie Kim",
+          "Nicholas Wang",
+          "Viswesh Ravikumar",
+          "D. R. Raghuram",
+          "Jinju Li",
+          "Ankit Patel",
+          "Richard E. Wendt",
+          "Ganesh Rao",
+          "Arvind Rao"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kim",
+            "given": "Donnie"
+          },
+          {
+            "family": "Wang",
+            "given": "Nicholas"
+          },
+          {
+            "family": "Ravikumar",
+            "given": "Viswesh"
+          },
+          {
+            "family": "Raghuram",
+            "given": "D. R."
+          },
+          {
+            "family": "Li",
+            "given": "Jinju"
+          },
+          {
+            "family": "Patel",
+            "given": "Ankit"
+          },
+          {
+            "family": "Wendt",
+            "given": "Richard E."
+          },
+          {
+            "family": "Rao",
+            "given": "Ganesh"
+          },
+          {
+            "family": "Rao",
+            "given": "Arvind"
+          }
+        ],
+        "doi": "10.3389/fncom.2019.00052",
+        "issue": null,
+        "journal": "Frontiers in Computational Neuroscience",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Prediction of 1p/19q Codeletion in Diffuse Glioma Patients Using Pre-operative Multiparametric Magnetic Resonance Imaging",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198."
     },
     {
-      "doi": null,
+      "doi": "10.1038/nrclinonc.2017.141",
+      "metadata": {
+        "authors": [
+          "Philippe Lambin",
+          "Ralph T.H. Leijenaar",
+          "Timo M. Deist",
+          "Jurgen Peerlings",
+          "Evelyn E.C. de Jong",
+          "Janita van Timmeren",
+          "Sebastian Sanduleanu",
+          "Ruben T.H.M. Larue",
+          "Aniek J.G. Even",
+          "Arthur Jochems",
+          "Yvonka van Wijk",
+          "Henry Woodruff",
+          "Johan van Soest",
+          "Tim Lustberg",
+          "Erik Roelofs",
+          "Wouter van Elmpt",
+          "Andre Dekker",
+          "Felix M. Mottaghy",
+          "Joachim E. Wildberger",
+          "Sean Walsh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lambin",
+            "given": "Philippe"
+          },
+          {
+            "family": "Leijenaar",
+            "given": "Ralph T.H."
+          },
+          {
+            "family": "Deist",
+            "given": "Timo M."
+          },
+          {
+            "family": "Peerlings",
+            "given": "Jurgen"
+          },
+          {
+            "family": "de Jong",
+            "given": "Evelyn E.C."
+          },
+          {
+            "family": "van Timmeren",
+            "given": "Janita"
+          },
+          {
+            "family": "Sanduleanu",
+            "given": "Sebastian"
+          },
+          {
+            "family": "Larue",
+            "given": "Ruben T.H.M."
+          },
+          {
+            "family": "Even",
+            "given": "Aniek J.G."
+          },
+          {
+            "family": "Jochems",
+            "given": "Arthur"
+          },
+          {
+            "family": "van Wijk",
+            "given": "Yvonka"
+          },
+          {
+            "family": "Woodruff",
+            "given": "Henry"
+          },
+          {
+            "family": "van Soest",
+            "given": "Johan"
+          },
+          {
+            "family": "Lustberg",
+            "given": "Tim"
+          },
+          {
+            "family": "Roelofs",
+            "given": "Erik"
+          },
+          {
+            "family": "van Elmpt",
+            "given": "Wouter"
+          },
+          {
+            "family": "Dekker",
+            "given": "Andre"
+          },
+          {
+            "family": "Mottaghy",
+            "given": "Felix M."
+          },
+          {
+            "family": "Wildberger",
+            "given": "Joachim E."
+          },
+          {
+            "family": "Walsh",
+            "given": "Sean"
+          }
+        ],
+        "doi": "10.1038/nrclinonc.2017.141",
+        "issue": "12",
+        "journal": "Nature Reviews Clinical Oncology",
+        "pages": "749-762",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Radiomics: the bridge between medical imaging and personalized medicine",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2017
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Lambin, P., Leijenaar, R. T. H., Deist, T. M., Peerlings, J., de Jong, E. E. C., van Timmeren, J., Sanduleanu, S., Larue, R. T. H. M., Even, A. J. G., Jochems, A., van Wijk, Y., Woodruff, H., van Soest, J., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker, A., Mottaghy, F. M., Wildberger, J. E., & Walsh, S. (2017). Radiomics: The bridge between medical imaging and personalized medicine. Nature Reviews Clinical Oncology, 14(12), 749–762."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Leone, A., et al. (2025). Virtual biopsy for prediction of MGMT promoter methylation status in gliomas: A systematic review of radiomics and deep learning. Diagnostics, 15(3), 251."
     },
     {
-      "doi": null,
+      "doi": "10.1093/neuonc/noab106",
+      "metadata": {
+        "authors": [
+          "David N Louis",
+          "Arie Perry",
+          "Pieter Wesseling",
+          "Daniel J Brat",
+          "Ian A Cree",
+          "Dominique Figarella-Branger",
+          "Cynthia Hawkins",
+          "H K Ng",
+          "Stefan M Pfister",
+          "Guido Reifenberger",
+          "Riccardo Soffietti",
+          "Andreas von Deimling",
+          "David W Ellison"
+        ],
+        "authors_structured": [
+          {
+            "family": "Louis",
+            "given": "David N"
+          },
+          {
+            "family": "Perry",
+            "given": "Arie"
+          },
+          {
+            "family": "Wesseling",
+            "given": "Pieter"
+          },
+          {
+            "family": "Brat",
+            "given": "Daniel J"
+          },
+          {
+            "family": "Cree",
+            "given": "Ian A"
+          },
+          {
+            "family": "Figarella-Branger",
+            "given": "Dominique"
+          },
+          {
+            "family": "Hawkins",
+            "given": "Cynthia"
+          },
+          {
+            "family": "Ng",
+            "given": "H K"
+          },
+          {
+            "family": "Pfister",
+            "given": "Stefan M"
+          },
+          {
+            "family": "Reifenberger",
+            "given": "Guido"
+          },
+          {
+            "family": "Soffietti",
+            "given": "Riccardo"
+          },
+          {
+            "family": "von Deimling",
+            "given": "Andreas"
+          },
+          {
+            "family": "Ellison",
+            "given": "David W"
+          }
+        ],
+        "doi": "10.1093/neuonc/noab106",
+        "issue": "8",
+        "journal": "Neuro-Oncology",
+        "pages": "1231-1251",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "The 2021 WHO Classification of Tumors of the Central Nervous System: a summary",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2021
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Louis, D. N., Perry, A., Wesseling, P., Brat, D. J., Cree, I. A., Figarella-Branger, D., Hawkins, C., Ng, H. K., Pfister, S. M., Reifenberger, G., Soffietti, R., von Deimling, A., & Ellison, D. W. (2021). The 2021 WHO classification of tumors of the central nervous system: A summary. Neuro-Oncology, 23(8), 1231–1251."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Menze, B. H., et al. (2015). The multimodal brain tumor image segmentation benchmark. IEEE Transactions on Medical Imaging, 34(10), 1993– 2024."
     },
     {
-      "doi": null,
+      "doi": "10.1148/ryai.2020200029",
+      "metadata": {
+        "authors": [
+          "John Mongan",
+          "Linda Moy",
+          "Charles E. Kahn"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mongan",
+            "given": "John"
+          },
+          {
+            "family": "Moy",
+            "given": "Linda"
+          },
+          {
+            "family": "Kahn",
+            "given": "Charles E."
+          }
+        ],
+        "doi": "10.1148/ryai.2020200029",
+        "issue": "2",
+        "journal": "Radiology: Artificial Intelligence",
+        "pages": "e200029",
+        "publisher": "Radiological Society of North America (RSNA)",
+        "title": "Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A Guide for Authors and Reviewers",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Mongan, J., Moy, L., & Kahn, C. E., Jr. (2020). Checklist for artificial intelligence in medical imaging: A guide for authors and reviewers. Radiology: Artificial Intelligence, 2(2), e200029."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Nayak, S. S., et al. (2024). Quality assessment of MRI radiomics based machine learning studies for glioma classification: A systematic review. Diagnostics, 14, 2707."
     },
     {
-      "doi": null,
+      "doi": "10.1038/s41416-021-01387-w",
+      "metadata": {
+        "authors": [
+          "Gagandeep Singh",
+          "Sunil Manjila",
+          "Nicole Sakla",
+          "Alan True",
+          "Amr H. Wardeh",
+          "Niha Beig",
+          "Anatoliy Vaysberg",
+          "John Matthews",
+          "Prateek Prasanna",
+          "Vadim Spektor"
+        ],
+        "authors_structured": [
+          {
+            "family": "Singh",
+            "given": "Gagandeep"
+          },
+          {
+            "family": "Manjila",
+            "given": "Sunil"
+          },
+          {
+            "family": "Sakla",
+            "given": "Nicole"
+          },
+          {
+            "family": "True",
+            "given": "Alan"
+          },
+          {
+            "family": "Wardeh",
+            "given": "Amr H."
+          },
+          {
+            "family": "Beig",
+            "given": "Niha"
+          },
+          {
+            "family": "Vaysberg",
+            "given": "Anatoliy"
+          },
+          {
+            "family": "Matthews",
+            "given": "John"
+          },
+          {
+            "family": "Prasanna",
+            "given": "Prateek"
+          },
+          {
+            "family": "Spektor",
+            "given": "Vadim"
+          }
+        ],
+        "doi": "10.1038/s41416-021-01387-w",
+        "issue": "5",
+        "journal": "British Journal of Cancer",
+        "pages": "641-657",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Radiomics and radiogenomics in gliomas: a contemporary update",
+        "type": "journal-article",
+        "volume": "125",
+        "year": 2021
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Singh, G., Manjila, S., Sakla, N., True, A., Wardeh, A. H., Beig, N., Vaysberg, A., Matthews, J., Prasanna, P., & Spektor, V. (2021). Radiomics and radiogenomics in gliomas: A contemporary update."
     },
     {
-      "doi": null,
+      "doi": "10.55677/ijcsmr/v6i6-11/2026",
+      "metadata": {
+        "authors": [
+          "Muhammad Hamza Mubarak",
+          "Muhammad Waleed"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mubarak",
+            "given": "Muhammad Hamza"
+          },
+          {
+            "family": "Waleed",
+            "given": "Muhammad"
+          }
+        ],
+        "doi": "10.55677/ijcsmr/v6i6-11/2026",
+        "issue": "06",
+        "journal": "International Journal of Clinical Science and Medical Research",
+        "pages": null,
+        "publisher": "International Journal of Clinical Science and Medical Research",
+        "title": "Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles",
+        "type": "journal-article",
+        "volume": "06",
+        "year": 2026
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "British Journal of Cancer, 125, 641–657. Available at: https://journalofmedical.org/ Muhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles"
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Tejani, A. S., et al. (2024). Checklist for artificial intelligence in medical imaging: 2024 update. Radiology: Artificial Intelligence, 6(4), e240300."
     },
     {
-      "doi": null,
+      "doi": "10.1158/0008-5472.can-17-0339",
+      "metadata": {
+        "authors": [
+          "Joost J.M. van Griethuysen",
+          "Andriy Fedorov",
+          "Chintan Parmar",
+          "Ahmed Hosny",
+          "Nicole Aucoin",
+          "Vivek Narayan",
+          "Regina G.H. Beets-Tan",
+          "Jean-Christophe Fillion-Robin",
+          "Steve Pieper",
+          "Hugo J.W.L. Aerts"
+        ],
+        "authors_structured": [
+          {
+            "family": "van Griethuysen",
+            "given": "Joost J.M."
+          },
+          {
+            "family": "Fedorov",
+            "given": "Andriy"
+          },
+          {
+            "family": "Parmar",
+            "given": "Chintan"
+          },
+          {
+            "family": "Hosny",
+            "given": "Ahmed"
+          },
+          {
+            "family": "Aucoin",
+            "given": "Nicole"
+          },
+          {
+            "family": "Narayan",
+            "given": "Vivek"
+          },
+          {
+            "family": "Beets-Tan",
+            "given": "Regina G.H."
+          },
+          {
+            "family": "Fillion-Robin",
+            "given": "Jean-Christophe"
+          },
+          {
+            "family": "Pieper",
+            "given": "Steve"
+          },
+          {
+            "family": "Aerts",
+            "given": "Hugo J.W.L."
+          }
+        ],
+        "doi": "10.1158/0008-5472.can-17-0339",
+        "issue": "21",
+        "journal": "Cancer Research",
+        "pages": "e104-e107",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "Computational Radiomics System to Decode the Radiographic Phenotype",
+        "type": "journal-article",
+        "volume": "77",
+        "year": 2017
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "van Griethuysen, J. J. M., Fedorov, A., Parmar, C., Hosny, A., Aucoin, N., Narayan, V., Beets-Tan, R. G. H., Fillion-Robin, J. C., Pieper, S., & Aerts, H. J. W. L. (2017). Computational radiomics system to decode the radiographic phenotype. Cancer Research, 77(21), e104–e107."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "WHO Classification of Tumours Editorial Board. (2021). Central nervous system tumours (5th ed., Vol. 6). International Agency for Research on Cancer."
     },
     {
-      "doi": null,
+      "doi": "10.7326/m18-1376",
+      "metadata": {
+        "authors": [
+          "Robert F. Wolff",
+          "Karel G.M. Moons",
+          "Richard D. Riley",
+          "Penny F. Whiting",
+          "Marie Westwood",
+          "Gary S. Collins",
+          "Johannes B. Reitsma",
+          "Jos Kleijnen",
+          "Sue Mallett",
+          "for the PROBAST Group†"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wolff",
+            "given": "Robert F."
+          },
+          {
+            "family": "Moons",
+            "given": "Karel G.M."
+          },
+          {
+            "family": "Riley",
+            "given": "Richard D."
+          },
+          {
+            "family": "Whiting",
+            "given": "Penny F."
+          },
+          {
+            "family": "Westwood",
+            "given": "Marie"
+          },
+          {
+            "family": "Collins",
+            "given": "Gary S."
+          },
+          {
+            "family": "Reitsma",
+            "given": "Johannes B."
+          },
+          {
+            "family": "Kleijnen",
+            "given": "Jos"
+          },
+          {
+            "family": "Mallett",
+            "given": "Sue"
+          },
+          {
+            "family": "for the PROBAST Group†",
+            "given": null
+          }
+        ],
+        "doi": "10.7326/m18-1376",
+        "issue": "1",
+        "journal": "Annals of Internal Medicine",
+        "pages": "51-58",
+        "publisher": "American College of Physicians",
+        "title": "PROBAST: A Tool to Assess the Risk of Bias and Applicability of Prediction Model Studies",
+        "type": "journal-article",
+        "volume": "170",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Wolff, R. F., Moons, K. G. M., Riley, R. D., Whiting, P. F., Westwood, M., Collins, G. S., Reitsma, J. B., Kleijnen, J., & Mallett, S. (2019). PROBAST: A tool to assess the risk of bias and applicability of prediction model studies. Annals of Internal Medicine, 170(1), 51–58."
     },
     {
-      "doi": null,
+      "doi": "10.1093/noajnl/vdaa066",
+      "metadata": {
+        "authors": [
+          "Chandan Ganesh Bangalore Yogananda",
+          "Bhavya R Shah",
+          "Frank F Yu",
+          "Marco C Pinho",
+          "Sahil S Nalawade",
+          "Gowtham K Murugesan",
+          "Benjamin C Wagner",
+          "Bruce Mickey",
+          "Toral R Patel",
+          "Baowei Fei",
+          "Ananth J Madhuranthakam",
+          "Joseph A Maldjian"
+        ],
+        "authors_structured": [
+          {
+            "family": "Yogananda",
+            "given": "Chandan Ganesh Bangalore"
+          },
+          {
+            "family": "Shah",
+            "given": "Bhavya R"
+          },
+          {
+            "family": "Yu",
+            "given": "Frank F"
+          },
+          {
+            "family": "Pinho",
+            "given": "Marco C"
+          },
+          {
+            "family": "Nalawade",
+            "given": "Sahil S"
+          },
+          {
+            "family": "Murugesan",
+            "given": "Gowtham K"
+          },
+          {
+            "family": "Wagner",
+            "given": "Benjamin C"
+          },
+          {
+            "family": "Mickey",
+            "given": "Bruce"
+          },
+          {
+            "family": "Patel",
+            "given": "Toral R"
+          },
+          {
+            "family": "Fei",
+            "given": "Baowei"
+          },
+          {
+            "family": "Madhuranthakam",
+            "given": "Ananth J"
+          },
+          {
+            "family": "Maldjian",
+            "given": "Joseph A"
+          }
+        ],
+        "doi": "10.1093/noajnl/vdaa066",
+        "issue": "Supplement_4",
+        "journal": "Neuro-Oncology Advances",
+        "pages": "iv42-iv48",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "A novel fully automated MRI-based deep-learning method for classification of 1p/19q co-deletion status in brain gliomas",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Yogananda, C. G. B., et al. (2021a). A novel fully automated MRI based deep learning method for classification of 1p/19q codeletion status in brain gliomas. Neuro-Oncology Advances, 3(1), vdab004."
     },
     {
       "doi": null,
+      "resolved": false,
       "source": "pdf",
       "text": "Yogananda, C. G. B., et al. (2021b). MRI based deep learning method for determining glioma MGMT promoter methylation status. American Journal of Neuroradiology, 42(5), 845–852."
     },
     {
-      "doi": null,
+      "doi": "10.1148/radiol.2020191145",
+      "metadata": {
+        "authors": [
+          "Alex Zwanenburg",
+          "Martin Vallières",
+          "Mahmoud A. Abdalah",
+          "Hugo J. W. L. Aerts",
+          "Vincent Andrearczyk",
+          "Aditya Apte",
+          "Saeed Ashrafinia",
+          "Spyridon Bakas",
+          "Roelof J. Beukinga",
+          "Ronald Boellaard",
+          "Marta Bogowicz",
+          "Luca Boldrini",
+          "Irène Buvat",
+          "Gary J. R. Cook",
+          "Christos Davatzikos",
+          "Adrien Depeursinge",
+          "Marie-Charlotte Desseroit",
+          "Nicola Dinapoli",
+          "Cuong Viet Dinh",
+          "Sebastian Echegaray",
+          "Issam El Naqa",
+          "Andriy Y. Fedorov",
+          "Roberto Gatta",
+          "Robert J. Gillies",
+          "Vicky Goh",
+          "Michael Götz",
+          "Matthias Guckenberger",
+          "Sung Min Ha",
+          "Mathieu Hatt",
+          "Fabian Isensee"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zwanenburg",
+            "given": "Alex"
+          },
+          {
+            "family": "Vallières",
+            "given": "Martin"
+          },
+          {
+            "family": "Abdalah",
+            "given": "Mahmoud A."
+          },
+          {
+            "family": "Aerts",
+            "given": "Hugo J. W. L."
+          },
+          {
+            "family": "Andrearczyk",
+            "given": "Vincent"
+          },
+          {
+            "family": "Apte",
+            "given": "Aditya"
+          },
+          {
+            "family": "Ashrafinia",
+            "given": "Saeed"
+          },
+          {
+            "family": "Bakas",
+            "given": "Spyridon"
+          },
+          {
+            "family": "Beukinga",
+            "given": "Roelof J."
+          },
+          {
+            "family": "Boellaard",
+            "given": "Ronald"
+          },
+          {
+            "family": "Bogowicz",
+            "given": "Marta"
+          },
+          {
+            "family": "Boldrini",
+            "given": "Luca"
+          },
+          {
+            "family": "Buvat",
+            "given": "Irène"
+          },
+          {
+            "family": "Cook",
+            "given": "Gary J. R."
+          },
+          {
+            "family": "Davatzikos",
+            "given": "Christos"
+          },
+          {
+            "family": "Depeursinge",
+            "given": "Adrien"
+          },
+          {
+            "family": "Desseroit",
+            "given": "Marie-Charlotte"
+          },
+          {
+            "family": "Dinapoli",
+            "given": "Nicola"
+          },
+          {
+            "family": "Dinh",
+            "given": "Cuong Viet"
+          },
+          {
+            "family": "Echegaray",
+            "given": "Sebastian"
+          },
+          {
+            "family": "El Naqa",
+            "given": "Issam"
+          },
+          {
+            "family": "Fedorov",
+            "given": "Andriy Y."
+          },
+          {
+            "family": "Gatta",
+            "given": "Roberto"
+          },
+          {
+            "family": "Gillies",
+            "given": "Robert J."
+          },
+          {
+            "family": "Goh",
+            "given": "Vicky"
+          },
+          {
+            "family": "Götz",
+            "given": "Michael"
+          },
+          {
+            "family": "Guckenberger",
+            "given": "Matthias"
+          },
+          {
+            "family": "Ha",
+            "given": "Sung Min"
+          },
+          {
+            "family": "Hatt",
+            "given": "Mathieu"
+          },
+          {
+            "family": "Isensee",
+            "given": "Fabian"
+          }
+        ],
+        "doi": "10.1148/radiol.2020191145",
+        "issue": "2",
+        "journal": "Radiology",
+        "pages": "328-338",
+        "publisher": "Radiological Society of North America (RSNA)",
+        "title": "The Image Biomarker Standardization Initiative: Standardized                     Quantitative Radiomics for High-Throughput Image-based                     Phenotyping",
+        "type": "journal-article",
+        "volume": "295",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zwanenburg, A., Vallières, M., Abdalah, M. A., Aerts, H. J. W. L., Andrearczyk, V., Apte, A., Ashrafinia, S., Bakas, S., Beukinga, R. J., Boellaard, R., Bogowicz, M., Boldrini, L., Buvat, I., Cook, G. J. R., Davatzikos, C., Depeursinge, A., Desseroit, M. C., Dinapoli, N., Dinh, C. V., ... Löck, S. (2020). The Image Biomarker Standardisation Initiative: Standardized quantitative radiomics for high throughput image based phenotyping. Radiology, 295(2), 328–338. Available at: https://journalofmedical.org/"
     }
@@ -568,7 +1896,7 @@
     "Brain Tumor Detection and Classification"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",

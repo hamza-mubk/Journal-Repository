@@ -5,7 +5,7 @@
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 15 May 2025
 - **Volume / issue / pages:** 5 / 5 / –
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 - **ISSN:** 2770-5803, 2770-582X
 - **Publisher:** International Journal of Clinical Science and Medical Research

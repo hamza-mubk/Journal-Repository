@@ -517,6 +517,1822 @@
       "year": 2025
     }
   ],
+  "references": [
+    {
+      "doi": "10.1002/ase.2419",
+      "metadata": {
+        "authors": [
+          "Geetika Ail",
+          "Frances Freer",
+          "Chui Shan Chan",
+          "Melissa Jones",
+          "John Broad",
+          "Gian Paulo Canale",
+          "Pedro Elston",
+          "Jessica Leeney",
+          "Paula Vickerton"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ail",
+            "given": "Geetika"
+          },
+          {
+            "family": "Freer",
+            "given": "Frances"
+          },
+          {
+            "family": "Chan",
+            "given": "Chui Shan"
+          },
+          {
+            "family": "Jones",
+            "given": "Melissa"
+          },
+          {
+            "family": "Broad",
+            "given": "John"
+          },
+          {
+            "family": "Canale",
+            "given": "Gian Paulo"
+          },
+          {
+            "family": "Elston",
+            "given": "Pedro"
+          },
+          {
+            "family": "Leeney",
+            "given": "Jessica"
+          },
+          {
+            "family": "Vickerton",
+            "given": "Paula"
+          }
+        ],
+        "doi": "10.1002/ase.2419",
+        "issue": "4",
+        "journal": "Anatomical Sciences Education",
+        "pages": "763-769",
+        "publisher": "Wiley",
+        "title": "A comparison of virtual reality anatomy models to prosections in station‐based anatomy teaching",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ail F, et al. A comparison of virtual reality anatomy models to prosections in station-based anatomy teaching. Anatomical Sciences Education,2024:17(6):1180–1192. https://doi.org/10.1002/ase.2419"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "American Association for Anatomy, Human Body Donation Committee. Best practices for body donation programs. American Association for Anatomy, 2021."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "American College of Physicians Ethics, Professionalism and Human Rights Committee. Hidden curricula, ethics, and professionalism: Optimizing clinical learning environments. Annals of Internal Medicine,2018:168(7):506–508."
+    },
+    {
+      "doi": "10.1002/ase.2410",
+      "metadata": {
+        "authors": [
+          "Lauren K. Bagian",
+          "Danielle C. Davis",
+          "Ryan C. Parker",
+          "Claudia F. Mosley",
+          "Joy Y. Balta"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bagian",
+            "given": "Lauren K."
+          },
+          {
+            "family": "Davis",
+            "given": "Danielle C."
+          },
+          {
+            "family": "Parker",
+            "given": "Ryan C."
+          },
+          {
+            "family": "Mosley",
+            "given": "Claudia F."
+          },
+          {
+            "family": "Balta",
+            "given": "Joy Y."
+          }
+        ],
+        "doi": "10.1002/ase.2410",
+        "issue": "4",
+        "journal": "Anatomical Sciences Education",
+        "pages": "893-908",
+        "publisher": "Wiley",
+        "title": "Giving a voice to our silent teachers: Whole body donation from the donor perspective at one donation program in the United States",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bagian E, et al. Giving a voice to our silent teachers: Whole body donation from the donor perspective at one donation program in the United States. Anatomical Sciences Education,2024:17(4):693–706. https://doi.org/10.1002/ase.2410"
+    },
+    {
+      "doi": "10.1002/ase.2520",
+      "metadata": {
+        "authors": [
+          "Joy Y. Balta",
+          "Thomas H. Champney",
+          "Christopher Ferrigno",
+          "Laura E. Johnson",
+          "Callum F. Ross",
+          "Brandi Schmitt",
+          "Heather F. Smith"
+        ],
+        "authors_structured": [
+          {
+            "family": "Balta",
+            "given": "Joy Y."
+          },
+          {
+            "family": "Champney",
+            "given": "Thomas H."
+          },
+          {
+            "family": "Ferrigno",
+            "given": "Christopher"
+          },
+          {
+            "family": "Johnson",
+            "given": "Laura E."
+          },
+          {
+            "family": "Ross",
+            "given": "Callum F."
+          },
+          {
+            "family": "Schmitt",
+            "given": "Brandi"
+          },
+          {
+            "family": "Smith",
+            "given": "Heather F."
+          }
+        ],
+        "doi": "10.1002/ase.2520",
+        "issue": "1",
+        "journal": "Anatomical Sciences Education",
+        "pages": "8-26",
+        "publisher": "Wiley",
+        "title": "Human body donation programs best practices and recommended standards: A task force report from the American Association for Anatomy",
+        "type": "journal-article",
+        "volume": "18",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Balta J Y, Champney T H, Ferrigno C, et al. Human body donation programs best practices and recommended standards: A task force report from the American Association for Anatomy. Anatomical Sciences Education,2025:18(1):8–26. https://doi.org/10.1002/ase.2520"
+    },
+    {
+      "doi": "10.1007/s12565-022-00664-7",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Balta J Y, Venne G, Noël G P J C. 10 tips on working with human body donors in medical training and research. Anatomical Science International,2022:97(3):307–312. https://doi.org/10.1007/s12565-022-00664-7"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Beauchamp T L, Childress J F. Principles of biomedical ethics (8th ed.). Oxford University Press, 2019."
+    },
+    {
+      "doi": "10.1002/ase.1535",
+      "metadata": {
+        "authors": [
+          "Anthony C. Berman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Berman",
+            "given": "Anthony C."
+          }
+        ],
+        "doi": "10.1002/ase.1535",
+        "issue": "4",
+        "journal": "Anatomical Sciences Education",
+        "pages": "386-394",
+        "publisher": "Wiley",
+        "title": "Good teaching is good teaching: A narrative review for effective medical educators",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Berman A C. Good teaching is good teaching: A narrative review for effective medical educators."
+    },
+    {
+      "doi": "10.1002/ase.1543",
+      "metadata": {
+        "authors": [
+          "Paul A. Bruno",
+          "Jennifer K. Love Green",
+          "Sara L. Illerbrun",
+          "Duncan A. Holness",
+          "Samantha J. Illerbrun",
+          "Kara A. Haus",
+          "Sylvianne M. Poirier",
+          "Katherine L. Sveinson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bruno",
+            "given": "Paul A."
+          },
+          {
+            "family": "Love Green",
+            "given": "Jennifer K."
+          },
+          {
+            "family": "Illerbrun",
+            "given": "Sara L."
+          },
+          {
+            "family": "Holness",
+            "given": "Duncan A."
+          },
+          {
+            "family": "Illerbrun",
+            "given": "Samantha J."
+          },
+          {
+            "family": "Haus",
+            "given": "Kara A."
+          },
+          {
+            "family": "Poirier",
+            "given": "Sylvianne M."
+          },
+          {
+            "family": "Sveinson",
+            "given": "Katherine L."
+          }
+        ],
+        "doi": "10.1002/ase.1543",
+        "issue": "2",
+        "journal": "Anatomical Sciences Education",
+        "pages": "132-142",
+        "publisher": "Wiley",
+        "title": "Students helping students: Evaluating a pilot program of peer teaching for an undergraduate course in human anatomy",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Anatomical Sciences Education,2015:8(4):386–394. https://doi.org/10.1002/ase.1543"
+    },
+    {
+      "doi": "10.1186/s12909-018-1358-0",
+      "metadata": {
+        "authors": [
+          "Hyung-Joo Chang",
+          "Hyun Jung Kim",
+          "Im Joo Rhyu",
+          "Young-Mee Lee",
+          "Chang-Sub Uhm"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chang",
+            "given": "Hyung-Joo"
+          },
+          {
+            "family": "Kim",
+            "given": "Hyun Jung"
+          },
+          {
+            "family": "Rhyu",
+            "given": "Im Joo"
+          },
+          {
+            "family": "Lee",
+            "given": "Young-Mee"
+          },
+          {
+            "family": "Uhm",
+            "given": "Chang-Sub"
+          }
+        ],
+        "doi": "10.1186/s12909-018-1358-0",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Emotional experiences of medical students during cadaver dissection and the role of memorial ceremonies: a qualitative study",
+        "type": "journal-article",
+        "volume": "18",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Chang H J, Kim H J, Rhyu I J, Lee Y M, Uhm C S. Emotional experiences of medical students during cadaver dissection and the role of memorial ceremonies: A qualitative study. BMC Medical Education,2018:18 255. https://doi.org/10.1186/s12909-018-1358-0"
+    },
+    {
+      "doi": "10.1001/jama.2009.1387",
+      "metadata": {
+        "authors": [
+          "Katherine C. Chretien"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chretien",
+            "given": "Katherine C."
+          }
+        ],
+        "doi": "10.1001/jama.2009.1387",
+        "issue": "12",
+        "journal": "JAMA",
+        "pages": "1309",
+        "publisher": "American Medical Association (AMA)",
+        "title": "Online Posting of Unprofessional Content by Medical Students",
+        "type": "journal-article",
+        "volume": "302",
+        "year": 2009
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Chretien K C, Greysen S R, Chretien J P, Kind T. Online posting of unprofessional content by medical students. JAMA,2009:302(12):1309–1315. https://doi.org/10.1001/jama.2009.1387"
+    },
+    {
+      "doi": "10.1002/ar.25410",
+      "metadata": {
+        "authors": [
+          "Jon Cornwall",
+          "Thomas H. Champney",
+          "Carlina de la Cova",
+          "Dominic Hall",
+          "Sabine Hildebrandt",
+          "Jason C. Mussell",
+          "Andreas Winkelmann",
+          "Valerie B. DeLeon"
+        ],
+        "authors_structured": [
+          {
+            "family": "Cornwall",
+            "given": "Jon"
+          },
+          {
+            "family": "Champney",
+            "given": "Thomas H."
+          },
+          {
+            "family": "de la Cova",
+            "given": "Carlina"
+          },
+          {
+            "family": "Hall",
+            "given": "Dominic"
+          },
+          {
+            "family": "Hildebrandt",
+            "given": "Sabine"
+          },
+          {
+            "family": "Mussell",
+            "given": "Jason C."
+          },
+          {
+            "family": "Winkelmann",
+            "given": "Andreas"
+          },
+          {
+            "family": "DeLeon",
+            "given": "Valerie B."
+          }
+        ],
+        "doi": "10.1002/ar.25410",
+        "issue": "8",
+        "journal": "The Anatomical Record",
+        "pages": "2787-2815",
+        "publisher": "Wiley",
+        "title": "American Association for Anatomy recommendations for the management of legacy anatomical collections",
+        "type": "journal-article",
+        "volume": "307",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Cornwall J, Champney T H, de la Cova C, Hall D, Hildebrandt S, Mussell J C, et al. American Association for Anatomy recommendations for the management of legacy anatomical collections. The Anatomical Record, 2024."
+    },
+    {
+      "doi": "10.2196/58967",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Effects of the hidden curriculum in medical education: Scoping review. JMIR Medical Education,2024:10 e58967. https://doi.org/10.2196/58967"
+    },
+    {
+      "doi": "10.1016/j.etiqe.2015.04.003",
+      "metadata": {
+        "authors": [
+          "M.D. Elamrani",
+          "M.M. El Fakiri",
+          "M.A. Benhima",
+          "M.K. Choulli"
+        ],
+        "authors_structured": [
+          {
+            "family": "Elamrani",
+            "given": "M.D."
+          },
+          {
+            "family": "El Fakiri",
+            "given": "M.M."
+          },
+          {
+            "family": "Benhima",
+            "given": "M.A."
+          },
+          {
+            "family": "Choulli",
+            "given": "M.K."
+          }
+        ],
+        "doi": "10.1016/j.etiqe.2015.04.003",
+        "issue": "2",
+        "journal": "Éthique &amp; Santé",
+        "pages": "97-102",
+        "publisher": "Elsevier BV",
+        "title": "L’éthique musulmane face à la dissection des cadavres humains pour l’enseignement et la recherche en anatomie",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Elamrani M D, El Fakiri M M, Benhima M A, Choulli M K. The Muslim ethic in relation to the dissection of human cadavers for teaching and research in anatomy. Ethique & Santé,2015:12(2):97–102. https://doi.org/10.1016/j.etiqe.2015.04.003"
+    },
+    {
+      "doi": "10.1002/ase.1649",
+      "metadata": {
+        "authors": [
+          "Sanjib Kumar Ghosh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ghosh",
+            "given": "Sanjib Kumar"
+          }
+        ],
+        "doi": "10.1002/ase.1649",
+        "issue": "3",
+        "journal": "Anatomical Sciences Education",
+        "pages": "286-299",
+        "publisher": "Wiley",
+        "title": "Cadaveric dissection as an educational tool for anatomical sciences in the 21st century",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2016
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ghosh S K. Human dissection as an educational tool for anatomical sciences in the 21st century. Anatomical Sciences Education,2017:10(3):286–299. https://doi.org/10.1002/ase.1649"
+    },
+    {
+      "doi": "10.1002/ase.1836",
+      "metadata": {
+        "authors": [
+          "Sanjib Kumar Ghosh",
+          "Ashutosh Kumar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kumar Ghosh",
+            "given": "Sanjib"
+          },
+          {
+            "family": "Kumar",
+            "given": "Ashutosh"
+          }
+        ],
+        "doi": "10.1002/ase.1836",
+        "issue": "2",
+        "journal": "Anatomical Sciences Education",
+        "pages": "210-221",
+        "publisher": "Wiley",
+        "title": "Building Professionalism in Human Dissection Room as a Component of Hidden Curriculum Delivery: A Systematic Review of Good Practices",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ghosh S K. Building professionalism in human dissection room as a component of hidden curriculum delivery: A systematic review of good practices."
+    },
+    {
+      "doi": "10.1002/ase.1836",
+      "metadata": {
+        "authors": [
+          "Sanjib Kumar Ghosh",
+          "Ashutosh Kumar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kumar Ghosh",
+            "given": "Sanjib"
+          },
+          {
+            "family": "Kumar",
+            "given": "Ashutosh"
+          }
+        ],
+        "doi": "10.1002/ase.1836",
+        "issue": "2",
+        "journal": "Anatomical Sciences Education",
+        "pages": "210-221",
+        "publisher": "Wiley",
+        "title": "Building Professionalism in Human Dissection Room as a Component of Hidden Curriculum Delivery: A Systematic Review of Good Practices",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Anatomical Sciences Education,2019:12(2):210–221. https://doi.org/10.1002/ase.1836"
+    },
+    {
+      "doi": "10.1016/j.surge.2013.07.004",
+      "metadata": {
+        "authors": [
+          "Theodoros I. Tosounidis",
+          "Peter V. Giannoudis"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tosounidis",
+            "given": "Theodoros I."
+          },
+          {
+            "family": "Giannoudis",
+            "given": "Peter V."
+          }
+        ],
+        "doi": "10.1016/j.surge.2013.07.004",
+        "issue": "6",
+        "journal": "The Surgeon",
+        "pages": "344-351",
+        "publisher": "Elsevier BV",
+        "title": "Pelvic fractures presenting with haemodynamic instability: Treatment options and outcomes",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Green C, Kernohan A, Watson P. Attitudes of the medical profession to whole body and organ donation. The Surgeon,2014:12(2):73–77. https://doi.org/10.1016/j.surge.2013.07.004"
+    },
+    {
+      "doi": "10.1002/ase.2393",
+      "metadata": {
+        "authors": [
+          "Siti Nurma Hanim Hadie",
+          "Hosam Eldeen Elsadig Gasmalla",
+          "Majed M. Wadi",
+          "Mohd Asri Zainul Abidin",
+          "Muhamad Saiful Bahri Yusoff"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hadie",
+            "given": "Siti Nurma Hanim"
+          },
+          {
+            "family": "Gasmalla",
+            "given": "Hosam Eldeen Elsadig"
+          },
+          {
+            "family": "Wadi",
+            "given": "Majed M."
+          },
+          {
+            "family": "Zainul Abidin",
+            "given": "Mohd Asri"
+          },
+          {
+            "family": "Yusoff",
+            "given": "Muhamad Saiful Bahri"
+          }
+        ],
+        "doi": "10.1002/ase.2393",
+        "issue": "8",
+        "journal": "Anatomical Sciences Education",
+        "pages": "1569-1578",
+        "publisher": "Wiley",
+        "title": "From generosity to gratitude: Exploring Islamic views on body donation, human dissection, and honoring the gift of life",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hadie S N H, Gasmalla H E E, Wadi M M, Zainul Abidin M A, Yusoff M S B. From generosity to gratitude: Exploring Islamic views on body donation, human dissection, and honoring the gift of life. Anatomical Sciences Education, 2024. https://doi.org/10.1002/ase.2393"
+    },
+    {
+      "doi": "10.7326/m17-2058",
+      "metadata": {
+        "authors": [
+          "Lisa Soleymani Lehmann",
+          "Lois Snyder Sulmasy",
+          "Sanjay Desai",
+          "for the ACP Ethics, Professionalism and Human Rights Committee*"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lehmann",
+            "given": "Lisa Soleymani"
+          },
+          {
+            "family": "Sulmasy",
+            "given": "Lois Snyder"
+          },
+          {
+            "family": "Desai",
+            "given": "Sanjay"
+          },
+          {
+            "family": "for the ACP Ethics, Professionalism and Human Rights Committee*",
+            "given": null
+          }
+        ],
+        "doi": "10.7326/m17-2058",
+        "issue": "7",
+        "journal": "Annals of Internal Medicine",
+        "pages": "506-508",
+        "publisher": "American College of Physicians",
+        "title": "Hidden Curricula, Ethics, and Professionalism: Optimizing Clinical Learning Environments in Becoming and Being a Physician: A Position Paper of the American College of Physicians",
+        "type": "journal-article",
+        "volume": "168",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hidden curricula, ethics, and professionalism: Optimizing clinical learning environments in becoming and being a physician: A position paper of the American College of Physicians. Annals of Internal Medicine,2018:168(7):506–508. https://doi.org/10.7326/M17-2058"
+    },
+    {
+      "doi": "10.1007/978-3-030-43283-6_23",
+      "metadata": {
+        "authors": [
+          "Sabine Hildebrandt",
+          "Thomas H. Champney"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hildebrandt",
+            "given": "Sabine"
+          },
+          {
+            "family": "Champney",
+            "given": "Thomas H."
+          }
+        ],
+        "doi": "10.1007/978-3-030-43283-6_23",
+        "issue": null,
+        "journal": "Teaching Anatomy",
+        "pages": "215-222",
+        "publisher": "Springer International Publishing",
+        "title": "Ethical Considerations of Body Donation",
+        "type": "book-chapter",
+        "volume": null,
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hildebrandt S, Cornwall J, Champney T H. Ethical considerations of body donation. In L K Chan, W Pawlina, editors. Teaching anatomy: A practical guide (2nd ed.). Springer,2021:253–263. https://doi.org/10.1007/978-3-030-43283-6_23"
+    },
+    {
+      "doi": "10.1097/acm.0000000000005901",
+      "metadata": {
+        "authors": [
+          "Sabine Hildebrandt",
+          "Jon Cornwall",
+          "Thomas H Champney"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hildebrandt",
+            "given": "Sabine"
+          },
+          {
+            "family": "Cornwall",
+            "given": "Jon"
+          },
+          {
+            "family": "Champney",
+            "given": "Thomas H"
+          }
+        ],
+        "doi": "10.1097/acm.0000000000005901",
+        "issue": "3",
+        "journal": "Academic Medicine",
+        "pages": "273-280",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "More Than Body Parts: A New Ethos of Anatomy Education",
+        "type": "journal-article",
+        "volume": "100",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hildebrandt S, Cornwall J, Champney T H. More than body parts: A new ethos of anatomy education. Academic Medicine,2025:100(3):273–280. https://doi.org/10.1097/acm.0000000000005901"
+    },
+    {
+      "doi": "10.1177/23779608241274543",
+      "metadata": {
+        "authors": [
+          "Miwa Horiuchi-Hirose",
+          "Tomoko Fukuoka",
+          "Shinji Saito"
+        ],
+        "authors_structured": [
+          {
+            "family": "Horiuchi-Hirose",
+            "given": "Miwa"
+          },
+          {
+            "family": "Fukuoka",
+            "given": "Tomoko"
+          },
+          {
+            "family": "Saito",
+            "given": "Shinji"
+          }
+        ],
+        "doi": "10.1177/23779608241274543",
+        "issue": null,
+        "journal": "SAGE Open Nursing",
+        "pages": null,
+        "publisher": "SAGE Publications",
+        "title": "Learning Outcomes of Nursing Students’ Experience With Cadaveric Dissection:  A Scoping Review",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Horiuchi-Hirose M, Fukuoka T, Saito S. Learning outcomes of nursing students' experience with cadaveric dissection: A scoping review. SAGE Open Nursing, 2024, 10. https://doi.org/10.1177/23779608241274543"
+    },
+    {
+      "doi": "10.1002/ca.21223",
+      "metadata": {
+        "authors": [
+          "D. Gareth Jones",
+          "Maja I. Whitaker"
+        ],
+        "authors_structured": [
+          {
+            "family": "Jones",
+            "given": "D. Gareth"
+          },
+          {
+            "family": "Whitaker",
+            "given": "Maja I."
+          }
+        ],
+        "doi": "10.1002/ca.21223",
+        "issue": "2",
+        "journal": "Clinical Anatomy",
+        "pages": "246-254",
+        "publisher": "Wiley",
+        "title": "Anatomy's use of unclaimed bodies",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2011
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Jones D G. Anatomy's use of unclaimed bodies: Reasons against continued dependence on an ethically dubious practice. Clinical Anatomy,2012:25(3):246–"
+    },
+    {
+      "doi": "10.1002/ca.21223",
+      "metadata": {
+        "authors": [
+          "D. Gareth Jones",
+          "Maja I. Whitaker"
+        ],
+        "authors_structured": [
+          {
+            "family": "Jones",
+            "given": "D. Gareth"
+          },
+          {
+            "family": "Whitaker",
+            "given": "Maja I."
+          }
+        ],
+        "doi": "10.1002/ca.21223",
+        "issue": "2",
+        "journal": "Clinical Anatomy",
+        "pages": "246-254",
+        "publisher": "Wiley",
+        "title": "Anatomy's use of unclaimed bodies",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2011
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "https://doi.org/10.1002/ca.21223"
+    },
+    {
+      "doi": "10.1002/ase.1816",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.1002/ase.1816",
+        "issue": "1",
+        "journal": "Anatomical Sciences Education",
+        "pages": "1-2",
+        "publisher": "Wiley",
+        "title": "Editorial Board and Table of Contents",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Jones D G. Anatomy departments and their donor programs need a more explicit and transparent bioethical grounding. Anatomical Sciences Education,2019:12(4):435–439. https://doi.org/10.1002/ase.1816"
+    },
+    {
+      "doi": "10.1002/ase.70171",
+      "metadata": {
+        "authors": [
+          "David Gareth Jones"
+        ],
+        "authors_structured": [
+          {
+            "family": "Jones",
+            "given": "David Gareth"
+          }
+        ],
+        "doi": "10.1002/ase.70171",
+        "issue": "3",
+        "journal": "Anatomical Sciences Education",
+        "pages": "479-488",
+        "publisher": "Wiley",
+        "title": "The rise of informed consent and retreat from dependence upon unclaimed bodies in anatomy: An overview and assessment",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Jones D G. The rise of informed consent and retreat from dependence upon unclaimed bodies in anatomy: An overview and assessment. Anatomical Sciences Education,2026:19:479–488. https://doi.org/10.1002/ase.70171"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Jones D G, Whitaker M I. Anatomy's use of the unclaimed dead as a historical and contemporary issue."
+    },
+    {
+      "doi": "10.1002/ase.90",
+      "metadata": {
+        "authors": [
+          "Thomas R. Gest",
+          "William E. Burkel",
+          "Gerald W. Cortright"
+        ],
+        "authors_structured": [
+          {
+            "family": "Gest",
+            "given": "Thomas R."
+          },
+          {
+            "family": "Burkel",
+            "given": "William E."
+          },
+          {
+            "family": "Cortright",
+            "given": "Gerald W."
+          }
+        ],
+        "doi": "10.1002/ase.90",
+        "issue": "3",
+        "journal": "Anatomical Sciences Education",
+        "pages": "126-134",
+        "publisher": "Wiley",
+        "title": "A need for logical and consistent anatomical nomenclature for cutaneous nerves of the limbs",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2009
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Anatomical Sciences Education,2009:2(4):156–162. https://doi.org/10.1002/ase.90"
+    },
+    {
+      "doi": "10.1016/j.aegm.2025.03.004",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Knowledge, attitude, and perception of 'Cadaver as our First Teacher' among Phase 1 students in competencybased medical education. Annales de Chirurgie Plastique Esthétique / ScienceDirect,2025. https://doi.org/10.1016/j.aegm.2025.03.004"
+    },
+    {
+      "doi": "10.1002/ase.1836",
+      "metadata": {
+        "authors": [
+          "Sanjib Kumar Ghosh",
+          "Ashutosh Kumar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kumar Ghosh",
+            "given": "Sanjib"
+          },
+          {
+            "family": "Kumar",
+            "given": "Ashutosh"
+          }
+        ],
+        "doi": "10.1002/ase.1836",
+        "issue": "2",
+        "journal": "Anatomical Sciences Education",
+        "pages": "210-221",
+        "publisher": "Wiley",
+        "title": "Building Professionalism in Human Dissection Room as a Component of Hidden Curriculum Delivery: A Systematic Review of Good Practices",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kumar Ghosh S, Kumar A. Building professionalism in human dissection room as a component of hidden curriculum delivery: A systematic review of good practices. International Journal of Medical Education,2019:10:150–158."
+    },
+    {
+      "doi": "10.1186/s12909-025-06674-1",
+      "metadata": {
+        "authors": [
+          "Young Gyu Kwon",
+          "Myeong Namgung",
+          "Song Hee Park",
+          "Mi Kyung Kim",
+          "Chan Woong Kim",
+          "Hyo Hyun Yoo"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kwon",
+            "given": "Young Gyu"
+          },
+          {
+            "family": "Namgung",
+            "given": "Myeong"
+          },
+          {
+            "family": "Park",
+            "given": "Song Hee"
+          },
+          {
+            "family": "Kim",
+            "given": "Mi Kyung"
+          },
+          {
+            "family": "Kim",
+            "given": "Chan Woong"
+          },
+          {
+            "family": "Yoo",
+            "given": "Hyo Hyun"
+          }
+        ],
+        "doi": "10.1186/s12909-025-06674-1",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Honoring donors: medical students’ reflections on cadaveric dissection",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kwon Y G, Namgung M, Park S H, Kim M K, Kim C W, Yoo H H. Honoring donors: Medical students' reflections on cadaveric dissection. BMC Medical Education,2025:25:112. https://doi.org/10.1186/s12909-025-06674-1"
+    },
+    {
+      "doi": "10.1002/ca.20344",
+      "metadata": {
+        "authors": [
+          "Nirusha Lachman",
+          "Wojciech Pawlina"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lachman",
+            "given": "Nirusha"
+          },
+          {
+            "family": "Pawlina",
+            "given": "Wojciech"
+          }
+        ],
+        "doi": "10.1002/ca.20344",
+        "issue": "5",
+        "journal": "Clinical Anatomy",
+        "pages": "456-460",
+        "publisher": "Wiley",
+        "title": "Integrating professionalism in early medical education: The theory and application of reflective practice in the anatomy curriculum",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2006
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Lachman N, Pawlina W. Integrating professionalism in early medical education: The theory and application of reflective practice in the anatomy curriculum. Clinical Anatomy,2006:19(5):456–460. https://doi.org/10.1002/ca.20344"
+    },
+    {
+      "doi": "10.1002/ase.2380",
+      "metadata": {
+        "authors": [
+          "Ilaisaane Foli Fakapulia",
+          "Willie Solomona Time",
+          "Genevieve TuiSamoa",
+          "Latika Samalia",
+          "Erik Wibowo"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fakapulia",
+            "given": "Ilaisaane Foli"
+          },
+          {
+            "family": "Time",
+            "given": "Willie Solomona"
+          },
+          {
+            "family": "TuiSamoa",
+            "given": "Genevieve"
+          },
+          {
+            "family": "Samalia",
+            "given": "Latika"
+          },
+          {
+            "family": "Wibowo",
+            "given": "Erik"
+          }
+        ],
+        "doi": "10.1002/ase.2380",
+        "issue": "8",
+        "journal": "Anatomical Sciences Education",
+        "pages": "1537-1543",
+        "publisher": "Wiley",
+        "title": "Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Madgwick J, Anderson L, Cornwall J. Medical students' initial experiences of the dissection room and interaction with body donors: A qualitative study of professional identity formation, educational benefits, and the experience of Pasifika students. Anatomical Sciences Education,2024:19(2):280–300. https://doi.org/10.1002/ase.2380"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Mwachaka P M, Odula P, Mandela P. Medical students' attitude towards cadaveric dissection and their own body donation for anatomical study after death. East African Medical Journal,2013:90(2):55–61."
+    },
+    {
+      "doi": "10.1111/j.1365-2923.1996.tb00825.x",
+      "metadata": {
+        "authors": [
+          "D Field",
+          "A Lennox"
+        ],
+        "authors_structured": [
+          {
+            "family": "Field",
+            "given": "D"
+          },
+          {
+            "family": "Lennox",
+            "given": "A"
+          }
+        ],
+        "doi": "10.1111/j.1365-2923.1996.tb00825.x",
+        "issue": "4",
+        "journal": "Medical Education",
+        "pages": "246-252",
+        "publisher": "Wiley",
+        "title": "Gender in medicine: the views of first and fifth year medical students",
+        "type": "journal-article",
+        "volume": "30",
+        "year": 1996
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Nnodim J O. Learning human anatomy: By dissection or from prosections? Medical Education,1996:30(4):264–267. https://doi.org/10.1111/j.1365-2923.1996.tb00825.x"
+    },
+    {
+      "doi": "10.1186/s12909-023-04913-x",
+      "metadata": {
+        "authors": [
+          "Ci Xin Ong",
+          "Yang Yann Foo",
+          "Scott Compton"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ong",
+            "given": "Ci Xin"
+          },
+          {
+            "family": "Foo",
+            "given": "Yang Yann"
+          },
+          {
+            "family": "Compton",
+            "given": "Scott"
+          }
+        ],
+        "doi": "10.1186/s12909-023-04913-x",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The impact of human cadaveric dissection on professional identity formation in medical students",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ong C X, Foo Y Y, Compton S. The impact of human cadaveric dissection on professional identity formation in medical students. BMC Medical Education,2023:23"
+    },
+    {
+      "doi": "10.1186/s12909-023-04913-x",
+      "metadata": {
+        "authors": [
+          "Ci Xin Ong",
+          "Yang Yann Foo",
+          "Scott Compton"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ong",
+            "given": "Ci Xin"
+          },
+          {
+            "family": "Foo",
+            "given": "Yang Yann"
+          },
+          {
+            "family": "Compton",
+            "given": "Scott"
+          }
+        ],
+        "doi": "10.1186/s12909-023-04913-x",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The impact of human cadaveric dissection on professional identity formation in medical students",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "https://doi.org/10.1186/s12909-023-04913-x"
+    },
+    {
+      "doi": "10.1002/ar.10188",
+      "metadata": {
+        "authors": [
+          "Lawrence J. Rizzolo"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rizzolo",
+            "given": "Lawrence J."
+          }
+        ],
+        "doi": "10.1002/ar.10188",
+        "issue": "6",
+        "journal": "The Anatomical Record",
+        "pages": "242-248",
+        "publisher": "Wiley",
+        "title": "Human dissection: An approach to interweaving the traditional and humanistic goals of medical education",
+        "type": "journal-article",
+        "volume": "269",
+        "year": 2002
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rizzolo L J. Human dissection: An approach to interweaving the traditional and humanistic goals of medical education. The Anatomical Record,2002:269(6):242–248. https://doi.org/10.1002/ar.10188"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Shaikh Mohd Saifuddeen. An Islamic perspective on the usage of bodies of the deceased. TAFHIM: IKIM Journal of Islam and the Contemporary World,2023:16(1):65–88."
+    },
+    {
+      "doi": "10.1186/1472-6920-9-65",
+      "metadata": {
+        "authors": [
+          "Johanna Shapiro",
+          "Vincent P Nguyen",
+          "Sarah Mourra",
+          "John R Boker",
+          "Marianne Ross",
+          "Trung M Thai",
+          "Robert J Leonard"
+        ],
+        "authors_structured": [
+          {
+            "family": "Shapiro",
+            "given": "Johanna"
+          },
+          {
+            "family": "Nguyen",
+            "given": "Vincent P"
+          },
+          {
+            "family": "Mourra",
+            "given": "Sarah"
+          },
+          {
+            "family": "Boker",
+            "given": "John R"
+          },
+          {
+            "family": "Ross",
+            "given": "Marianne"
+          },
+          {
+            "family": "Thai",
+            "given": "Trung M"
+          },
+          {
+            "family": "Leonard",
+            "given": "Robert J"
+          }
+        ],
+        "doi": "10.1186/1472-6920-9-65",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Relationship of creative projects in anatomy to medical student professionalism, test performance and stress: an exploratory study",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2009
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Shapiro J, Nguyen V P, Mourra S, Boker J R, Ross M, Thai T M, et al. Relationship of creative projects in anatomy to medical student professionalism, test performance and stress: An exploratory study. BMC Medical Education,2009:9 65. https://doi.org/10.1186/1472-6920-9-65"
+    },
+    {
+      "doi": "10.20529/ijme.2021.052",
+      "metadata": {
+        "authors": [
+          "R Srivatsan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Srivatsan",
+            "given": "R"
+          }
+        ],
+        "doi": "10.20529/ijme.2021.052",
+        "issue": "03",
+        "journal": "Indian Journal of Medical Ethics",
+        "pages": "248-250",
+        "publisher": "Forum for Medical Ethics Society",
+        "title": "Intention, perception and trust: Comment on “Challenges of informed consent during a political crisis” by Mishra and Gaitonde",
+        "type": "journal-article",
+        "volume": "06",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sharma M, Verma A, Talwar P. Ethics of the use of dead human bodies in anatomy teaching in India. Indian Journal of Medical Ethics,2021:6(4):279–284. https://doi.org/10.20529/IJME.2021.052"
+    },
+    {
+      "doi": "10.1177/014107689809100307",
+      "metadata": {
+        "authors": [
+          "Aziz Sheikh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sheikh",
+            "given": "Aziz"
+          }
+        ],
+        "doi": "10.1177/014107689809100307",
+        "issue": "3",
+        "journal": "Journal of the Royal Society of Medicine",
+        "pages": "138-140",
+        "publisher": "SAGE Publications",
+        "title": "Death and Dying—a Muslim Perspective",
+        "type": "journal-article",
+        "volume": "91",
+        "year": 1998
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sheikh A. Death and dying: A Muslim perspective. Journal of the Royal Society of Medicine,1998:91(3):138–140. https://doi.org/10.1177/014107689809100307"
+    },
+    {
+      "doi": "10.1002/ase.1408",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.1002/ase.1408",
+        "issue": "3",
+        "journal": "Anatomical Sciences Education",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Issue Information",
+        "type": "journal-article",
+        "volume": "7",
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Spampinato C M, Wittich C M, Beckman T J, Cha S S, Pawlina W. \"Safe harbor\": Evaluation of a professionalism case discussion intervention for the gross anatomy course. Anatomical Sciences Education,2014:7(3):191–198. https://doi.org/10.1002/ase.1408"
+    },
+    {
+      "doi": "10.1142/10118",
+      "metadata": {
+        "authors": [
+          "Goran Štrkalj",
+          "Nalini Pather"
+        ],
+        "authors_structured": [
+          {
+            "family": "Štrkalj",
+            "given": "Goran"
+          },
+          {
+            "family": "Pather",
+            "given": "Nalini"
+          }
+        ],
+        "doi": "10.1142/10118",
+        "issue": null,
+        "journal": null,
+        "pages": null,
+        "publisher": "WORLD SCIENTIFIC",
+        "title": "Commemorations and Memorials",
+        "type": "edited-book",
+        "volume": null,
+        "year": 2016
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Štrkalj G, Pather N, editors. Commemorations and memorials: Exploring the human face of anatomy."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Scientific Publishing, 2017."
+    },
+    {
+      "doi": "10.1002/ca.22171",
+      "metadata": {
+        "authors": [
+          "Wiesława Klimek‐Piotrowska",
+          "Renata Pacholczak",
+          "Jerzy Walocha"
+        ],
+        "authors_structured": [
+          {
+            "family": "Klimek‐Piotrowska",
+            "given": "Wiesława"
+          },
+          {
+            "family": "Pacholczak",
+            "given": "Renata"
+          },
+          {
+            "family": "Walocha",
+            "given": "Jerzy"
+          }
+        ],
+        "doi": "10.1002/ca.22171",
+        "issue": "8",
+        "journal": "Clinical Anatomy",
+        "pages": "1031-1035",
+        "publisher": "Wiley",
+        "title": "Multiple variations of the arterial pattern in upper extremities: A case report and embryological pathogenesis",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Talarico E F. A change in paradigm: Giving back identity to donors in the anatomy laboratory. Clinical Anatomy,2013:26(2):161–172. https://doi.org/10.1002/ca.22171"
+    },
+    {
+      "doi": "10.1007/978-3-319-08930-0_37",
+      "metadata": {
+        "authors": [
+          "Frederic W. Hafferty",
+          "Gabrielle M. Finn"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hafferty",
+            "given": "Frederic W."
+          },
+          {
+            "family": "Finn",
+            "given": "Gabrielle M."
+          }
+        ],
+        "doi": "10.1007/978-3-319-08930-0_37",
+        "issue": null,
+        "journal": "Teaching Anatomy",
+        "pages": "339-349",
+        "publisher": "Springer International Publishing",
+        "title": "The Hidden Curriculum and Anatomy Education",
+        "type": "book-chapter",
+        "volume": null,
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "The hidden curriculum and anatomy education. In G R Brown, D G Jones, B Moore, editors. Anatomy education in the medical curriculum. Springer, 2015, 421–436."
+    },
+    {
+      "doi": "10.1002/ase.70177",
+      "metadata": {
+        "authors": [
+          "Bryn Bhalerao",
+          "Catherine Belling",
+          "Angelique N. Dueñas",
+          "Charys M. Martin",
+          "Andrew M. Deweyert"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bhalerao",
+            "given": "Bryn"
+          },
+          {
+            "family": "Belling",
+            "given": "Catherine"
+          },
+          {
+            "family": "Dueñas",
+            "given": "Angelique N."
+          },
+          {
+            "family": "Martin",
+            "given": "Charys M."
+          },
+          {
+            "family": "Deweyert",
+            "given": "Andrew M."
+          }
+        ],
+        "doi": "10.1002/ase.70177",
+        "issue": "4",
+        "journal": "Anatomical Sciences Education",
+        "pages": "599-609",
+        "publisher": "Wiley",
+        "title": "Trauma‐informed bequeathed body donor meeting sessions: A guide for creating a supportive and humanistic anatomy laboratory",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Trauma-informed bequeathed body donor meeting sessions: A guide for creating a supportive and humanistic anatomy laboratory. Anatomical Sciences Education,2026."
+    },
+    {
+      "doi": "10.1186/s12909-025-07432-z",
+      "metadata": {
+        "authors": [
+          "Rana Elbeshbeishy",
+          "Rasha Salama",
+          "BK Manjunatha Goud",
+          "Rasha Babiker",
+          "Malay Jhancy",
+          "Nour Hamed",
+          "Farah Oraby",
+          "Tarig Merghani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Elbeshbeishy",
+            "given": "Rana"
+          },
+          {
+            "family": "Salama",
+            "given": "Rasha"
+          },
+          {
+            "family": "Goud",
+            "given": "BK Manjunatha"
+          },
+          {
+            "family": "Babiker",
+            "given": "Rasha"
+          },
+          {
+            "family": "Jhancy",
+            "given": "Malay"
+          },
+          {
+            "family": "Hamed",
+            "given": "Nour"
+          },
+          {
+            "family": "Oraby",
+            "given": "Farah"
+          },
+          {
+            "family": "Merghani",
+            "given": "Tarig"
+          }
+        ],
+        "doi": "10.1186/s12909-025-07432-z",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Unveiling the perceptions of medical and allied health students towards cadaveric dissection and virtual resources in anatomy education: a cross sectional study",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Unveiling the perceptions of medical and allied health students towards cadaveric dissection and virtual resources in anatomy education: A cross-sectional study. BMC Medical Education,2025:25:812."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Waldrop A R, Waldrop M. Alternatives to cadaveric dissection in medical education: An overview."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "International Journal of Advanced Medical and Health Research,2024:12(1):3–11."
+    },
+    {
+      "doi": "10.1002/ase.1938",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.1002/ase.1938",
+        "issue": "1",
+        "journal": "Anatomical Sciences Education",
+        "pages": "127-132",
+        "publisher": "Wiley",
+        "title": "Instructions to Authors",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wilson A B, et al. Social media guidelines for anatomists. Anatomical Sciences Education,2020:13(4):512–522. https://doi.org/10.1002/ase.1938"
+    },
+    {
+      "doi": "10.1002/ca.22651",
+      "metadata": {
+        "authors": [
+          "Andreas Winkelmann"
+        ],
+        "authors_structured": [
+          {
+            "family": "Winkelmann",
+            "given": "Andreas"
+          }
+        ],
+        "doi": "10.1002/ca.22651",
+        "issue": "1",
+        "journal": "Clinical Anatomy",
+        "pages": "70-77",
+        "publisher": "Wiley",
+        "title": "Consent and consensus—ethical perspectives on obtaining bodies for anatomical dissection",
+        "type": "journal-article",
+        "volume": "29",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Winkelmann A. Consent and consensus: Ethical perspectives on obtaining bodies for anatomical dissection. Clinical Anatomy,2016:29(1):70–77. https://doi.org/10.1002/ca.22651"
+    },
+    {
+      "doi": "10.2147/por.s321646",
+      "metadata": {
+        "authors": [
+          "Solomon Tesfaye",
+          "Niguse Hamba",
+          "Wakjira Kebede",
+          "Mitiku Bajiro",
+          "Lemessa Debela",
+          "Tihahun Alemayehu Nigatu",
+          "Asfaw Gerbi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tesfaye",
+            "given": "Solomon"
+          },
+          {
+            "family": "Hamba",
+            "given": "Niguse"
+          },
+          {
+            "family": "Kebede",
+            "given": "Wakjira"
+          },
+          {
+            "family": "Bajiro",
+            "given": "Mitiku"
+          },
+          {
+            "family": "Debela",
+            "given": "Lemessa"
+          },
+          {
+            "family": "Nigatu",
+            "given": "Tihahun Alemayehu"
+          },
+          {
+            "family": "Gerbi",
+            "given": "Asfaw"
+          }
+        ],
+        "doi": "10.2147/por.s321646",
+        "issue": null,
+        "journal": "Pragmatic and Observational Research",
+        "pages": "65-80",
+        "publisher": "Informa UK Limited",
+        "title": "Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools",
+        "type": "journal-article",
+        "volume": "Volume 12",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wondimu W, Girma T, Lulu B. Assessment of ethical compliance of handling and usage of the human body in anatomical facilities of Ethiopian medical schools."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Patient Preference and Outcomes Research,2021:14:1–"
+    },
+    {
+      "doi": "10.2147/por.s321646",
+      "metadata": {
+        "authors": [
+          "Solomon Tesfaye",
+          "Niguse Hamba",
+          "Wakjira Kebede",
+          "Mitiku Bajiro",
+          "Lemessa Debela",
+          "Tihahun Alemayehu Nigatu",
+          "Asfaw Gerbi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tesfaye",
+            "given": "Solomon"
+          },
+          {
+            "family": "Hamba",
+            "given": "Niguse"
+          },
+          {
+            "family": "Kebede",
+            "given": "Wakjira"
+          },
+          {
+            "family": "Bajiro",
+            "given": "Mitiku"
+          },
+          {
+            "family": "Debela",
+            "given": "Lemessa"
+          },
+          {
+            "family": "Nigatu",
+            "given": "Tihahun Alemayehu"
+          },
+          {
+            "family": "Gerbi",
+            "given": "Asfaw"
+          }
+        ],
+        "doi": "10.2147/por.s321646",
+        "issue": null,
+        "journal": "Pragmatic and Observational Research",
+        "pages": "65-80",
+        "publisher": "Informa UK Limited",
+        "title": "Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools",
+        "type": "journal-article",
+        "volume": "Volume 12",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "https://doi.org/10.2147/POR.S321646"
+    },
+    {
+      "doi": "10.1002/ca.24060",
+      "metadata": {
+        "authors": [
+          "Taylor B. Wyatt",
+          "Lauren K. Bagian",
+          "Joy Y. Balta"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wyatt",
+            "given": "Taylor B."
+          },
+          {
+            "family": "Bagian",
+            "given": "Lauren K."
+          },
+          {
+            "family": "Balta",
+            "given": "Joy Y."
+          }
+        ],
+        "doi": "10.1002/ca.24060",
+        "issue": "7",
+        "journal": "Clinical Anatomy",
+        "pages": "993-1000",
+        "publisher": "Wiley",
+        "title": "Human body donors at academic institutions in the United States of America: An investigative study",
+        "type": "journal-article",
+        "volume": "36",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wyatt D R, et al. Human body donors at academic institutions in the United States of America: An investigative study. Clinical Anatomy,2023:36(6):875–"
+    },
+    {
+      "doi": "10.1002/ca.24060",
+      "metadata": {
+        "authors": [
+          "Taylor B. Wyatt",
+          "Lauren K. Bagian",
+          "Joy Y. Balta"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wyatt",
+            "given": "Taylor B."
+          },
+          {
+            "family": "Bagian",
+            "given": "Lauren K."
+          },
+          {
+            "family": "Balta",
+            "given": "Joy Y."
+          }
+        ],
+        "doi": "10.1002/ca.24060",
+        "issue": "7",
+        "journal": "Clinical Anatomy",
+        "pages": "993-1000",
+        "publisher": "Wiley",
+        "title": "Human body donors at academic institutions in the United States of America: An investigative study",
+        "type": "journal-article",
+        "volume": "36",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "https://doi.org/10.1002/ca.24060"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Yale medical students' cadaver photos raise professionalism concerns. The Yale Daily News, 2016."
+    }
+  ],
   "related_works": [
     "W2804515654",
     "W4281294960",
@@ -537,7 +2353,7 @@
     "Organ Donation and Transplantation"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
@@ -545,168 +2361,6 @@
   "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8037",
   "license_url": null,
   "license_label": null,
-  "references": [
-    {
-      "text": "Sanjib Kumar Ghosh (2016). Cadaveric dissection as an educational tool for anatomical sciences in the 21st century. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.1649",
-      "source": "openalex"
-    },
-    {
-      "text": "Katherine Chang Chretien, S Ryan Greysen, Jean-Paul Chretien, Terry Kind (2009). Online Posting of Unprofessional Content by Medical Students. JAMA.",
-      "doi": "10.1001/jama.2009.1387",
-      "source": "openalex"
-    },
-    {
-      "text": "Nirusha Lachman, Wojciech Pawlina (2006). Integrating professionalism in early medical education: The theory and application of reflective practice in the anatomy curriculum. Clinical Anatomy.",
-      "doi": "10.1002/ca.20344",
-      "source": "openalex"
-    },
-    {
-      "text": "Lawrence J. Rizzolo (2002). Human dissection: An approach to interweaving the traditional and humanistic goals of medical education. The Anatomical Record.",
-      "doi": "10.1002/ar.10188",
-      "source": "openalex"
-    },
-    {
-      "text": "Lisa Soleymani Lehmann, Lois Snyder Sulmasy, Sanjay V. Desai (2018). Hidden Curricula, Ethics, and Professionalism: Optimizing Clinical Learning Environments in Becoming and Being a Physician: A Position Paper of the American College of Physicians. Annals of Internal Medicine.",
-      "doi": "10.7326/m17-2058",
-      "source": "openalex"
-    },
-    {
-      "text": "David Gareth Jones, Maja I. Whitaker (2011). Anatomy's use of unclaimed bodies: Reasons Against Continued Dependence on an Ethically Dubious Practice. Clinical Anatomy.",
-      "doi": "10.1002/ca.21223",
-      "source": "openalex"
-    },
-    {
-      "text": "Sanjib Kumar Ghosh, Ashutosh Kumar (2018). Building Professionalism in Human Dissection Room as a Component of Hidden Curriculum Delivery: A Systematic Review of Good Practices. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.1836",
-      "source": "openalex"
-    },
-    {
-      "text": "Hyung-Joo Chang, Hyun Jung Kim, Im Joo Rhyu, Young‐Mee Lee, Chang-Sub Uhm (2018). Emotional experiences of medical students during cadaver dissection and the role of memorial ceremonies: a qualitative study. BMC Medical Education.",
-      "doi": "10.1186/s12909-018-1358-0",
-      "source": "openalex"
-    },
-    {
-      "text": "Joy Y. Balta, Thomas H. Champney, Christopher Ferrigno, Laura E. Johnson, Callum F. Ross, Brandi Schmitt, et al. (2024). Human body donation programs best practices and recommended standards: A task force report from the American Association for Anatomy. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.2520",
-      "source": "openalex"
-    },
-    {
-      "text": "Jon Cornwall, Thomas H. Champney, Carlina de la Cova, Dominic Hall, Sabine Hildebrandt, Jason Mussell, et al. (2024). American Association for Anatomy recommendations for the management of legacy anatomical collections. The Anatomical Record.",
-      "doi": "10.1002/ar.25410",
-      "source": "openalex"
-    },
-    {
-      "text": "Rana Aly Mohamed Elbeshbeishy, Rasha Aziz Attia Salama, Bellary Kuruba Manjunatha Goud, Rasha A. Babiker, Malay Jhancy, N. Ben Hamed, et al. (2025). Unveiling the perceptions of medical and allied health students towards cadaveric dissection and virtual resources in anatomy education: a cross sectional study. BMC Medical Education.",
-      "doi": "10.1186/s12909-025-07432-z",
-      "source": "openalex"
-    },
-    {
-      "text": "Andreas Winkelmann (2015). Consent and consensus—ethical perspectives on obtaining bodies for anatomical dissection. Clinical Anatomy.",
-      "doi": "10.1002/ca.22651",
-      "source": "openalex"
-    },
-    {
-      "text": "Ci Xin Ong, Yang Yann Foo, Scott A. Compton (2023). The impact of human cadaveric dissection on professional identity formation in medical students. BMC Medical Education.",
-      "doi": "10.1186/s12909-023-04913-x",
-      "source": "openalex"
-    },
-    {
-      "text": "Sabine Hildebrandt, Jon Cornwall, Thomas H. Champney (2024). More Than Body Parts: A New Ethos of Anatomy Education. Academic Medicine.",
-      "doi": "10.1097/acm.0000000000005901",
-      "source": "openalex"
-    },
-    {
-      "text": "Geetika Ail, Frances Freer, Chui Shan Chan, Melissa L. Jones, John Broad, Gian Paulo Canale, et al. (2024). A comparison of virtual reality anatomy models to prosections in station‐based anatomy teaching. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.2419",
-      "source": "openalex"
-    },
-    {
-      "text": "Young Gyu Kwon, Myeong Namgung, Song Hee Park, Mi Kyung Kim, Chan Woong Kim, Hyo Hyun Yoo (2025). Honoring donors: medical students’ reflections on cadaveric dissection. BMC Medical Education.",
-      "doi": "10.1186/s12909-025-06674-1",
-      "source": "openalex"
-    },
-    {
-      "text": "Aziz Sheikh (1998). Death and Dying—a Muslim Perspective. Journal of the Royal Society of Medicine.",
-      "doi": "10.1177/014107689809100307",
-      "source": "openalex"
-    },
-    {
-      "text": "Paul A. Bruno, Jennifer K. Love Green, Sara L. Illerbrun, Duncan A. Holness, Samantha J. Illerbrun, Kara A. Haus, et al. (2015). Students helping students: Evaluating a pilot program of peer teaching for an undergraduate course in human anatomy. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.1543",
-      "source": "openalex"
-    },
-    {
-      "text": "Lauren K. Bagian, Danielle C. Davis, Ryan C. Parker, Claudia F. Mosley, Joy Y. Balta (2024). Giving a voice to our silent teachers: Whole body donation from the donor perspective at one donation program in the United States. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.2410",
-      "source": "openalex"
-    },
-    {
-      "text": "Siti Nurma Hanim Hadie, Hosam Eldeen Elsadig Gasmalla, Majed Wadi, Mohd Asri Zainul Abidin, Muhamad Saiful Bahri Yusoff (2024). From generosity to gratitude: Exploring Islamic views on body donation, human dissection, and honoring the gift of life. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.2393",
-      "source": "openalex"
-    },
-    {
-      "text": "David Gareth Jones (2025). The rise of informed consent and retreat from dependence upon unclaimed bodies in anatomy: An overview and assessment. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.70171",
-      "source": "openalex"
-    },
-    {
-      "text": "David Field, A. Lennox (1996). Gender in medicine: the views of first and fifth year medical students. Medical Education.",
-      "doi": "10.1111/j.1365-2923.1996.tb00825.x",
-      "source": "openalex"
-    },
-    {
-      "text": "Johanna F Shapiro, Vincent Nguyen, Sarah Mourra, John R. Boker, Marianne Ross, Trung Minh Thai, et al. (2009). Relationship of creative projects in anatomy to medical student professionalism, test performance and stress: an exploratory study. BMC Medical Education.",
-      "doi": "10.1186/1472-6920-9-65",
-      "source": "openalex"
-    },
-    {
-      "text": "Miwa Horiuchi‐Hirose, Tomoko Fukuoka, Shinji Saito (2024). Learning Outcomes of Nursing Students’ Experience With Cadaveric Dissection: A Scoping Review. SAGE Open Nursing.",
-      "doi": "10.1177/23779608241274543",
-      "source": "openalex"
-    },
-    {
-      "text": "Ilaisaane Foli Fakapulia, Willie Solomona Time, Genevieve TuiSamoa, Latika Samalia, Erik Wibowo (2024). Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.2380",
-      "source": "openalex"
-    },
-    {
-      "text": "Solomon Tesfaye, Niguse Hamba, Wakjira Kebede, Mitiku Bajiro, Lemessa Debela, Tilahun Alemayehu Nigatu, et al. (2021). Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools. Pragmatic and Observational Research.",
-      "doi": "10.2147/por.s321646",
-      "source": "openalex"
-    },
-    {
-      "text": "Taylor B. Wyatt, Lauren K. Bagian, Joy Y. Balta (2023). Human body donors at academic institutions in the United States of America: An investigative study. Clinical Anatomy.",
-      "doi": "10.1002/ca.24060",
-      "source": "openalex"
-    },
-    {
-      "text": "Shaikh Mohd Saifuddeen (2023). An Islamic Perspective on the Usage of Bodies of the Deceased in the Teaching and Learning of Anatomy. TAFHIM: IKIM Journal of Islam and the Contemporary World.",
-      "doi": "10.56389/tafhim.vol16no1.3",
-      "source": "openalex"
-    },
-    {
-      "text": "Thomas Richard Gest, William E. Burkel, Gerald W. Cortright (2009). A need for logical and consistent anatomical nomenclature for cutaneous nerves of the limbs. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.90",
-      "source": "openalex"
-    },
-    {
-      "text": "Sabine Hildebrandt, Thomas H. Champney (2020). Ethical Considerations of Body Donation. Springer eBooks.",
-      "doi": "10.1007/978-3-030-43283-6_23",
-      "source": "openalex"
-    },
-    {
-      "text": "Moulay Driss Elamrani, Mohamed Mehdi El Fakiri, Mohamed Amine Benhima, M.K. Choulli (2015). L’éthique musulmane face à la dissection des cadavres humains pour l’enseignement et la recherche en anatomie. Éthique & Santé.",
-      "doi": "10.1016/j.etiqe.2015.04.003",
-      "source": "openalex"
-    },
-    {
-      "text": "Bryn Bhalerao, Catherine Francis Belling, Angelique N. Dueñas, Charys M. Martin, Andrew M. Deweyert (2025). Trauma‐informed bequeathed body donor meeting sessions: A guide for creating a supportive and humanistic anatomy laboratory. Anatomical Sciences Education.",
-      "doi": "10.1002/ase.70177",
-      "source": "openalex"
-    }
-  ],
   "citations": {
     "apa": "Asghar, M. S., Mubarak, M. H., & Nugraha, Z. S. (2026). Cadaveric bioethics and professionalism: A narrative review of ethical comportment, donor dignity, and professional identity formation among medical students during anatomical dissection. International Journal of Medical Science and Clinical Research, 8(3), 97–104. https://doi.org/10.66856/ijmscr.2026.8.3.8037",
     "vancouver": "Asghar MS, Mubarak MH, Nugraha ZS. Cadaveric bioethics and professionalism: A narrative review of ethical comportment, donor dignity, and professional identity formation among medical students during anatomical dissection. International Journal of Medical Science and Clinical Research. 2026;8(3):97-104. doi:10.66856/ijmscr.2026.8.3.8037",

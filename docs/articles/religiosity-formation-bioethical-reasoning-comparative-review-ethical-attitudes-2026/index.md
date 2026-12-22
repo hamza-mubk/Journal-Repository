@@ -5,7 +5,7 @@
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026
 - **Volume / issue / pages:** 8 / 3 / 105–110
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.66856/ijmscr.2026.8.3.8036
 - **ISSN:** 2664-7753, 2664-7761
 - **Publisher:** Royal Publications
@@ -27,28 +27,40 @@ Vancouver: Mubarak MH, Kharisma M. Religiosity and the formation of bioethical r
 
 ## References
 
-1. Brent Daniel Mittelstadt (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence. https://doi.org/10.1038/s42256-019-0114-4
-2. Lawrence Kohlberg, Richard H. Hersh (1977). Moral development: A review of the theory. Theory Into Practice. https://doi.org/10.1080/00405847709542675
-3. James R. Rest, Darcia F. Narvaez, Stephen J. Thoma, Muriel J. Bebeau (1999). DIT2: Devising and testing a revised instrument of moral judgment.. Journal of Educational Psychology. https://doi.org/10.1037/0022-0663.91.4.644
-4. Karen Page (2012). The four principles: Can they be measured and do they predict ethical decision making?. BMC Medical Ethics. https://doi.org/10.1186/1472-6939-13-10
-5. Asil Sadeq, Shaista Salman Guraya, Brian A Fahey, Eric Clarke, Abdelsalam Bensaaud, Frank Doyle, et al. (2025). Medical professionalism education: a systematic review of interventions, outcomes, and sustainability. Frontiers in Medicine. https://doi.org/10.3389/fmed.2025.1522411
-6. Darko Hren, Matko Marušić, Ana Marušić (2011). Regression of Moral Reasoning during Medical Education: Combined Design Study to Evaluate the Effect of Clinical Study Years. PLoS ONE. https://doi.org/10.1371/journal.pone.0017406
-7. Martin Zielina, Jaromír Škoda, Kateřina Ivanová, Daniel Dostál, Ľubica Juríčková, David Anthony Procházka, et al. (2024). Exploring moral competence regression: a narrative approach in medical ethics education for medical students. BMC Medical Ethics. https://doi.org/10.1186/s12910-024-01073-5
-8. Steven Roth, Hedy S. Wald (2025). US Medical Schools’ 2024 Commencements and Antisemitism: Addressing Unprofessional Behavior. Rambam Maimonides Medical Journal. https://doi.org/10.5041/rmmj.10537
-9. George-Dumitru Constantin, Bogdan Hoinoiu, Ioana Veja, Crisanta-Alina Mazilescu, Teodora Hoinoiu, Ruxandra Elena Luca, et al. (2025). Moral Distress in Ethical Dilemmas: A Comparative Study of Medical Students and Physicians. Healthcare. https://doi.org/10.3390/healthcare13192547
-10. Dharmendra Kumar Gupta, Arunima Chaudhuri (2025). Strengthening Ethics and Professionalism in Medical Education: A Systematic Review with Thematic Analysis of Educational Approaches. Archives of Medicine and Health Sciences. https://doi.org/10.4103/amhs.amhs_131_25
-11. Şahin Aksoy, Abdurrahman Elmai (2002). The core concepts of the 'four principles' of bioethics as found in Islamic tradition.. PubMed.
-12. Varja Gaić Đogaš, Ana Jerončić, Matko Marušić, Ana Marušić (2014). Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education. https://doi.org/10.1186/s12909-014-0277-y
-13. Ruth F. Chadwick, Duncan Wilson (2018). The Emergence and Development of Bioethics in the Uk. Medical Law Review. https://doi.org/10.1093/medlaw/fwy011
-14. Noor Alamgir, Muhammad Alamgir Khan, Syed Fawad Mashhadi, Syeda Alishba Zahra Naqvi (2025). Exploring medical professionalism in undergraduate medical students - A Cross sectional Study. Pakistan Journal of Medical Sciences. https://doi.org/10.12669/pjms.41.6.11736
-15. S.M.B.W. Vilagra, Marlon Mohamud Vilagra, Renata Rocha Barreto Giaxa, Alice de Queiroz Constantino Miguel, Lahis Werneck Vilagra, Mariana Salles Kehl, et al. (2024). Professional values at the beginning of medical school: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-024-05186-8
-16. Krzysztof Sobczak, Agata Zdun‐Ryżewska, Agata A. Rudnik (2021). Intensity, dynamics and deficiencies of empathy in medical and non-medical students. BMC Medical Education. https://doi.org/10.1186/s12909-021-02927-x
-17. Nina Reinhardt, Lina-Marie Trnka, Marc‐André Reinhard (2022). The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education. https://doi.org/10.1007/s11218-022-09742-2
-18. Sana Noor, Anusha Nauroz Ali, Azhar Ejaz, Aafia Malik, K Nadeem, Zain Fatima, et al. (2024). Professionalism and Ethics in Medical and Dental Education: A Survey of Student Perceptions and Experiences. Cureus. https://doi.org/10.7759/cureus.76113
-19. Melissa A. Huelsman, Joan F. Piroch, David M. Wasieleski (2006). Relation of Religiosity with Academic Dishonesty in a Sample of College Students. Psychological Reports. https://doi.org/10.2466/pr0.99.3.739-742
-20. Sagnika Chowdhury, K G Naveen, Robin T Vavachan (2024). Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study. Cureus. https://doi.org/10.7759/cureus.70392
-21. T.S. Gugapriya, Navin Kumar, Ilavenil Karunakaran (2024). Unmasking the Understanding of Academic Dishonesty Among Undergraduate Medical Students: "Is That Cheating?". Cureus. https://doi.org/10.7759/cureus.62609
-22. Rosó Duñó, Sira Díaz-Morán, Joan Carles Oliva, Adolf Tobeña, María Luisa Iglesias-Lepine (2014). Religiosidad y empatía en profesionales de un servicio de urgencias hospitalario. Emergencias.
-23. Jonathan E. Brockopp (2021). Islamic Ethics of Life: Abortion, War, and Euthanasia. University of South Carolina Press eBooks. https://doi.org/10.2307/j.ctv1fcf8kj
-24. Amalia Muhaimin, Maartje Hoogsteyns, Diyah Woro Dwi Lestari, Miko Ferine, Adi Utarini, Dick Ludolf Willems (2022). Dutch and Indonesian teachers on teaching medical ethics: what are the learning goals?. Medical Education Online. https://doi.org/10.1080/10872981.2022.2079158
-25. Princy Louis Palatty, Paul Simon, Dhanya Sacheendran, Mamatha Jayachandran, Nikku Mathew Geevarughese, Thomas George, et al. (2021). Original Research Paper_A Comparative Analysis of Opinion On Various Bioethical Issues Based on Religiosity: A Pilot Study with Medical Graduates. Global Bioethics Enquiry Journal. https://doi.org/10.38020/gbe.9.2.2021.97-107
+1. Beauchamp TL, Childress JF. Principles of biomedical ethics. Oxford University Press,2019:8th ed.
+2. Bennett LR. Assisted reproduction in Indonesia: Policy reform in an Islamic culture and developing nation. Reproductive BioMedicine & Society Online,2014:1(1):3–13. https://doi.org/10.1016/j.rbms.2015.04.002
+3. Bin Abdulrahman KA, Khalaf AM, Bin Abbas FB, Alanazi OT. Self-reported cheating among medical students: An alarming finding in a cross-sectional study from Saudi Arabia. Journal of Family Medicine and Primary Care,2018:7(1):194–199.
+4. Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University
+5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124. https://doi.org/10.71435/734649
+6. Sirjani M, Hosseini SA, Rezaei M. Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value. BMC Medical Education,2026:26(1) 88. https://doi.org/10.1371/journal.pone.0350651
+7. Tomić S, Petek D, Kolčić I. Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education,2015:15 40. https://doi.org/10.1186/s12909-014-0277-y
+8. Yasin RM, Nawawi MSAM, Bahri S. The positive role of religiosity in dealing with academic dishonesty. Journal of Accounting and Investment,2021:22(1):90– 105. https://doi.org/10.1080/23311975.2021.1875541
+9. Zaidi D, Padela AI, Ahmed R. Maqasid al-shari'ah and end-of-life decision-making in Islamic bioethics. Journal of Religion and Health,2024:63(2):891–907.
+10. Zielina M, Škoda J, Ivanová K, Dostál D, Juríčková L, Procházka DA, Straka B, Doležal A. Exploring moral competence regression: A narrative approach in medical ethics education for medical students. BMC Medical Ethics,2024:25(1) 73. https://doi.org/10.1186/s12910-024-01073-5
+11. Zulfa N, Rahman A, Wibowo S. Moral distress and religious conviction among Indonesian medical trainees: A mixed-methods study. Asian Bioethics Review,2026:18(1):33–52.
+12. Alamgir N, Khan MA, Mashhadi SF, Naqvi SAZ. Exploring medical professionalism in undergraduate medical students: A cross-sectional study. Pakistan Journal of Medical Sciences,2025:41(6):1601–1608. https://doi.org/10.12669/pjms.41.6.11736
+13. Anonymous Systematic Review Authors. Strengthening ethics and professionalism in medical education: A systematic review with thematic analysis of educational approaches. Archives of Medicine and Health Sciences,2025:13(2):210–219. https://doi.org/10.4103/amhs.amhs_131_25
+14. Roth S, Wald HS. US medical schools' 2024 commencements and antisemitism: Addressing unprofessional behavior. Rambam Maimonides Medical Journal,2025:16(1). https://doi.org/10.5041/RMMJ.10537
+15. Noor S, Ali AN, Ejaz A, Malik A, Nadeem K, Fatima Z, Shakoor A, Khalil A. Professionalism and ethics in medical and dental education: A survey of student perceptions and experiences. Cureus,2024:16(12). https://doi.org/10.7759/cureus.76113
+16. de Oliveira RA, Santos MC, Carvalho F. Professional values at the beginning of medical school: A quasiexperimental study. BMC Medical Education,2024:24(1) 210.
+17. Reinhardt N, Trnka L-M, Reinhard M-A. The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education,2022:26(1):45–66. https://doi.org/10.1007/s11218-022-09742-2
+18. Hlaváč M, Novotný P, Dvořák J. Religiosity and mental health: A contribution to understanding the heterogeneity of research findings. International Journal of Environmental Research and Public Health,2020:17(1):78. https://doi.org/10.3390/ijerph17020494
+19. Crone DL, Laham SM. Religiosity enhances emotion and deontological choice in moral dilemmas. Personality and Individual Differences,2015:73:199– 203. https://doi.org/10.1016/j.paid.2015.01.036
+20. Ozar DT. Religion and medical ethics. In Encyclopedia of applied ethics. Academic Press,2018:2nd ed.:782– 790.
+21. Chadwick R, Wilson D. The emergence and development of bioethics in the UK. Medical Law Review,2018:26(2):183–201. https://doi.org/10.1093/medlaw/fwy011
+22. IMANA Ethics Committee. Islamic bioethics: How to treat patients. Islamic Medical Association of North America,2023.
+23. Aksoy S, Elmali A. The core concepts of the four principles of bioethics as found in Islamic tradition. Medicine and Law,2002:21(2):211–224.
+24. Afrilsah R, Prasetyo D, Handayani L. Trends in religious ethics and morality research: A bibliometric analysis. Brazilian Journal of Education, Technology and Society,2023:16(2):165–180.
+25. Burks DJ. Beauchamp and Childress: The four principles [Lecture notes]. Wilmington College Department of Biology,2013.
+26. Mittelstadt B. Principles alone cannot guarantee ethical AI. Nature Machine Intelligence,2019:1(11):501–507. https://doi.org/10.1038/s42256-019-0114-4
+27. University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021.
+28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935. https://doi.org/10.1111/zygo.12021
+29. Azalan NN. Islamic bioethics in health technology assessment: Emerging applications. Malaysian Journal of Bioethics,2023:5(1):12–24.
+30. Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97.
+31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008. https://doi.org/10.2307/j.ctv1fcf8kj
+32. Mukti AG, Sutomo AH. Islam dan etika kedokteran di Indonesia [Islam and medical ethics in Indonesia].
+33. Gadjah Mada University Press,1993.
+34. World Medical Association. WMA declaration of Geneva. WMA General Assembly,2022.
+35. Kohlberg L, Hersh RH. Moral development: A review of the theory. Theory Into Practice,1977:16(2):53–59. https://doi.org/10.1080/00405847709542675
+36. Rest JR, Narvaez D, Thoma SJ, Bebeau MJ. DIT2: Devising and testing a revised instrument of moral judgment. Journal of Educational Psychology,1999:91(4):644–659. https://doi.org/10.1037/0022-0663.91.4.644
+37. Hren D, Marušić M, Marušić A. Regression of moral reasoning during medical education: Combined design study to evaluate the effect of clinical study years. https://doi.org/10.1371/journal.pone.0017406

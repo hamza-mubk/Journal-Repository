@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "ref1",
+    "type": "article-journal",
+    "title": "Traumatic spinal cord injury",
+    "author": [
+      {
+        "family": "Ahuja",
+        "given": "Christopher S."
+      },
+      {
+        "family": "Wilson",
+        "given": "Jefferson R."
+      },
+      {
+        "family": "Nori",
+        "given": "Satoshi"
+      },
+      {
+        "family": "Kotter",
+        "given": "Mark R. N."
+      },
+      {
+        "family": "Druschel",
+        "given": "Claudia"
+      },
+      {
+        "family": "Curt",
+        "given": "Armin"
+      },
+      {
+        "family": "Fehlings",
+        "given": "Michael G."
+      }
+    ],
+    "container-title": "Nature Reviews Disease Primers",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "1",
+    "DOI": "10.1038/nrdp.2017.18",
+    "URL": "https://doi.org/10.1038/nrdp.2017.18",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Christopher S. Ahuja, Jefferson R. Wilson, Satoshi Nori, Mark R. N. Kotter, Claudia Druschel, Armin E. P. Curt, et al. (2017). Traumatic spinal cord injury. Nature Reviews Disease Primers."
+  },
+  {
+    "id": "ref2",
+    "type": "article-journal",
+    "title": "Traumatic Spinal Cord Injury: An Overview of Pathophysiology, Models and Acute Injury Mechanisms",
+    "author": [
+      {
+        "family": "Alizadeh",
+        "given": "Arsalan"
+      },
+      {
+        "family": "Dyck",
+        "given": "Scott Matthew"
+      },
+      {
+        "family": "Karimi-Abdolrezaee",
+        "given": "Soheila"
+      }
+    ],
+    "container-title": "Frontiers in Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "DOI": "10.3389/fneur.2019.00282",
+    "URL": "https://doi.org/10.3389/fneur.2019.00282",
+    "publisher": "Frontiers Media SA",
+    "note": "Arsalan Alizadeh, Scott M. Dyck, Soheila Karimi‐Abdolrezaee (2019). Traumatic Spinal Cord Injury: An Overview of Pathophysiology, Models and Acute Injury Mechanisms. Frontiers in Neurology."
+  },
+  {
+    "id": "ref3",
+    "type": "article-journal",
+    "title": "Spinal cord injury: molecular mechanisms and therapeutic interventions",
+    "author": [
+      {
+        "family": "Hu",
+        "given": "Xiao"
+      },
+      {
+        "family": "Xu",
+        "given": "Wei"
+      },
+      {
+        "family": "Ren",
+        "given": "Yilong"
+      },
+      {
+        "family": "Wang",
+        "given": "Zhaojie"
+      },
+      {
+        "family": "He",
+        "given": "Xiaolie"
+      },
+      {
+        "family": "Huang",
+        "given": "Runzhi"
+      },
+      {
+        "family": "Ma",
+        "given": "Bei"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jingwei"
+      },
+      {
+        "family": "Zhu",
+        "given": "Rongrong"
+      },
+      {
+        "family": "Cheng",
+        "given": "Liming"
+      }
+    ],
+    "container-title": "Signal Transduction and Targeted Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "1",
+    "DOI": "10.1038/s41392-023-01477-6",
+    "URL": "https://doi.org/10.1038/s41392-023-01477-6",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Xiao Hu, Wei Xu, Yilong Ren, Zhaojie Wang, Xiaolie He, Runzhi Huang, et al. (2023). Spinal cord injury: molecular mechanisms and therapeutic interventions. Signal Transduction and Targeted Therapy."
+  },
+  {
+    "id": "ref4",
+    "type": "article-journal",
+    "title": "Induced pluripotent stem cells (iPSCs): molecular mechanisms of induction and applications",
+    "author": [
+      {
+        "family": "Cerneckis",
+        "given": "Jonas"
+      },
+      {
+        "family": "Cai",
+        "given": "Hongxia"
+      },
+      {
+        "family": "Shi",
+        "given": "Yanhong"
+      }
+    ],
+    "container-title": "Signal Transduction and Targeted Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "DOI": "10.1038/s41392-024-01809-0",
+    "URL": "https://doi.org/10.1038/s41392-024-01809-0",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Jonas Cerneckis, Hongxia Cai, Yanhong Shi (2024). Induced pluripotent stem cells (iPSCs): molecular mechanisms of induction and applications. Signal Transduction and Targeted Therapy."
+  },
+  {
+    "id": "ref5",
+    "type": "article-journal",
+    "title": "Grafted human-induced pluripotent stem-cell–derived neurospheres promote motor functional recovery after spinal cord injury in mice",
+    "author": [
+      {
+        "family": "Nori",
+        "given": "Satoshi"
+      },
+      {
+        "family": "Okada",
+        "given": "Yohei"
+      },
+      {
+        "family": "Yasuda",
+        "given": "Akimasa"
+      },
+      {
+        "family": "Tsuji",
+        "given": "Osahiko"
+      },
+      {
+        "family": "Takahashi",
+        "given": "Yuichiro"
+      },
+      {
+        "family": "Kobayashi",
+        "given": "Yoshiomi"
+      },
+      {
+        "family": "Fujiyoshi",
+        "given": "Kanehiro"
+      },
+      {
+        "family": "Koike",
+        "given": "Masato"
+      },
+      {
+        "family": "Uchiyama",
+        "given": "Yasuo"
+      },
+      {
+        "family": "Ikeda",
+        "given": "Eiji"
+      },
+      {
+        "family": "Toyama",
+        "given": "Yoshiaki"
+      },
+      {
+        "family": "Yamanaka",
+        "given": "Shinya"
+      },
+      {
+        "family": "Nakamura",
+        "given": "Masaya"
+      },
+      {
+        "family": "Okano",
+        "given": "Hideyuki"
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "108",
+    "issue": "40",
+    "page": "16825-16830",
+    "DOI": "10.1073/pnas.1108077108",
+    "URL": "https://doi.org/10.1073/pnas.1108077108",
+    "publisher": "National Academy of Sciences",
+    "note": "Satoshi Nori, Yohei Okada, Akimasa Yasuda, Osahiko Tsuji, Yuichiro Takahashi, Yoshiomi Kobayashi, et al. (2011). Grafted human-induced pluripotent stem-cell–derived neurospheres promote motor functional recovery after spinal cord injury in mice. Proceedings of the National Academy of Sciences."
+  },
+  {
+    "id": "ref6",
+    "type": "article-journal",
+    "title": "Proliferation control in neural stem and progenitor cells",
+    "author": [
+      {
+        "family": "Homem",
+        "given": "Catarina C. F."
+      },
+      {
+        "family": "Repic",
+        "given": "Marko"
+      },
+      {
+        "family": "Knoblich",
+        "given": "Jürgen A."
+      }
+    ],
+    "container-title": "Nature Reviews Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "11",
+    "page": "647-659",
+    "DOI": "10.1038/nrn4021",
+    "URL": "https://doi.org/10.1038/nrn4021",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Catarina C. F. Homem, Marko Repic, Juergen A. Knoblich (2015). Proliferation control in neural stem and progenitor cells. Nature reviews. Neuroscience."
+  },
+  {
+    "id": "ref7",
+    "type": "article-journal",
+    "title": "Spinal cord injury: pathophysiology, treatment strategies, associated challenges, and future implications",
+    "author": [
+      {
+        "family": "Venkatesh",
+        "given": "Katari"
+      },
+      {
+        "family": "Ghosh",
+        "given": "Shounak K."
+      },
+      {
+        "family": "Mullick",
+        "given": "Madhubanti"
+      },
+      {
+        "family": "Manivasagam",
+        "given": "Geetha"
+      },
+      {
+        "family": "Sen",
+        "given": "Dwaipayan"
+      }
+    ],
+    "container-title": "Cell and Tissue Research",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "377",
+    "issue": "2",
+    "page": "125-151",
+    "DOI": "10.1007/s00441-019-03039-1",
+    "URL": "https://doi.org/10.1007/s00441-019-03039-1",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Venkatesh Katari, Shounak K. Ghosh, Madhubanti Mullick, Geetha Manivasagam, Dwaipayan Sen (2019). Spinal cord injury: pathophysiology, treatment strategies, associated challenges, and future implications. Cell and Tissue Research."
+  },
+  {
+    "id": "ref8",
+    "type": "article-journal",
+    "title": "A mosaic world: puzzles revealed by adult neural stem cell heterogeneity",
+    "author": [
+      {
+        "family": "Chaker",
+        "given": "Zayna"
+      },
+      {
+        "family": "Codega",
+        "given": "Paolo"
+      },
+      {
+        "family": "Doetsch",
+        "given": "Fiona"
+      }
+    ],
+    "container-title": "WIREs Developmental Biology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "6",
+    "page": "640-658",
+    "DOI": "10.1002/wdev.248",
+    "URL": "https://doi.org/10.1002/wdev.248",
+    "publisher": "Wiley",
+    "note": "Zayna Chaker, Paolo Codega, Fiona K. Doetsch (2016). A mosaic world: puzzles revealed by adult neural stem cell heterogeneity. Wiley Interdisciplinary Reviews Developmental Biology."
+  },
+  {
+    "id": "ref9",
+    "type": "article-journal",
+    "title": "Neuroregeneration and plasticity: a review of the physiological mechanisms for achieving functional recovery postinjury",
+    "author": [
+      {
+        "family": "Nagappan",
+        "given": "Palaniappan Ganesh"
+      },
+      {
+        "family": "Chen",
+        "given": "Hong"
+      },
+      {
+        "family": "Wang",
+        "given": "De-Yun"
+      }
+    ],
+    "container-title": "Military Medical Research",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "1",
+    "DOI": "10.1186/s40779-020-00259-3",
+    "URL": "https://doi.org/10.1186/s40779-020-00259-3",
+    "publisher": "Elsevier BV",
+    "note": "Palaniappan Ganesh Nagappan, Hong Chen, De Yun Wang (2020). Neuroregeneration and plasticity: a review of the physiological mechanisms for achieving functional recovery postinjury. Military Medical Research."
+  },
+  {
+    "id": "ref10",
+    "type": "article-journal",
+    "title": "Generation and post-injury integration of human spinal cord neural stem cells",
+    "author": [
+      {
+        "family": "Kumamaru",
+        "given": "Hiromi"
+      },
+      {
+        "family": "Kadoya",
+        "given": "Ken"
+      },
+      {
+        "family": "Adler",
+        "given": "Andrew F."
+      },
+      {
+        "family": "Takashima",
+        "given": "Yoshio"
+      },
+      {
+        "family": "Graham",
+        "given": "Lori"
+      },
+      {
+        "family": "Coppola",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Tuszynski",
+        "given": "Mark H."
+      }
+    ],
+    "container-title": "Nature Methods",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "9",
+    "page": "723-731",
+    "DOI": "10.1038/s41592-018-0074-3",
+    "URL": "https://doi.org/10.1038/s41592-018-0074-3",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Hiromi Kumamaru, Ken Kadoya, Andrew F. Adler, Yoshio Takashima, Lori Graham, Giovanni Coppola, et al. (2018). Generation and post-injury integration of human spinal cord neural stem cells. Nature Methods."
+  },
+  {
+    "id": "ref11",
+    "type": "article-journal",
+    "title": "Time-dependent changes in the microenvironment of injured spinal cord affects the therapeutic potential of neural stem cell transplantation for spinal cord injury",
+    "author": [
+      {
+        "family": "Nishimura",
+        "given": "Soraya"
+      },
+      {
+        "family": "Yasuda",
+        "given": "Akimasa"
+      },
+      {
+        "family": "Iwai",
+        "given": "Hiroki"
+      },
+      {
+        "family": "Takano",
+        "given": "Morito"
+      },
+      {
+        "family": "Kobayashi",
+        "given": "Yoshiomi"
+      },
+      {
+        "family": "Nori",
+        "given": "Satoshi"
+      },
+      {
+        "family": "Tsuji",
+        "given": "Osahiko"
+      },
+      {
+        "family": "Fujiyoshi",
+        "given": "Kanehiro"
+      },
+      {
+        "family": "Ebise",
+        "given": "Hayao"
+      },
+      {
+        "family": "Toyama",
+        "given": "Yoshiaki"
+      },
+      {
+        "family": "Okano",
+        "given": "Hideyuki"
+      },
+      {
+        "family": "Nakamura",
+        "given": "Masaya"
+      }
+    ],
+    "container-title": "Molecular Brain",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "1",
+    "DOI": "10.1186/1756-6606-6-3",
+    "URL": "https://doi.org/10.1186/1756-6606-6-3",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Soraya Nishimura, Akimasa Yasuda, Hiroki Iwai, Morito Takano, Yoshiomi Kobayashi, Satoshi Nori, et al. (2013). Time-dependent changes in the microenvironment of injured spinal cord affects the therapeutic potential of neural stem cell transplantation for spinal cord injury. Molecular Brain."
+  },
+  {
+    "id": "ref12",
+    "type": "article-journal",
+    "title": "Minocycline targets multiple secondary injury mechanisms in traumatic spinal cord injury",
+    "author": [
+      {
+        "family": "Zhong",
+        "given": "Yinghui"
+      },
+      {
+        "family": "Shultz",
+        "given": "RobertB"
+      }
+    ],
+    "container-title": "Neural Regeneration Research",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "5",
+    "page": "702",
+    "DOI": "10.4103/1673-5374.206633",
+    "URL": "https://doi.org/10.4103/1673-5374.206633",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "note": "Yinghui Zhong, Robert B. Shultz (2017). Minocycline targets multiple secondary injury mechanisms in traumatic spinal cord injury. Neural Regeneration Research."
+  },
+  {
+    "id": "ref13",
+    "type": "article-journal",
+    "title": "Systemic Complications of Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Sweis",
+        "given": "Rochelle"
+      },
+      {
+        "family": "Biller",
+        "given": "José"
+      }
+    ],
+    "container-title": "Current Neurology and Neuroscience Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "1",
+    "DOI": "10.1007/s11910-017-0715-4",
+    "URL": "https://doi.org/10.1007/s11910-017-0715-4",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Rochelle T. Sweis, José Biller (2017). Systemic Complications of Spinal Cord Injury. Current Neurology and Neuroscience Reports."
+  },
+  {
+    "id": "ref14",
+    "type": "article-journal",
+    "title": "Pathophysiology of Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Hachem",
+        "given": "Laureen D."
+      },
+      {
+        "family": "Fehlings",
+        "given": "Michael G."
+      }
+    ],
+    "container-title": "Neurosurgery Clinics of North America",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "32",
+    "issue": "3",
+    "page": "305-313",
+    "DOI": "10.1016/j.nec.2021.03.002",
+    "URL": "https://doi.org/10.1016/j.nec.2021.03.002",
+    "publisher": "Elsevier BV",
+    "note": "Laureen D. Hachem, Michael George Fehlings (2021). Pathophysiology of Spinal Cord Injury. Neurosurgery Clinics of North America."
+  },
+  {
+    "id": "ref15",
+    "type": "article-journal",
+    "title": "Interaction of Neural Stem Cells (NSCs) and Mesenchymal Stem Cells (MSCs) as a Promising Approach in Brain Study and Nerve Regeneration",
+    "author": [
+      {
+        "family": "Kaminska",
+        "given": "Agnieszka"
+      },
+      {
+        "family": "Radoszkiewicz",
+        "given": "Klaudia"
+      },
+      {
+        "family": "Rybkowska",
+        "given": "Paulina"
+      },
+      {
+        "family": "Wedzinska",
+        "given": "Aleksandra"
+      },
+      {
+        "family": "Sarnowska",
+        "given": "Anna"
+      }
+    ],
+    "container-title": "Cells",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "9",
+    "page": "1464",
+    "DOI": "10.3390/cells11091464",
+    "URL": "https://doi.org/10.3390/cells11091464",
+    "publisher": "MDPI AG",
+    "note": "Agnieszka Kamińska, Klaudia Radoszkiewicz, Paulina Rybkowska, Aleksandra Wędzińska, Anna Sarnowska (2022). Interaction of Neural Stem Cells (NSCs) and Mesenchymal Stem Cells (MSCs) as a Promising Approach in Brain Study and Nerve Regeneration. Cells."
+  },
+  {
+    "id": "ref16",
+    "type": "article-journal",
+    "title": "Restoring After Central Nervous System Injuries: Neural Mechanisms and Translational Applications of Motor Recovery",
+    "author": [
+      {
+        "family": "Gao",
+        "given": "Zhengrun"
+      },
+      {
+        "family": "Pang",
+        "given": "Zhen"
+      },
+      {
+        "family": "Chen",
+        "given": "Yiming"
+      },
+      {
+        "family": "Lei",
+        "given": "Gaowei"
+      },
+      {
+        "family": "Zhu",
+        "given": "Shuai"
+      },
+      {
+        "family": "Li",
+        "given": "Guotao"
+      },
+      {
+        "family": "Shen",
+        "given": "Yundong"
+      },
+      {
+        "family": "Xu",
+        "given": "Wendong"
+      }
+    ],
+    "container-title": "Neuroscience Bulletin",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "38",
+    "issue": "12",
+    "page": "1569-1587",
+    "DOI": "10.1007/s12264-022-00959-x",
+    "URL": "https://doi.org/10.1007/s12264-022-00959-x",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Zhengrun Gao, Zhen Pang, Yi‐Ming Chen, Gaowei Lei, Shuai Zhu, Guotao Li, et al. (2022). Restoring After Central Nervous System Injuries: Neural Mechanisms and Translational Applications of Motor Recovery. Neuroscience Bulletin."
+  },
+  {
+    "id": "ref17",
+    "type": "article-journal",
+    "title": "Beneficial Effect of Human Induced Pluripotent Stem Cell-Derived Neural Precursors in Spinal Cord Injury Repair",
+    "author": [
+      {
+        "family": "Romanyuk",
+        "given": "Nataliya"
+      },
+      {
+        "family": "Amemori",
+        "given": "Takashi"
+      },
+      {
+        "family": "Turnovcova",
+        "given": "Karolina"
+      },
+      {
+        "family": "Prochazka",
+        "given": "Pavel"
+      },
+      {
+        "family": "Onteniente",
+        "given": "Brigitte"
+      },
+      {
+        "family": "Sykova",
+        "given": "Eva"
+      },
+      {
+        "family": "Jendelova",
+        "given": "Pavla"
+      }
+    ],
+    "container-title": "Cell Transplantation",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "9",
+    "page": "1781-1797",
+    "DOI": "10.3727/096368914x684042",
+    "URL": "https://doi.org/10.3727/096368914x684042",
+    "publisher": "SAGE Publications",
+    "note": "Nataliya Romanyuk, Takashi Amemori, Karolína Turnovcová, Pavel Procházka, B. Onteniente, Eva Syková, et al. (2015). Beneficial Effect of Human Induced Pluripotent Stem Cell-Derived Neural Precursors in Spinal Cord Injury Repair. Cell Transplantation."
+  },
+  {
+    "id": "ref18",
+    "type": "article-journal",
+    "title": "Caudalized human iPSC-derived neural progenitor cells produce neurons and glia but fail to restore function in an early chronic spinal cord injury model",
+    "author": [
+      {
+        "family": "Nutt",
+        "given": "Samuel E."
+      },
+      {
+        "family": "Chang",
+        "given": "Eun-Ah"
+      },
+      {
+        "family": "Suhr",
+        "given": "Steven T."
+      },
+      {
+        "family": "Schlosser",
+        "given": "Laura O."
+      },
+      {
+        "family": "Mondello",
+        "given": "Sarah E."
+      },
+      {
+        "family": "Moritz",
+        "given": "Chet T."
+      },
+      {
+        "family": "Cibelli",
+        "given": "Jose B."
+      },
+      {
+        "family": "Horner",
+        "given": "Philip J."
+      }
+    ],
+    "container-title": "Experimental Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "248",
+    "page": "491-503",
+    "DOI": "10.1016/j.expneurol.2013.07.010",
+    "URL": "https://doi.org/10.1016/j.expneurol.2013.07.010",
+    "publisher": "Elsevier BV",
+    "note": "Samuel E. Nutt, Eun-Ah Chang, Steven T. Suhr, Laura O. Schlosser, Sarah E. Mondello, Chet T. Moritz, et al. (2013). Caudalized human iPSC-derived neural progenitor cells produce neurons and glia but fail to restore function in an early chronic spinal cord injury model. Experimental Neurology."
+  },
+  {
+    "id": "ref19",
+    "type": "article-journal",
+    "title": "Stem Cell Therapy and Curcumin Synergistically Enhance Recovery from Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Ormond",
+        "given": "D. Ryan"
+      },
+      {
+        "family": "Shannon",
+        "given": "Craig"
+      },
+      {
+        "family": "Oppenheim",
+        "given": "Julius"
+      },
+      {
+        "family": "Zeman",
+        "given": "Richard"
+      },
+      {
+        "family": "Das",
+        "given": "Kaushik"
+      },
+      {
+        "family": "Murali",
+        "given": "Raj"
+      },
+      {
+        "family": "Jhanwar-Uniyal",
+        "given": "Meena"
+      }
+    ],
+    "container-title": "PLoS ONE",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "2",
+    "page": "e88916",
+    "DOI": "10.1371/journal.pone.0088916",
+    "URL": "https://doi.org/10.1371/journal.pone.0088916",
+    "publisher": "Public Library of Science (PLoS)",
+    "note": "David Ryan Ormond, Craig M. Shannon, Julius Jacob Oppenheim, Richard J. Zeman, Kaushik Das, Raj Murali, et al. (2014). Stem Cell Therapy and Curcumin Synergistically Enhance Recovery from Spinal Cord Injury. PLoS ONE."
+  },
+  {
+    "id": "ref20",
+    "type": "article-journal",
+    "title": "Safety of Human Neural Stem Cell Transplantation in Chronic Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Piltti",
+        "given": "Katja M."
+      },
+      {
+        "family": "Salazar",
+        "given": "Desiree L."
+      },
+      {
+        "family": "Uchida",
+        "given": "Nobuko"
+      },
+      {
+        "family": "Cummings",
+        "given": "Brian J."
+      },
+      {
+        "family": "Anderson",
+        "given": "Aileen J."
+      }
+    ],
+    "container-title": "Stem Cells Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "12",
+    "page": "961-974",
+    "DOI": "10.5966/sctm.2013-0064",
+    "URL": "https://doi.org/10.5966/sctm.2013-0064",
+    "publisher": "Oxford University Press (OUP)",
+    "note": "Katja M. Piltti, Desirée L. Salazar, Nobuko Uchida, Brian J Cummings, Aileen J. Anderson (2013). Safety of Human Neural Stem Cell Transplantation in Chronic Spinal Cord Injury. Stem Cells Translational Medicine."
+  },
+  {
+    "id": "ref21",
+    "type": "article-journal",
+    "title": "Neural Stem Cells (NSCs) and Proteomics",
+    "author": [
+      {
+        "family": "Shoemaker",
+        "given": "Lorelei D."
+      },
+      {
+        "family": "Kornblum",
+        "given": "Harley I."
+      }
+    ],
+    "container-title": "Molecular &amp; Cellular Proteomics",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "2",
+    "page": "344-354",
+    "DOI": "10.1074/mcp.o115.052704",
+    "URL": "https://doi.org/10.1074/mcp.o115.052704",
+    "publisher": "Elsevier BV",
+    "note": "Lorelei D. Shoemaker, Harley I. Kornblum (2015). Neural Stem Cells (NSCs) and Proteomics. Molecular & Cellular Proteomics."
+  },
+  {
+    "id": "ref22",
+    "type": "article-journal",
+    "title": "Employing Endogenous NSCs to Promote Recovery of Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Sumei"
+      },
+      {
+        "family": "Chen",
+        "given": "Zhiguo"
+      }
+    ],
+    "container-title": "Stem Cells International",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "2019",
+    "page": "1-10",
+    "DOI": "10.1155/2019/1958631",
+    "URL": "https://doi.org/10.1155/2019/1958631",
+    "publisher": "Wiley",
+    "note": "Sumei Liu, Zhiguo Chen (2019). Employing Endogenous NSCs to Promote Recovery of Spinal Cord Injury. Stem Cells International."
+  },
+  {
+    "id": "ref23",
+    "type": "article-journal",
+    "title": "The role of neurogenesis during development and in the adult brain",
+    "author": [
+      {
+        "family": "Jin",
+        "given": "Xing"
+      }
+    ],
+    "container-title": "European Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "44",
+    "issue": "6",
+    "page": "2291-2299",
+    "DOI": "10.1111/ejn.13251",
+    "URL": "https://doi.org/10.1111/ejn.13251",
+    "publisher": "Wiley",
+    "note": "Xing Jin (2016). The role of neurogenesis during development and in the adult brain. European Journal of Neuroscience."
+  },
+  {
+    "id": "ref24",
+    "type": "article-journal",
+    "title": "Neural stem cell therapy in conjunction with curcumin loaded in niosomal nanoparticles enhanced recovery from traumatic brain injury",
+    "author": [
+      {
+        "family": "Narouiepour",
+        "given": "Abdolreza"
+      },
+      {
+        "family": "Ebrahimzadeh-bideskan",
+        "given": "Alireza"
+      },
+      {
+        "family": "Rajabzadeh",
+        "given": "Ghadir"
+      },
+      {
+        "family": "Gorji",
+        "given": "Ali"
+      },
+      {
+        "family": "Negah",
+        "given": "Sajad Sahab"
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "DOI": "10.1038/s41598-022-07367-1",
+    "URL": "https://doi.org/10.1038/s41598-022-07367-1",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Abdolreza Narouiepour, Alireza Ebrahimzadeh‐Bideskan, Ghadir Rajabzadeh, Ali Gorji, Sajad Sahab Negah (2022). Neural stem cell therapy in conjunction with curcumin loaded in niosomal nanoparticles enhanced recovery from traumatic brain injury. Scientific Reports."
+  },
+  {
+    "id": "ref25",
+    "type": "article-journal",
+    "title": "Safety of Epicenter Versus Intact Parenchyma as a Transplantation Site for Human Neural Stem Cells for Spinal Cord Injury Therapy",
+    "author": [
+      {
+        "family": "Piltti",
+        "given": "Katja M."
+      },
+      {
+        "family": "Salazar",
+        "given": "Desirée L."
+      },
+      {
+        "family": "Uchida",
+        "given": "Nobuko"
+      },
+      {
+        "family": "Cummings",
+        "given": "Brian J."
+      },
+      {
+        "family": "Anderson",
+        "given": "Aileen J."
+      }
+    ],
+    "container-title": "STEM CELLS Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "3",
+    "page": "204-216",
+    "DOI": "10.5966/sctm.2012-0110",
+    "URL": "https://doi.org/10.5966/sctm.2012-0110",
+    "publisher": "Oxford University Press (OUP)",
+    "note": "Katja M. Piltti, Desirée L. Salazar, Nobuko Uchida, Brian J Cummings, Aileen J. Anderson (2013). Safety of Epicenter Versus Intact Parenchyma as a Transplantation Site for Human Neural Stem Cells for Spinal Cord Injury Therapy. Stem Cells Translational Medicine."
+  },
+  {
+    "id": "ref26",
+    "type": "article-journal",
+    "title": "Transplanted Human Induced Pluripotent Stem Cell-Derived Neural Progenitor Cells Do Not Promote Functional Recovery of Pharmacologically Immunosuppressed Mice with Contusion Spinal Cord Injury",
+    "author": [
+      {
+        "family": "Pomeshchik",
+        "given": "Yuriy"
+      },
+      {
+        "family": "Puttonen",
+        "given": "Katja A."
+      },
+      {
+        "family": "Kidin",
+        "given": "Iurii"
+      },
+      {
+        "family": "Ruponen",
+        "given": "Marika"
+      },
+      {
+        "family": "Lehtonen",
+        "given": "Sarka"
+      },
+      {
+        "family": "Malm",
+        "given": "Tarja"
+      },
+      {
+        "family": "Åkesson",
+        "given": "Elisabet"
+      },
+      {
+        "family": "Hovatta",
+        "given": "Outi"
+      },
+      {
+        "family": "Koistinaho",
+        "given": "Jari"
+      }
+    ],
+    "container-title": "Cell Transplantation",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "9",
+    "page": "1799-1812",
+    "DOI": "10.3727/096368914x684079",
+    "URL": "https://doi.org/10.3727/096368914x684079",
+    "publisher": "SAGE Publications",
+    "note": "Yuriy Pomeshchik, Katja A. Puttonen, Iurii Kidin, Marika Ruponen, Šárka Lehtonen, Tarja Malm, et al. (2015). Transplanted Human Induced Pluripotent Stem Cell-Derived Neural Progenitor Cells Do Not Promote Functional Recovery of Pharmacologically Immunosuppressed Mice with Contusion Spinal Cord Injury. Cell Transplantation."
+  },
+  {
+    "id": "ref27",
+    "type": "article-journal",
+    "title": "Adult neurogenesis and the molecular signalling pathways in brain: the role of stem cells in adult hippocampal neurogenesis",
+    "author": [
+      {
+        "family": "Bagheri-Mohammadi",
+        "given": "Saeid"
+      }
+    ],
+    "container-title": "International Journal of Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "132",
+    "issue": "12",
+    "page": "1165-1177",
+    "DOI": "10.1080/00207454.2020.1865953",
+    "URL": "https://doi.org/10.1080/00207454.2020.1865953",
+    "publisher": "Informa UK Limited",
+    "note": "Saeid Bagheri‐Mohammadi (2021). Adult neurogenesis and the molecular signalling pathways in brain: the role of stem cells in adult hippocampal neurogenesis. International Journal of Neuroscience."
+  },
+  {
+    "id": "ref28",
+    "type": "article-journal",
+    "title": "Enteric neural stem cell therapies for enteric neuropathies",
+    "author": [
+      {
+        "family": "McCann",
+        "given": "C. J."
+      },
+      {
+        "family": "Thapar",
+        "given": "N."
+      }
+    ],
+    "container-title": "Neurogastroenterology &amp; Motility",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "30",
+    "issue": "10",
+    "DOI": "10.1111/nmo.13369",
+    "URL": "https://doi.org/10.1111/nmo.13369",
+    "publisher": "Wiley",
+    "note": "Conor J. McCann, Nikhil Thapar (2018). Enteric neural stem cell therapies for enteric neuropathies. Neurogastroenterology & Motility."
+  }
+]

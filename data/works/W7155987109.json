@@ -321,46 +321,935 @@
   "references": [
     {
       "doi": "10.1200/jco.20.01035",
+      "metadata": {
+        "authors": [
+          "Wassim Abida",
+          "Akash Patnaik",
+          "David Campbell",
+          "Jeremy Shapiro",
+          "Alan H. Bryce",
+          "Ray McDermott",
+          "Brieuc Sautois",
+          "Nicholas J. Vogelzang",
+          "Richard M. Bambury",
+          "Eric Voog",
+          "Jingsong Zhang",
+          "Josep M. Piulats",
+          "Charles J. Ryan",
+          "Axel S. Merseburger",
+          "Gedske Daugaard",
+          "Axel Heidenreich",
+          "Karim Fizazi",
+          "Celestia S. Higano",
+          "Laurence E. Krieger",
+          "Cora N. Sternberg",
+          "Simon P. Watkins",
+          "Darrin Despain",
+          "Andrew D. Simmons",
+          "Andrea Loehr",
+          "Melanie Dowson",
+          "Tony Golsorkhi",
+          "Simon Chowdhury",
+          "on behalf of the TRITON2 investigators"
+        ],
+        "authors_structured": [
+          {
+            "family": "Abida",
+            "given": "Wassim"
+          },
+          {
+            "family": "Patnaik",
+            "given": "Akash"
+          },
+          {
+            "family": "Campbell",
+            "given": "David"
+          },
+          {
+            "family": "Shapiro",
+            "given": "Jeremy"
+          },
+          {
+            "family": "Bryce",
+            "given": "Alan H."
+          },
+          {
+            "family": "McDermott",
+            "given": "Ray"
+          },
+          {
+            "family": "Sautois",
+            "given": "Brieuc"
+          },
+          {
+            "family": "Vogelzang",
+            "given": "Nicholas J."
+          },
+          {
+            "family": "Bambury",
+            "given": "Richard M."
+          },
+          {
+            "family": "Voog",
+            "given": "Eric"
+          },
+          {
+            "family": "Zhang",
+            "given": "Jingsong"
+          },
+          {
+            "family": "Piulats",
+            "given": "Josep M."
+          },
+          {
+            "family": "Ryan",
+            "given": "Charles J."
+          },
+          {
+            "family": "Merseburger",
+            "given": "Axel S."
+          },
+          {
+            "family": "Daugaard",
+            "given": "Gedske"
+          },
+          {
+            "family": "Heidenreich",
+            "given": "Axel"
+          },
+          {
+            "family": "Fizazi",
+            "given": "Karim"
+          },
+          {
+            "family": "Higano",
+            "given": "Celestia S."
+          },
+          {
+            "family": "Krieger",
+            "given": "Laurence E."
+          },
+          {
+            "family": "Sternberg",
+            "given": "Cora N."
+          },
+          {
+            "family": "Watkins",
+            "given": "Simon P."
+          },
+          {
+            "family": "Despain",
+            "given": "Darrin"
+          },
+          {
+            "family": "Simmons",
+            "given": "Andrew D."
+          },
+          {
+            "family": "Loehr",
+            "given": "Andrea"
+          },
+          {
+            "family": "Dowson",
+            "given": "Melanie"
+          },
+          {
+            "family": "Golsorkhi",
+            "given": "Tony"
+          },
+          {
+            "family": "Chowdhury",
+            "given": "Simon"
+          },
+          {
+            "family": "on behalf of the TRITON2 investigators",
+            "given": null
+          }
+        ],
+        "doi": "10.1200/jco.20.01035",
+        "issue": "32",
+        "journal": "Journal of Clinical Oncology",
+        "pages": "3763-3772",
+        "publisher": "American Society of Clinical Oncology (ASCO)",
+        "title": "Rucaparib in Men With Metastatic Castration-Resistant Prostate Cancer Harboring a\n                    <i>BRCA1</i>\n                    or\n                    <i>BRCA2</i>\n                    Gene Alteration",
+        "type": "journal-article",
+        "volume": "38",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Abida, W., Patnaik, A., Campbell, D., Shapiro, J., Bryce, A. H., McDermott, R., Sautois, B., Vogelzang, N. J., Bambury, R. M., Voog, E., Zhang, J., Piulats, J. M., Ryan, C. J., Merseburger, A. S., Daugaard, G., Heidenreich, A., Fizazi, K., Higano, C. S., Krieger, L. E., … Chowdhury, S. (2020). Rucaparib in Men With Metastatic CastrationResistant Prostate Cancer Harboring a BRCA1 or BRCA2 Gene Alteration. Journal of Clinical Oncology, 38(32), 3763–3772. https://doi.org/10.1200/JCO.20.01035"
     },
     {
       "doi": "10.3343/alm.2020.40.2.131",
+      "metadata": {
+        "authors": [
+          "Christian Albert",
+          "Michael Haase",
+          "Annemarie Albert",
+          "Siegfried Kropf",
+          "Rinaldo Bellomo",
+          "Sabine Westphal",
+          "Mark Westerman",
+          "Rüdiger Christian Braun-Dullaeus",
+          "Anja Haase-Fielitz"
+        ],
+        "authors_structured": [
+          {
+            "family": "Albert",
+            "given": "Christian"
+          },
+          {
+            "family": "Haase",
+            "given": "Michael"
+          },
+          {
+            "family": "Albert",
+            "given": "Annemarie"
+          },
+          {
+            "family": "Kropf",
+            "given": "Siegfried"
+          },
+          {
+            "family": "Bellomo",
+            "given": "Rinaldo"
+          },
+          {
+            "family": "Westphal",
+            "given": "Sabine"
+          },
+          {
+            "family": "Westerman",
+            "given": "Mark"
+          },
+          {
+            "family": "Braun-Dullaeus",
+            "given": "Rüdiger Christian"
+          },
+          {
+            "family": "Haase-Fielitz",
+            "given": "Anja"
+          }
+        ],
+        "doi": "10.3343/alm.2020.40.2.131",
+        "issue": "2",
+        "journal": "Annals of Laboratory Medicine",
+        "pages": "131-141",
+        "publisher": "Annals of Laboratory Medicine",
+        "title": "Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study",
+        "type": "journal-article",
+        "volume": "40",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Albert, C., Haase, M., Albert, A., Kropf, S., Bellomo, R., Westphal, S., Westerman, M., BraunDullaeus, R. C., & Haase-Fielitz, A. (2020). Urinary Biomarkers may Complement the Cleveland Score for Prediction of Adverse Kidney Events After Cardiac Surgery: A Pilot Study. Annals of Laboratory Medicine, 40(2), 131–141. https://doi.org/10.3343/alm.2020.40.2.131 Available at: https://journalofmedical.org/ Muhammad S.A. et al, Evaluating Dataset-Specific Variability and Reproducibility of CDH1 (E-cadherin) Expression in Breast Cancer Using GEO2R 3. 4. 5. 6. 7. 8. 9."
     },
     {
       "doi": "10.1001/jamaoncol.2023.6944",
+      "metadata": {
+        "authors": [
+          "Jan Lubinski",
+          "Joanne Kotsopoulos",
+          "Pal Moller",
+          "Tuya Pal",
+          "Andrea Eisen",
+          "Larissa Peck",
+          "Beth Y. Karlan",
+          "Amber Aeilts",
+          "Charis Eng",
+          "Louise Bordeleau",
+          "William D. Foulkes",
+          "Nadine Tung",
+          "Fergus J. Couch",
+          "Robert Fruscio",
+          "Teresa Ramon y Cajal",
+          "Christian F. Singer",
+          "Susan L. Neuhausen",
+          "Dana Zakalik",
+          "Cezary Cybulski",
+          "Jacek Gronwald",
+          "Tomasz Huzarski",
+          "Klaudia Stempa",
+          "Jeffrey Dungan",
+          "Carey Cullinane",
+          "Olufunmilayo I. Olopade",
+          "Kelly Metcalfe",
+          "Ping Sun",
+          "Steven A. Narod",
+          "Hereditary Breast Cancer Clinical Study Group",
+          "Kevin Sweet"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lubinski",
+            "given": "Jan"
+          },
+          {
+            "family": "Kotsopoulos",
+            "given": "Joanne"
+          },
+          {
+            "family": "Moller",
+            "given": "Pal"
+          },
+          {
+            "family": "Pal",
+            "given": "Tuya"
+          },
+          {
+            "family": "Eisen",
+            "given": "Andrea"
+          },
+          {
+            "family": "Peck",
+            "given": "Larissa"
+          },
+          {
+            "family": "Karlan",
+            "given": "Beth Y."
+          },
+          {
+            "family": "Aeilts",
+            "given": "Amber"
+          },
+          {
+            "family": "Eng",
+            "given": "Charis"
+          },
+          {
+            "family": "Bordeleau",
+            "given": "Louise"
+          },
+          {
+            "family": "Foulkes",
+            "given": "William D."
+          },
+          {
+            "family": "Tung",
+            "given": "Nadine"
+          },
+          {
+            "family": "Couch",
+            "given": "Fergus J."
+          },
+          {
+            "family": "Fruscio",
+            "given": "Robert"
+          },
+          {
+            "family": "Ramon y Cajal",
+            "given": "Teresa"
+          },
+          {
+            "family": "Singer",
+            "given": "Christian F."
+          },
+          {
+            "family": "Neuhausen",
+            "given": "Susan L."
+          },
+          {
+            "family": "Zakalik",
+            "given": "Dana"
+          },
+          {
+            "family": "Cybulski",
+            "given": "Cezary"
+          },
+          {
+            "family": "Gronwald",
+            "given": "Jacek"
+          },
+          {
+            "family": "Huzarski",
+            "given": "Tomasz"
+          },
+          {
+            "family": "Stempa",
+            "given": "Klaudia"
+          },
+          {
+            "family": "Dungan",
+            "given": "Jeffrey"
+          },
+          {
+            "family": "Cullinane",
+            "given": "Carey"
+          },
+          {
+            "family": "Olopade",
+            "given": "Olufunmilayo I."
+          },
+          {
+            "family": "Metcalfe",
+            "given": "Kelly"
+          },
+          {
+            "family": "Sun",
+            "given": "Ping"
+          },
+          {
+            "family": "Narod",
+            "given": "Steven A."
+          },
+          {
+            "family": "Hereditary Breast Cancer Clinical Study Group",
+            "given": null
+          },
+          {
+            "family": "Sweet",
+            "given": "Kevin"
+          }
+        ],
+        "doi": "10.1001/jamaoncol.2023.6944",
+        "issue": "4",
+        "journal": "JAMA Oncology",
+        "pages": "493",
+        "publisher": "American Medical Association (AMA)",
+        "title": "MRI Surveillance and Breast Cancer Mortality in Women With\n                    <i>BRCA1</i>\n                    and\n                    <i>BRCA2</i>\n                    Sequence Variations",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2024
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Lubinski, J., Kotsopoulos, J., Moller, P., Pal, T., Eisen, A., Peck, L., Karlan, B. Y., Aeilts, A., Eng, C., Bordeleau, L., Foulkes, W. D., Tung, N., Couch, F. J., Fruscio, R., Ramon y Cajal, T., Singer, C. F., Neuhausen, S. L., Zakalik, D., Cybulski, C., … Blum, J. (2024). MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations. JAMA Oncology, 10(4), 493. https://doi.org/10.1001/jamaoncol.2023.6944"
     },
     {
       "doi": "10.1200/jco.20.02246",
+      "metadata": {
+        "authors": [
+          "Mark C. Markowski",
+          "Emmanuel S. Antonarakis"
+        ],
+        "authors_structured": [
+          {
+            "family": "Markowski",
+            "given": "Mark C."
+          },
+          {
+            "family": "Antonarakis",
+            "given": "Emmanuel S."
+          }
+        ],
+        "doi": "10.1200/jco.20.02246",
+        "issue": "32",
+        "journal": "Journal of Clinical Oncology",
+        "pages": "3735-3739",
+        "publisher": "American Society of Clinical Oncology (ASCO)",
+        "title": "<i>BRCA1</i> Versus <i>BRCA2</i> and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike?",
+        "type": "journal-article",
+        "volume": "38",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Markowski, M. C., & Antonarakis, E. S. (2020). BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike? Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology, 38(32), 3735–3739. https://doi.org/10.1200/JCO.20.02246"
     },
     {
       "doi": "10.1186/s13053-024-00277-5",
+      "metadata": {
+        "authors": [
+          "Steven A. Narod",
+          "Kelly Metcalfe",
+          "Amy Finch",
+          "An-Wen Chan",
+          "Susan Randall Armel",
+          "Amber Aeilts",
+          "Andrea Eisen",
+          "Beth Karlan",
+          "Louise Bordeleau",
+          "Nadine Tung",
+          "William D. Foulkes",
+          "Susan L. Neuhausen",
+          "Charis Eng",
+          "Olufunmilayo Olopade",
+          "Dana Zakalik",
+          "Fergus Couch",
+          "Carey Cullinane",
+          "Tuya Pal",
+          "Ping Sun",
+          "Joanne Kotsopoulos",
+          "the Hereditary Breast Cancer Clinical Research Group",
+          "Aletta Poll",
+          "Raymond Kim",
+          "Robert Fruscio",
+          "Edmond Lemire",
+          "Kim Serfas",
+          "Kevin Sweet",
+          "Leigha Senter",
+          "Seema Panchal",
+          "Christine Elser"
+        ],
+        "authors_structured": [
+          {
+            "family": "Narod",
+            "given": "Steven A."
+          },
+          {
+            "family": "Metcalfe",
+            "given": "Kelly"
+          },
+          {
+            "family": "Finch",
+            "given": "Amy"
+          },
+          {
+            "family": "Chan",
+            "given": "An-Wen"
+          },
+          {
+            "family": "Armel",
+            "given": "Susan Randall"
+          },
+          {
+            "family": "Aeilts",
+            "given": "Amber"
+          },
+          {
+            "family": "Eisen",
+            "given": "Andrea"
+          },
+          {
+            "family": "Karlan",
+            "given": "Beth"
+          },
+          {
+            "family": "Bordeleau",
+            "given": "Louise"
+          },
+          {
+            "family": "Tung",
+            "given": "Nadine"
+          },
+          {
+            "family": "Foulkes",
+            "given": "William D."
+          },
+          {
+            "family": "Neuhausen",
+            "given": "Susan L."
+          },
+          {
+            "family": "Eng",
+            "given": "Charis"
+          },
+          {
+            "family": "Olopade",
+            "given": "Olufunmilayo"
+          },
+          {
+            "family": "Zakalik",
+            "given": "Dana"
+          },
+          {
+            "family": "Couch",
+            "given": "Fergus"
+          },
+          {
+            "family": "Cullinane",
+            "given": "Carey"
+          },
+          {
+            "family": "Pal",
+            "given": "Tuya"
+          },
+          {
+            "family": "Sun",
+            "given": "Ping"
+          },
+          {
+            "family": "Kotsopoulos",
+            "given": "Joanne"
+          },
+          {
+            "family": "the Hereditary Breast Cancer Clinical Research Group",
+            "given": null
+          },
+          {
+            "family": "Poll",
+            "given": "Aletta"
+          },
+          {
+            "family": "Kim",
+            "given": "Raymond"
+          },
+          {
+            "family": "Fruscio",
+            "given": "Robert"
+          },
+          {
+            "family": "Lemire",
+            "given": "Edmond"
+          },
+          {
+            "family": "Serfas",
+            "given": "Kim"
+          },
+          {
+            "family": "Sweet",
+            "given": "Kevin"
+          },
+          {
+            "family": "Senter",
+            "given": "Leigha"
+          },
+          {
+            "family": "Panchal",
+            "given": "Seema"
+          },
+          {
+            "family": "Elser",
+            "given": "Christine"
+          }
+        ],
+        "doi": "10.1186/s13053-024-00277-5",
+        "issue": "1",
+        "journal": "Hereditary Cancer in Clinical Practice",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations",
+        "type": "journal-article",
+        "volume": "22",
+        "year": 2024
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Narod, S. A., Metcalfe, K., Finch, A., Chan, A.-W., Armel, S. R., Aeilts, A., Eisen, A., Karlan, B., Bordeleau, L., Tung, N., Foulkes, W. D., Neuhausen, S. L., Eng, C., Olopade, O., Zakalik, D., Couch, F., Cullinane, C., Pal, T., Sun, P., … Cohen, S. (2024). The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations. Hereditary Cancer in Clinical Practice, 22(1), 7. https://doi.org/10.1186/s13053-024-00277-5"
     },
     {
-      "doi": null,
+      "doi": "10.1186/s12575-020-00133-5",
+      "metadata": {
+        "authors": [
+          "Fatemeh Sadeghi",
+          "Marzieh Asgari",
+          "Mojdeh Matloubi",
+          "Maral Ranjbar",
+          "Nahid Karkhaneh Yousefi",
+          "Tahereh Azari",
+          "Majid Zaki-Dizaji"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sadeghi",
+            "given": "Fatemeh"
+          },
+          {
+            "family": "Asgari",
+            "given": "Marzieh"
+          },
+          {
+            "family": "Matloubi",
+            "given": "Mojdeh"
+          },
+          {
+            "family": "Ranjbar",
+            "given": "Maral"
+          },
+          {
+            "family": "Karkhaneh Yousefi",
+            "given": "Nahid"
+          },
+          {
+            "family": "Azari",
+            "given": "Tahereh"
+          },
+          {
+            "family": "Zaki-Dizaji",
+            "given": "Majid"
+          }
+        ],
+        "doi": "10.1186/s12575-020-00133-5",
+        "issue": "1",
+        "journal": "Biological Procedures Online",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays",
+        "type": "journal-article",
+        "volume": "22",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M., Karkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M. (2020). Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays."
     },
     {
       "doi": "10.1186/s12575-020-00133-5",
+      "metadata": {
+        "authors": [
+          "Fatemeh Sadeghi",
+          "Marzieh Asgari",
+          "Mojdeh Matloubi",
+          "Maral Ranjbar",
+          "Nahid Karkhaneh Yousefi",
+          "Tahereh Azari",
+          "Majid Zaki-Dizaji"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sadeghi",
+            "given": "Fatemeh"
+          },
+          {
+            "family": "Asgari",
+            "given": "Marzieh"
+          },
+          {
+            "family": "Matloubi",
+            "given": "Mojdeh"
+          },
+          {
+            "family": "Ranjbar",
+            "given": "Maral"
+          },
+          {
+            "family": "Karkhaneh Yousefi",
+            "given": "Nahid"
+          },
+          {
+            "family": "Azari",
+            "given": "Tahereh"
+          },
+          {
+            "family": "Zaki-Dizaji",
+            "given": "Majid"
+          }
+        ],
+        "doi": "10.1186/s12575-020-00133-5",
+        "issue": "1",
+        "journal": "Biological Procedures Online",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays",
+        "type": "journal-article",
+        "volume": "22",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Biological Procedures Online, 22(1), 23. https://doi.org/10.1186/s12575-020-00133-5"
     },
     {
       "doi": "10.1001/jamaoncol.2020.2134",
+      "metadata": {
+        "authors": [
+          "Valentina Silvestri",
+          "Goska Leslie",
+          "Daniel R. Barnes",
+          "and the CIMBA Group",
+          "Bjarni A. Agnarsson",
+          "Kristiina Aittomäki",
+          "Elisa Alducci",
+          "Irene L. Andrulis",
+          "Rosa B. Barkardottir",
+          "Alicia Barroso",
+          "Daniel Barrowdale",
+          "Javier Benitez",
+          "Bernardo Bonanni",
+          "Ake Borg",
+          "Saundra S. Buys",
+          "Trinidad Caldés",
+          "Maria A. Caligo",
+          "Carlo Capalbo",
+          "Ian Campbell",
+          "Wendy K. Chung",
+          "Kathleen B.M. Claes",
+          "Sarah V. Colonna",
+          "Laura Cortesi",
+          "Fergus J. Couch",
+          "Miguel de la Hoya",
+          "Orland Diez",
+          "Yuan Chun Ding",
+          "Susan Domchek",
+          "Douglas F. Easton",
+          "Bent Ejlertsen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Silvestri",
+            "given": "Valentina"
+          },
+          {
+            "family": "Leslie",
+            "given": "Goska"
+          },
+          {
+            "family": "Barnes",
+            "given": "Daniel R."
+          },
+          {
+            "family": "and the CIMBA Group",
+            "given": null
+          },
+          {
+            "family": "Agnarsson",
+            "given": "Bjarni A."
+          },
+          {
+            "family": "Aittomäki",
+            "given": "Kristiina"
+          },
+          {
+            "family": "Alducci",
+            "given": "Elisa"
+          },
+          {
+            "family": "Andrulis",
+            "given": "Irene L."
+          },
+          {
+            "family": "Barkardottir",
+            "given": "Rosa B."
+          },
+          {
+            "family": "Barroso",
+            "given": "Alicia"
+          },
+          {
+            "family": "Barrowdale",
+            "given": "Daniel"
+          },
+          {
+            "family": "Benitez",
+            "given": "Javier"
+          },
+          {
+            "family": "Bonanni",
+            "given": "Bernardo"
+          },
+          {
+            "family": "Borg",
+            "given": "Ake"
+          },
+          {
+            "family": "Buys",
+            "given": "Saundra S."
+          },
+          {
+            "family": "Caldés",
+            "given": "Trinidad"
+          },
+          {
+            "family": "Caligo",
+            "given": "Maria A."
+          },
+          {
+            "family": "Capalbo",
+            "given": "Carlo"
+          },
+          {
+            "family": "Campbell",
+            "given": "Ian"
+          },
+          {
+            "family": "Chung",
+            "given": "Wendy K."
+          },
+          {
+            "family": "Claes",
+            "given": "Kathleen B.M."
+          },
+          {
+            "family": "Colonna",
+            "given": "Sarah V."
+          },
+          {
+            "family": "Cortesi",
+            "given": "Laura"
+          },
+          {
+            "family": "Couch",
+            "given": "Fergus J."
+          },
+          {
+            "family": "de la Hoya",
+            "given": "Miguel"
+          },
+          {
+            "family": "Diez",
+            "given": "Orland"
+          },
+          {
+            "family": "Ding",
+            "given": "Yuan Chun"
+          },
+          {
+            "family": "Domchek",
+            "given": "Susan"
+          },
+          {
+            "family": "Easton",
+            "given": "Douglas F."
+          },
+          {
+            "family": "Ejlertsen",
+            "given": "Bent"
+          }
+        ],
+        "doi": "10.1001/jamaoncol.2020.2134",
+        "issue": "8",
+        "journal": "JAMA Oncology",
+        "pages": "1218",
+        "publisher": "American Medical Association (AMA)",
+        "title": "Characterization of the Cancer Spectrum in Men With Germline<i>BRCA1</i>and<i>BRCA2</i>Pathogenic Variants",
+        "type": "journal-article",
+        "volume": "6",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Silvestri, V., Leslie, G., Barnes, D. R., Agnarsson, B. A., Aittomäki, K., Alducci, E., Andrulis, I. L., Barkardottir, R. B., Barroso, A., Barrowdale, D., Benitez, J., Bonanni, B., Borg, A., Buys, S. S., Caldés, T., Caligo, M. A., Capalbo, C., Campbell, I., Chung, W. K., … Ottini, L. (2020). Characterization of the Cancer Spectrum in Men With Germline BRCA1 and BRCA2 Pathogenic Variants. JAMA Oncology, 6(8), 1218. https://doi.org/10.1001/jamaoncol.2020.2134"
     },
     {
       "doi": "10.1002/cncr.32540",
+      "metadata": {
+        "authors": [
+          "Yun Song",
+          "William T. Barry",
+          "Davinia S. Seah",
+          "Nadine M. Tung",
+          "Judy E. Garber",
+          "Nancy U. Lin"
+        ],
+        "authors_structured": [
+          {
+            "family": "Song",
+            "given": "Yun"
+          },
+          {
+            "family": "Barry",
+            "given": "William T."
+          },
+          {
+            "family": "Seah",
+            "given": "Davinia S."
+          },
+          {
+            "family": "Tung",
+            "given": "Nadine M."
+          },
+          {
+            "family": "Garber",
+            "given": "Judy E."
+          },
+          {
+            "family": "Lin",
+            "given": "Nancy U."
+          }
+        ],
+        "doi": "10.1002/cncr.32540",
+        "issue": "2",
+        "journal": "Cancer",
+        "pages": "271-280",
+        "publisher": "Wiley",
+        "title": "Patterns of recurrence and metastasis in <i>BRCA1/BRCA2</i>‐associated breast cancers",
+        "type": "journal-article",
+        "volume": "126",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Song, Y., Barry, W. T., Seah, D. S., Tung, N. M., Garber, J. E., & Lin, N. U. (2020). Patterns of recurrence and metastasis in BRCA1/BRCA2 ‐ associated breast cancers. Cancer, 126(2), 271–280. https://doi.org/10.1002/cncr.32540 Available at: https://journalofmedical.org/"
     }
@@ -386,7 +1275,7 @@
     "Mechanisms of cancer metastasis"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "6",
   "year": 2026
 }

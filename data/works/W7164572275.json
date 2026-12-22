@@ -599,231 +599,2637 @@
   "references": [
     {
       "doi": "10.1097/mpa.0b013e3182592c5c",
+      "resolved": false,
       "source": "pdf",
       "text": "Aggarwal, G., Kamada, P., & Chari, S. T. (2013). Prevalence of diabetes mellitus in pancreatic cancer compared to common cancers. Pancreas, 42(2), 198–201. https://doi.org/10.1097/MPA.0b013e3182592c5c"
     },
     {
       "doi": "10.1016/j.ejca.2011.03.003",
+      "metadata": {
+        "authors": [
+          "Qiwen Ben",
+          "Maojin Xu",
+          "Xiaoyan Ning",
+          "Jun Liu",
+          "Shangyou Hong",
+          "Wen Huang",
+          "Huagao Zhang",
+          "Zhaoshen Li"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ben",
+            "given": "Qiwen"
+          },
+          {
+            "family": "Xu",
+            "given": "Maojin"
+          },
+          {
+            "family": "Ning",
+            "given": "Xiaoyan"
+          },
+          {
+            "family": "Liu",
+            "given": "Jun"
+          },
+          {
+            "family": "Hong",
+            "given": "Shangyou"
+          },
+          {
+            "family": "Huang",
+            "given": "Wen"
+          },
+          {
+            "family": "Zhang",
+            "given": "Huagao"
+          },
+          {
+            "family": "Li",
+            "given": "Zhaoshen"
+          }
+        ],
+        "doi": "10.1016/j.ejca.2011.03.003",
+        "issue": "13",
+        "journal": "European Journal of Cancer",
+        "pages": "1928-1937",
+        "publisher": "Elsevier BV",
+        "title": "Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies",
+        "type": "journal-article",
+        "volume": "47",
+        "year": 2011
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Ben, Q., Xu, M., Ning, X., Liu, J., Hong, S., Huang, W., Zhang, H., & Li, Z. (2011). Diabetes mellitus and risk of pancreatic cancer: A meta-analysis of cohort studies. European Journal of Cancer, 47(13), 1928–1937. https://doi.org/10.1016/j.ejca.2011.03.003"
     },
     {
       "doi": "10.1016/j.ejca.2015.11.009",
+      "metadata": {
+        "authors": [
+          "Hink Boer",
+          "Nico-Derk L. Westerink",
+          "Renske Altena",
+          "Janine Nuver",
+          "D.A. Janneke Dijck-Brouwer",
+          "Martijn van Faassen",
+          "Frank Klont",
+          "Ido P. Kema",
+          "Joop D. Lefrandt",
+          "Nynke Zwart",
+          "H. Marike Boezen",
+          "Andries J. Smit",
+          "Coby Meijer",
+          "Jourik A. Gietema"
+        ],
+        "authors_structured": [
+          {
+            "family": "Boer",
+            "given": "Hink"
+          },
+          {
+            "family": "Westerink",
+            "given": "Nico-Derk L."
+          },
+          {
+            "family": "Altena",
+            "given": "Renske"
+          },
+          {
+            "family": "Nuver",
+            "given": "Janine"
+          },
+          {
+            "family": "Dijck-Brouwer",
+            "given": "D.A. Janneke"
+          },
+          {
+            "family": "van Faassen",
+            "given": "Martijn"
+          },
+          {
+            "family": "Klont",
+            "given": "Frank"
+          },
+          {
+            "family": "Kema",
+            "given": "Ido P."
+          },
+          {
+            "family": "Lefrandt",
+            "given": "Joop D."
+          },
+          {
+            "family": "Zwart",
+            "given": "Nynke"
+          },
+          {
+            "family": "Boezen",
+            "given": "H. Marike"
+          },
+          {
+            "family": "Smit",
+            "given": "Andries J."
+          },
+          {
+            "family": "Meijer",
+            "given": "Coby"
+          },
+          {
+            "family": "Gietema",
+            "given": "Jourik A."
+          }
+        ],
+        "doi": "10.1016/j.ejca.2015.11.009",
+        "issue": null,
+        "journal": "European Journal of Cancer",
+        "pages": "104-111",
+        "publisher": "Elsevier BV",
+        "title": "Single-nucleotide polymorphism in the 5-α-reductase gene ( SRD5A2 ) is associated with increased prevalence of metabolic syndrome in chemotherapy-treated testicular cancer survivors",
+        "type": "journal-article",
+        "volume": "54",
+        "year": 2016
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Bournet, B., Buscail, C., Muscari, F., Cordelier, P., & Buscail, L. (2016). Targeting KRAS for diagnosis, prognosis, and treatment of pancreatic cancer: Hopes and realities. European Journal of Cancer, 54, 75–83. https://doi.org/10.1016/j.ejca.2015.11.009"
     },
     {
       "doi": "10.1053/j.gastro.2007.03.005",
+      "metadata": {
+        "authors": [
+          "Arnold Friedman",
+          "Peter Lance"
+        ],
+        "authors_structured": [
+          {
+            "family": "Friedman",
+            "given": "Arnold"
+          },
+          {
+            "family": "Lance",
+            "given": "Peter"
+          }
+        ],
+        "doi": "10.1053/j.gastro.2007.03.005",
+        "issue": "4",
+        "journal": "Gastroenterology",
+        "pages": "1632-1633",
+        "publisher": "Elsevier BV",
+        "title": "AGA Position Statement of Computed Tomographic Colonography",
+        "type": "journal-article",
+        "volume": "132",
+        "year": 2007
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Chari, S. T., Leibson, C. L., Rabe, K. G., Ransom, J., de Andrade, M., & Petersen, G. M. (2008). Probability of pancreatic cancer following diabetes: A population-based study. Gastroenterology, 132(7), 2320–2325. https://doi.org/10.1053/j.gastro.2007.03.005"
     },
     {
       "doi": "10.1016/j.cell.2020.03.062",
+      "metadata": {
+        "authors": [
+          "Katherine Minjee Chung",
+          "Jaffarguriqbal Singh",
+          "Lauren Lawres",
+          "Kimberly Judith Dorans",
+          "Cathy Garcia",
+          "Daniel B. Burkhardt",
+          "Rebecca Robbins",
+          "Arjun Bhutkar",
+          "Rebecca Cardone",
+          "Xiaojian Zhao",
+          "Ana Babic",
+          "Sara A. Vayrynen",
+          "Andressa Dias Costa",
+          "Jonathan A. Nowak",
+          "Daniel T. Chang",
+          "Richard F. Dunne",
+          "Aram F. Hezel",
+          "Albert C. Koong",
+          "Joshua J. Wilhelm",
+          "Melena D. Bellin",
+          "Vibe Nylander",
+          "Anna L. Gloyn",
+          "Mark I. McCarthy",
+          "Richard G. Kibbey",
+          "Smita Krishnaswamy",
+          "Brian M. Wolpin",
+          "Tyler Jacks",
+          "Charles S. Fuchs",
+          "Mandar Deepak Muzumdar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chung",
+            "given": "Katherine Minjee"
+          },
+          {
+            "family": "Singh",
+            "given": "Jaffarguriqbal"
+          },
+          {
+            "family": "Lawres",
+            "given": "Lauren"
+          },
+          {
+            "family": "Dorans",
+            "given": "Kimberly Judith"
+          },
+          {
+            "family": "Garcia",
+            "given": "Cathy"
+          },
+          {
+            "family": "Burkhardt",
+            "given": "Daniel B."
+          },
+          {
+            "family": "Robbins",
+            "given": "Rebecca"
+          },
+          {
+            "family": "Bhutkar",
+            "given": "Arjun"
+          },
+          {
+            "family": "Cardone",
+            "given": "Rebecca"
+          },
+          {
+            "family": "Zhao",
+            "given": "Xiaojian"
+          },
+          {
+            "family": "Babic",
+            "given": "Ana"
+          },
+          {
+            "family": "Vayrynen",
+            "given": "Sara A."
+          },
+          {
+            "family": "Dias Costa",
+            "given": "Andressa"
+          },
+          {
+            "family": "Nowak",
+            "given": "Jonathan A."
+          },
+          {
+            "family": "Chang",
+            "given": "Daniel T."
+          },
+          {
+            "family": "Dunne",
+            "given": "Richard F."
+          },
+          {
+            "family": "Hezel",
+            "given": "Aram F."
+          },
+          {
+            "family": "Koong",
+            "given": "Albert C."
+          },
+          {
+            "family": "Wilhelm",
+            "given": "Joshua J."
+          },
+          {
+            "family": "Bellin",
+            "given": "Melena D."
+          },
+          {
+            "family": "Nylander",
+            "given": "Vibe"
+          },
+          {
+            "family": "Gloyn",
+            "given": "Anna L."
+          },
+          {
+            "family": "McCarthy",
+            "given": "Mark I."
+          },
+          {
+            "family": "Kibbey",
+            "given": "Richard G."
+          },
+          {
+            "family": "Krishnaswamy",
+            "given": "Smita"
+          },
+          {
+            "family": "Wolpin",
+            "given": "Brian M."
+          },
+          {
+            "family": "Jacks",
+            "given": "Tyler"
+          },
+          {
+            "family": "Fuchs",
+            "given": "Charles S."
+          },
+          {
+            "family": "Muzumdar",
+            "given": "Mandar Deepak"
+          }
+        ],
+        "doi": "10.1016/j.cell.2020.03.062",
+        "issue": "4",
+        "journal": "Cell",
+        "pages": "832-847.e18",
+        "publisher": "Elsevier BV",
+        "title": "Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma",
+        "type": "journal-article",
+        "volume": "181",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Chung, K. M., Singh, J., Lawres, L., Dorans, K. J., Garcia, C., Burkhardt, D. B., Robbins, R., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2020). Endocrineexocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. Cell, 181(4), 832–847. https://doi.org/10.1016/j.cell.2020.03.062"
     },
     {
       "doi": "10.1158/2159-8290.cd-11-0347",
+      "metadata": {
+        "authors": [
+          "Eric A. Collisson",
+          "Christy L. Trejo",
+          "Jillian M. Silva",
+          "Shenda Gu",
+          "James E. Korkola",
+          "Laura M. Heiser",
+          "Roch-Philippe Charles",
+          "Brian A. Rabinovich",
+          "Byron Hann",
+          "David Dankort",
+          "Paul T. Spellman",
+          "Wayne A. Phillips",
+          "Joe W. Gray",
+          "Martin McMahon"
+        ],
+        "authors_structured": [
+          {
+            "family": "Collisson",
+            "given": "Eric A."
+          },
+          {
+            "family": "Trejo",
+            "given": "Christy L."
+          },
+          {
+            "family": "Silva",
+            "given": "Jillian M."
+          },
+          {
+            "family": "Gu",
+            "given": "Shenda"
+          },
+          {
+            "family": "Korkola",
+            "given": "James E."
+          },
+          {
+            "family": "Heiser",
+            "given": "Laura M."
+          },
+          {
+            "family": "Charles",
+            "given": "Roch-Philippe"
+          },
+          {
+            "family": "Rabinovich",
+            "given": "Brian A."
+          },
+          {
+            "family": "Hann",
+            "given": "Byron"
+          },
+          {
+            "family": "Dankort",
+            "given": "David"
+          },
+          {
+            "family": "Spellman",
+            "given": "Paul T."
+          },
+          {
+            "family": "Phillips",
+            "given": "Wayne A."
+          },
+          {
+            "family": "Gray",
+            "given": "Joe W."
+          },
+          {
+            "family": "McMahon",
+            "given": "Martin"
+          }
+        ],
+        "doi": "10.1158/2159-8290.cd-11-0347",
+        "issue": "8",
+        "journal": "Cancer Discovery",
+        "pages": "685-693",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "A Central Role for RAF→MEK→ERK Signaling in the Genesis of Pancreatic Ductal Adenocarcinoma",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2012
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Collisson, E. A., Trejo, C. L., Silva, J. M., Gu, S., Korkola, J. E., Heiser, L. M., Charles, R. P., Rabinovich, B. A., Bhatt, D. L., & Gray, J. W. (2012). A central role for RAF→MEK→ERK signaling in the genesis of pancreatic ductal adenocarcinoma. Cancer Discovery, 2(8), 685–693. https://doi.org/10.1158/2159-8290.CD-11-0347"
     },
     {
       "doi": "10.7150/ijbs.34449",
+      "resolved": false,
       "source": "pdf",
       "text": "Deng, Z., Zheng, Z., Li, J., Lin, Z., Ma, Y., Chen, Y., & Chen, J. (2019). Advanced glycation end products-induced RAGE expression promotes the formation of lipid droplets and steatohepatitis through the reactive oxygen species-NF-κB/NLRP3 inflammasome axis. International Journal of Biological Sciences, 15(10), 2092–2105. https://doi.org/10.7150/ijbs.34449"
     },
     {
       "doi": "10.3390/cells12030339",
+      "resolved": false,
       "source": "pdf",
       "text": "Di Giorgio, E., Brancolini, C., & Bhatt, D. L. (2023). Regulation of class IIa HDACs and chromatin in cancer: Current knowledge and future perspectives. Cells, 12(3), 339. https://doi.org/10.3390/cells12030339"
     },
     {
       "doi": "10.1016/j.trecan.2022.05.003",
+      "metadata": {
+        "authors": [
+          "Blaire E. Barton",
+          "Cindy H. Chau",
+          "William D. Figg"
+        ],
+        "authors_structured": [
+          {
+            "family": "Barton",
+            "given": "Blaire E."
+          },
+          {
+            "family": "Chau",
+            "given": "Cindy H."
+          },
+          {
+            "family": "Figg",
+            "given": "William D."
+          }
+        ],
+        "doi": "10.1016/j.trecan.2022.05.003",
+        "issue": "8",
+        "journal": "Trends in Cancer",
+        "pages": "629-631",
+        "publisher": "Elsevier BV",
+        "title": "Self-reactive, innate-like T cells enhance cytotoxicity and immunosurveillance",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Drake, J. M., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2022). Emerging therapeutic strategies targeting oncogenic KRAS in pancreatic adenocarcinoma: From bench to bedside. Trends in Cancer, 8(10), 809–820. https://doi.org/10.1016/j.trecan.2022.05.003"
     },
     {
       "doi": "10.1016/j.ccr.2011.05.011",
+      "metadata": {
+        "authors": [
+          "Carmen Guerra",
+          "Manuel Collado",
+          "Carolina Navas",
+          "Alberto J. Schuhmacher",
+          "Isabel Hernández-Porras",
+          "Marta Cañamero",
+          "Manuel Rodriguez-Justo",
+          "Manuel Serrano",
+          "Mariano Barbacid"
+        ],
+        "authors_structured": [
+          {
+            "family": "Guerra",
+            "given": "Carmen"
+          },
+          {
+            "family": "Collado",
+            "given": "Manuel"
+          },
+          {
+            "family": "Navas",
+            "given": "Carolina"
+          },
+          {
+            "family": "Schuhmacher",
+            "given": "Alberto J."
+          },
+          {
+            "family": "Hernández-Porras",
+            "given": "Isabel"
+          },
+          {
+            "family": "Cañamero",
+            "given": "Marta"
+          },
+          {
+            "family": "Rodriguez-Justo",
+            "given": "Manuel"
+          },
+          {
+            "family": "Serrano",
+            "given": "Manuel"
+          },
+          {
+            "family": "Barbacid",
+            "given": "Mariano"
+          }
+        ],
+        "doi": "10.1016/j.ccr.2011.05.011",
+        "issue": "6",
+        "journal": "Cancer Cell",
+        "pages": "728-739",
+        "publisher": "Elsevier BV",
+        "title": "Pancreatitis-Induced Inflammation Contributes to Pancreatic Cancer by Inhibiting Oncogene-Induced Senescence",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2011
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Guerra, C., Collado, M., Navas, C., Schuhmacher, A. J., Hernández-Porras, I., Cañamero, M., Rodriguez-Justo, M., Serrano, M., & Barbacid, M. Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus (2011). Pancreatitis-induced inflammation contributes to pancreatic cancer by inhibiting oncogene-induced senescence. Cancer Cell, 19(6), 728–739. https://doi.org/10.1016/j.ccr.2011.05.011"
     },
     {
       "doi": "10.1038/s41591-022-02007-7",
+      "metadata": {
+        "authors": [
+          "Jill Hallin",
+          "Vickie Bowcut",
+          "Andrew Calinisan",
+          "David M. Briere",
+          "Lauren Hargis",
+          "Lars D. Engstrom",
+          "Jade Laguer",
+          "James Medwid",
+          "Darin Vanderpool",
+          "Ella Lifset",
+          "David Trinh",
+          "Natalie Hoffman",
+          "Xiaolun Wang",
+          "J. David Lawson",
+          "Robin J. Gunn",
+          "Christopher R. Smith",
+          "Nicole C. Thomas",
+          "Matthew Martinson",
+          "Alex Bergstrom",
+          "Francis Sullivan",
+          "Karyn Bouhana",
+          "Shannon Winski",
+          "Leo He",
+          "Julio Fernandez-Banet",
+          "Adam Pavlicek",
+          "Jacob R. Haling",
+          "Lisa Rahbaek",
+          "Matthew A. Marx",
+          "Peter Olson",
+          "James G. Christensen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hallin",
+            "given": "Jill"
+          },
+          {
+            "family": "Bowcut",
+            "given": "Vickie"
+          },
+          {
+            "family": "Calinisan",
+            "given": "Andrew"
+          },
+          {
+            "family": "Briere",
+            "given": "David M."
+          },
+          {
+            "family": "Hargis",
+            "given": "Lauren"
+          },
+          {
+            "family": "Engstrom",
+            "given": "Lars D."
+          },
+          {
+            "family": "Laguer",
+            "given": "Jade"
+          },
+          {
+            "family": "Medwid",
+            "given": "James"
+          },
+          {
+            "family": "Vanderpool",
+            "given": "Darin"
+          },
+          {
+            "family": "Lifset",
+            "given": "Ella"
+          },
+          {
+            "family": "Trinh",
+            "given": "David"
+          },
+          {
+            "family": "Hoffman",
+            "given": "Natalie"
+          },
+          {
+            "family": "Wang",
+            "given": "Xiaolun"
+          },
+          {
+            "family": "David Lawson",
+            "given": "J."
+          },
+          {
+            "family": "Gunn",
+            "given": "Robin J."
+          },
+          {
+            "family": "Smith",
+            "given": "Christopher R."
+          },
+          {
+            "family": "Thomas",
+            "given": "Nicole C."
+          },
+          {
+            "family": "Martinson",
+            "given": "Matthew"
+          },
+          {
+            "family": "Bergstrom",
+            "given": "Alex"
+          },
+          {
+            "family": "Sullivan",
+            "given": "Francis"
+          },
+          {
+            "family": "Bouhana",
+            "given": "Karyn"
+          },
+          {
+            "family": "Winski",
+            "given": "Shannon"
+          },
+          {
+            "family": "He",
+            "given": "Leo"
+          },
+          {
+            "family": "Fernandez-Banet",
+            "given": "Julio"
+          },
+          {
+            "family": "Pavlicek",
+            "given": "Adam"
+          },
+          {
+            "family": "Haling",
+            "given": "Jacob R."
+          },
+          {
+            "family": "Rahbaek",
+            "given": "Lisa"
+          },
+          {
+            "family": "Marx",
+            "given": "Matthew A."
+          },
+          {
+            "family": "Olson",
+            "given": "Peter"
+          },
+          {
+            "family": "Christensen",
+            "given": "James G."
+          }
+        ],
+        "doi": "10.1038/s41591-022-02007-7",
+        "issue": "10",
+        "journal": "Nature Medicine",
+        "pages": "2171-2182",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Anti-tumor efficacy of a potent and selective non-covalent KRASG12D inhibitor",
+        "type": "journal-article",
+        "volume": "28",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Hallin, J., Ramalingam, S., Bhatt, D. L., Bhatt, D., Lito, P., & Bhatt, D. L. (2022). Anti-tumor efficacy of a potent and selective non-covalent KRAS G12D inhibitor. Nature Medicine, 28(10), 2171–2182. https://doi.org/10.1038/s41591-022-02007-7"
     },
     {
       "doi": "10.1016/s15356108(03)00309-x",
+      "resolved": false,
       "source": "pdf",
       "text": "Hingorani, S. R., Petricoin, E. F., Maitra, A., Rajapakse, V., King, C., Jacobetz, M. A., Ross, S., Conrads, T. P., Veenstra, T. D., Hitt, B. A., Kawaguchi, Y., Johann, D., Liotta, L. A., Crawford, H. C., Putt, M. E., Jacks, T., Wright, C. V. E., Hruban, R. H., Lowy, A. M., & Tuveson, D. A. (2003). Preinvasive and invasive ductal pancreatic cancer and its early detection in the mouse. Cancer Cell, 4(6), 437–450. https://doi.org/10.1016/s15356108(03)00309-x"
     },
     {
       "doi": "10.1158/0008-5472.can-19-3628",
+      "resolved": false,
       "source": "pdf",
       "text": "Hobbs, G. A., Baker, N. M., Miermont, A. M., Thurman, R. D., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Atypical KRAS G12R mutation drives a RAS/MAPK pathway with unique functional properties. Cancer Research, 80(14), 3030–3041. https://doi.org/10.1158/0008-5472.CAN-19-3628"
     },
     {
       "doi": "10.1016/j.cmet.2019.02.005",
+      "metadata": {
+        "authors": [
+          "Chun-Mei Hu",
+          "Sui-Chih Tien",
+          "Ping-Kun Hsieh",
+          "Yung-Ming Jeng",
+          "Ming-Chu Chang",
+          "Yu-Ting Chang",
+          "Yi-Ju Chen",
+          "Yu-Ju Chen",
+          "Eva Y.-H.P. Lee",
+          "Wen-Hwa Lee"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hu",
+            "given": "Chun-Mei"
+          },
+          {
+            "family": "Tien",
+            "given": "Sui-Chih"
+          },
+          {
+            "family": "Hsieh",
+            "given": "Ping-Kun"
+          },
+          {
+            "family": "Jeng",
+            "given": "Yung-Ming"
+          },
+          {
+            "family": "Chang",
+            "given": "Ming-Chu"
+          },
+          {
+            "family": "Chang",
+            "given": "Yu-Ting"
+          },
+          {
+            "family": "Chen",
+            "given": "Yi-Ju"
+          },
+          {
+            "family": "Chen",
+            "given": "Yu-Ju"
+          },
+          {
+            "family": "Lee",
+            "given": "Eva Y.-H.P."
+          },
+          {
+            "family": "Lee",
+            "given": "Wen-Hwa"
+          }
+        ],
+        "doi": "10.1016/j.cmet.2019.02.005",
+        "issue": "6",
+        "journal": "Cell Metabolism",
+        "pages": "1334-1349.e10",
+        "publisher": "Elsevier BV",
+        "title": "High Glucose Triggers Nucleotide Imbalance through O-GlcNAcylation of Key Enzymes and Induces KRAS Mutation in Pancreatic Cells",
+        "type": "journal-article",
+        "volume": "29",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Hu, C. M., Tien, S. C., Hsieh, P. K., Jeng, Y. M., Chang, M. C., Chang, Y. T., Wu, Y. M., Chen, Y. J., & Chang, Y. H. (2019). High glucose triggers nucleotide imbalance through O-GlcNAcylation of key enzymes and induces KRAS mutation in pancreatic cells. Cell Metabolism, 29(6), 1334– 1349. https://doi.org/10.1016/j.cmet.2019.02.005"
     },
     {
       "doi": "10.1097/mpa.0000000000001848",
+      "metadata": {
+        "authors": [
+          "Taisuke Imamura",
+          "Yusuke Yamamoto",
+          "Teiichi Sugiura",
+          "Yukiyasu Okamura",
+          "Takaaki Ito",
+          "Ryo Ashida",
+          "Katsuhisa Ohgi",
+          "Keiko Sasaki",
+          "Katsuhiko Uesaka"
+        ],
+        "authors_structured": [
+          {
+            "family": "Imamura",
+            "given": "Taisuke"
+          },
+          {
+            "family": "Yamamoto",
+            "given": "Yusuke"
+          },
+          {
+            "family": "Sugiura",
+            "given": "Teiichi"
+          },
+          {
+            "family": "Okamura",
+            "given": "Yukiyasu"
+          },
+          {
+            "family": "Ito",
+            "given": "Takaaki"
+          },
+          {
+            "family": "Ashida",
+            "given": "Ryo"
+          },
+          {
+            "family": "Ohgi",
+            "given": "Katsuhisa"
+          },
+          {
+            "family": "Sasaki",
+            "given": "Keiko"
+          },
+          {
+            "family": "Uesaka",
+            "given": "Katsuhiko"
+          }
+        ],
+        "doi": "10.1097/mpa.0000000000001848",
+        "issue": "6",
+        "journal": "Pancreas",
+        "pages": "e57-e59",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Histological Differentiation Is a Pivotal Prognostic Factor Associated With the Pattern of Recurrence Following Resection of Pancreatic Adenocarcinoma",
+        "type": "journal-article",
+        "volume": "50",
+        "year": 2021
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Kenner, B. J., Abrams, N. D., Chari, S. T., Field, B. F., Goldberg, A. E., Hoos, W. A., Jaffee, E. M., Klein, A. P., Laheru, D. A., Bhatt, D. L., & Bhatt, D. L. (2021). Early detection of pancreatic cancer: Applying artificial intelligence to electronic health records. Pancreas, 50(7), 916–922. https://doi.org/10.1097/MPA.0000000000001848"
     },
     {
       "doi": "10.1093/jnci/94.17.1293",
+      "metadata": {
+        "authors": [
+          "D. S. Michaud"
+        ],
+        "authors_structured": [
+          {
+            "family": "Michaud",
+            "given": "D. S."
+          }
+        ],
+        "doi": "10.1093/jnci/94.17.1293",
+        "issue": "17",
+        "journal": "CancerSpectrum Knowledge Environment",
+        "pages": "1293-1300",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Dietary Sugar, Glycemic Load, and Pancreatic Cancer Risk in a Prospective Study",
+        "type": "journal-article",
+        "volume": "94",
+        "year": 2002
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Michaud, D. S., Liu, S., Giovannucci, E., Willett, W. C., Colditz, G. A., & Fuchs, C. S. (2002). Dietary sugar, glycemic load, and pancreatic cancer risk in a prospective study. Journal of the National Cancer Institute, 94(17), 1293–1300. https://doi.org/10.1093/jnci/94.17.1293"
     },
     {
       "doi": "10.1158/1055-9965.epi-09-0862",
+      "metadata": {
+        "authors": [
+          "Noel T. Mueller",
+          "Andrew Odegaard",
+          "Kristin Anderson",
+          "Jian-Min Yuan",
+          "Myron Gross",
+          "Woon-Puay Koh",
+          "Mark A. Pereira"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mueller",
+            "given": "Noel T."
+          },
+          {
+            "family": "Odegaard",
+            "given": "Andrew"
+          },
+          {
+            "family": "Anderson",
+            "given": "Kristin"
+          },
+          {
+            "family": "Yuan",
+            "given": "Jian-Min"
+          },
+          {
+            "family": "Gross",
+            "given": "Myron"
+          },
+          {
+            "family": "Koh",
+            "given": "Woon-Puay"
+          },
+          {
+            "family": "Pereira",
+            "given": "Mark A."
+          }
+        ],
+        "doi": "10.1158/1055-9965.epi-09-0862",
+        "issue": "2",
+        "journal": "Cancer Epidemiology, Biomarkers &amp; Prevention",
+        "pages": "447-455",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "Soft Drink and Juice Consumption and Risk of Pancreatic Cancer: The Singapore Chinese Health Study",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2010
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Mueller, N. T., Odegaard, A., Anderson, K., Yuan, J. M., Gross, M., Koh, W. P., & Pereira, M. A. (2010). Soft drink and juice consumption and risk of pancreatic cancer: The Singapore Chinese Health Study. Cancer Epidemiology, Biomarkers & Prevention, 19(2), 447–455. https://doi.org/10.1158/1055-9965.EPI-09-0862"
     },
     {
       "doi": "10.1002/1873-3468.14959",
+      "metadata": {
+        "authors": [
+          "Roberta Noè",
+          "Alessandro Carrer"
+        ],
+        "authors_structured": [
+          {
+            "family": "Noè",
+            "given": "Roberta"
+          },
+          {
+            "family": "Carrer",
+            "given": "Alessandro"
+          }
+        ],
+        "doi": "10.1002/1873-3468.14959",
+        "issue": "20",
+        "journal": "FEBS Letters",
+        "pages": "2470-2481",
+        "publisher": "Wiley",
+        "title": "Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways",
+        "type": "journal-article",
+        "volume": "598",
+        "year": 2024
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Noé, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2024). Diet predisposes to pancreatic cancer through cellular nutrient sensing pathways. FEBS Letters, 598(5), 585–600. https://doi.org/10.1002/1873-3468.14959"
     },
     {
       "doi": "10.3389/fgstr.2021.676946",
+      "resolved": false,
       "source": "pdf",
       "text": "Peters, N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). Insulin, IGF-1 and pancreatic ductal adenocarcinoma: A complex bidirectional relationship. Frontiers in Gastroenterology, 10(3), 1645459. https://doi.org/10.3389/fgstr.2021.676946"
     },
     {
       "doi": "10.1371/journal.pone.0235573",
+      "metadata": {
+        "authors": [
+          "Katsuhiko Sato",
+          "Hayato Hikita",
+          "Yuta Myojin",
+          "Kenji Fukumoto",
+          "Kazuhiro Murai",
+          "Sadatsugu Sakane",
+          "Takeshi Tamura",
+          "Takuo Yamai",
+          "Yasutoshi Nozaki",
+          "Teppei Yoshioka",
+          "Takahiro Kodama",
+          "Minoru Shigekawa",
+          "Ryotaro Sakamori",
+          "Tomohide Tatsumi",
+          "Tetsuo Takehara"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sato",
+            "given": "Katsuhiko"
+          },
+          {
+            "family": "Hikita",
+            "given": "Hayato"
+          },
+          {
+            "family": "Myojin",
+            "given": "Yuta"
+          },
+          {
+            "family": "Fukumoto",
+            "given": "Kenji"
+          },
+          {
+            "family": "Murai",
+            "given": "Kazuhiro"
+          },
+          {
+            "family": "Sakane",
+            "given": "Sadatsugu"
+          },
+          {
+            "family": "Tamura",
+            "given": "Takeshi"
+          },
+          {
+            "family": "Yamai",
+            "given": "Takuo"
+          },
+          {
+            "family": "Nozaki",
+            "given": "Yasutoshi"
+          },
+          {
+            "family": "Yoshioka",
+            "given": "Teppei"
+          },
+          {
+            "family": "Kodama",
+            "given": "Takahiro"
+          },
+          {
+            "family": "Shigekawa",
+            "given": "Minoru"
+          },
+          {
+            "family": "Sakamori",
+            "given": "Ryotaro"
+          },
+          {
+            "family": "Tatsumi",
+            "given": "Tomohide"
+          },
+          {
+            "family": "Takehara",
+            "given": "Tetsuo"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0235573",
+        "issue": "7",
+        "journal": "PLOS ONE",
+        "pages": "e0235573",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels",
+        "type": "journal-article",
+        "volume": "15",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Sato, K., Hikita, H., Myojin, Y., Fukumoto, K., Murai, K., Sakane, S., Tamura, T., Yamai, T., Nozaki, Y., Yoshioka, T., Kodama, T., Shigekawa, M., Sakamori, R., Tatsumi, T., & Takehara, T. (2020). Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels. PLoS ONE, 15(7), e0235573. https://doi.org/10.1371/journal.pone.0235573"
     },
     {
       "doi": "10.1158/1055-9965.epi-05-0459",
+      "metadata": {
+        "authors": [
+          "Jiyoung Ahn",
+          "Marilie D. Gammon",
+          "Regina M. Santella",
+          "Mia M. Gaudet",
+          "Julie A. Britton",
+          "Susan L. Teitelbaum",
+          "Mary Beth Terry",
+          "Alfred I. Neugut",
+          "Christine B. Ambrosone"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ahn",
+            "given": "Jiyoung"
+          },
+          {
+            "family": "Gammon",
+            "given": "Marilie D."
+          },
+          {
+            "family": "Santella",
+            "given": "Regina M."
+          },
+          {
+            "family": "Gaudet",
+            "given": "Mia M."
+          },
+          {
+            "family": "Britton",
+            "given": "Julie A."
+          },
+          {
+            "family": "Teitelbaum",
+            "given": "Susan L."
+          },
+          {
+            "family": "Terry",
+            "given": "Mary Beth"
+          },
+          {
+            "family": "Neugut",
+            "given": "Alfred I."
+          },
+          {
+            "family": "Ambrosone",
+            "given": "Christine B."
+          }
+        ],
+        "doi": "10.1158/1055-9965.epi-05-0459",
+        "issue": "10",
+        "journal": "Cancer Epidemiology, Biomarkers &amp; Prevention",
+        "pages": "2459-2461",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2005
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Schernhammer, E. S., Hu, F. B., Giovannucci, E., Michaud, D. S., Colditz, G. A., Stampfer, M. J., & Fuchs, C. S. (2005). Sugar-sweetened soft drink consumption and risk of pancreatic cancer in two prospective cohorts. Cancer Epidemiology, Biomarkers & Prevention, 14(9), 2098–2105. https://doi.org/10.1158/1055-9965.EPI-05-0459"
     },
     {
       "doi": "10.1053/j.gastro.2018.05.023",
+      "metadata": {
+        "authors": [
+          "Ayush Sharma",
+          "Harika Kandlakunta",
+          "Sajan Jiv Singh Nagpal",
+          "Ziding Feng",
+          "William Hoos",
+          "Gloria M. Petersen",
+          "Suresh T. Chari"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sharma",
+            "given": "Ayush"
+          },
+          {
+            "family": "Kandlakunta",
+            "given": "Harika"
+          },
+          {
+            "family": "Nagpal",
+            "given": "Sajan Jiv Singh"
+          },
+          {
+            "family": "Feng",
+            "given": "Ziding"
+          },
+          {
+            "family": "Hoos",
+            "given": "William"
+          },
+          {
+            "family": "Petersen",
+            "given": "Gloria M."
+          },
+          {
+            "family": "Chari",
+            "given": "Suresh T."
+          }
+        ],
+        "doi": "10.1053/j.gastro.2018.05.023",
+        "issue": "3",
+        "journal": "Gastroenterology",
+        "pages": "730-739.e3",
+        "publisher": "Elsevier BV",
+        "title": "Model to Determine Risk of Pancreatic Cancer in Patients With New-Onset Diabetes",
+        "type": "journal-article",
+        "volume": "155",
+        "year": 2018
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Sharma, A., Kandlakunta, H., Nagpal, S. J. S., Feng, Z., Hoos, W., Petersen, G. M., & Chari, S. T. (2022). Model to determine risk of pancreatic cancer in patients with new-onset diabetes. Gastroenterology, 155(3), 730–739. https://doi.org/10.1053/j.gastro.2018.05.023"
     },
     {
       "doi": "10.3322/caac.21763",
+      "metadata": {
+        "authors": [
+          "Rebecca L. Siegel",
+          "Kimberly D. Miller",
+          "Nikita Sandeep Wagle",
+          "Ahmedin Jemal"
+        ],
+        "authors_structured": [
+          {
+            "family": "Siegel",
+            "given": "Rebecca L."
+          },
+          {
+            "family": "Miller",
+            "given": "Kimberly D."
+          },
+          {
+            "family": "Wagle",
+            "given": "Nikita Sandeep"
+          },
+          {
+            "family": "Jemal",
+            "given": "Ahmedin"
+          }
+        ],
+        "doi": "10.3322/caac.21763",
+        "issue": "1",
+        "journal": "CA: A Cancer Journal for Clinicians",
+        "pages": "17-48",
+        "publisher": "Wiley",
+        "title": "Cancer statistics, 2023",
+        "type": "journal-article",
+        "volume": "73",
+        "year": 2023
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Siegel, R. L., Miller, K. D., Wagle, N. S., & Jemal, A. (2023). Cancer statistics, 2023. CA: A Cancer Journal for Clinicians, 73(1), 17–48. https://doi.org/10.3322/caac.21763"
     },
     {
       "doi": "10.3389/fonc.2020.02081",
+      "resolved": false,
       "source": "pdf",
       "text": "Wang, H., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Pancreatic cancer tumor microenvironment is a major therapeutic barrier and target. Frontiers in Oncology, 10, 2081. https://doi.org/10.3389/fonc.2020.02081"
     },
     {
       "doi": "10.1101/cshperspect.a031435",
+      "metadata": {
+        "authors": [
+          "Andrew M. Waters",
+          "Channing J. Der"
+        ],
+        "authors_structured": [
+          {
+            "family": "Waters",
+            "given": "Andrew M."
+          },
+          {
+            "family": "Der",
+            "given": "Channing J."
+          }
+        ],
+        "doi": "10.1101/cshperspect.a031435",
+        "issue": "9",
+        "journal": "Cold Spring Harbor Perspectives in Medicine",
+        "pages": "a031435",
+        "publisher": "Cold Spring Harbor Laboratory",
+        "title": "KRAS: The Critical Driver and Therapeutic Target for Pancreatic Cancer",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2017
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Waters, A. M., & Der, C. J. (2018). KRAS: The critical driver and therapeutic target for pancreatic cancer. Cold Spring Harbor Perspectives in Medicine, 8(9), a031435. https://doi.org/10.1101/cshperspect.a031435"
     },
     {
       "doi": "10.1158/1078-0432.ccr-15-0490",
+      "metadata": {
+        "authors": [
+          "Eileen White",
+          "Janice M. Mehnert",
+          "Chang S. Chan"
+        ],
+        "authors_structured": [
+          {
+            "family": "White",
+            "given": "Eileen"
+          },
+          {
+            "family": "Mehnert",
+            "given": "Janice M."
+          },
+          {
+            "family": "Chan",
+            "given": "Chang S."
+          }
+        ],
+        "doi": "10.1158/1078-0432.ccr-15-0490",
+        "issue": "22",
+        "journal": "Clinical Cancer Research",
+        "pages": "5037-5046",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "Autophagy, Metabolism, and Cancer",
+        "type": "journal-article",
+        "volume": "21",
+        "year": 2015
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "White, E., Mehnert, J. M., & Chan, C. S. (2021). Autophagy, metabolism, and cancer. Clinical Cancer Research, 21(22), 5037–5046. https://doi.org/10.1158/1078-0432.CCR-15-0490"
     },
     {
       "doi": "10.1016/j.cell.2012.01.058",
+      "metadata": {
+        "authors": [
+          "Haoqiang Ying",
+          "Alec C. Kimmelman",
+          "Costas A. Lyssiotis",
+          "Sujun Hua",
+          "Gerald C. Chu",
+          "Eliot Fletcher-Sananikone",
+          "Jason W. Locasale",
+          "Jaekyoung Son",
+          "Hailei Zhang",
+          "Jonathan L. Coloff",
+          "Haiyan Yan",
+          "Wei Wang",
+          "Shujuan Chen",
+          "Andrea Viale",
+          "Hongwu Zheng",
+          "Ji-hye Paik",
+          "Carol Lim",
+          "Alexander R. Guimaraes",
+          "Eric S. Martin",
+          "Jeffery Chang",
+          "Aram F. Hezel",
+          "Samuel R. Perry",
+          "Jian Hu",
+          "Boyi Gan",
+          "Yonghong Xiao",
+          "John M. Asara",
+          "Ralph Weissleder",
+          "Y. Alan Wang",
+          "Lynda Chin",
+          "Lewis C. Cantley"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ying",
+            "given": "Haoqiang"
+          },
+          {
+            "family": "Kimmelman",
+            "given": "Alec C."
+          },
+          {
+            "family": "Lyssiotis",
+            "given": "Costas A."
+          },
+          {
+            "family": "Hua",
+            "given": "Sujun"
+          },
+          {
+            "family": "Chu",
+            "given": "Gerald C."
+          },
+          {
+            "family": "Fletcher-Sananikone",
+            "given": "Eliot"
+          },
+          {
+            "family": "Locasale",
+            "given": "Jason W."
+          },
+          {
+            "family": "Son",
+            "given": "Jaekyoung"
+          },
+          {
+            "family": "Zhang",
+            "given": "Hailei"
+          },
+          {
+            "family": "Coloff",
+            "given": "Jonathan L."
+          },
+          {
+            "family": "Yan",
+            "given": "Haiyan"
+          },
+          {
+            "family": "Wang",
+            "given": "Wei"
+          },
+          {
+            "family": "Chen",
+            "given": "Shujuan"
+          },
+          {
+            "family": "Viale",
+            "given": "Andrea"
+          },
+          {
+            "family": "Zheng",
+            "given": "Hongwu"
+          },
+          {
+            "family": "Paik",
+            "given": "Ji-hye"
+          },
+          {
+            "family": "Lim",
+            "given": "Carol"
+          },
+          {
+            "family": "Guimaraes",
+            "given": "Alexander R."
+          },
+          {
+            "family": "Martin",
+            "given": "Eric S."
+          },
+          {
+            "family": "Chang",
+            "given": "Jeffery"
+          },
+          {
+            "family": "Hezel",
+            "given": "Aram F."
+          },
+          {
+            "family": "Perry",
+            "given": "Samuel R."
+          },
+          {
+            "family": "Hu",
+            "given": "Jian"
+          },
+          {
+            "family": "Gan",
+            "given": "Boyi"
+          },
+          {
+            "family": "Xiao",
+            "given": "Yonghong"
+          },
+          {
+            "family": "Asara",
+            "given": "John M."
+          },
+          {
+            "family": "Weissleder",
+            "given": "Ralph"
+          },
+          {
+            "family": "Wang",
+            "given": "Y. Alan"
+          },
+          {
+            "family": "Chin",
+            "given": "Lynda"
+          },
+          {
+            "family": "Cantley",
+            "given": "Lewis C."
+          }
+        ],
+        "doi": "10.1016/j.cell.2012.01.058",
+        "issue": "3",
+        "journal": "Cell",
+        "pages": "656-670",
+        "publisher": "Elsevier BV",
+        "title": "Oncogenic Kras Maintains Pancreatic Tumors through Regulation of Anabolic Glucose Metabolism",
+        "type": "journal-article",
+        "volume": "149",
+        "year": 2012
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Ying, H., Kimmelman, A. C., Lyssiotis, C. A., Hua, S., Chu, G. C., Fletcher-Sananikone, E., Locasale, J. W., Son, J., Zhang, H., Coloff, J. L., Yan, H., Wang, W., Chen, S., Viale, A., Zheng, H., Paik, J. H., Lim, C., Guimaraes, A. R., Martin, E. S., Chang, J., et al. (2012). Oncogenic Kras maintains pancreatic Available at: https://journalofmedical.org/ Asghar, M.S et al, Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus tumors through regulation of anabolic glucose metabolism. Cell, 149(3), 656–670. https://doi.org/10.1016/j.cell.2012.01.058"
     },
     {
       "doi": "10.3390/cancers8040045",
+      "metadata": {
+        "authors": [
+          "Daniel Zeitouni",
+          "Yuliya Pylayeva-Gupta",
+          "Channing Der",
+          "Kirsten Bryant"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zeitouni",
+            "given": "Daniel"
+          },
+          {
+            "family": "Pylayeva-Gupta",
+            "given": "Yuliya"
+          },
+          {
+            "family": "Der",
+            "given": "Channing"
+          },
+          {
+            "family": "Bryant",
+            "given": "Kirsten"
+          }
+        ],
+        "doi": "10.3390/cancers8040045",
+        "issue": "4",
+        "journal": "Cancers",
+        "pages": "45",
+        "publisher": "MDPI AG",
+        "title": "KRAS Mutant Pancreatic Cancer: No Lone Path to an Effective Treatment",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2016
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zeitouni, D., Pylayeva-Gupta, Y., Der, C. J., & Bryant, K. L. (2016). KRAS mutant pancreatic cancer: No lone path to an effective treatment. Cancers, 8(4), 45. https://doi.org/10.3390/cancers8040045"
     },
     {
       "doi": "10.3390/cancers14133265",
+      "metadata": {
+        "authors": [
+          "Xi Lei",
+          "Ning Zhou",
+          "Hao Zhang",
+          "Tong Li",
+          "Fan Ren",
+          "Bo Zhang",
+          "Xiongfei Li",
+          "Lingling Zu",
+          "Zuoqing Song",
+          "Song Xu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lei",
+            "given": "Xi"
+          },
+          {
+            "family": "Zhou",
+            "given": "Ning"
+          },
+          {
+            "family": "Zhang",
+            "given": "Hao"
+          },
+          {
+            "family": "Li",
+            "given": "Tong"
+          },
+          {
+            "family": "Ren",
+            "given": "Fan"
+          },
+          {
+            "family": "Zhang",
+            "given": "Bo"
+          },
+          {
+            "family": "Li",
+            "given": "Xiongfei"
+          },
+          {
+            "family": "Zu",
+            "given": "Lingling"
+          },
+          {
+            "family": "Song",
+            "given": "Zuoqing"
+          },
+          {
+            "family": "Xu",
+            "given": "Song"
+          }
+        ],
+        "doi": "10.3390/cancers14133265",
+        "issue": "13",
+        "journal": "Cancers",
+        "pages": "3265",
+        "publisher": "MDPI AG",
+        "title": "Lobe-Specific Analysis of Sublobar Lung Resection for NSCLC Patients with Tumors ≤ 2 cm",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zeng, M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Targeting KRAS in pancreatic ductal adenocarcinoma: Emerging therapeutic approaches. Cancers, 14(13), 3265. https://doi.org/10.3390/cancers14133265"
     },
     {
       "doi": "10.18632/oncotarget.13986",
+      "metadata": {
+        "authors": [
+          "Florian Bochen",
+          "Hana Adisurya",
+          "Silke Wemmert",
+          "Cornelia Lerner",
+          "Markus Greiner",
+          "Richard Zimmermann",
+          "Andrea Hasenfus",
+          "Mathias Wagner",
+          "Sigrun Smola",
+          "Thorsten Pfuhl",
+          "Alessandro Bozzato",
+          "Basel Al Kadah",
+          "Bernhard Schick",
+          "Maximilian Linxweiler"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bochen",
+            "given": "Florian"
+          },
+          {
+            "family": "Adisurya",
+            "given": "Hana"
+          },
+          {
+            "family": "Wemmert",
+            "given": "Silke"
+          },
+          {
+            "family": "Lerner",
+            "given": "Cornelia"
+          },
+          {
+            "family": "Greiner",
+            "given": "Markus"
+          },
+          {
+            "family": "Zimmermann",
+            "given": "Richard"
+          },
+          {
+            "family": "Hasenfus",
+            "given": "Andrea"
+          },
+          {
+            "family": "Wagner",
+            "given": "Mathias"
+          },
+          {
+            "family": "Smola",
+            "given": "Sigrun"
+          },
+          {
+            "family": "Pfuhl",
+            "given": "Thorsten"
+          },
+          {
+            "family": "Bozzato",
+            "given": "Alessandro"
+          },
+          {
+            "family": "Al Kadah",
+            "given": "Basel"
+          },
+          {
+            "family": "Schick",
+            "given": "Bernhard"
+          },
+          {
+            "family": "Linxweiler",
+            "given": "Maximilian"
+          }
+        ],
+        "doi": "10.18632/oncotarget.13986",
+        "issue": "3",
+        "journal": "Oncotarget",
+        "pages": "4922-4934",
+        "publisher": "Impact Journals, LLC",
+        "title": "Effect of 3q oncogenes <i>SEC62</i> and <i>SOX2</i> on lymphatic metastasis and clinical outcome of head and neck squamous cell carcinomas",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2016
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zhang, S., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2017). Elevation of β-galactoside α2,6sialyltransferase 1 in a fructose-responsive manner promotes pancreatic cancer metastasis. Oncotarget, 8(5), 7691–7705. https://doi.org/10.18632/oncotarget.13986"
     },
     {
       "doi": "10.1074/jbc.rev119.007096",
+      "resolved": false,
       "source": "pdf",
       "text": "Zhu, Q., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). O-GlcNAcylation regulation of cancer metabolism, signaling, and drug resistance. Journal of Biological Chemistry, 295(38), 13181–13193. https://doi.org/10.1074/jbc.REV119.007096"
     },
     {
       "doi": "10.1016/j.cmet.2020.09.002",
+      "metadata": {
+        "authors": [
+          "María Arnoriaga-Rodríguez",
+          "Jordi Mayneris-Perxachs",
+          "Aurelijus Burokas",
+          "Oren Contreras-Rodríguez",
+          "Gerard Blasco",
+          "Clàudia Coll",
+          "Carles Biarnés",
+          "Romina Miranda-Olivos",
+          "Jèssica Latorre",
+          "José-Maria Moreno-Navarrete",
+          "Anna Castells-Nobau",
+          "Mònica Sabater",
+          "María Encarnación Palomo-Buitrago",
+          "Josep Puig",
+          "Salvador Pedraza",
+          "Jordi Gich",
+          "Vicente Pérez-Brocal",
+          "Wifredo Ricart",
+          "Andrés Moya",
+          "Xavier Fernández-Real",
+          "Lluís Ramió-Torrentà",
+          "Reinald Pamplona",
+          "Joaquim Sol",
+          "Mariona Jové",
+          "Manuel Portero-Otin",
+          "Rafael Maldonado",
+          "José Manuel Fernández-Real"
+        ],
+        "authors_structured": [
+          {
+            "family": "Arnoriaga-Rodríguez",
+            "given": "María"
+          },
+          {
+            "family": "Mayneris-Perxachs",
+            "given": "Jordi"
+          },
+          {
+            "family": "Burokas",
+            "given": "Aurelijus"
+          },
+          {
+            "family": "Contreras-Rodríguez",
+            "given": "Oren"
+          },
+          {
+            "family": "Blasco",
+            "given": "Gerard"
+          },
+          {
+            "family": "Coll",
+            "given": "Clàudia"
+          },
+          {
+            "family": "Biarnés",
+            "given": "Carles"
+          },
+          {
+            "family": "Miranda-Olivos",
+            "given": "Romina"
+          },
+          {
+            "family": "Latorre",
+            "given": "Jèssica"
+          },
+          {
+            "family": "Moreno-Navarrete",
+            "given": "José-Maria"
+          },
+          {
+            "family": "Castells-Nobau",
+            "given": "Anna"
+          },
+          {
+            "family": "Sabater",
+            "given": "Mònica"
+          },
+          {
+            "family": "Palomo-Buitrago",
+            "given": "María Encarnación"
+          },
+          {
+            "family": "Puig",
+            "given": "Josep"
+          },
+          {
+            "family": "Pedraza",
+            "given": "Salvador"
+          },
+          {
+            "family": "Gich",
+            "given": "Jordi"
+          },
+          {
+            "family": "Pérez-Brocal",
+            "given": "Vicente"
+          },
+          {
+            "family": "Ricart",
+            "given": "Wifredo"
+          },
+          {
+            "family": "Moya",
+            "given": "Andrés"
+          },
+          {
+            "family": "Fernández-Real",
+            "given": "Xavier"
+          },
+          {
+            "family": "Ramió-Torrentà",
+            "given": "Lluís"
+          },
+          {
+            "family": "Pamplona",
+            "given": "Reinald"
+          },
+          {
+            "family": "Sol",
+            "given": "Joaquim"
+          },
+          {
+            "family": "Jové",
+            "given": "Mariona"
+          },
+          {
+            "family": "Portero-Otin",
+            "given": "Manuel"
+          },
+          {
+            "family": "Maldonado",
+            "given": "Rafael"
+          },
+          {
+            "family": "Fernández-Real",
+            "given": "José Manuel"
+          }
+        ],
+        "doi": "10.1016/j.cmet.2020.09.002",
+        "issue": "4",
+        "journal": "Cell Metabolism",
+        "pages": "548-560.e7",
+        "publisher": "Elsevier BV",
+        "title": "Obesity Impairs Short-Term and Working Memory through Gut Microbial Metabolism of Aromatic Amino Acids",
+        "type": "journal-article",
+        "volume": "32",
+        "year": 2020
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Chung, K. M., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2020). Hyperinsulinemia acts via acinar insulin receptors to initiate pancreatic cancer by increasing digestive enzyme production and inflammation. Cell Metabolism, 32(4), 552–563. https://doi.org/10.1016/j.cmet.2020.09.002"
     },
     {
       "doi": "10.1038/s41575-019-0109-y",
+      "metadata": {
+        "authors": [
+          "Eric A. Collisson",
+          "Peter Bailey",
+          "David K. Chang",
+          "Andrew V. Biankin"
+        ],
+        "authors_structured": [
+          {
+            "family": "Collisson",
+            "given": "Eric A."
+          },
+          {
+            "family": "Bailey",
+            "given": "Peter"
+          },
+          {
+            "family": "Chang",
+            "given": "David K."
+          },
+          {
+            "family": "Biankin",
+            "given": "Andrew V."
+          }
+        ],
+        "doi": "10.1038/s41575-019-0109-y",
+        "issue": "4",
+        "journal": "Nature Reviews Gastroenterology &amp; Hepatology",
+        "pages": "207-220",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Molecular subtypes of pancreatic cancer",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Collisson, E. A., Bailey, P., Chang, D. K., & Biankin, A. V. (2019). Molecular subtypes of pancreatic cancer. Nature Reviews Gastroenterology & Hepatology, 16(4), 207–220. https://doi.org/10.1038/s41575-019-0109-y"
     },
     {
       "doi": "10.1053/j.gastro.2012.03.002",
+      "metadata": {
+        "authors": [
+          "Pedro A. Pérez–Mancera",
+          "Carmen Guerra",
+          "Mariano Barbacid",
+          "David A. Tuveson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pérez–Mancera",
+            "given": "Pedro A."
+          },
+          {
+            "family": "Guerra",
+            "given": "Carmen"
+          },
+          {
+            "family": "Barbacid",
+            "given": "Mariano"
+          },
+          {
+            "family": "Tuveson",
+            "given": "David A."
+          }
+        ],
+        "doi": "10.1053/j.gastro.2012.03.002",
+        "issue": "5",
+        "journal": "Gastroenterology",
+        "pages": "1079-1092",
+        "publisher": "Elsevier BV",
+        "title": "What We Have Learned About Pancreatic Cancer From Mouse Models",
+        "type": "journal-article",
+        "volume": "142",
+        "year": 2012
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Perez-Mancera, P. A., Guerra, C., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). What we have learned about pancreatic cancer from mouse models. Gastroenterology, 142(5), 1079–1092. https://doi.org/10.1053/j.gastro.2012.03.002"
     },
     {
       "doi": "10.1038/nature11547",
+      "metadata": {
+        "authors": [
+          "Australian Pancreatic Cancer Genome Initiative",
+          "Andrew V. Biankin",
+          "Nicola Waddell",
+          "Karin S. Kassahn",
+          "Marie-Claude Gingras",
+          "Lakshmi B. Muthuswamy",
+          "Amber L. Johns",
+          "David K. Miller",
+          "Peter J. Wilson",
+          "Ann-Marie Patch",
+          "Jianmin Wu",
+          "David K. Chang",
+          "Mark J. Cowley",
+          "Brooke B. Gardiner",
+          "Sarah Song",
+          "Ivon Harliwong",
+          "Senel Idrisoglu",
+          "Craig Nourse",
+          "Ehsan Nourbakhsh",
+          "Suzanne Manning",
+          "Shivangi Wani",
+          "Milena Gongora",
+          "Marina Pajic",
+          "Christopher J. Scarlett",
+          "Anthony J. Gill",
+          "Andreia V. Pinho",
+          "Ilse Rooman",
+          "Matthew Anderson",
+          "Oliver Holmes",
+          "Conrad Leonard"
+        ],
+        "authors_structured": [
+          {
+            "family": "Australian Pancreatic Cancer Genome Initiative",
+            "given": null
+          },
+          {
+            "family": "Biankin",
+            "given": "Andrew V."
+          },
+          {
+            "family": "Waddell",
+            "given": "Nicola"
+          },
+          {
+            "family": "Kassahn",
+            "given": "Karin S."
+          },
+          {
+            "family": "Gingras",
+            "given": "Marie-Claude"
+          },
+          {
+            "family": "Muthuswamy",
+            "given": "Lakshmi B."
+          },
+          {
+            "family": "Johns",
+            "given": "Amber L."
+          },
+          {
+            "family": "Miller",
+            "given": "David K."
+          },
+          {
+            "family": "Wilson",
+            "given": "Peter J."
+          },
+          {
+            "family": "Patch",
+            "given": "Ann-Marie"
+          },
+          {
+            "family": "Wu",
+            "given": "Jianmin"
+          },
+          {
+            "family": "Chang",
+            "given": "David K."
+          },
+          {
+            "family": "Cowley",
+            "given": "Mark J."
+          },
+          {
+            "family": "Gardiner",
+            "given": "Brooke B."
+          },
+          {
+            "family": "Song",
+            "given": "Sarah"
+          },
+          {
+            "family": "Harliwong",
+            "given": "Ivon"
+          },
+          {
+            "family": "Idrisoglu",
+            "given": "Senel"
+          },
+          {
+            "family": "Nourse",
+            "given": "Craig"
+          },
+          {
+            "family": "Nourbakhsh",
+            "given": "Ehsan"
+          },
+          {
+            "family": "Manning",
+            "given": "Suzanne"
+          },
+          {
+            "family": "Wani",
+            "given": "Shivangi"
+          },
+          {
+            "family": "Gongora",
+            "given": "Milena"
+          },
+          {
+            "family": "Pajic",
+            "given": "Marina"
+          },
+          {
+            "family": "Scarlett",
+            "given": "Christopher J."
+          },
+          {
+            "family": "Gill",
+            "given": "Anthony J."
+          },
+          {
+            "family": "Pinho",
+            "given": "Andreia V."
+          },
+          {
+            "family": "Rooman",
+            "given": "Ilse"
+          },
+          {
+            "family": "Anderson",
+            "given": "Matthew"
+          },
+          {
+            "family": "Holmes",
+            "given": "Oliver"
+          },
+          {
+            "family": "Leonard",
+            "given": "Conrad"
+          }
+        ],
+        "doi": "10.1038/nature11547",
+        "issue": "7424",
+        "journal": "Nature",
+        "pages": "399-405",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes",
+        "type": "journal-article",
+        "volume": "491",
+        "year": 2012
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Biankin, A. V., Waddell, N., Kassahn, K. S., Gingras, M. C., Muthuswamy, L. B., Johns, A. L., Miller, D. K., Wilson, P. J., Patch, A. M., Wu, J., Chang, D. K., Cowley, M. J., Gardiner, B. B., Song, S., Harliwong, I., Idrisoglu, S., Nourse, C., Nourbakhsh, E., Manning, S., et al. (2012). Pancreatic cancer genomes reveal aberrations in axon guidance pathway genes. Nature, 491(7424), 399–405. https://doi.org/10.1038/nature11547"
     },
     {
       "doi": "10.1038/nature12040",
+      "metadata": {
+        "authors": [
+          "Jaekyoung Son",
+          "Costas A. Lyssiotis",
+          "Haoqiang Ying",
+          "Xiaoxu Wang",
+          "Sujun Hua",
+          "Matteo Ligorio",
+          "Rushika M. Perera",
+          "Cristina R. Ferrone",
+          "Edouard Mullarky",
+          "Ng Shyh-Chang",
+          "Ya’an Kang",
+          "Jason B. Fleming",
+          "Nabeel Bardeesy",
+          "John M. Asara",
+          "Marcia C. Haigis",
+          "Ronald A. DePinho",
+          "Lewis C. Cantley",
+          "Alec C. Kimmelman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Son",
+            "given": "Jaekyoung"
+          },
+          {
+            "family": "Lyssiotis",
+            "given": "Costas A."
+          },
+          {
+            "family": "Ying",
+            "given": "Haoqiang"
+          },
+          {
+            "family": "Wang",
+            "given": "Xiaoxu"
+          },
+          {
+            "family": "Hua",
+            "given": "Sujun"
+          },
+          {
+            "family": "Ligorio",
+            "given": "Matteo"
+          },
+          {
+            "family": "Perera",
+            "given": "Rushika M."
+          },
+          {
+            "family": "Ferrone",
+            "given": "Cristina R."
+          },
+          {
+            "family": "Mullarky",
+            "given": "Edouard"
+          },
+          {
+            "family": "Shyh-Chang",
+            "given": "Ng"
+          },
+          {
+            "family": "Kang",
+            "given": "Ya’an"
+          },
+          {
+            "family": "Fleming",
+            "given": "Jason B."
+          },
+          {
+            "family": "Bardeesy",
+            "given": "Nabeel"
+          },
+          {
+            "family": "Asara",
+            "given": "John M."
+          },
+          {
+            "family": "Haigis",
+            "given": "Marcia C."
+          },
+          {
+            "family": "DePinho",
+            "given": "Ronald A."
+          },
+          {
+            "family": "Cantley",
+            "given": "Lewis C."
+          },
+          {
+            "family": "Kimmelman",
+            "given": "Alec C."
+          }
+        ],
+        "doi": "10.1038/nature12040",
+        "issue": "7443",
+        "journal": "Nature",
+        "pages": "101-105",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway",
+        "type": "journal-article",
+        "volume": "496",
+        "year": 2013
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Son, J., Lyssiotis, C. A., Ying, H., Wang, X., Hua, S., Ligorio, M., Perera, R. M., Ferrone, C. R., Mullarky, E., Shyh-Chang, N., Kang, Y., Fleming, J. B., Bardeesy, N., Asara, J. M., Haigis, M. C., DePinho, R. A., Cantley, L. C., & Bhatt, D. L. (2013). Glutamine supports pancreatic cancer growth through a KRAS-regulated metabolic pathway. Nature, 496(7443), 101–105. https://doi.org/10.1038/nature12040"
     },
     {
       "doi": "10.1038/nature19084",
+      "metadata": {
+        "authors": [
+          "Cristovão M. Sousa",
+          "Douglas E. Biancur",
+          "Xiaoxu Wang",
+          "Christopher J. Halbrook",
+          "Mara H. Sherman",
+          "Li Zhang",
+          "Daniel Kremer",
+          "Rosa F. Hwang",
+          "Agnes K. Witkiewicz",
+          "Haoqiang Ying",
+          "John M. Asara",
+          "Ronald M. Evans",
+          "Lewis C. Cantley",
+          "Costas A. Lyssiotis",
+          "Alec C. Kimmelman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sousa",
+            "given": "Cristovão M."
+          },
+          {
+            "family": "Biancur",
+            "given": "Douglas E."
+          },
+          {
+            "family": "Wang",
+            "given": "Xiaoxu"
+          },
+          {
+            "family": "Halbrook",
+            "given": "Christopher J."
+          },
+          {
+            "family": "Sherman",
+            "given": "Mara H."
+          },
+          {
+            "family": "Zhang",
+            "given": "Li"
+          },
+          {
+            "family": "Kremer",
+            "given": "Daniel"
+          },
+          {
+            "family": "Hwang",
+            "given": "Rosa F."
+          },
+          {
+            "family": "Witkiewicz",
+            "given": "Agnes K."
+          },
+          {
+            "family": "Ying",
+            "given": "Haoqiang"
+          },
+          {
+            "family": "Asara",
+            "given": "John M."
+          },
+          {
+            "family": "Evans",
+            "given": "Ronald M."
+          },
+          {
+            "family": "Cantley",
+            "given": "Lewis C."
+          },
+          {
+            "family": "Lyssiotis",
+            "given": "Costas A."
+          },
+          {
+            "family": "Kimmelman",
+            "given": "Alec C."
+          }
+        ],
+        "doi": "10.1038/nature19084",
+        "issue": "7617",
+        "journal": "Nature",
+        "pages": "479-483",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion",
+        "type": "journal-article",
+        "volume": "536",
+        "year": 2016
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Sousa, C. M., Biancur, D. E., Wang, X., Halbrook, C. J., Sherman, M. H., Zhang, L., Kremer, D., Bhatt, D. L., Bhatt, D., Bhatt, D. L., & Bhatt, D. L. (2016). Pancreatic stellate cells support tumour metabolism through autophagic alanine secretion. Nature, 536(7617), 479–483. https://doi.org/10.1038/nature19084"
     },
     {
       "doi": "10.1016/j.cmet.2019.02.001",
+      "metadata": {
+        "authors": [
+          "Christopher J. Halbrook",
+          "Corbin Pontious",
+          "Ilya Kovalenko",
+          "Laura Lapienyte",
+          "Stephan Dreyer",
+          "Ho-Joon Lee",
+          "Galloway Thurston",
+          "Yaqing Zhang",
+          "Jenny Lazarus",
+          "Peter Sajjakulnukit",
+          "Hanna S. Hong",
+          "Daniel M. Kremer",
+          "Barbara S. Nelson",
+          "Samantha Kemp",
+          "Li Zhang",
+          "David Chang",
+          "Andrew Biankin",
+          "Jiaqi Shi",
+          "Timothy L. Frankel",
+          "Howard C. Crawford",
+          "Jennifer P. Morton",
+          "Marina Pasca di Magliano",
+          "Costas A. Lyssiotis"
+        ],
+        "authors_structured": [
+          {
+            "family": "Halbrook",
+            "given": "Christopher J."
+          },
+          {
+            "family": "Pontious",
+            "given": "Corbin"
+          },
+          {
+            "family": "Kovalenko",
+            "given": "Ilya"
+          },
+          {
+            "family": "Lapienyte",
+            "given": "Laura"
+          },
+          {
+            "family": "Dreyer",
+            "given": "Stephan"
+          },
+          {
+            "family": "Lee",
+            "given": "Ho-Joon"
+          },
+          {
+            "family": "Thurston",
+            "given": "Galloway"
+          },
+          {
+            "family": "Zhang",
+            "given": "Yaqing"
+          },
+          {
+            "family": "Lazarus",
+            "given": "Jenny"
+          },
+          {
+            "family": "Sajjakulnukit",
+            "given": "Peter"
+          },
+          {
+            "family": "Hong",
+            "given": "Hanna S."
+          },
+          {
+            "family": "Kremer",
+            "given": "Daniel M."
+          },
+          {
+            "family": "Nelson",
+            "given": "Barbara S."
+          },
+          {
+            "family": "Kemp",
+            "given": "Samantha"
+          },
+          {
+            "family": "Zhang",
+            "given": "Li"
+          },
+          {
+            "family": "Chang",
+            "given": "David"
+          },
+          {
+            "family": "Biankin",
+            "given": "Andrew"
+          },
+          {
+            "family": "Shi",
+            "given": "Jiaqi"
+          },
+          {
+            "family": "Frankel",
+            "given": "Timothy L."
+          },
+          {
+            "family": "Crawford",
+            "given": "Howard C."
+          },
+          {
+            "family": "Morton",
+            "given": "Jennifer P."
+          },
+          {
+            "family": "Pasca di Magliano",
+            "given": "Marina"
+          },
+          {
+            "family": "Lyssiotis",
+            "given": "Costas A."
+          }
+        ],
+        "doi": "10.1016/j.cmet.2019.02.001",
+        "issue": "6",
+        "journal": "Cell Metabolism",
+        "pages": "1390-1399.e6",
+        "publisher": "Elsevier BV",
+        "title": "Macrophage-Released Pyrimidines Inhibit Gemcitabine Therapy in Pancreatic Cancer",
+        "type": "journal-article",
+        "volume": "29",
+        "year": 2019
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Halbrook, C. J., Pontious, C., Kovalenko, I., Lapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2019). Macrophage-released pyrimidines inhibit gemcitabine therapy in pancreatic cancer. Cell Metabolism, 29(6), 1390–1399. https://doi.org/10.1016/j.cmet.2019.02.001"
     },
     {
       "doi": "10.1038/s41575-022-00592-5",
+      "resolved": false,
       "source": "pdf",
       "text": "Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5"
     },
     {
       "doi": "10.3389/fonc.2021.651813",
+      "resolved": false,
       "source": "pdf",
       "text": "Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813"
     },
     {
-      "doi": null,
+      "doi": "10.1016/j.canlet.2013.08.015",
+      "metadata": {
+        "authors": [
+          "Andreia V. Pinho",
+          "Lorraine Chantrill",
+          "Ilse Rooman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pinho",
+            "given": "Andreia V."
+          },
+          {
+            "family": "Chantrill",
+            "given": "Lorraine"
+          },
+          {
+            "family": "Rooman",
+            "given": "Ilse"
+          }
+        ],
+        "doi": "10.1016/j.canlet.2013.08.015",
+        "issue": "2",
+        "journal": "Cancer Letters",
+        "pages": "203-209",
+        "publisher": "Elsevier BV",
+        "title": "Chronic pancreatitis: A path to pancreatic cancer",
+        "type": "journal-article",
+        "volume": "345",
+        "year": 2014
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer."
     },
     {
       "doi": "10.1016/j.canlet.2013.08.015",
+      "metadata": {
+        "authors": [
+          "Andreia V. Pinho",
+          "Lorraine Chantrill",
+          "Ilse Rooman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pinho",
+            "given": "Andreia V."
+          },
+          {
+            "family": "Chantrill",
+            "given": "Lorraine"
+          },
+          {
+            "family": "Rooman",
+            "given": "Ilse"
+          }
+        ],
+        "doi": "10.1016/j.canlet.2013.08.015",
+        "issue": "2",
+        "journal": "Cancer Letters",
+        "pages": "203-209",
+        "publisher": "Elsevier BV",
+        "title": "Chronic pancreatitis: A path to pancreatic cancer",
+        "type": "journal-article",
+        "volume": "345",
+        "year": 2014
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Cancer Letters, 345(2), 203–209. https://doi.org/10.1016/j.canlet.2013.08.015"
     },
     {
       "doi": "10.2337/cd22-as01",
+      "metadata": {
+        "authors": [
+          "American Diabetes Association"
+        ],
+        "authors_structured": [
+          {
+            "family": "American Diabetes Association",
+            "given": null
+          }
+        ],
+        "doi": "10.2337/cd22-as01",
+        "issue": "1",
+        "journal": "Clinical Diabetes",
+        "pages": "10-38",
+        "publisher": "American Diabetes Association",
+        "title": "<i>Standards of Medical Care in Diabetes—2022</i>\n                    Abridged for Primary Care Providers",
+        "type": "journal-article",
+        "volume": "40",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "American Diabetes Association Professional Practice Committee. (2022). Standards of Medical Care in Diabetes—2022 abridged for primary care providers. Clinical Diabetes, 40(1), 10–38. https://doi.org/10.2337/cd22-as01"
     },
     {
       "doi": "10.1038/s41568-021-00383-3",
+      "resolved": false,
       "source": "pdf",
       "text": "Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3"
     },
     {
       "doi": "10.1158/2159-8290.cd-21-1059",
+      "metadata": {
+        "authors": [
+          "Douglas Hanahan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hanahan",
+            "given": "Douglas"
+          }
+        ],
+        "doi": "10.1158/2159-8290.cd-21-1059",
+        "issue": "1",
+        "journal": "Cancer Discovery",
+        "pages": "31-46",
+        "publisher": "American Association for Cancer Research (AACR)",
+        "title": "Hallmarks of Cancer: New Dimensions",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Hanahan, D. (2022). Hallmarks of cancer: New dimensions. Cancer Discovery, 12(1), 31–46. https://doi.org/10.1158/2159-8290.CD-21-1059"
     },
     {
       "doi": "10.1016/j.cmet.2017.04.004",
+      "metadata": {
+        "authors": [
+          "Alec C. Kimmelman",
+          "Eileen White"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kimmelman",
+            "given": "Alec C."
+          },
+          {
+            "family": "White",
+            "given": "Eileen"
+          }
+        ],
+        "doi": "10.1016/j.cmet.2017.04.004",
+        "issue": "5",
+        "journal": "Cell Metabolism",
+        "pages": "1037-1043",
+        "publisher": "Elsevier BV",
+        "title": "Autophagy and Tumor Metabolism",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2017
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Kimmelman, A. C., & White, E. (2017). Autophagy and tumor metabolism. Cell Metabolism, 25(5), 1037–1043. https://doi.org/10.1016/j.cmet.2017.04.004 Available at: https://journalofmedical.org/"
     }
@@ -849,7 +3255,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "6",
   "year": 2026
 }

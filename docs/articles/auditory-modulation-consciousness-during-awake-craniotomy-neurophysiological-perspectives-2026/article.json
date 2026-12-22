@@ -585,6 +585,1654 @@
       "year": 2023
     }
   ],
+  "references": [
+    {
+      "doi": "10.1155/2023/9430510",
+      "metadata": {
+        "authors": [
+          "Mohannad Eid Aburuz",
+          "Ghadeer Al-Dweik",
+          "Fatma Refaat Ahmed"
+        ],
+        "authors_structured": [
+          {
+            "family": "Eid Aburuz",
+            "given": "Mohannad"
+          },
+          {
+            "family": "Al-Dweik",
+            "given": "Ghadeer"
+          },
+          {
+            "family": "Ahmed",
+            "given": "Fatma Refaat"
+          }
+        ],
+        "doi": "10.1155/2023/9430510",
+        "issue": "1",
+        "journal": "Critical Care Research and Practice",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "The Effect of Listening to Holy Quran Recital on Pain and Length of Stay Post‐CABG: A Randomized Control Trial",
+        "type": "journal-article",
+        "volume": "2023",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Aburuz ME, Al-Dweik G, Ahmed FR. The effect of listening to Holy Qur'an recital on pain and length of stay post-CABG: A randomized control trial. Pain Research and Management,2023:2023 9430510. https://doi.org/10.1155/2023/9430510"
+    },
+    {
+      "doi": "10.1109/acsat.2015.10",
+      "metadata": {
+        "authors": [
+          "Sabaa Ahmed Yahya Al-Galal",
+          "Imad Fakhri Taha Alshaikhli",
+          "Abdul Wahab bin Abdul Rahman",
+          "Mariam Adawiah Dzulkifli"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al-Galal",
+            "given": "Sabaa Ahmed Yahya"
+          },
+          {
+            "family": "Alshaikhli",
+            "given": "Imad Fakhri Taha"
+          },
+          {
+            "family": "bin Abdul Rahman",
+            "given": "Abdul Wahab"
+          },
+          {
+            "family": "Dzulkifli",
+            "given": "Mariam Adawiah"
+          }
+        ],
+        "doi": "10.1109/acsat.2015.10",
+        "issue": null,
+        "journal": "2015 4th International Conference on Advanced Computer Science Applications and Technologies (ACSAT)",
+        "pages": "245-250",
+        "publisher": "IEEE",
+        "title": "EEG-based Emotion Recognition while Listening to Quran Recitation Compared with Relaxing Music Using Valence-Arousal Model",
+        "type": "proceedings-article",
+        "volume": null,
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al-Galal SAY, Alshaikhli IFT, Abdul Rahman AWB, Dzulkifli MA. EEG-based emotion recognition while listening to Quran recitation compared with relaxing music using valence-arousal model. Proceedings of the 4th International Conference on Advanced Computer Science Applications and Technologies (ACSAT),2015:245–250. https://doi.org/10.1109/ACSAT.2015.10"
+    },
+    {
+      "doi": "10.3390/brainsci15060537",
+      "metadata": {
+        "authors": [
+          "Claude Alain",
+          "Mary O’Neil",
+          "Lori J. Bernstein",
+          "Dawei Shen",
+          "Bernhard Ross"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alain",
+            "given": "Claude"
+          },
+          {
+            "family": "O’Neil",
+            "given": "Mary"
+          },
+          {
+            "family": "Bernstein",
+            "given": "Lori J."
+          },
+          {
+            "family": "Shen",
+            "given": "Dawei"
+          },
+          {
+            "family": "Ross",
+            "given": "Bernhard"
+          }
+        ],
+        "doi": "10.3390/brainsci15060537",
+        "issue": "6",
+        "journal": "Brain Sciences",
+        "pages": "537",
+        "publisher": "MDPI AG",
+        "title": "Neuroelectric Correlates of Perceptual Awareness During the Auditory Attentional Blink",
+        "type": "journal-article",
+        "volume": "15",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alain C, O'Neil M, Bernstein LJ, Shen D, Ross B. Neuroelectric correlates of perceptual awareness during the auditory attentional blink. Brain Sciences,2025:15(6): 537. https://doi.org/10.3390/brainsci15060537"
+    },
+    {
+      "doi": "10.1126/science.1149213",
+      "metadata": {
+        "authors": [
+          "Michael T. Alkire",
+          "Anthony G. Hudetz",
+          "Giulio Tononi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alkire",
+            "given": "Michael T."
+          },
+          {
+            "family": "Hudetz",
+            "given": "Anthony G."
+          },
+          {
+            "family": "Tononi",
+            "given": "Giulio"
+          }
+        ],
+        "doi": "10.1126/science.1149213",
+        "issue": "5903",
+        "journal": "Science",
+        "pages": "876-880",
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "title": "Consciousness and Anesthesia",
+        "type": "journal-article",
+        "volume": "322",
+        "year": 2008
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alkire MT, Hudetz AG, Tononi G. Consciousness and anesthesia. Science,2008:322(5903):876–880. https://doi.org/10.1126/science.1149213"
+    },
+    {
+      "doi": "10.1097/00000542-200604000-00031",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.1097/00000542-200604000-00031",
+        "issue": "4",
+        "journal": "Anesthesiology",
+        "pages": "847-864",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Practice Advisory for Intraoperative Awareness and Brain Function Monitoring",
+        "type": "journal-article",
+        "volume": "104",
+        "year": 2006
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "American Society of Anesthesiologists Task Force on Intraoperative Awareness and Brain Function Monitoring. Practice advisory for intraoperative awareness and brain function monitoring. Addressing these gaps would require prospective, ideally randomized, studies conducted within awake craniotomy protocols that combine standard consciousness and stress monitoring (BIS, JCS, heart rate variability, and where feasible frontal EEG) with validated psychological outcome measures and structured assessment of any interference with language and motor mapping accuracy, alongside qualitative assessment of patient experience. Anesthesiology,2006:104(4):847–864. https://doi.org/10.1097/00000542-200604000-00031"
+    },
+    {
+      "doi": "10.31436/imjm.v12i2.509",
+      "metadata": {
+        "authors": [
+          "Ariff MS",
+          "Mai Ashikin NT",
+          "Maryamjameelah R",
+          "Bushra J",
+          "Wan Azman WA"
+        ],
+        "authors_structured": [
+          {
+            "family": "MS",
+            "given": "Ariff"
+          },
+          {
+            "family": "NT",
+            "given": "Mai Ashikin"
+          },
+          {
+            "family": "R",
+            "given": "Maryamjameelah"
+          },
+          {
+            "family": "J",
+            "given": "Bushra"
+          },
+          {
+            "family": "WA",
+            "given": "Wan Azman"
+          }
+        ],
+        "doi": "10.31436/imjm.v12i2.509",
+        "issue": "2",
+        "journal": "IIUM Medical Journal Malaysia",
+        "pages": null,
+        "publisher": "IIUM Press",
+        "title": "Pilot Study on the Effect of Yasiin Recitation on the Haemodynamics of Ventilated Patients",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ariff MS, Nik Azlan NM, Maryamjameelah R, Bushra J, Wan Azman WA. Pilot study on the effect of Yasiin recitation on the haemodynamics of ventilated patients."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "IIUM Medical Journal Malaysia,2013:12(2):15–19."
+    },
+    {
+      "doi": "10.1016/s0079-6123(05)50004-9",
+      "metadata": {
+        "authors": [
+          "Bernard J. Baars"
+        ],
+        "authors_structured": [
+          {
+            "family": "Baars",
+            "given": "Bernard J."
+          }
+        ],
+        "doi": "10.1016/s0079-6123(05)50004-9",
+        "issue": null,
+        "journal": "Progress in Brain Research",
+        "pages": "45-53",
+        "publisher": "Elsevier",
+        "title": "Global workspace theory of consciousness: toward a cognitive neuroscience of human experience",
+        "type": "book-chapter",
+        "volume": null,
+        "year": 2005
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Baars BJ. Global workspace theory of consciousness: Toward a cognitive neuroscience of human experience. Progress in Brain Research,2005:150:45–53. https://doi.org/10.1016/S0079-6123(05)50004-9"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Babaii A, Abbasinia M, Hejazi SF, Seyyed Tabaei SR, Dehghani F. The effect of listening to the voice of Qur'an on anxiety before cardiac catheterization: A randomized controlled trial. Health, Spirituality and Medical Ethics,2015:2(2):2–7."
+    },
+    {
+      "doi": "10.1007/s10943-016-0281-0",
+      "metadata": {
+        "authors": [
+          "Hassan Babamohamadi",
+          "Nemat Sotodehasl",
+          "Harold G. Koenig",
+          "Faten Al Zaben",
+          "Changiz Jahani",
+          "Raheb Ghorbani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Babamohamadi",
+            "given": "Hassan"
+          },
+          {
+            "family": "Sotodehasl",
+            "given": "Nemat"
+          },
+          {
+            "family": "Koenig",
+            "given": "Harold G."
+          },
+          {
+            "family": "Al Zaben",
+            "given": "Faten"
+          },
+          {
+            "family": "Jahani",
+            "given": "Changiz"
+          },
+          {
+            "family": "Ghorbani",
+            "given": "Raheb"
+          }
+        ],
+        "doi": "10.1007/s10943-016-0281-0",
+        "issue": "1",
+        "journal": "Journal of Religion and Health",
+        "pages": "345-354",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The Effect of Holy Qur’an Recitation on Depressive Symptoms in Hemodialysis Patients: A Randomized Clinical Trial",
+        "type": "journal-article",
+        "volume": "56",
+        "year": 2016
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Babamohamadi H, Sotodehasl N, Koenig HG, Al Zaben F, Jahani C, Ghorbani R. The effect of Holy Qur'an recitation on anxiety in hemodialysis patients: A randomized clinical trial. Journal of Religion and Health,2017:56(1):345–354. https://doi.org/10.1007/s10943-016-0281-0"
+    },
+    {
+      "doi": "10.1038/s41598-020-59745-2",
+      "metadata": {
+        "authors": [
+          "Karuppiah Chockalingam",
+          "Zeyu Peng",
+          "Christine N. Vuong",
+          "Luc R. Berghman",
+          "Zhilei Chen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chockalingam",
+            "given": "Karuppiah"
+          },
+          {
+            "family": "Peng",
+            "given": "Zeyu"
+          },
+          {
+            "family": "Vuong",
+            "given": "Christine N."
+          },
+          {
+            "family": "Berghman",
+            "given": "Luc R."
+          },
+          {
+            "family": "Chen",
+            "given": "Zhilei"
+          }
+        ],
+        "doi": "10.1038/s41598-020-59745-2",
+        "issue": "1",
+        "journal": "Scientific Reports",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Golden Gate assembly with a bi-directional promoter (GBid): A simple, scalable method for phage display Fab library creation",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Baltin CT, Wilhelm H, Wittland M, Hoelscher AH, Stippel D, Astvatsatourov A. Noise patterns in visceral surgical procedures: Analysis of second-by-second dBA data of 599 procedures over the course of one year. Scientific Reports,2020:10 3030. https://doi.org/10.1038/s41598-020-59745-2"
+    },
+    {
+      "doi": "10.1016/j.iccn.2021.103111",
+      "metadata": {
+        "authors": [
+          "Sara Bayramzadeh",
+          "Sahar Ahmadpour",
+          "Parsa Aghaei"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bayramzadeh",
+            "given": "Sara"
+          },
+          {
+            "family": "Ahmadpour",
+            "given": "Sahar"
+          },
+          {
+            "family": "Aghaei",
+            "given": "Parsa"
+          }
+        ],
+        "doi": "10.1016/j.iccn.2021.103111",
+        "issue": null,
+        "journal": "Intensive and Critical Care Nursing",
+        "pages": "103111",
+        "publisher": "Elsevier BV",
+        "title": "The relationship between sensory stimuli and the physical environment in complex healthcare settings: A systematic literature review",
+        "type": "journal-article",
+        "volume": "67",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bayramzadeh S, Ahmadpour S, Aghaei P. The relationship between sensory stimuli and the physical environment in complex healthcare settings: A systematic literature review. Intensive and Critical Care Nursing,2021:67 103111. https://doi.org/10.1016/j.iccn.2021.103111"
+    },
+    {
+      "doi": "10.1007/s10943-013-9691-4",
+      "metadata": {
+        "authors": [
+          "Raphael M. Bonelli",
+          "Harold G. Koenig"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bonelli",
+            "given": "Raphael M."
+          },
+          {
+            "family": "Koenig",
+            "given": "Harold G."
+          }
+        ],
+        "doi": "10.1007/s10943-013-9691-4",
+        "issue": "2",
+        "journal": "Journal of Religion and Health",
+        "pages": "657-673",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Mental Disorders, Religion and Spirituality 1990 to 2010: A Systematic Evidence-Based Review",
+        "type": "journal-article",
+        "volume": "52",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bonelli RM, Koenig HG. Mental disorders, religion and spirituality 1990 to 2010: A systematic evidence-based review. Journal of Religion and Health,2013:52(2):657–673. https://doi.org/10.1007/s10943-013-9691-4"
+    },
+    {
+      "doi": "10.3389/ijph.2022.1604998",
+      "metadata": {
+        "authors": [
+          "Wan Nor Atikah Che Wan Mohd Rozali",
+          "Ismarulyusda Ishak",
+          "Arimi Fitri Mat Ludin",
+          "Farah Wahida Ibrahim",
+          "Nor Malia Abd Warif",
+          "Nur Aishah Che Roos"
+        ],
+        "authors_structured": [
+          {
+            "family": "Che Wan Mohd Rozali",
+            "given": "Wan Nor Atikah"
+          },
+          {
+            "family": "Ishak",
+            "given": "Ismarulyusda"
+          },
+          {
+            "family": "Mat Ludin",
+            "given": "Arimi Fitri"
+          },
+          {
+            "family": "Ibrahim",
+            "given": "Farah Wahida"
+          },
+          {
+            "family": "Abd Warif",
+            "given": "Nor Malia"
+          },
+          {
+            "family": "Che Roos",
+            "given": "Nur Aishah"
+          }
+        ],
+        "doi": "10.3389/ijph.2022.1604998",
+        "issue": null,
+        "journal": "International Journal of Public Health",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "The Impact of Listening to, Reciting, or Memorizing the Quran on Physical and Mental Health of Muslims: Evidence From Systematic Review",
+        "type": "journal-article",
+        "volume": "67",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Che Wan Mohd Rozali WNA, Ishak I, Mat Ludin AF, Ibrahim FW, Abd Warif NM, Che Roos NA. The impact of listening to, reciting, or memorizing the Qur'an on physical and mental health of Muslims: Evidence from systematic review. International Journal of Public Health,2022:67 1604998. https://doi.org/10.3389/ijph.2022.1604998"
+    },
+    {
+      "doi": "10.1016/j.biopsycho.2023.108727",
+      "metadata": {
+        "authors": [
+          "Árpád Csathó",
+          "Dimitri Van der Linden",
+          "András Matuz"
+        ],
+        "authors_structured": [
+          {
+            "family": "Csathó",
+            "given": "Árpád"
+          },
+          {
+            "family": "Van der Linden",
+            "given": "Dimitri"
+          },
+          {
+            "family": "Matuz",
+            "given": "András"
+          }
+        ],
+        "doi": "10.1016/j.biopsycho.2023.108727",
+        "issue": null,
+        "journal": "Biological Psychology",
+        "pages": "108727",
+        "publisher": "Elsevier BV",
+        "title": "Change in heart rate variability with increasing time-on-task as a marker for mental fatigue: A systematic review",
+        "type": "journal-article",
+        "volume": "185",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Csathó Á, Van Der Linden D, Matuz A. Change in heart rate variability with increasing time-on-task as a marker for mental fatigue: A systematic review. Biological Psychology,2024:185 108727. https://doi.org/10.1016/j.biopsycho.2023.108727"
+    },
+    {
+      "doi": "10.1016/j.surg.2015.01.014",
+      "metadata": {
+        "authors": [
+          "Naomi M. Sell",
+          "Michael J. Pucci",
+          "Salil Gabale",
+          "Benjamin E. Leiby",
+          "Ernest L. Rosato",
+          "Jordan M. Winter",
+          "Charles J. Yeo",
+          "Harish Lavu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sell",
+            "given": "Naomi M."
+          },
+          {
+            "family": "Pucci",
+            "given": "Michael J."
+          },
+          {
+            "family": "Gabale",
+            "given": "Salil"
+          },
+          {
+            "family": "Leiby",
+            "given": "Benjamin E."
+          },
+          {
+            "family": "Rosato",
+            "given": "Ernest L."
+          },
+          {
+            "family": "Winter",
+            "given": "Jordan M."
+          },
+          {
+            "family": "Yeo",
+            "given": "Charles J."
+          },
+          {
+            "family": "Lavu",
+            "given": "Harish"
+          }
+        ],
+        "doi": "10.1016/j.surg.2015.01.014",
+        "issue": "6",
+        "journal": "Surgery",
+        "pages": "1080-1087",
+        "publisher": "Elsevier BV",
+        "title": "The influence of transection site on the development of pancreatic fistula in patients undergoing distal pancreatectomy: A review of 294 consecutive cases",
+        "type": "journal-article",
+        "volume": "157",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Dholakia S, Jeans JP, Khalid U, Dholakia S, D'Souza C, Nemeth K. The association of noise and surgical-site infection in day-case hernia repairs. Surgery,2015:157(6):1153–1156. https://doi.org/10.1016/j.surg.2015.01.014"
+    },
+    {
+      "doi": "10.1016/j.wneu.2017.05.053",
+      "metadata": {
+        "authors": [
+          "Chikezie I. Eseonu",
+          "Karim ReFaey",
+          "Oscar Garcia",
+          "Amballur John",
+          "Alfredo Quiñones-Hinojosa",
+          "Punita Tripathi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Eseonu",
+            "given": "Chikezie I."
+          },
+          {
+            "family": "ReFaey",
+            "given": "Karim"
+          },
+          {
+            "family": "Garcia",
+            "given": "Oscar"
+          },
+          {
+            "family": "John",
+            "given": "Amballur"
+          },
+          {
+            "family": "Quiñones-Hinojosa",
+            "given": "Alfredo"
+          },
+          {
+            "family": "Tripathi",
+            "given": "Punita"
+          }
+        ],
+        "doi": "10.1016/j.wneu.2017.05.053",
+        "issue": null,
+        "journal": "World Neurosurgery",
+        "pages": "679-686",
+        "publisher": "Elsevier BV",
+        "title": "Awake Craniotomy Anesthesia: A Comparison of the Monitored Anesthesia Care and Asleep-Awake-Asleep Techniques",
+        "type": "journal-article",
+        "volume": "104",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Eseonu CI, ReFaey K, Garcia O, John A, Hossain A, Sperry J, et al. Comparison of monitored anesthesia care and general anesthesia for supratentorial glioma resections: A 10-year single-institution experience. World Neurosurgery,2017:104:679–686. https://doi.org/10.1016/j.wneu.2017.05.053"
+    },
+    {
+      "doi": "10.4103/ijnmr.ijnmr_173_17",
+      "metadata": {
+        "authors": [
+          "Ashraf Ghiasi",
+          "Afsaneh Keramat"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ghiasi",
+            "given": "Ashraf"
+          },
+          {
+            "family": "Keramat",
+            "given": "Afsaneh"
+          }
+        ],
+        "doi": "10.4103/ijnmr.ijnmr_173_17",
+        "issue": "6",
+        "journal": "Iranian Journal of Nursing and Midwifery Research",
+        "pages": "411",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "The effect of listening to holy quran recitation on anxiety: A systematic review",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ghiasi A, Keramat A. The effect of listening to Holy Qur'an recitation on anxiety: A systematic review."
+    },
+    {
+      "doi": "10.4103/ijnmr.ijnmr_173_17",
+      "metadata": {
+        "authors": [
+          "Ashraf Ghiasi",
+          "Afsaneh Keramat"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ghiasi",
+            "given": "Ashraf"
+          },
+          {
+            "family": "Keramat",
+            "given": "Afsaneh"
+          }
+        ],
+        "doi": "10.4103/ijnmr.ijnmr_173_17",
+        "issue": "6",
+        "journal": "Iranian Journal of Nursing and Midwifery Research",
+        "pages": "411",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "The effect of listening to holy quran recitation on anxiety: A systematic review",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Iranian Journal of Nursing and Midwifery Research,2018:23(6):411–420. https://doi.org/10.4103/ijnmr.IJNMR_173_17"
+    },
+    {
+      "doi": "10.18051/univmed.2024.v43.61-68",
+      "metadata": {
+        "authors": [
+          "Muchtar Hanafi",
+          "Arif Rahmatillah",
+          "Nanang Wiyono",
+          "Diah Kurnia Mirawati"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hanafi",
+            "given": "Muchtar"
+          },
+          {
+            "family": "Rahmatillah",
+            "given": "Arif"
+          },
+          {
+            "family": "Wiyono",
+            "given": "Nanang"
+          },
+          {
+            "family": "Mirawati",
+            "given": "Diah Kurnia"
+          }
+        ],
+        "doi": "10.18051/univmed.2024.v43.61-68",
+        "issue": "1",
+        "journal": "Universa Medicina",
+        "pages": "61-68",
+        "publisher": "Universa Medicina",
+        "title": "The effect of listening to Holy Quran recitation on stress among healthy adults: a non-blinded randomized controlled trial",
+        "type": "journal-article",
+        "volume": "43",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hanafi M, Rahmatillah A, Wiyono N, Mirawati DK. The effect of listening to Holy Qur'an recitation on stress among healthy adults: A non-blinded randomized controlled trial. Universa Medicina,2024:43(1):61–68. https://doi.org/10.18051/UnivMed.2024.v43.61-68"
+    },
+    {
+      "doi": "10.47750/jptcp.2023.30.08.036",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.47750/jptcp.2023.30.08.036",
+        "issue": "8",
+        "journal": "Journal of Population Therapeutics and Clinical Pharmacology",
+        "pages": null,
+        "publisher": "SynthesisHub Advance Scientific Research",
+        "title": "A Comparative Investigation to Observe the Effect of the Recitation of Al-Quran and Classical Music on Alpha Brain Wave in Medical Students",
+        "type": "journal-article",
+        "volume": "30",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Javed T, Ahsin S, Naqvi HB, Tariq S, Majeed R, Qayyum SA. A comparative investigation to observe the effect of the recitation of Al-Quran and classical music on alpha brain wave in medical students. Journal of Population Therapeutics and Clinical Pharmacology,2023:30(8):330–337. https://doi.org/10.47750/jptcp.2023.30.08.036"
+    },
+    {
+      "doi": "10.1371/journal.pone.0190057",
+      "metadata": {
+        "authors": [
+          "Stefan Koelsch",
+          "Stavros Skouras",
+          "Gabriele Lohmann"
+        ],
+        "authors_structured": [
+          {
+            "family": "Koelsch",
+            "given": "Stefan"
+          },
+          {
+            "family": "Skouras",
+            "given": "Stavros"
+          },
+          {
+            "family": "Lohmann",
+            "given": "Gabriele"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0190057",
+        "issue": "1",
+        "journal": "PLOS ONE",
+        "pages": "e0190057",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Koelsch S, Skouras S, Lohmann G. The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy. PLOS ONE,2018:13(1): e0190057. https://doi.org/10.1371/journal.pone.0190057"
+    },
+    {
+      "doi": "10.3171/2009.8.focus09141",
+      "metadata": {
+        "authors": [
+          "Theodoros Kombos",
+          "Olaf Süss"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kombos",
+            "given": "Theodoros"
+          },
+          {
+            "family": "Süss",
+            "given": "Olaf"
+          }
+        ],
+        "doi": "10.3171/2009.8.focus09141",
+        "issue": "4",
+        "journal": "Neurosurgical Focus",
+        "pages": "E3",
+        "publisher": "Journal of Neurosurgery Publishing Group (JNSPG)",
+        "title": "Neurophysiological basis of direct cortical stimulation and applied neuroanatomy of the motor cortex: a review",
+        "type": "journal-article",
+        "volume": "27",
+        "year": 2009
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kombos T, Süss O. Neurophysiological basis of direct cortical stimulation and applied neuroanatomy of the motor cortex: A review. Neurosurgical Focus,2009:27(4): E3. https://doi.org/10.3171/2009.8.FOCUS09141"
+    },
+    {
+      "doi": "10.1002/bjs.10853",
+      "metadata": {
+        "authors": [
+          "A Y R Kühlmann",
+          "A de Rooij",
+          "L F Kroese",
+          "M van Dijk",
+          "M G M Hunink",
+          "J Jeekel"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kühlmann",
+            "given": "A Y R"
+          },
+          {
+            "family": "de Rooij",
+            "given": "A"
+          },
+          {
+            "family": "Kroese",
+            "given": "L F"
+          },
+          {
+            "family": "van Dijk",
+            "given": "M"
+          },
+          {
+            "family": "Hunink",
+            "given": "M G M"
+          },
+          {
+            "family": "Jeekel",
+            "given": "J"
+          }
+        ],
+        "doi": "10.1002/bjs.10853",
+        "issue": "7",
+        "journal": "British Journal of Surgery",
+        "pages": "773-783",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Meta-analysis evaluating music interventions for anxiety and pain in surgery",
+        "type": "journal-article",
+        "volume": "105",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kühlmann AYR, de Rooij A, Kroese LF, van Dijk M, Hunink MGM, Jeekel J. Meta-analysis evaluating music interventions for anxiety and pain in surgery."
+    },
+    {
+      "doi": "10.1002/bjs.10853",
+      "metadata": {
+        "authors": [
+          "A Y R Kühlmann",
+          "A de Rooij",
+          "L F Kroese",
+          "M van Dijk",
+          "M G M Hunink",
+          "J Jeekel"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kühlmann",
+            "given": "A Y R"
+          },
+          {
+            "family": "de Rooij",
+            "given": "A"
+          },
+          {
+            "family": "Kroese",
+            "given": "L F"
+          },
+          {
+            "family": "van Dijk",
+            "given": "M"
+          },
+          {
+            "family": "Hunink",
+            "given": "M G M"
+          },
+          {
+            "family": "Jeekel",
+            "given": "J"
+          }
+        ],
+        "doi": "10.1002/bjs.10853",
+        "issue": "7",
+        "journal": "British Journal of Surgery",
+        "pages": "773-783",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Meta-analysis evaluating music interventions for anxiety and pain in surgery",
+        "type": "journal-article",
+        "volume": "105",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "British Journal of Surgery,2018:105(7):773–783. https://doi.org/10.1002/bjs.10853"
+    },
+    {
+      "doi": "10.1093/brain/123.8.1589",
+      "metadata": {
+        "authors": [
+          "S. Laureys"
+        ],
+        "authors_structured": [
+          {
+            "family": "Laureys",
+            "given": "S."
+          }
+        ],
+        "doi": "10.1093/brain/123.8.1589",
+        "issue": "8",
+        "journal": "Brain",
+        "pages": "1589-1601",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Auditory processing in the vegetative state",
+        "type": "journal-article",
+        "volume": "123",
+        "year": 2000
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Laureys S, Faymonville ME, Degueldre C, Fiore GD, Damas P, Lambermont B, et al. Auditory processing in the vegetative state. Brain,2000:123(8):1589–1601. https://doi.org/10.1093/brain/123.8.1589"
+    },
+    {
+      "doi": "10.1007/s10943-014-9821-7",
+      "metadata": {
+        "authors": [
+          "Monireh Mahjoob",
+          "Jalil Nejati",
+          "Alireaza Hosseini",
+          "Noor Mohammad Bakhshani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mahjoob",
+            "given": "Monireh"
+          },
+          {
+            "family": "Nejati",
+            "given": "Jalil"
+          },
+          {
+            "family": "Hosseini",
+            "given": "Alireaza"
+          },
+          {
+            "family": "Bakhshani",
+            "given": "Noor Mohammad"
+          }
+        ],
+        "doi": "10.1007/s10943-014-9821-7",
+        "issue": "1",
+        "journal": "Journal of Religion and Health",
+        "pages": "38-42",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The Effect of Holy Quran Voice on Mental Health",
+        "type": "journal-article",
+        "volume": "55",
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Mahjoob M, Nejati J, Hosseini A, Bakhshani NM. The effect of Holy Qur'an voice on mental health. Journal of Religion and Health,2016:55(1):38–42. https://doi.org/10.1007/s10943-014-9821-7"
+    },
+    {
+      "doi": "10.7759/cureus.76290",
+      "metadata": {
+        "authors": [
+          "Billy McBenedict",
+          "Wilhelmina N Hauwanga",
+          "Yan Bin Fong",
+          "Anna Pogodina",
+          "Ebigbo  E Obinna",
+          "Swetapadma Pradhan",
+          "Syeda Sukaina Kazmi",
+          "José Geraldo M Netto",
+          "Bruno Lima Pessôa"
+        ],
+        "authors_structured": [
+          {
+            "family": "McBenedict",
+            "given": "Billy"
+          },
+          {
+            "family": "Hauwanga",
+            "given": "Wilhelmina N"
+          },
+          {
+            "family": "Fong",
+            "given": "Yan Bin"
+          },
+          {
+            "family": "Pogodina",
+            "given": "Anna"
+          },
+          {
+            "family": "Obinna",
+            "given": "Ebigbo  E"
+          },
+          {
+            "family": "Pradhan",
+            "given": "Swetapadma"
+          },
+          {
+            "family": "Kazmi",
+            "given": "Syeda Sukaina"
+          },
+          {
+            "family": "Netto",
+            "given": "José Geraldo M"
+          },
+          {
+            "family": "Lima Pessôa",
+            "given": "Bruno"
+          }
+        ],
+        "doi": "10.7759/cureus.76290",
+        "issue": null,
+        "journal": "Cureus",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Awake Craniotomy in Neurosurgery: A Bibliometric Analysis of the Top 100 Most-Cited Articles and Review of Technological Advancements",
+        "type": "journal-article",
+        "volume": null,
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "McBenedict B, Hauwanga WN, Fong YB, Pogodina A, Obinna EE, Pradhan S, et al. Awake craniotomy in neurosurgery: A bibliometric analysis of the top 100 most-cited articles and review of technological advancements. Cureus,2024:16(12): e76290. https://doi.org/10.7759/cureus.76290"
+    },
+    {
+      "doi": "10.1007/s12630-017-0840-1",
+      "metadata": {
+        "authors": [
+          "Lingzhong Meng",
+          "David L. McDonagh",
+          "Mitchel S. Berger",
+          "Adrian W. Gelb"
+        ],
+        "authors_structured": [
+          {
+            "family": "Meng",
+            "given": "Lingzhong"
+          },
+          {
+            "family": "McDonagh",
+            "given": "David L."
+          },
+          {
+            "family": "Berger",
+            "given": "Mitchel S."
+          },
+          {
+            "family": "Gelb",
+            "given": "Adrian W."
+          }
+        ],
+        "doi": "10.1007/s12630-017-0840-1",
+        "issue": "5",
+        "journal": "Canadian Journal of Anesthesia/Journal canadien d'anesthésie",
+        "pages": "517-529",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Anesthesia for awake craniotomy: a how-to guide for the occasional practitioner",
+        "type": "journal-article",
+        "volume": "64",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Meng L, McDonagh DL, Berger MS, Gelb AW. Anesthesia for awake craniotomy: A how-to guide for the occasional practitioner. Canadian Journal of Anaesthesia,2017:64(5):517–529. https://doi.org/10.1007/s12630-017-0840-1"
+    },
+    {
+      "doi": "10.1007/s00701-014-2038-4",
+      "metadata": {
+        "authors": [
+          "Monika Milian",
+          "Marcos Tatagiba",
+          "Guenther C. Feigl"
+        ],
+        "authors_structured": [
+          {
+            "family": "Milian",
+            "given": "Monika"
+          },
+          {
+            "family": "Tatagiba",
+            "given": "Marcos"
+          },
+          {
+            "family": "Feigl",
+            "given": "Guenther C."
+          }
+        ],
+        "doi": "10.1007/s00701-014-2038-4",
+        "issue": "6",
+        "journal": "Acta Neurochirurgica",
+        "pages": "1063-1070",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Patient response to awake craniotomy – a summary overview",
+        "type": "journal-article",
+        "volume": "156",
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Milian M, Tatagiba M, Feigl GC. Patient response to awake craniotomy – a summary overview. Acta Neurochirurgica,2014:156(6):1063–1070. https://doi.org/10.1007/s00701-014-2038-4"
+    },
+    {
+      "doi": "10.1007/s12013-015-0629-1",
+      "metadata": {
+        "authors": [
+          "Lei Mou",
+          "Maoxu Li",
+          "Dongcheng Xu",
+          "Wenling Qin",
+          "Xiangjing Liu",
+          "Meng Zhang",
+          "Shanshan Li"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mou",
+            "given": "Lei"
+          },
+          {
+            "family": "Li",
+            "given": "Maoxu"
+          },
+          {
+            "family": "Xu",
+            "given": "Dongcheng"
+          },
+          {
+            "family": "Qin",
+            "given": "Wenling"
+          },
+          {
+            "family": "Liu",
+            "given": "Xiangjing"
+          },
+          {
+            "family": "Zhang",
+            "given": "Meng"
+          },
+          {
+            "family": "Li",
+            "given": "Shanshan"
+          }
+        ],
+        "doi": "10.1007/s12013-015-0629-1",
+        "issue": "1",
+        "journal": "Cell Biochemistry and Biophysics",
+        "pages": "147-153",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Neurophysiological and Neuropsychological Correlates of Subconscious Auditory Processing During Anesthesia and Their Implications in Anesthesia Awareness",
+        "type": "journal-article",
+        "volume": "73",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Mou L, Li M, Xu D, Qin W, Liu X, Zhang M, et al. Neurophysiological and neuropsychological correlates of subconscious auditory processing during anesthesia and their implications in anesthesia awareness. Cell Biochemistry and Biophysics,2015:73(1):147–153. https://doi.org/10.1007/s12013-015-0629-1"
+    },
+    {
+      "doi": "10.3389/fneur.2019.00377",
+      "metadata": {
+        "authors": [
+          "Yoko Nagai",
+          "Christopher Iain Jones",
+          "Arjune Sen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Nagai",
+            "given": "Yoko"
+          },
+          {
+            "family": "Jones",
+            "given": "Christopher Iain"
+          },
+          {
+            "family": "Sen",
+            "given": "Arjune"
+          }
+        ],
+        "doi": "10.3389/fneur.2019.00377",
+        "issue": null,
+        "journal": "Frontiers in Neurology",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Nagai Y, Jones CI, Sen A. Galvanic skin response (GSR)/electrodermal/skin conductance biofeedback on epilepsy: A systematic review and meta-analysis. Frontiers in Neurology,2019:10 377. https://doi.org/10.3389/fneur.2019.00377"
+    },
+    {
+      "doi": "10.1097/ana.0000000000000675",
+      "metadata": {
+        "authors": [
+          "Daniele Natalini",
+          "Mario Ganau",
+          "Ruben Rosenkranz",
+          "Tatjana Petrinic",
+          "Karina Fitzgibbon",
+          "Massimo Antonelli",
+          "Lara Prisco"
+        ],
+        "authors_structured": [
+          {
+            "family": "Natalini",
+            "given": "Daniele"
+          },
+          {
+            "family": "Ganau",
+            "given": "Mario"
+          },
+          {
+            "family": "Rosenkranz",
+            "given": "Ruben"
+          },
+          {
+            "family": "Petrinic",
+            "given": "Tatjana"
+          },
+          {
+            "family": "Fitzgibbon",
+            "given": "Karina"
+          },
+          {
+            "family": "Antonelli",
+            "given": "Massimo"
+          },
+          {
+            "family": "Prisco",
+            "given": "Lara"
+          }
+        ],
+        "doi": "10.1097/ana.0000000000000675",
+        "issue": "1",
+        "journal": "Journal of Neurosurgical Anesthesiology",
+        "pages": "e1-e13",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Comparison of the Asleep-Awake-Asleep Technique and Monitored Anesthesia Care During Awake Craniotomy: A Systematic Review and Meta-analysis",
+        "type": "journal-article",
+        "volume": "34",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Natalini D, Ganau M, Rosenkranz R, Petrinic T, Fitzgibbon K, Antonelli M. Comparison of the asleepawake-asleep and monitored anesthesia care techniques for awake craniotomy: A systematic review and metaanalysis. Journal of Neurosurgical Anesthesiology,2022:34(1)–e13. https://doi.org/10.1097/ANA.0000000000000675"
+    },
+    {
+      "doi": "10.1016/s0163-8343(01)00142-6",
+      "metadata": {
+        "authors": [
+          "Janet E Osterman",
+          "James Hopper",
+          "William J Heran",
+          "Terence M Keane",
+          "Bessel A van der Kolk"
+        ],
+        "authors_structured": [
+          {
+            "family": "Osterman",
+            "given": "Janet E"
+          },
+          {
+            "family": "Hopper",
+            "given": "James"
+          },
+          {
+            "family": "Heran",
+            "given": "William J"
+          },
+          {
+            "family": "Keane",
+            "given": "Terence M"
+          },
+          {
+            "family": "van der Kolk",
+            "given": "Bessel A"
+          }
+        ],
+        "doi": "10.1016/s0163-8343(01)00142-6",
+        "issue": "4",
+        "journal": "General Hospital Psychiatry",
+        "pages": "198-204",
+        "publisher": "Elsevier BV",
+        "title": "Awareness under anesthesia and the development of posttraumatic stress disorder☆",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2001
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Osterman JE, Hopper J, Heran WJ, Keane TM, van der Kolk BA. Awareness under anesthesia and the development of posttraumatic stress disorder. General Hospital Psychiatry,2001:23(4):198–204. https://doi.org/10.1016/S0163-8343(01)00142-6"
+    },
+    {
+      "doi": "10.1308/rcsann.2017.0053",
+      "metadata": {
+        "authors": [
+          "J Bechar",
+          "S Sepehripour",
+          "J Hardwicke",
+          "G Filobbos"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bechar",
+            "given": "J"
+          },
+          {
+            "family": "Sepehripour",
+            "given": "S"
+          },
+          {
+            "family": "Hardwicke",
+            "given": "J"
+          },
+          {
+            "family": "Filobbos",
+            "given": "G"
+          }
+        ],
+        "doi": "10.1308/rcsann.2017.0053",
+        "issue": "5",
+        "journal": "The Annals of The Royal College of Surgeons of England",
+        "pages": "341-346",
+        "publisher": "Royal College of Surgeons of England",
+        "title": "Laboratory risk indicator for necrotising fasciitis (LRINEC) score for the assessment of early necrotising fasciitis: a systematic review of the literature",
+        "type": "journal-article",
+        "volume": "99",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Padmakumar AD, Cohen O, Churton A, Groves JB, Mitchell DA, Brennan PA. Effect of noise on tasks in operating theatres: A survey of the perceptions of healthcare staff. Annals of the Royal College of Surgeons of England,2017:99(5):390–395. https://doi.org/10.1308/rcsann.2017.0053"
+    },
+    {
+      "doi": "10.1016/s0896-6273(00)00169-0",
+      "metadata": {
+        "authors": [
+          "Chiara M. Portas",
+          "Karsten Krakow",
+          "Phillip Allen",
+          "Oliver Josephs",
+          "Jorge L. Armony",
+          "Chris D. Frith"
+        ],
+        "authors_structured": [
+          {
+            "family": "Portas",
+            "given": "Chiara M."
+          },
+          {
+            "family": "Krakow",
+            "given": "Karsten"
+          },
+          {
+            "family": "Allen",
+            "given": "Phillip"
+          },
+          {
+            "family": "Josephs",
+            "given": "Oliver"
+          },
+          {
+            "family": "Armony",
+            "given": "Jorge L."
+          },
+          {
+            "family": "Frith",
+            "given": "Chris D."
+          }
+        ],
+        "doi": "10.1016/s0896-6273(00)00169-0",
+        "issue": "3",
+        "journal": "Neuron",
+        "pages": "991-999",
+        "publisher": "Elsevier BV",
+        "title": "Auditory Processing across the Sleep-Wake Cycle",
+        "type": "journal-article",
+        "volume": "28",
+        "year": 2000
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Portas CM, Krakow K, Allen P, Josephs O, Armony JL, Frith CD. Auditory processing across the sleep-wake cycle: Simultaneous EEG and fMRI monitoring in humans. Neuron,2000:28(3):991–999. https://doi.org/10.1016/S0896-6273(00)00169-0"
+    },
+    {
+      "doi": "10.1097/aln.0000000000000841",
+      "metadata": {
+        "authors": [
+          "Patrick L. Purdon",
+          "Aaron Sampson",
+          "Kara J. Pavone",
+          "Emery N. Brown"
+        ],
+        "authors_structured": [
+          {
+            "family": "Purdon",
+            "given": "Patrick L."
+          },
+          {
+            "family": "Sampson",
+            "given": "Aaron"
+          },
+          {
+            "family": "Pavone",
+            "given": "Kara J."
+          },
+          {
+            "family": "Brown",
+            "given": "Emery N."
+          }
+        ],
+        "doi": "10.1097/aln.0000000000000841",
+        "issue": "4",
+        "journal": "Anesthesiology",
+        "pages": "937-960",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Clinical Electroencephalography for Anesthesiologists",
+        "type": "journal-article",
+        "volume": "123",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Purdon PL, Sampson A, Pavone KJ, Brown EN. Clinical electroencephalography for anesthesiologists: Part I: Background and basic signatures. Anesthesiology,2015:123(4):937–960. https://doi.org/10.1097/ALN.0000000000000841"
+    },
+    {
+      "doi": "10.1097/00000539-199805000-00030",
+      "metadata": {
+        "authors": [
+          "David O. Warner",
+          "Mark A. Warner",
+          "Michael J. Joyner",
+          "Erik L. Ritman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Warner",
+            "given": "David O."
+          },
+          {
+            "family": "Warner",
+            "given": "Mark A."
+          },
+          {
+            "family": "Joyner",
+            "given": "Michael J."
+          },
+          {
+            "family": "Ritman",
+            "given": "Erik L."
+          }
+        ],
+        "doi": "10.1097/00000539-199805000-00030",
+        "issue": "5",
+        "journal": "Anesthesia &amp; Analgesia",
+        "pages": "1058-1064",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "The Effect of Nitrous Oxide on Chest Wall Function in Humans and Dogs",
+        "type": "journal-article",
+        "volume": "86",
+        "year": 1998
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ranta SO, Laurila R, Saario J, Ali-Melkkilä T, Hynynen M. Awareness with recall during general anesthesia: Incidence and risk factors. Anesthesia & Analgesia,1998:86(5):1084–1089. https://doi.org/10.1097/00000539-199805000-00030"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Sandhu K, Dash HH. Awareness during anaesthesia."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Indian Journal of Anaesthesia,2009:53(2):148–157."
+    },
+    {
+      "doi": "10.1186/s40981-02100412-4",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Sato T, Nishiwaki K. Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: A retrospective study. JA Clinical Reports,2021:7 5. https://doi.org/10.1186/s40981-02100412-4"
+    },
+    {
+      "doi": "10.1371/journal.pone.0080564",
+      "metadata": {
+        "authors": [
+          "Stavros Skouras",
+          "Marcus Gray",
+          "Hugo Critchley",
+          "Stefan Koelsch"
+        ],
+        "authors_structured": [
+          {
+            "family": "Skouras",
+            "given": "Stavros"
+          },
+          {
+            "family": "Gray",
+            "given": "Marcus"
+          },
+          {
+            "family": "Critchley",
+            "given": "Hugo"
+          },
+          {
+            "family": "Koelsch",
+            "given": "Stefan"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0080564",
+        "issue": "11",
+        "journal": "PLoS ONE",
+        "pages": "e80564",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "fMRI Scanner Noise Interaction with Affective Neural Processes",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Skouras S, Koelsch S, Lohmann G. fMRI scanner noise interaction with affective neural processes. PLOS ONE,2013:8(11) e80564. https://doi.org/10.1371/journal.pone.0080564"
+    },
+    {
+      "doi": "10.1038/s41598021-04026-9",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Umaba C, Mineharu Y, Liang N, Mizota T, Yamawaki R, Ueda M, et al. Intraoperative hand strength as an indicator of consciousness during awake craniotomy: A prospective, observational study. Scientific Reports,2022:12 519. https://doi.org/10.1038/s41598021-04026-9"
+    },
+    {
+      "doi": "10.1016/s1388-2457(02)00158-x",
+      "metadata": {
+        "authors": [
+          "Heidi Yppärilä",
+          "Jari Karhu",
+          "Susanna Westerén-Punnonen",
+          "Tadeusz Musialowicz",
+          "Juhani Partanen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Yppärilä",
+            "given": "Heidi"
+          },
+          {
+            "family": "Karhu",
+            "given": "Jari"
+          },
+          {
+            "family": "Westerén-Punnonen",
+            "given": "Susanna"
+          },
+          {
+            "family": "Musialowicz",
+            "given": "Tadeusz"
+          },
+          {
+            "family": "Partanen",
+            "given": "Juhani"
+          }
+        ],
+        "doi": "10.1016/s1388-2457(02)00158-x",
+        "issue": "8",
+        "journal": "Clinical Neurophysiology",
+        "pages": "1357-1364",
+        "publisher": "Elsevier BV",
+        "title": "Evidence of auditory processing during postoperative propofol sedation",
+        "type": "journal-article",
+        "volume": "113",
+        "year": 2002
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ypparila H, Karhu J, Westeren-Punnonen S, Musialowicz T, Partanen J. Evidence of auditory processing during postoperative propofol sedation. Clinical Neurophysiology,2002:113(8):1357–1364. https://doi.org/10.1016/S1388-2457(02)00158-X"
+    },
+    {
+      "doi": "10.1109/isms.2012.60",
+      "metadata": {
+        "authors": [
+          "Noor Ashikin Zulkurnaini",
+          "Ros Shilawani S. Abdul Kadir",
+          "Zunairah Hj Murat",
+          "Roshakimah Mohd Isa"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zulkurnaini",
+            "given": "Noor Ashikin"
+          },
+          {
+            "family": "Kadir",
+            "given": "Ros Shilawani S. Abdul"
+          },
+          {
+            "family": "Murat",
+            "given": "Zunairah Hj"
+          },
+          {
+            "family": "Isa",
+            "given": "Roshakimah Mohd"
+          }
+        ],
+        "doi": "10.1109/isms.2012.60",
+        "issue": null,
+        "journal": "2012 Third International Conference on Intelligent Systems Modelling and Simulation",
+        "pages": "181-186",
+        "publisher": "IEEE",
+        "title": "The Comparison between Listening to Al-Quran and Listening to Classical Music on the Brainwave Signal for the Alpha Band",
+        "type": "proceedings-article",
+        "volume": null,
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zulkurnaini NA, Kadir RSSA, Murat ZH, Isa RM. The comparison between listening to Al-Quran and listening to classical music on the brainwave signal for the alpha band. Proceedings of the Third International Conference on Intelligent Systems Modelling and Simulation,2012:181–186. https://doi.org/10.1109/ISMS.2012.60"
+    }
+  ],
   "related_works": [
     "W2603181466",
     "W4394853265",
@@ -605,7 +2253,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",
@@ -613,183 +2261,6 @@
   "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8033",
   "license_url": null,
   "license_label": null,
-  "references": [
-    {
-      "text": "Michael T. Alkire, Anthony G. Hudetz, Giulio Tononi (2008). Consciousness and Anesthesia. Science.",
-      "doi": "10.1126/science.1149213",
-      "source": "openalex"
-    },
-    {
-      "text": "Bernard J. Baars (2005). Global workspace theory of consciousness: toward a cognitive neuroscience of human experience. Progress in brain research.",
-      "doi": "10.1016/s0079-6123(05)50004-9",
-      "source": "openalex"
-    },
-    {
-      "text": "Patrick L. Purdon, Aaron L. Sampson, Kara J. Pavone, Emery Neal Brown (2015). Clinical Electroencephalography for Anesthesiologists: Part I: Background and Basic Signatures. Anesthesiology.",
-      "doi": "10.1097/aln.0000000000000841",
-      "source": "openalex"
-    },
-    {
-      "text": "Raphael M. Bonelli, Harold George Koenig (2013). Mental Disorders, Religion and Spirituality 1990 to 2010: A Systematic Evidence-Based Review. Journal of Religion and Health.",
-      "doi": "10.1007/s10943-013-9691-4",
-      "source": "openalex"
-    },
-    {
-      "text": "A. Y. Rosalie Kühlmann, A. de Rooij, Leonard Frederik Kroese, Monique van Dijk, M. G. Myriam Hunink, J Jeekel (2018). Meta-analysis evaluating music interventions for anxiety and pain in surgery. British journal of surgery.",
-      "doi": "10.1002/bjs.10853",
-      "source": "openalex"
-    },
-    {
-      "text": "Steven Laureys, M E Faymonville, C Degueldre, G D Fiore, P Damas, B Lambermont, et al. (2000). Auditory processing in the vegetative state. Brain.",
-      "doi": "10.1093/brain/123.8.1589",
-      "source": "openalex"
-    },
-    {
-      "text": "(2006). Practice Advisory for Intraoperative Awareness and Brain Function Monitoring: A Report by the American Society of Anesthesiologists Task Force on Intraoperative Awareness. Anesthesiology.",
-      "doi": "10.1097/00000542-200604000-00031",
-      "source": "openalex"
-    },
-    {
-      "text": "Wan Nor Atikah Che Wan Mohd Rozali, Ismarulyusda Ishak, Arimi Fitri Mat Ludin, Farah Wahida Ibrahim, Nor Malia Abd Warif, Nur Aishah Che Roos (2022). The Impact of Listening to, Reciting, or Memorizing the Quran on Physical and Mental Health of Muslims: Evidence From Systematic Review. International Journal of Public Health.",
-      "doi": "10.3389/ijph.2022.1604998",
-      "source": "openalex"
-    },
-    {
-      "text": "Chiara Maria Portas, Karsten Krakow, Phillip Allen, Oliver Josephs, Jorge L. Armony, Chris Frith (2000). Auditory Processing across the Sleep-Wake Cycle: Simultaneous EEG and fMRI monitoring in humans. Neuron.",
-      "doi": "10.1016/s0896-6273(00)00169-0",
-      "source": "openalex"
-    },
-    {
-      "text": "Janet E. Osterman, James W. Hopper, William J Heran, Terence Martin Keane, Bessel A. van der Kolk (2001). Awareness under anesthesia and the development of posttraumatic stress disorder☆. General Hospital Psychiatry.",
-      "doi": "10.1016/s0163-8343(01)00142-6",
-      "source": "openalex"
-    },
-    {
-      "text": "Ashraf Ghiasi, Afsaneh Keramat (2018). The effect of listening to holy quran recitation on anxiety: A systematic review. Iranian Journal of Nursing and Midwifery Research.",
-      "doi": "10.4103/ijnmr.ijnmr_173_17",
-      "source": "openalex"
-    },
-    {
-      "text": "Monireh Mahjoob, Jalil Nejati, Alireaza Hosseini, Noor mohammad Bakhshani (2014). The Effect of Holy Quran Voice on Mental Health. Journal of Religion and Health.",
-      "doi": "10.1007/s10943-014-9821-7",
-      "source": "openalex"
-    },
-    {
-      "text": "Árpád Csathó, Dimitri van der Linden, András Matuz (2023). Change in heart rate variability with increasing time-on-task as a marker for mental fatigue: A systematic review. Biological Psychology.",
-      "doi": "10.1016/j.biopsycho.2023.108727",
-      "source": "openalex"
-    },
-    {
-      "text": "Noor Ashikin Zulkurnaini, Ros Shilawani S. Abdul Kadir, Zunairah Hj Murat, Roshakimah Mohd Isa (2012). The Comparison between Listening to Al-Quran and Listening to Classical Music on the Brainwave Signal for the Alpha Band. International Conference on Intelligent Systems, Modelling and Simulation.",
-      "doi": "10.1109/isms.2012.60",
-      "source": "openalex"
-    },
-    {
-      "text": "Stefan Koelsch, Stavros Skouras, Gabriele Lohmann (2018). The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy. PLoS ONE.",
-      "doi": "10.1371/journal.pone.0190057",
-      "source": "openalex"
-    },
-    {
-      "text": "Yoko Nagai, Christopher Iain Jones, Arjune Sen (2019). Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis. Frontiers in Neurology.",
-      "doi": "10.3389/fneur.2019.00377",
-      "source": "openalex"
-    },
-    {
-      "text": "Monika Milian, Marcos Soares Tatagiba, Guenther Christian Feigl (2014). Patient response to awake craniotomy – a summary overview. Acta Neurochirurgica.",
-      "doi": "10.1007/s00701-014-2038-4",
-      "source": "openalex"
-    },
-    {
-      "text": "Chikezie I. Eseonu, Karim ReFaey, Óscar García, Amballur David John, Alfredo Quiñones-Hinojosa, Punita Tripathi (2017). Awake Craniotomy Anesthesia: A Comparison of the Monitored Anesthesia Care and Asleep-Awake-Asleep Techniques. World Neurosurgery.",
-      "doi": "10.1016/j.wneu.2017.05.053",
-      "source": "openalex"
-    },
-    {
-      "text": "Lingzhong Meng, David L. McDonagh, Mitchel Stuart Berger, Adrian W. Gelb (2017). Anesthesia for awake craniotomy: a how-to guide for the occasional practitioner. Canadian Journal of Anesthesia/Journal canadien d'anesthésie.",
-      "doi": "10.1007/s12630-017-0840-1",
-      "source": "openalex"
-    },
-    {
-      "text": "Hassan Babamohamadi, Nemat Sotodehasl, Harold George Koenig, Faten Al Zaben, Changiz Jahani, Raheb Ghorbani (2016). The Effect of Holy Qur’an Recitation on Depressive Symptoms in Hemodialysis Patients: A Randomized Clinical Trial. Journal of Religion and Health.",
-      "doi": "10.1007/s10943-016-0281-0",
-      "source": "openalex"
-    },
-    {
-      "text": "Th. Kombos, Olaf Süss (2009). Neurophysiological basis of direct cortical stimulation and applied neuroanatomy of the motor cortex: a review. Neurosurgical FOCUS.",
-      "doi": "10.3171/2009.8.focus09141",
-      "source": "openalex"
-    },
-    {
-      "text": "Daniele Natalini, Mario Ganau, Ruben Rosenkranz, Tatjana Petrinic, Karina Fitzgibbon, Massimo M. Antonelli, et al. (2020). Comparison of the Asleep-Awake-Asleep Technique and Monitored Anesthesia Care During Awake Craniotomy: A Systematic Review and Meta-analysis. Journal of Neurosurgical Anesthesiology.",
-      "doi": "10.1097/ana.0000000000000675",
-      "source": "openalex"
-    },
-    {
-      "text": "Sara Bayramzadeh, Sahar Ahmadpour, Parsa Aghaei (2021). The relationship between sensory stimuli and the physical environment in complex healthcare settings: A systematic literature review. Intensive and Critical Care Nursing.",
-      "doi": "10.1016/j.iccn.2021.103111",
-      "source": "openalex"
-    },
-    {
-      "text": "Muchtar Hanafi, Arif Rahmatillah, Nanang Wiyono, Diah Kurnia Mirawati (2024). The effect of listening to Holy Quran recitation on stress among healthy adults: a non-blinded randomized controlled trial. Universa Medicina.",
-      "doi": "10.18051/univmed.2024.v43.61-68",
-      "source": "openalex"
-    },
-    {
-      "text": "Mohannad Eid AbuRuz, Ghadeer A. Al-Dweik, Fatma Refaat Ahmed (2023). The Effect of Listening to Holy Quran Recital on Pain and Length of Stay Post‐CABG: A Randomized Control Trial. Critical Care Research and Practice.",
-      "doi": "10.1155/2023/9430510",
-      "source": "openalex"
-    },
-    {
-      "text": "Stavros Skouras, Marcus A. Gray, Hugo D. Critchley, Stefan Koelsch (2013). fMRI Scanner Noise Interaction with Affective Neural Processes. PLoS ONE.",
-      "doi": "10.1371/journal.pone.0080564",
-      "source": "openalex"
-    },
-    {
-      "text": "Heidi Yppärilä, Jari Karhu, Susanna Westerén-Punnonen, Tadeusz Musialowicz, Juhani V Partanen (2002). Evidence of auditory processing during postoperative propofol sedation. Clinical Neurophysiology.",
-      "doi": "10.1016/s1388-2457(02)00158-x",
-      "source": "openalex"
-    },
-    {
-      "text": "Atye Babaii, Mohammad Abbasinia, Seyed Fakhreddin Hejazi, Seyyed Reza Seyyed Tabaei, Fariba  Dehghani (2015). The Effect of Listening to the Voice of Quran on Anxiety before Cardiac Catheterization: A Randomized Controlled Trial. Health Spirituality and Medical Ethics.",
-      "doi": null,
-      "source": "openalex"
-    },
-    {
-      "text": "Takehito Sato, Kimitoshi Nishiwaki (2021). Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: a retrospective study. JA Clinical Reports.",
-      "doi": "10.1186/s40981-021-00412-4",
-      "source": "openalex"
-    },
-    {
-      "text": "Claude Alain, Mary J. O’Neil, Lori J. Bernstein, Dawei Shen, Bernhard Roß (2025). Neuroelectric Correlates of Perceptual Awareness During the Auditory Attentional Blink. Brain Sciences.",
-      "doi": "10.3390/brainsci15060537",
-      "source": "openalex"
-    },
-    {
-      "text": "Ariff MS, Mai Ashikin NT, R Maryamjameelah, Bushra J, Wan Azman WA (2013). Pilot Study on the Effect of Yasiin Recitation on the Haemodynamics of Ventilated Patients. IIUM Medical Journal Malaysia.",
-      "doi": "10.31436/imjm.v12i2.509",
-      "source": "openalex"
-    },
-    {
-      "text": "Billy McBenedict, Wilhelmina N Hauwanga, Yuman Fong, Anna Pogodina, Ebigbo E Obinna, Swetapadma Pradhan, et al. (2024). Awake Craniotomy in Neurosurgery: A Bibliometric Analysis of the Top 100 Most-Cited Articles and Review of Technological Advancements. Cureus.",
-      "doi": "10.7759/cureus.76290",
-      "source": "openalex"
-    },
-    {
-      "text": "Chinatsu Umaba, Yohei Mineharu, Nan Liang, Toshiyuki Mizota, Rie Yamawaki, Masaya Ueda, et al. (2022). Intraoperative hand strength as an indicator of consciousness during awake craniotomy: a prospective, observational study. Scientific Reports.",
-      "doi": "10.1038/s41598-021-04026-9",
-      "source": "openalex"
-    },
-    {
-      "text": "Lei Mou, Maoxu Li, Dongcheng Xu, Wenling Qin, Xiangjing Liu, Meng Zhang, et al. (2015). Neurophysiological and Neuropsychological Correlates of Subconscious Auditory Processing During Anesthesia and Their Implications in Anesthesia Awareness. Cell Biochemistry and Biophysics.",
-      "doi": "10.1007/s12013-015-0629-1",
-      "source": "openalex"
-    },
-    {
-      "text": "(2023). A Comparative Investigation to Observe the Effect of the Recitation of Al-Quran and Classical Music on Alpha Brain Wave in Medical Students. Journal of Population Therapeutics and Clinical Pharmacology.",
-      "doi": "10.47750/jptcp.2023.30.08.036",
-      "source": "openalex"
-    }
-  ],
   "citations": {
     "apa": "Amelia, V. H., Mubarak, M. H., & Akhmad, S. A. (2026). Auditory modulation of consciousness during awake craniotomy: Neurophysiological perspectives on meaningful auditory stimulation and the potential role of Quranic Recitation. International Journal of Medical Science and Clinical Research, 8(3), 69–79. https://doi.org/10.66856/ijmscr.2026.8.3.8033",
     "vancouver": "Amelia VH, Mubarak MH, Akhmad SA. Auditory modulation of consciousness during awake craniotomy: Neurophysiological perspectives on meaningful auditory stimulation and the potential role of Quranic Recitation. International Journal of Medical Science and Clinical Research. 2026;8(3):69-79. doi:10.66856/ijmscr.2026.8.3.8033",

@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "ref1",
+    "type": "article-journal",
+    "title": "Lateral Thinking: How Histone Modifications Regulate Gene Expression",
+    "author": [
+      {
+        "family": "Lawrence",
+        "given": "Moyra"
+      },
+      {
+        "family": "Daujat",
+        "given": "Sylvain"
+      },
+      {
+        "family": "Schneider",
+        "given": "Robert"
+      }
+    ],
+    "container-title": "Trends in Genetics",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "32",
+    "issue": "1",
+    "page": "42-56",
+    "DOI": "10.1016/j.tig.2015.10.007",
+    "URL": "https://doi.org/10.1016/j.tig.2015.10.007",
+    "publisher": "Elsevier BV",
+    "note": "Moyra Lawrence, Sylvain Daujat, Robert Schneider (2015). Lateral Thinking: How Histone Modifications Regulate Gene Expression. Trends in Genetics."
+  },
+  {
+    "id": "ref2",
+    "type": "article-journal",
+    "title": "NF-κB Signaling in Macrophages: Dynamics, Crosstalk, and Signal Integration",
+    "author": [
+      {
+        "family": "Dorrington",
+        "given": "Michael G."
+      },
+      {
+        "family": "Fraser",
+        "given": "Iain D. C."
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "DOI": "10.3389/fimmu.2019.00705",
+    "URL": "https://doi.org/10.3389/fimmu.2019.00705",
+    "publisher": "Frontiers Media SA",
+    "note": "Michael G. Dorrington, Iain D. C. Fraser (2019). NF-κB Signaling in Macrophages: Dynamics, Crosstalk, and Signal Integration. Frontiers in Immunology."
+  },
+  {
+    "id": "ref3",
+    "type": "article-journal",
+    "title": "β-Glucan Reverses the Epigenetic State of LPS-Induced Immunological Tolerance",
+    "author": [
+      {
+        "family": "Novakovic",
+        "given": "Boris"
+      },
+      {
+        "family": "Habibi",
+        "given": "Ehsan"
+      },
+      {
+        "family": "Wang",
+        "given": "Shuang-Yin"
+      },
+      {
+        "family": "Arts",
+        "given": "Rob J.W."
+      },
+      {
+        "family": "Davar",
+        "given": "Robab"
+      },
+      {
+        "family": "Megchelenbrink",
+        "given": "Wout"
+      },
+      {
+        "family": "Kim",
+        "given": "Bowon"
+      },
+      {
+        "family": "Kuznetsova",
+        "given": "Tatyana"
+      },
+      {
+        "family": "Kox",
+        "given": "Matthijs"
+      },
+      {
+        "family": "Zwaag",
+        "given": "Jelle"
+      },
+      {
+        "family": "Matarese",
+        "given": "Filomena"
+      },
+      {
+        "family": "van Heeringen",
+        "given": "Simon J."
+      },
+      {
+        "family": "Janssen-Megens",
+        "given": "Eva M."
+      },
+      {
+        "family": "Sharifi",
+        "given": "Nilofar"
+      },
+      {
+        "family": "Wang",
+        "given": "Cheng"
+      },
+      {
+        "family": "Keramati",
+        "given": "Farid"
+      },
+      {
+        "family": "Schoonenberg",
+        "given": "Vivien"
+      },
+      {
+        "family": "Flicek",
+        "given": "Paul"
+      },
+      {
+        "family": "Clarke",
+        "given": "Laura"
+      },
+      {
+        "family": "Pickkers",
+        "given": "Peter"
+      },
+      {
+        "family": "Heath",
+        "given": "Simon"
+      },
+      {
+        "family": "Gut",
+        "given": "Ivo"
+      },
+      {
+        "family": "Netea",
+        "given": "Mihai G."
+      },
+      {
+        "family": "Martens",
+        "given": "Joost H.A."
+      },
+      {
+        "family": "Logie",
+        "given": "Colin"
+      },
+      {
+        "family": "Stunnenberg",
+        "given": "Hendrik G."
+      }
+    ],
+    "container-title": "Cell",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "167",
+    "issue": "5",
+    "page": "1354-1368.e14",
+    "DOI": "10.1016/j.cell.2016.09.034",
+    "URL": "https://doi.org/10.1016/j.cell.2016.09.034",
+    "publisher": "Elsevier BV",
+    "note": "Boris Novakovic, Ehsan Habibi, Shuang-Yin Wang, Rob J.W. Arts, Robab Davar, Wout Megchelenbrink, et al. (2016). β-Glucan Reverses the Epigenetic State of LPS-Induced Immunological Tolerance. Cell."
+  },
+  {
+    "id": "ref4",
+    "type": "article-journal",
+    "title": "Molecular control of activation and priming in macrophages",
+    "author": [
+      {
+        "family": "Glass",
+        "given": "Christopher K"
+      },
+      {
+        "family": "Natoli",
+        "given": "Gioacchino"
+      }
+    ],
+    "container-title": "Nature Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "1",
+    "page": "26-33",
+    "DOI": "10.1038/ni.3306",
+    "URL": "https://doi.org/10.1038/ni.3306",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Christopher K. Glass, Gioacchino Natoli (2015). Molecular control of activation and priming in macrophages. Nature Immunology."
+  },
+  {
+    "id": "ref5",
+    "type": "article-journal",
+    "title": "Regulatory Networks Involving STATs, IRFs, and NFκB in Inflammation",
+    "author": [
+      {
+        "family": "Platanitis",
+        "given": "Ekaterini"
+      },
+      {
+        "family": "Decker",
+        "given": "Thomas"
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "DOI": "10.3389/fimmu.2018.02542",
+    "URL": "https://doi.org/10.3389/fimmu.2018.02542",
+    "publisher": "Frontiers Media SA",
+    "note": "Ekaterini Platanitis, Thomas W. Decker (2018). Regulatory Networks Involving STATs, IRFs, and NFκB in Inflammation. Frontiers in Immunology."
+  },
+  {
+    "id": "ref6",
+    "type": "article-journal",
+    "title": "The macrophage IRF8/IRF1 regulome is required for protection against infections and is associated with chronic inflammation",
+    "author": [
+      {
+        "family": "Langlais",
+        "given": "David"
+      },
+      {
+        "family": "Barreiro",
+        "given": "Luis B."
+      },
+      {
+        "family": "Gros",
+        "given": "Philippe"
+      }
+    ],
+    "container-title": "Journal of Experimental Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "213",
+    "issue": "4",
+    "page": "585-603",
+    "DOI": "10.1084/jem.20151764",
+    "URL": "https://doi.org/10.1084/jem.20151764",
+    "publisher": "Rockefeller University Press",
+    "note": "David Langlais, Luis Bruno Barreiro, Philippe C. Gros (2016). The macrophage IRF8/IRF1 regulome is required for protection against infections and is associated with chronic inflammation. The Journal of Experimental Medicine."
+  },
+  {
+    "id": "ref7",
+    "type": "article-journal",
+    "title": "The multiple roles of interferon regulatory factor family in health and disease",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Lian"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yanghui"
+      },
+      {
+        "family": "Zhang",
+        "given": "Nan"
+      },
+      {
+        "family": "Xian",
+        "given": "Yali"
+      },
+      {
+        "family": "Tang",
+        "given": "Yu"
+      },
+      {
+        "family": "Ye",
+        "given": "Jing"
+      },
+      {
+        "family": "Reza",
+        "given": "Fekrazad"
+      },
+      {
+        "family": "He",
+        "given": "Gu"
+      },
+      {
+        "family": "Wen",
+        "given": "Xiang"
+      },
+      {
+        "family": "Jiang",
+        "given": "Xian"
+      }
+    ],
+    "container-title": "Signal Transduction and Targeted Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "DOI": "10.1038/s41392-024-01980-4",
+    "URL": "https://doi.org/10.1038/s41392-024-01980-4",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Lian Wang, Yanghui Zhu, Nan Zhang, Yali Xian, Yu Tang, Jing Ye, et al. (2024). The multiple roles of interferon regulatory factor family in health and disease. Signal Transduction and Targeted Therapy."
+  },
+  {
+    "id": "ref8",
+    "type": "article-journal",
+    "title": "Direct Inhibition of IRF-Dependent Transcriptional Regulatory Mechanisms Associated With Disease",
+    "author": [
+      {
+        "family": "Antonczyk",
+        "given": "Aleksandra"
+      },
+      {
+        "family": "Krist",
+        "given": "Bart"
+      },
+      {
+        "family": "Sajek",
+        "given": "Malgorzata"
+      },
+      {
+        "family": "Michalska",
+        "given": "Agata"
+      },
+      {
+        "family": "Piaszyk-Borychowska",
+        "given": "Anna"
+      },
+      {
+        "family": "Plens-Galaska",
+        "given": "Martyna"
+      },
+      {
+        "family": "Wesoly",
+        "given": "Joanna"
+      },
+      {
+        "family": "Bluyssen",
+        "given": "Hans A. R."
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "DOI": "10.3389/fimmu.2019.01176",
+    "URL": "https://doi.org/10.3389/fimmu.2019.01176",
+    "publisher": "Frontiers Media SA",
+    "note": "Aleksandra Antonczyk, Bart Krist, Małgorzata Sajek, Agata Sekrecka, Anna Piaszyk-Borychowska, Martyna Plens-Gałąska, et al. (2019). Direct Inhibition of IRF-Dependent Transcriptional Regulatory Mechanisms Associated With Disease. Frontiers in Immunology."
+  },
+  {
+    "id": "ref9",
+    "type": "article-journal",
+    "title": "Essential roles for the splicing regulator nSR100/SRRM4 during nervous system development",
+    "author": [
+      {
+        "family": "Quesnel-Vallières",
+        "given": "Mathieu"
+      },
+      {
+        "family": "Irimia",
+        "given": "Manuel"
+      },
+      {
+        "family": "Cordes",
+        "given": "Sabine P."
+      },
+      {
+        "family": "Blencowe",
+        "given": "Benjamin J."
+      }
+    ],
+    "container-title": "Genes &amp; Development",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "29",
+    "issue": "7",
+    "page": "746-759",
+    "DOI": "10.1101/gad.256115.114",
+    "URL": "https://doi.org/10.1101/gad.256115.114",
+    "publisher": "Cold Spring Harbor Laboratory",
+    "note": "Mathieu Quesnel-Vallières, Manuel Irimia, Sabine P. Cordes, Benjamin J. Blencowe (2015). Essential roles for the splicing regulator nSR100/SRRM4 during nervous system development. Genes & Development."
+  },
+  {
+    "id": "ref10",
+    "type": "article-journal",
+    "title": "A dual\n                    <i>cis</i>\n                    -regulatory code links IRF8 to constitutive and inducible gene expression in macrophages",
+    "author": [
+      {
+        "family": "Mancino",
+        "given": "Alessandra"
+      },
+      {
+        "family": "Termanini",
+        "given": "Alberto"
+      },
+      {
+        "family": "Barozzi",
+        "given": "Iros"
+      },
+      {
+        "family": "Ghisletti",
+        "given": "Serena"
+      },
+      {
+        "family": "Ostuni",
+        "given": "Renato"
+      },
+      {
+        "family": "Prosperini",
+        "given": "Elena"
+      },
+      {
+        "family": "Ozato",
+        "given": "Keiko"
+      },
+      {
+        "family": "Natoli",
+        "given": "Gioacchino"
+      }
+    ],
+    "container-title": "Genes &amp; Development",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "29",
+    "issue": "4",
+    "page": "394-408",
+    "DOI": "10.1101/gad.257592.114",
+    "URL": "https://doi.org/10.1101/gad.257592.114",
+    "publisher": "Cold Spring Harbor Laboratory",
+    "note": "Alessandra Mancino, Alberto Termanini, Iros Barozzi, Serena Maria Luisa Ghisletti, Renato Ostuni, Elena Prosperini, et al. (2015). A dual cis -regulatory code links IRF8 to constitutive and inducible gene expression in macrophages. Genes & Development."
+  },
+  {
+    "id": "ref11",
+    "type": "article-journal",
+    "title": "Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development",
+    "author": [
+      {
+        "family": "Rothenberg",
+        "given": "Ellen V."
+      },
+      {
+        "family": "Hosokawa",
+        "given": "Hiroyuki"
+      },
+      {
+        "family": "Ungerbäck",
+        "given": "Jonas"
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "10",
+    "DOI": "10.3389/fimmu.2019.00228",
+    "URL": "https://doi.org/10.3389/fimmu.2019.00228",
+    "publisher": "Frontiers Media SA",
+    "note": "Ellen V. Rothenberg, Hiroyuki Hosokawa, Jonas Ungerbäck (2019). Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development. Frontiers in Immunology."
+  },
+  {
+    "id": "ref12",
+    "type": "article-journal",
+    "title": "Advanced Age Alters Monocyte and Macrophage Responses",
+    "author": [
+      {
+        "family": "Albright",
+        "given": "Joslyn M."
+      },
+      {
+        "family": "Dunn",
+        "given": "Robert C."
+      },
+      {
+        "family": "Shults",
+        "given": "Jill A."
+      },
+      {
+        "family": "Boe",
+        "given": "Devin M."
+      },
+      {
+        "family": "Afshar",
+        "given": "Majid"
+      },
+      {
+        "family": "Kovacs",
+        "given": "Elizabeth J."
+      }
+    ],
+    "container-title": "Antioxidants &amp; Redox Signaling",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "25",
+    "issue": "15",
+    "page": "805-815",
+    "DOI": "10.1089/ars.2016.6691",
+    "URL": "https://doi.org/10.1089/ars.2016.6691",
+    "publisher": "SAGE Publications",
+    "note": "Joslyn M. Albright, Robert C. Dunn, Jill A. Shults, Devin M. Boe, Majid Afshar, Elizabeth J. Kovacs (2016). Advanced Age Alters Monocyte and Macrophage Responses. Antioxidants and Redox Signaling."
+  },
+  {
+    "id": "ref13",
+    "type": "article-journal",
+    "title": "Epigenetic Control of Macrophage Polarisation and Soluble Mediator Gene Expression during Inflammation",
+    "author": [
+      {
+        "family": "Kapellos",
+        "given": "Theodore S."
+      },
+      {
+        "family": "Iqbal",
+        "given": "Asif J."
+      }
+    ],
+    "container-title": "Mediators of Inflammation",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "2016",
+    "page": "1-15",
+    "DOI": "10.1155/2016/6591703",
+    "URL": "https://doi.org/10.1155/2016/6591703",
+    "publisher": "Wiley",
+    "note": "Theodore S. Kapellos, Asif Jilani Iqbal (2016). Epigenetic Control of Macrophage Polarisation and Soluble Mediator Gene Expression during Inflammation. Mediators of Inflammation."
+  },
+  {
+    "id": "ref14",
+    "type": "article-journal",
+    "title": "Transcription Factor PU.1 Represses and Activates Gene Expression in Early T Cells by Redirecting Partner Transcription Factor Binding",
+    "author": [
+      {
+        "family": "Hosokawa",
+        "given": "Hiroyuki"
+      },
+      {
+        "family": "Ungerbäck",
+        "given": "Jonas"
+      },
+      {
+        "family": "Wang",
+        "given": "Xun"
+      },
+      {
+        "family": "Matsumoto",
+        "given": "Masaki"
+      },
+      {
+        "family": "Nakayama",
+        "given": "Keiichi I."
+      },
+      {
+        "family": "Cohen",
+        "given": "Sarah M."
+      },
+      {
+        "family": "Tanaka",
+        "given": "Tomoaki"
+      },
+      {
+        "family": "Rothenberg",
+        "given": "Ellen V."
+      }
+    ],
+    "container-title": "Immunity",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "48",
+    "issue": "6",
+    "page": "1119-1134.e7",
+    "DOI": "10.1016/j.immuni.2018.04.024",
+    "URL": "https://doi.org/10.1016/j.immuni.2018.04.024",
+    "publisher": "Elsevier BV",
+    "note": "Hiroyuki Hosokawa, Jonas Ungerbäck, Xun Wang, Masaki Matsumoto, Keiichi I. Nakayama, Sarah M Cohen, et al. (2018). Transcription Factor PU.1 Represses and Activates Gene Expression in Early T Cells by Redirecting Partner Transcription Factor Binding. Immunity."
+  },
+  {
+    "id": "ref15",
+    "type": "article-journal",
+    "title": "Delivering\n                    <i>SaCas9</i>\n                    mRNA by lentivirus-like bionanoparticles for transient expression and efficient genome editing",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Baisong"
+      },
+      {
+        "family": "Javidi-Parsijani",
+        "given": "Parisa"
+      },
+      {
+        "family": "Makani",
+        "given": "Vishruti"
+      },
+      {
+        "family": "Mehraein-Ghomi",
+        "given": "Farideh"
+      },
+      {
+        "family": "Sarhan",
+        "given": "Walaa Mohamed"
+      },
+      {
+        "family": "Sun",
+        "given": "Dongjun"
+      },
+      {
+        "family": "Yoo",
+        "given": "Kyung Whan"
+      },
+      {
+        "family": "Atala",
+        "given": "Zachary P"
+      },
+      {
+        "family": "Lyu",
+        "given": "Pin"
+      },
+      {
+        "family": "Atala",
+        "given": "Anthony"
+      }
+    ],
+    "container-title": "Nucleic Acids Research",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "47",
+    "issue": "8",
+    "page": "e44-e44",
+    "DOI": "10.1093/nar/gkz093",
+    "URL": "https://doi.org/10.1093/nar/gkz093",
+    "publisher": "Oxford University Press (OUP)",
+    "note": "Baisong Lu, Parisa Javidi-Parsijani, Vishruti S. Makani, Farideh Mehraein‐Ghomi, Walaa Mohamed Sarhan, Dongjun Sun, et al. (2019). Delivering SaCas9 mRNA by lentivirus-like bionanoparticles for transient expression and efficient genome editing. Nucleic Acids Research."
+  },
+  {
+    "id": "ref16",
+    "type": "article-journal",
+    "title": "The transcriptional regulator network of human inflammatory macrophages is defined by open chromatin",
+    "author": [
+      {
+        "family": "Schmidt",
+        "given": "Susanne V"
+      },
+      {
+        "family": "Krebs",
+        "given": "Wolfgang"
+      },
+      {
+        "family": "Ulas",
+        "given": "Thomas"
+      },
+      {
+        "family": "Xue",
+        "given": "Jia"
+      },
+      {
+        "family": "Baßler",
+        "given": "Kevin"
+      },
+      {
+        "family": "Günther",
+        "given": "Patrick"
+      },
+      {
+        "family": "Hardt",
+        "given": "Anna-Lena"
+      },
+      {
+        "family": "Schultze",
+        "given": "Hartmut"
+      },
+      {
+        "family": "Sander",
+        "given": "Jil"
+      },
+      {
+        "family": "Klee",
+        "given": "Kathrin"
+      },
+      {
+        "family": "Theis",
+        "given": "Heidi"
+      },
+      {
+        "family": "Kraut",
+        "given": "Michael"
+      },
+      {
+        "family": "Beyer",
+        "given": "Marc"
+      },
+      {
+        "family": "Schultze",
+        "given": "Joachim L"
+      }
+    ],
+    "container-title": "Cell Research",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "2",
+    "page": "151-170",
+    "DOI": "10.1038/cr.2016.1",
+    "URL": "https://doi.org/10.1038/cr.2016.1",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Susanne V. Schmidt, Wolfgang Krebs, Thomas Ulas, Jia Xue, Kevin E. Bassler, Patrick S. Günther, et al. (2016). The transcriptional regulator network of human inflammatory macrophages is defined by open chromatin. Cell Research."
+  },
+  {
+    "id": "ref17",
+    "type": "article-journal",
+    "title": "Understanding the Relevance of DNA Methylation Changes in Immune Differentiation and Disease",
+    "author": [
+      {
+        "family": "Calle-Fabregat",
+        "given": "Carlos de la"
+      },
+      {
+        "family": "Morante-Palacios",
+        "given": "Octavio"
+      },
+      {
+        "family": "Ballestar",
+        "given": "Esteban"
+      }
+    ],
+    "container-title": "Genes",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "1",
+    "page": "110",
+    "DOI": "10.3390/genes11010110",
+    "URL": "https://doi.org/10.3390/genes11010110",
+    "publisher": "MDPI AG",
+    "note": "Carlos de la Calle‐Fabregat, Octavio Morante-Palacios, Esteban Ballestar (2020). Understanding the Relevance of DNA Methylation Changes in Immune Differentiation and Disease. Genes."
+  },
+  {
+    "id": "ref18",
+    "type": "article-journal",
+    "title": "Human monocyte-to-macrophage differentiation involves highly localized gain and loss of DNA methylation at transcription factor binding sites",
+    "author": [
+      {
+        "family": "Dekkers",
+        "given": "Koen F."
+      },
+      {
+        "family": "Neele",
+        "given": "Annette E."
+      },
+      {
+        "family": "Jukema",
+        "given": "J. Wouter"
+      },
+      {
+        "family": "Heijmans",
+        "given": "Bastiaan T."
+      },
+      {
+        "family": "de Winther",
+        "given": "Menno P. J."
+      }
+    ],
+    "container-title": "Epigenetics &amp; Chromatin",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "DOI": "10.1186/s13072-019-0279-4",
+    "URL": "https://doi.org/10.1186/s13072-019-0279-4",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Koen F. Dekkers, Annette E. Neele, J. Wouter Jukema, Bastiaan T. Heijmans, Menno P.J. de Winther (2019). Human monocyte-to-macrophage differentiation involves highly localized gain and loss of DNA methylation at transcription factor binding sites. Epigenetics & Chromatin."
+  },
+  {
+    "id": "ref19",
+    "type": "article-journal",
+    "title": "Epigenetic regulation of T cell adaptive immunity",
+    "author": [
+      {
+        "family": "Frias",
+        "given": "Adolfo B."
+      },
+      {
+        "family": "Boi",
+        "given": "Shannon K."
+      },
+      {
+        "family": "Lan",
+        "given": "Xin"
+      },
+      {
+        "family": "Youngblood",
+        "given": "Ben"
+      }
+    ],
+    "container-title": "Immunological Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "300",
+    "issue": "1",
+    "page": "9-21",
+    "DOI": "10.1111/imr.12943",
+    "URL": "https://doi.org/10.1111/imr.12943",
+    "publisher": "Wiley",
+    "note": "Adolfo B. Frias, Shannon Kathryn Boi, Xin Lan, Ben Youngblood (2021). Epigenetic regulation of T cell adaptive immunity. Immunological Reviews."
+  },
+  {
+    "id": "ref20",
+    "type": "article-journal",
+    "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
+    "author": [
+      {
+        "family": "Fang",
+        "given": "Yilong"
+      },
+      {
+        "family": "Chen",
+        "given": "Weile"
+      },
+      {
+        "family": "Li",
+        "given": "Zhe"
+      },
+      {
+        "family": "Chen",
+        "given": "Yu"
+      },
+      {
+        "family": "Wu",
+        "given": "Xuming"
+      },
+      {
+        "family": "Zhu",
+        "given": "Xiangling"
+      },
+      {
+        "family": "Wang",
+        "given": "Huihui"
+      },
+      {
+        "family": "Chen",
+        "given": "Xiaochun"
+      },
+      {
+        "family": "Liang",
+        "given": "Qiuni"
+      },
+      {
+        "family": "Huang",
+        "given": "Jinghua"
+      },
+      {
+        "family": "Han",
+        "given": "Xintong"
+      },
+      {
+        "family": "Hong",
+        "given": "Wenming"
+      },
+      {
+        "family": "Wang",
+        "given": "Xinming"
+      },
+      {
+        "family": "Wei",
+        "given": "Wei"
+      },
+      {
+        "family": "Yu",
+        "given": "Zhiying"
+      },
+      {
+        "family": "Tu",
+        "given": "Jiajie"
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "13",
+    "DOI": "10.3389/fimmu.2022.1001201",
+    "URL": "https://doi.org/10.3389/fimmu.2022.1001201",
+    "publisher": "Frontiers Media SA",
+    "note": "Yilong Fang, Weile Chen, Zhe Li, Yu Chen, Xuming Wu, Xiangling Zhu, et al. (2022). The role of a key transcription factor PU.1 in autoimmune diseases. Frontiers in Immunology."
+  },
+  {
+    "id": "ref21",
+    "type": "article-journal",
+    "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
+    "author": [
+      {
+        "family": "Pinello",
+        "given": "Natalia"
+      },
+      {
+        "family": "Song",
+        "given": "Renhua"
+      },
+      {
+        "family": "Lee",
+        "given": "Quintin"
+      },
+      {
+        "family": "Calonne",
+        "given": "Emilie"
+      },
+      {
+        "family": "Duan",
+        "given": "Kun-Long"
+      },
+      {
+        "family": "Wong",
+        "given": "Emilie"
+      },
+      {
+        "family": "Tieng",
+        "given": "Jessica"
+      },
+      {
+        "family": "Mehravar",
+        "given": "Majid"
+      },
+      {
+        "family": "Rong",
+        "given": "Bowen"
+      },
+      {
+        "family": "Lan",
+        "given": "Fei"
+      },
+      {
+        "family": "Roediger",
+        "given": "Ben"
+      },
+      {
+        "family": "Ma",
+        "given": "Cheng-Jie"
+      },
+      {
+        "family": "Yuan",
+        "given": "Bi-Feng"
+      },
+      {
+        "family": "Rasko",
+        "given": "John E. J."
+      },
+      {
+        "family": "Larance",
+        "given": "Mark"
+      },
+      {
+        "family": "Ye",
+        "given": "Dan"
+      },
+      {
+        "family": "Fuks",
+        "given": "François"
+      },
+      {
+        "family": "Wong",
+        "given": "Justin J.-L."
+      }
+    ],
+    "container-title": "Cellular and Molecular Life Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "81",
+    "issue": "1",
+    "DOI": "10.1007/s00018-024-05261-9",
+    "URL": "https://doi.org/10.1007/s00018-024-05261-9",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Natalia Pinello, Renhua Song, Quintin Lee, Emilie Calonne, Kun‐Long Duan, Emilie Wong, et al. (2024). Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation. Cellular and Molecular Life Sciences."
+  },
+  {
+    "id": "ref22",
+    "type": "article-journal",
+    "title": "PU.1 and IRF8 Modulate Activation of NLRP3 Inflammasome via Regulating Its Expression in Human Macrophages",
+    "author": [
+      {
+        "family": "Yashiro",
+        "given": "Takuya"
+      },
+      {
+        "family": "Yamamoto",
+        "given": "Machiko"
+      },
+      {
+        "family": "Araumi",
+        "given": "Sanae"
+      },
+      {
+        "family": "Hara",
+        "given": "Mutsuko"
+      },
+      {
+        "family": "Yogo",
+        "given": "Kyoko"
+      },
+      {
+        "family": "Uchida",
+        "given": "Koichiro"
+      },
+      {
+        "family": "Kasakura",
+        "given": "Kazumi"
+      },
+      {
+        "family": "Nishiyama",
+        "given": "Chiharu"
+      }
+    ],
+    "container-title": "Frontiers in Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "DOI": "10.3389/fimmu.2021.649572",
+    "URL": "https://doi.org/10.3389/fimmu.2021.649572",
+    "publisher": "Frontiers Media SA",
+    "note": "Takuya Yashiro, Machiko Yamamoto, Sanae Araumi, Mutsuko Hara, Kyoko Yogo, Koichiro Uchida, et al. (2021). PU.1 and IRF8 Modulate Activation of NLRP3 Inflammasome via Regulating Its Expression in Human Macrophages. Frontiers in Immunology."
+  },
+  {
+    "id": "ref23",
+    "type": "article-journal",
+    "title": "<scp>PU</scp>\n                    .1 and\n                    <scp>TGF</scp>\n                    ‐β signaling activate the cell‐surface expression of\n                    <scp>CD103</scp>\n                    in mast cells and dendritic cells: opposite roles of\n                    <scp>GATA2</scp>\n                    in the expression of mucosal mast cell genes",
+    "author": [
+      {
+        "family": "Ishii",
+        "given": "Kenta"
+      },
+      {
+        "family": "Nagata",
+        "given": "Kazuki"
+      },
+      {
+        "family": "Yamashita",
+        "given": "Niya"
+      },
+      {
+        "family": "Yamazaki",
+        "given": "Yuki"
+      },
+      {
+        "family": "Akimoto",
+        "given": "Yuta"
+      },
+      {
+        "family": "Zhao",
+        "given": "Weiting"
+      },
+      {
+        "family": "Inoue",
+        "given": "Mariko"
+      },
+      {
+        "family": "Ito",
+        "given": "Naoto"
+      },
+      {
+        "family": "Kasakura",
+        "given": "Kazumi"
+      },
+      {
+        "family": "Nishiyama",
+        "given": "Chiharu"
+      }
+    ],
+    "container-title": "The FEBS Journal",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "292",
+    "issue": "22",
+    "page": "6117-6133",
+    "DOI": "10.1111/febs.70252",
+    "URL": "https://doi.org/10.1111/febs.70252",
+    "publisher": "Wiley",
+    "note": "Kenta Ishii, Kazuki Nagata, Niya Yamashita, Yuki Yamazaki, Yuta Akimoto, Weiting Zhao, et al. (2025). PU.1 and TGF ‐β signaling activate the cell‐surface expression of CD103 in mast cells and dendritic cells: opposite roles of GATA2 in the expression of mucosal mast cell genes. FEBS Journal."
+  },
+  {
+    "id": "ref24",
+    "type": "article-journal",
+    "title": "Platelet bias with age",
+    "author": [
+      {
+        "family": "Visan",
+        "given": "Ioana"
+      }
+    ],
+    "container-title": "Nature Immunology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "5",
+    "page": "480-480",
+    "DOI": "10.1038/ni.3453",
+    "URL": "https://doi.org/10.1038/ni.3453",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Ioana Visan (2016). Platelet bias with age. Nature Immunology."
+  }
+]

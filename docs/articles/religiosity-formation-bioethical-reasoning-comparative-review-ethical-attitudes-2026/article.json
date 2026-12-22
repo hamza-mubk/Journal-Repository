@@ -412,6 +412,858 @@
       "year": 2021
     }
   ],
+  "references": [
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Beauchamp TL, Childress JF. Principles of biomedical ethics. Oxford University Press,2019:8th ed."
+    },
+    {
+      "doi": "10.1016/j.rbms.2015.04.002",
+      "metadata": {
+        "authors": [
+          "Martin H. Johnson",
+          "Kay Elder"
+        ],
+        "authors_structured": [
+          {
+            "family": "Johnson",
+            "given": "Martin H."
+          },
+          {
+            "family": "Elder",
+            "given": "Kay"
+          }
+        ],
+        "doi": "10.1016/j.rbms.2015.04.002",
+        "issue": "1",
+        "journal": "Reproductive Biomedicine &amp; Society Online",
+        "pages": "34-45",
+        "publisher": "Elsevier BV",
+        "title": "The Oldham Notebooks: an analysis of the development of IVF 1969–1978. IV. Ethical aspects",
+        "type": "journal-article",
+        "volume": "1",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bennett LR. Assisted reproduction in Indonesia: Policy reform in an Islamic culture and developing nation. Reproductive BioMedicine & Society Online,2014:1(1):3–13. https://doi.org/10.1016/j.rbms.2015.04.002"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Bin Abdulrahman KA, Khalaf AM, Bin Abbas FB, Alanazi OT. Self-reported cheating among medical students: An alarming finding in a cross-sectional study from Saudi Arabia. Journal of Family Medicine and Primary Care,2018:7(1):194–199."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University"
+    },
+    {
+      "doi": "10.71435/734649",
+      "metadata": {
+        "authors": [
+          "Rahmatul Amalia",
+          "Sri Julyani",
+          "Khidri Alwi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Amalia",
+            "given": "Rahmatul"
+          },
+          {
+            "family": "Julyani",
+            "given": "Sri"
+          },
+          {
+            "family": "Alwi",
+            "given": "Khidri"
+          }
+        ],
+        "doi": "10.71435/734649",
+        "issue": "1",
+        "journal": "Journal of Asian-African Focus in Health",
+        "pages": "40-51",
+        "publisher": "ScieClouds Publishing",
+        "title": "Integration OF Medical Ethics From an Islamic Perspective on the Formation OF Professionalism in Medical Education: Literature Review",
+        "type": "journal-article",
+        "volume": "4",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124."
+    },
+    {
+      "doi": "10.1371/journal.pone.0350651",
+      "metadata": {
+        "authors": [
+          "Amir Hossin Moradpour Dehnavi",
+          "Abolfazl Alavi",
+          "Amin Beigzadeh",
+          "Ali Reza Yusefi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Moradpour Dehnavi",
+            "given": "Amir Hossin"
+          },
+          {
+            "family": "Alavi",
+            "given": "Abolfazl"
+          },
+          {
+            "family": "Beigzadeh",
+            "given": "Amin"
+          },
+          {
+            "family": "Yusefi",
+            "given": "Ali Reza"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0350651",
+        "issue": "6",
+        "journal": "PLOS One",
+        "pages": "e0350651",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value",
+        "type": "journal-article",
+        "volume": "21",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sirjani M, Hosseini SA, Rezaei M. Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value. BMC Medical Education,2026:26(1) 88."
+    },
+    {
+      "doi": "10.1186/s12909-014-0277-y",
+      "metadata": {
+        "authors": [
+          "Varja Đogaš",
+          "Ana Jerončić",
+          "Matko Marušić",
+          "Ana Marušić"
+        ],
+        "authors_structured": [
+          {
+            "family": "Đogaš",
+            "given": "Varja"
+          },
+          {
+            "family": "Jerončić",
+            "given": "Ana"
+          },
+          {
+            "family": "Marušić",
+            "given": "Matko"
+          },
+          {
+            "family": "Marušić",
+            "given": "Ana"
+          }
+        ],
+        "doi": "10.1186/s12909-014-0277-y",
+        "issue": "1",
+        "journal": "BMC Medical Education",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Tomić S, Petek D, Kolčić I. Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education,2015:15 40."
+    },
+    {
+      "doi": "10.1080/23311975.2021.1875541",
+      "metadata": {
+        "authors": [
+          "Ridwan Ridwan",
+          "Yossi Diantimala"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ridwan",
+            "given": "Ridwan"
+          },
+          {
+            "family": "Diantimala",
+            "given": "Yossi"
+          }
+        ],
+        "doi": "10.1080/23311975.2021.1875541",
+        "issue": "1",
+        "journal": "Cogent Business &amp; Management",
+        "pages": null,
+        "publisher": "Informa UK Limited",
+        "title": "The positive role of religiosity in dealing with academic dishonesty",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Yasin RM, Nawawi MSAM, Bahri S. The positive role of religiosity in dealing with academic dishonesty. Journal of Accounting and Investment,2021:22(1):90– 105."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Zaidi D, Padela AI, Ahmed R. Maqasid al-shari'ah and end-of-life decision-making in Islamic bioethics. Journal of Religion and Health,2024:63(2):891–907."
+    },
+    {
+      "doi": "10.1186/s12910-024-01073-5",
+      "metadata": {
+        "authors": [
+          "Martin Zielina",
+          "Jaromír Škoda",
+          "Kateřina Ivanová",
+          "Daniel Dostál",
+          "Lubica Juríčková",
+          "David Anthony Procházka",
+          "Barbora Straka",
+          "Adam Doležal"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zielina",
+            "given": "Martin"
+          },
+          {
+            "family": "Škoda",
+            "given": "Jaromír"
+          },
+          {
+            "family": "Ivanová",
+            "given": "Kateřina"
+          },
+          {
+            "family": "Dostál",
+            "given": "Daniel"
+          },
+          {
+            "family": "Juríčková",
+            "given": "Lubica"
+          },
+          {
+            "family": "Anthony Procházka",
+            "given": "David"
+          },
+          {
+            "family": "Straka",
+            "given": "Barbora"
+          },
+          {
+            "family": "Doležal",
+            "given": "Adam"
+          }
+        ],
+        "doi": "10.1186/s12910-024-01073-5",
+        "issue": "1",
+        "journal": "BMC Medical Ethics",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Exploring moral competence regression: a narrative approach in medical ethics education for medical students",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zielina M, Škoda J, Ivanová K, Dostál D, Juríčková L, Procházka DA, Straka B, Doležal A. Exploring moral competence regression: A narrative approach in medical ethics education for medical students. BMC Medical Ethics,2024:25(1) 73. https://doi.org/10.1186/s12910-024-01073-5"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Zulfa N, Rahman A, Wibowo S. Moral distress and religious conviction among Indonesian medical trainees: A mixed-methods study. Asian Bioethics Review,2026:18(1):33–52."
+    },
+    {
+      "doi": "10.12669/pjms.41.6.11736",
+      "metadata": {
+        "authors": [
+          "Noor Alamgir",
+          "Muhammad Alamgir Khan",
+          "Syed Fawad Mashhadi",
+          "Syeda Alishba Zahra Naqvi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alamgir",
+            "given": "Noor"
+          },
+          {
+            "family": "Muhammad Alamgir Khan",
+            "given": null
+          },
+          {
+            "family": "Syed Fawad Mashhadi",
+            "given": null
+          },
+          {
+            "family": "Syeda Alishba Zahra Naqvi",
+            "given": null
+          }
+        ],
+        "doi": "10.12669/pjms.41.6.11736",
+        "issue": "6",
+        "journal": "Pakistan Journal of Medical Sciences",
+        "pages": "1586-1591",
+        "publisher": "Pakistan Journal of Medical Sciences",
+        "title": "Exploring medical professionalism in undergraduate medical students - A Cross sectional Study",
+        "type": "journal-article",
+        "volume": "41",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alamgir N, Khan MA, Mashhadi SF, Naqvi SAZ. Exploring medical professionalism in undergraduate medical students: A cross-sectional study. Pakistan Journal of Medical Sciences,2025:41(6):1601–1608. https://doi.org/10.12669/pjms.41.6.11736"
+    },
+    {
+      "doi": "10.4103/amhs.amhs_131_25",
+      "metadata": {
+        "authors": [
+          "Dharmendra Kumar Gupta",
+          "Arunima Chaudhuri"
+        ],
+        "authors_structured": [
+          {
+            "family": "Gupta",
+            "given": "Dharmendra Kumar"
+          },
+          {
+            "family": "Chaudhuri",
+            "given": "Arunima"
+          }
+        ],
+        "doi": "10.4103/amhs.amhs_131_25",
+        "issue": "3",
+        "journal": "Archives of Medicine and Health Sciences",
+        "pages": "459-469",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Strengthening Ethics and Professionalism in Medical Education: A Systematic Review with Thematic Analysis of Educational Approaches",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Anonymous Systematic Review Authors. Strengthening ethics and professionalism in medical education: A systematic review with thematic analysis of educational approaches. Archives of Medicine and Health Sciences,2025:13(2):210–219."
+    },
+    {
+      "doi": "10.5041/rmmj.10537",
+      "metadata": {
+        "authors": [
+          "Michael Reese Professor of Anesthesiology and Vice Head for Research and Faculty Affairs, Department of Anesthesiology, University of Illinois College of Medicine",
+          "Steven Roth",
+          "Professor Emeritus, University of Chicago, Chicago, Illinois, USA",
+          "Hedy S. Wald",
+          "Clinical Professor of Family Medicine, Warren Alpert Medical School of Brown University, Department of Family Medicine, Providence, Rhode Island, USA"
+        ],
+        "authors_structured": [
+          {
+            "family": "Michael Reese Professor of Anesthesiology and Vice Head for Research and Faculty Affairs, Department of Anesthesiology, University of Illinois College of Medicine",
+            "given": null
+          },
+          {
+            "family": "Roth",
+            "given": "Steven"
+          },
+          {
+            "family": "Professor Emeritus, University of Chicago, Chicago, Illinois, USA",
+            "given": null
+          },
+          {
+            "family": "Wald",
+            "given": "Hedy S."
+          },
+          {
+            "family": "Clinical Professor of Family Medicine, Warren Alpert Medical School of Brown University, Department of Family Medicine, Providence, Rhode Island, USA",
+            "given": null
+          }
+        ],
+        "doi": "10.5041/rmmj.10537",
+        "issue": "1",
+        "journal": "Rambam Maimonides Medical Journal",
+        "pages": "e0001",
+        "publisher": "Rambam Health Corporation",
+        "title": "US Medical Schools’ 2024 Commencements and Antisemitism: Addressing Unprofessional Behavior",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Roth S, Wald HS. US medical schools' 2024 commencements and antisemitism: Addressing unprofessional behavior. Rambam Maimonides Medical Journal,2025:16(1). https://doi.org/10.5041/RMMJ.10537"
+    },
+    {
+      "doi": "10.7759/cureus.76113",
+      "metadata": {
+        "authors": [
+          "Sana Noor",
+          "Anusha Nauroz Ali",
+          "Azhar Ejaz",
+          "Aafia Malik",
+          "Khadijah Nadeem",
+          "Zain Fatima",
+          "Aatika Shakoor",
+          "Amina Khalil"
+        ],
+        "authors_structured": [
+          {
+            "family": "Noor",
+            "given": "Sana"
+          },
+          {
+            "family": "Ali",
+            "given": "Anusha Nauroz"
+          },
+          {
+            "family": "Ejaz",
+            "given": "Azhar"
+          },
+          {
+            "family": "Malik",
+            "given": "Aafia"
+          },
+          {
+            "family": "Nadeem",
+            "given": "Khadijah"
+          },
+          {
+            "family": "Fatima",
+            "given": "Zain"
+          },
+          {
+            "family": "Shakoor",
+            "given": "Aatika"
+          },
+          {
+            "family": "Khalil",
+            "given": "Amina"
+          }
+        ],
+        "doi": "10.7759/cureus.76113",
+        "issue": null,
+        "journal": "Cureus",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Professionalism and Ethics in Medical and Dental Education: A Survey of Student Perceptions and Experiences",
+        "type": "journal-article",
+        "volume": null,
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Noor S, Ali AN, Ejaz A, Malik A, Nadeem K, Fatima Z, Shakoor A, Khalil A. Professionalism and ethics in medical and dental education: A survey of student perceptions and experiences. Cureus,2024:16(12). https://doi.org/10.7759/cureus.76113"
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "de Oliveira RA, Santos MC, Carvalho F. Professional values at the beginning of medical school: A quasiexperimental study. BMC Medical Education,2024:24(1) 210."
+    },
+    {
+      "doi": "10.1007/s11218-022-09742-2",
+      "metadata": {
+        "authors": [
+          "Nina Reinhardt",
+          "Lina-Marie Trnka",
+          "Marc-André Reinhard"
+        ],
+        "authors_structured": [
+          {
+            "family": "Reinhardt",
+            "given": "Nina"
+          },
+          {
+            "family": "Trnka",
+            "given": "Lina-Marie"
+          },
+          {
+            "family": "Reinhard",
+            "given": "Marc-André"
+          }
+        ],
+        "doi": "10.1007/s11218-022-09742-2",
+        "issue": "1",
+        "journal": "Social Psychology of Education",
+        "pages": "211-226",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The correlation of honesty-humility and learning goals with academic cheating",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Reinhardt N, Trnka L-M, Reinhard M-A. The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education,2022:26(1):45–66. https://doi.org/10.1007/s11218-022-09742-2"
+    },
+    {
+      "doi": "10.3390/ijerph17020494",
+      "metadata": {
+        "authors": [
+          "Klara Malinakova",
+          "Peter Tavel",
+          "Zdenek Meier",
+          "Jitse P. van Dijk",
+          "Sijmen A. Reijneveld"
+        ],
+        "authors_structured": [
+          {
+            "family": "Malinakova",
+            "given": "Klara"
+          },
+          {
+            "family": "Tavel",
+            "given": "Peter"
+          },
+          {
+            "family": "Meier",
+            "given": "Zdenek"
+          },
+          {
+            "family": "van Dijk",
+            "given": "Jitse P."
+          },
+          {
+            "family": "Reijneveld",
+            "given": "Sijmen A."
+          }
+        ],
+        "doi": "10.3390/ijerph17020494",
+        "issue": "2",
+        "journal": "International Journal of Environmental Research and Public Health",
+        "pages": "494",
+        "publisher": "MDPI AG",
+        "title": "Religiosity and Mental Health: A Contribution to Understanding the Heterogeneity of Research Findings",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hlaváč M, Novotný P, Dvořák J. Religiosity and mental health: A contribution to understanding the heterogeneity of research findings. International Journal of Environmental Research and Public Health,2020:17(1):78."
+    },
+    {
+      "doi": "10.1016/j.paid.2015.01.036",
+      "metadata": {
+        "authors": [
+          "Raluca D. Szekely",
+          "Adrian Opre",
+          "Andrei C. Miu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Szekely",
+            "given": "Raluca D."
+          },
+          {
+            "family": "Opre",
+            "given": "Adrian"
+          },
+          {
+            "family": "Miu",
+            "given": "Andrei C."
+          }
+        ],
+        "doi": "10.1016/j.paid.2015.01.036",
+        "issue": null,
+        "journal": "Personality and Individual Differences",
+        "pages": "104-109",
+        "publisher": "Elsevier BV",
+        "title": "Religiosity enhances emotion and deontological choice in moral dilemmas",
+        "type": "journal-article",
+        "volume": "79",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Crone DL, Laham SM. Religiosity enhances emotion and deontological choice in moral dilemmas. Personality and Individual Differences,2015:73:199– 203."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Ozar DT. Religion and medical ethics. In Encyclopedia of applied ethics. Academic Press,2018:2nd ed.:782– 790."
+    },
+    {
+      "doi": "10.1093/medlaw/fwy011",
+      "metadata": {
+        "authors": [
+          "Ruth Chadwick",
+          "Duncan Wilson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chadwick",
+            "given": "Ruth"
+          },
+          {
+            "family": "Wilson",
+            "given": "Duncan"
+          }
+        ],
+        "doi": "10.1093/medlaw/fwy011",
+        "issue": "2",
+        "journal": "Medical Law Review",
+        "pages": "183-201",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "The Emergence and Development of Bioethics in the Uk",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Chadwick R, Wilson D. The emergence and development of bioethics in the UK. Medical Law Review,2018:26(2):183–201."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "IMANA Ethics Committee. Islamic bioethics: How to treat patients. Islamic Medical Association of North America,2023."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Aksoy S, Elmali A. The core concepts of the four principles of bioethics as found in Islamic tradition. Medicine and Law,2002:21(2):211–224."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Afrilsah R, Prasetyo D, Handayani L. Trends in religious ethics and morality research: A bibliometric analysis. Brazilian Journal of Education, Technology and Society,2023:16(2):165–180."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Burks DJ. Beauchamp and Childress: The four principles [Lecture notes]. Wilmington College Department of Biology,2013."
+    },
+    {
+      "doi": "10.1038/s42256-019-0114-4",
+      "metadata": {
+        "authors": [
+          "Brent Mittelstadt"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mittelstadt",
+            "given": "Brent"
+          }
+        ],
+        "doi": "10.1038/s42256-019-0114-4",
+        "issue": "11",
+        "journal": "Nature Machine Intelligence",
+        "pages": "501-507",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Principles alone cannot guarantee ethical AI",
+        "type": "journal-article",
+        "volume": "1",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Mittelstadt B. Principles alone cannot guarantee ethical AI. Nature Machine Intelligence,2019:1(11):501–507."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021."
+    },
+    {
+      "doi": "10.1111/zygo.12021",
+      "metadata": {
+        "authors": [
+          "Mohammed Ghaly"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ghaly",
+            "given": "Mohammed"
+          }
+        ],
+        "doi": "10.1111/zygo.12021",
+        "issue": "3",
+        "journal": "Zygon: Journal of Religion and Science",
+        "pages": null,
+        "publisher": "Open Library of the Humanities",
+        "title": "ISLAMIC BIOETHICS IN THE TWENTY‐FIRST CENTURY",
+        "type": "journal-article",
+        "volume": "48",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Azalan NN. Islamic bioethics in health technology assessment: Emerging applications. Malaysian Journal of Bioethics,2023:5(1):12–24."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97."
+    },
+    {
+      "doi": "10.2307/j.ctv1fcf8kj",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.2307/j.ctv1fcf8kj",
+        "issue": null,
+        "journal": null,
+        "pages": null,
+        "publisher": "University of South Carolina Press",
+        "title": "Islamic Ethics of Life",
+        "type": "monograph",
+        "volume": null,
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Mukti AG, Sutomo AH. Islam dan etika kedokteran di Indonesia [Islam and medical ethics in Indonesia]."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Gadjah Mada University Press,1993."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Medical Association. WMA declaration of Geneva. WMA General Assembly,2022."
+    },
+    {
+      "doi": "10.1080/00405847709542675",
+      "metadata": {
+        "authors": [
+          "Lawrence Kohlberg",
+          "Richard H. Hersh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kohlberg",
+            "given": "Lawrence"
+          },
+          {
+            "family": "Hersh",
+            "given": "Richard H."
+          }
+        ],
+        "doi": "10.1080/00405847709542675",
+        "issue": "2",
+        "journal": "Theory Into Practice",
+        "pages": "53-59",
+        "publisher": "Informa UK Limited",
+        "title": "Moral development: A review of the theory",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 1977
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kohlberg L, Hersh RH. Moral development: A review of the theory. Theory Into Practice,1977:16(2):53–59."
+    },
+    {
+      "doi": "10.1037/0022-0663.91.4.644",
+      "metadata": {
+        "authors": [
+          "James R. Rest",
+          "Darcia Narvaez",
+          "Stephen J. Thoma",
+          "Muriel J. Bebeau"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rest",
+            "given": "James R."
+          },
+          {
+            "family": "Narvaez",
+            "given": "Darcia"
+          },
+          {
+            "family": "Thoma",
+            "given": "Stephen J."
+          },
+          {
+            "family": "Bebeau",
+            "given": "Muriel J."
+          }
+        ],
+        "doi": "10.1037/0022-0663.91.4.644",
+        "issue": "4",
+        "journal": "Journal of Educational Psychology",
+        "pages": "644-659",
+        "publisher": "American Psychological Association (APA)",
+        "title": "DIT2: Devising and testing a revised instrument of moral judgment.",
+        "type": "journal-article",
+        "volume": "91",
+        "year": 1999
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rest JR, Narvaez D, Thoma SJ, Bebeau MJ. DIT2: Devising and testing a revised instrument of moral judgment. Journal of Educational Psychology,1999:91(4):644–659."
+    },
+    {
+      "doi": "10.1371/journal.pone.0017406",
+      "metadata": {
+        "authors": [
+          "Darko Hren",
+          "Matko Marušić",
+          "Ana Marušić"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hren",
+            "given": "Darko"
+          },
+          {
+            "family": "Marušić",
+            "given": "Matko"
+          },
+          {
+            "family": "Marušić",
+            "given": "Ana"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0017406",
+        "issue": "3",
+        "journal": "PLoS ONE",
+        "pages": "e17406",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Regression of Moral Reasoning during Medical Education: Combined Design Study to Evaluate the Effect of Clinical Study Years",
+        "type": "journal-article",
+        "volume": "6",
+        "year": 2011
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hren D, Marušić M, Marušić A. Regression of moral reasoning during medical education: Combined design study to evaluate the effect of clinical study years."
+    }
+  ],
   "related_works": [
     "W3215295290",
     "W3112437214",
@@ -432,7 +1284,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
@@ -440,133 +1292,6 @@
   "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8036",
   "license_url": null,
   "license_label": null,
-  "references": [
-    {
-      "text": "Brent Daniel Mittelstadt (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence.",
-      "doi": "10.1038/s42256-019-0114-4",
-      "source": "openalex"
-    },
-    {
-      "text": "Lawrence Kohlberg, Richard H. Hersh (1977). Moral development: A review of the theory. Theory Into Practice.",
-      "doi": "10.1080/00405847709542675",
-      "source": "openalex"
-    },
-    {
-      "text": "James R. Rest, Darcia F. Narvaez, Stephen J. Thoma, Muriel J. Bebeau (1999). DIT2: Devising and testing a revised instrument of moral judgment.. Journal of Educational Psychology.",
-      "doi": "10.1037/0022-0663.91.4.644",
-      "source": "openalex"
-    },
-    {
-      "text": "Karen Page (2012). The four principles: Can they be measured and do they predict ethical decision making?. BMC Medical Ethics.",
-      "doi": "10.1186/1472-6939-13-10",
-      "source": "openalex"
-    },
-    {
-      "text": "Asil Sadeq, Shaista Salman Guraya, Brian A Fahey, Eric Clarke, Abdelsalam Bensaaud, Frank Doyle, et al. (2025). Medical professionalism education: a systematic review of interventions, outcomes, and sustainability. Frontiers in Medicine.",
-      "doi": "10.3389/fmed.2025.1522411",
-      "source": "openalex"
-    },
-    {
-      "text": "Darko Hren, Matko Marušić, Ana Marušić (2011). Regression of Moral Reasoning during Medical Education: Combined Design Study to Evaluate the Effect of Clinical Study Years. PLoS ONE.",
-      "doi": "10.1371/journal.pone.0017406",
-      "source": "openalex"
-    },
-    {
-      "text": "Martin Zielina, Jaromír Škoda, Kateřina Ivanová, Daniel Dostál, Ľubica Juríčková, David Anthony Procházka, et al. (2024). Exploring moral competence regression: a narrative approach in medical ethics education for medical students. BMC Medical Ethics.",
-      "doi": "10.1186/s12910-024-01073-5",
-      "source": "openalex"
-    },
-    {
-      "text": "Steven Roth, Hedy S. Wald (2025). US Medical Schools’ 2024 Commencements and Antisemitism: Addressing Unprofessional Behavior. Rambam Maimonides Medical Journal.",
-      "doi": "10.5041/rmmj.10537",
-      "source": "openalex"
-    },
-    {
-      "text": "George-Dumitru Constantin, Bogdan Hoinoiu, Ioana Veja, Crisanta-Alina Mazilescu, Teodora Hoinoiu, Ruxandra Elena Luca, et al. (2025). Moral Distress in Ethical Dilemmas: A Comparative Study of Medical Students and Physicians. Healthcare.",
-      "doi": "10.3390/healthcare13192547",
-      "source": "openalex"
-    },
-    {
-      "text": "Dharmendra Kumar Gupta, Arunima Chaudhuri (2025). Strengthening Ethics and Professionalism in Medical Education: A Systematic Review with Thematic Analysis of Educational Approaches. Archives of Medicine and Health Sciences.",
-      "doi": "10.4103/amhs.amhs_131_25",
-      "source": "openalex"
-    },
-    {
-      "text": "Şahin Aksoy, Abdurrahman Elmai (2002). The core concepts of the 'four principles' of bioethics as found in Islamic tradition.. PubMed.",
-      "doi": null,
-      "source": "openalex"
-    },
-    {
-      "text": "Varja Gaić Đogaš, Ana Jerončić, Matko Marušić, Ana Marušić (2014). Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education.",
-      "doi": "10.1186/s12909-014-0277-y",
-      "source": "openalex"
-    },
-    {
-      "text": "Ruth F. Chadwick, Duncan Wilson (2018). The Emergence and Development of Bioethics in the Uk. Medical Law Review.",
-      "doi": "10.1093/medlaw/fwy011",
-      "source": "openalex"
-    },
-    {
-      "text": "Noor Alamgir, Muhammad Alamgir Khan, Syed Fawad Mashhadi, Syeda Alishba Zahra Naqvi (2025). Exploring medical professionalism in undergraduate medical students - A Cross sectional Study. Pakistan Journal of Medical Sciences.",
-      "doi": "10.12669/pjms.41.6.11736",
-      "source": "openalex"
-    },
-    {
-      "text": "S.M.B.W. Vilagra, Marlon Mohamud Vilagra, Renata Rocha Barreto Giaxa, Alice de Queiroz Constantino Miguel, Lahis Werneck Vilagra, Mariana Salles Kehl, et al. (2024). Professional values at the beginning of medical school: a quasi-experimental study. BMC Medical Education.",
-      "doi": "10.1186/s12909-024-05186-8",
-      "source": "openalex"
-    },
-    {
-      "text": "Krzysztof Sobczak, Agata Zdun‐Ryżewska, Agata A. Rudnik (2021). Intensity, dynamics and deficiencies of empathy in medical and non-medical students. BMC Medical Education.",
-      "doi": "10.1186/s12909-021-02927-x",
-      "source": "openalex"
-    },
-    {
-      "text": "Nina Reinhardt, Lina-Marie Trnka, Marc‐André Reinhard (2022). The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education.",
-      "doi": "10.1007/s11218-022-09742-2",
-      "source": "openalex"
-    },
-    {
-      "text": "Sana Noor, Anusha Nauroz Ali, Azhar Ejaz, Aafia Malik, K Nadeem, Zain Fatima, et al. (2024). Professionalism and Ethics in Medical and Dental Education: A Survey of Student Perceptions and Experiences. Cureus.",
-      "doi": "10.7759/cureus.76113",
-      "source": "openalex"
-    },
-    {
-      "text": "Melissa A. Huelsman, Joan F. Piroch, David M. Wasieleski (2006). Relation of Religiosity with Academic Dishonesty in a Sample of College Students. Psychological Reports.",
-      "doi": "10.2466/pr0.99.3.739-742",
-      "source": "openalex"
-    },
-    {
-      "text": "Sagnika Chowdhury, K G Naveen, Robin T Vavachan (2024). Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study. Cureus.",
-      "doi": "10.7759/cureus.70392",
-      "source": "openalex"
-    },
-    {
-      "text": "T.S. Gugapriya, Navin Kumar, Ilavenil Karunakaran (2024). Unmasking the Understanding of Academic Dishonesty Among Undergraduate Medical Students: \"Is That Cheating?\". Cureus.",
-      "doi": "10.7759/cureus.62609",
-      "source": "openalex"
-    },
-    {
-      "text": "Rosó Duñó, Sira Díaz-Morán, Joan Carles Oliva, Adolf Tobeña, María Luisa Iglesias-Lepine (2014). Religiosidad y empatía en profesionales de un servicio de urgencias hospitalario. Emergencias.",
-      "doi": null,
-      "source": "openalex"
-    },
-    {
-      "text": "Jonathan E. Brockopp (2021). Islamic Ethics of Life: Abortion, War, and Euthanasia. University of South Carolina Press eBooks.",
-      "doi": "10.2307/j.ctv1fcf8kj",
-      "source": "openalex"
-    },
-    {
-      "text": "Amalia Muhaimin, Maartje Hoogsteyns, Diyah Woro Dwi Lestari, Miko Ferine, Adi Utarini, Dick Ludolf Willems (2022). Dutch and Indonesian teachers on teaching medical ethics: what are the learning goals?. Medical Education Online.",
-      "doi": "10.1080/10872981.2022.2079158",
-      "source": "openalex"
-    },
-    {
-      "text": "Princy Louis Palatty, Paul Simon, Dhanya Sacheendran, Mamatha Jayachandran, Nikku Mathew Geevarughese, Thomas George, et al. (2021). Original Research Paper_A Comparative Analysis of Opinion On Various Bioethical Issues Based on Religiosity: A Pilot Study with Medical Graduates. Global Bioethics Enquiry Journal.",
-      "doi": "10.38020/gbe.9.2.2021.97-107",
-      "source": "openalex"
-    }
-  ],
   "citations": {
     "apa": "Mubarak, M. H., & Kharisma, M. (2026). Religiosity and the formation of bioethical reasoning: A comparative review of ethical attitudes and professional conduct among religious and non-religious Medical students. International Journal of Medical Science and Clinical Research, 8(3), 105–110. https://doi.org/10.66856/ijmscr.2026.8.3.8036",
     "vancouver": "Mubarak MH, Kharisma M. Religiosity and the formation of bioethical reasoning: A comparative review of ethical attitudes and professional conduct among religious and non-religious Medical students. International Journal of Medical Science and Clinical Research. 2026;8(3):105-110. doi:10.66856/ijmscr.2026.8.3.8036",

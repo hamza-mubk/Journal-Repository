@@ -500,11 +500,103 @@
   "references": [
     {
       "doi": "10.2147/ijgm.s387490",
+      "metadata": {
+        "authors": [
+          "Mi Zhou",
+          "Huaien Bu",
+          "Dongjun Wang",
+          "Mengyang Wang",
+          "Yuanyuan Guan",
+          "Xuan Sun",
+          "Zhikui Tian",
+          "Hongwu Wang"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zhou",
+            "given": "Mi"
+          },
+          {
+            "family": "Bu",
+            "given": "Huaien"
+          },
+          {
+            "family": "Wang",
+            "given": "Dongjun"
+          },
+          {
+            "family": "Wang",
+            "given": "Mengyang"
+          },
+          {
+            "family": "Guan",
+            "given": "Yuanyuan"
+          },
+          {
+            "family": "Sun",
+            "given": "Xuan"
+          },
+          {
+            "family": "Tian",
+            "given": "Zhikui"
+          },
+          {
+            "family": "Wang",
+            "given": "Hongwu"
+          }
+        ],
+        "doi": "10.2147/ijgm.s387490",
+        "issue": null,
+        "journal": "International Journal of General Medicine",
+        "pages": "8093-8109",
+        "publisher": "Informa UK Limited",
+        "title": "An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension",
+        "type": "journal-article",
+        "volume": "Volume 15",
+        "year": 2022
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490 Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety Yanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401 diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10."
     },
     {
       "doi": "10.1093/ckj/sfad251",
+      "metadata": {
+        "authors": [
+          "Carmine Zoccali",
+          "Francesca Mallamaci",
+          "Luca De Nicola",
+          "Roberto Minutolo"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zoccali",
+            "given": "Carmine"
+          },
+          {
+            "family": "Mallamaci",
+            "given": "Francesca"
+          },
+          {
+            "family": "De Nicola",
+            "given": "Luca"
+          },
+          {
+            "family": "Minutolo",
+            "given": "Roberto"
+          }
+        ],
+        "doi": "10.1093/ckj/sfad251",
+        "issue": "1",
+        "journal": "Clinical Kidney Journal",
+        "pages": null,
+        "publisher": "Oxford University Press (OUP)",
+        "title": "New trials in resistant hypertension: mixed blessing stories",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2023
+      },
+      "resolved": true,
       "source": "pdf",
       "text": "Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251 Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety"
     }
@@ -529,7 +621,7 @@
     "Traditional Chinese Medicine Studies"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T04:54:34Z",
   "volume": "5",
   "year": 2025,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",

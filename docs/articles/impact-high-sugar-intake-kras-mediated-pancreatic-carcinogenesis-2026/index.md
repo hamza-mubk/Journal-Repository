@@ -1691,7 +1691,7 @@ Available at: https://journalofmedical.org/
 38. Halbrook, C. J., Pontious, C., Kovalenko, I., Lapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2019). Macrophage-released pyrimidines inhibit gemcitabine therapy in pancreatic cancer. Cell Metabolism, 29(6), 1390–1399. https://doi.org/10.1016/j.cmet.2019.02.001
 39. Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5
 40. Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813
-41. Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer.
+41. Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer. https://doi.org/10.1016/j.canlet.2013.08.015
 42. Cancer Letters, 345(2), 203–209. https://doi.org/10.1016/j.canlet.2013.08.015
 43. American Diabetes Association Professional Practice Committee. (2022). Standards of Medical Care in Diabetes—2022 abridged for primary care providers. Clinical Diabetes, 40(1), 10–38. https://doi.org/10.2337/cd22-as01
 44. Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3

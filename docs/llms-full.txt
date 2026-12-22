@@ -614,24 +614,24 @@ Available at: https://journalofmedical.org/
 
 ## References
 
-1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication.
+1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication. https://doi.org/10.2106/jbjs.25.00440
 2. Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of Spine Surgery. Advance online publication.
 3. Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of Spine Surgery. Advance online publication.
 4. Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702.
 5. Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal. Advance online publication.
-6. Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472.
+6. Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472. https://doi.org/10.1039/d4bm00848k
 7. Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559.
-8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17.
+8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17. https://doi.org/10.1051/sicotj/2017007
 9. Khalid, M. U., et al. (2023). Stem cells in degenerative lumbar spine disease: A review. Journal of Spine Surgery, 9, 93–107.
-10. Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428.
-11. Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768.
+10. Khan, S. N., et al. (2023). Osteobiologics and value based care: Challenges and opportunities. Global Spine Journal, 13, 2417–2428. https://doi.org/10.14444/8560
+11. Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768. https://doi.org/10.1177/21925682231205099
 12. Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523.
-13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200.
-14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication.
-15. Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304.
+13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200. https://doi.org/10.1016/j.wneu.2023.09.035
+14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication. https://doi.org/10.3340/jkns.2025.0025
+15. Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304. https://doi.org/10.1016/j.spinee.2020.04.012
 16. Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134.
 17. Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71.
-18. Seok, M. C., et al. (2024). Bone substitute options for spine fusion in patients with spine trauma, part II: The role of recombinant human bone morphogenetic protein-2. Korean Journal of Neurotrauma, 20, 1–17.
+18. Seok, M. C., et al. (2024). Bone substitute options for spine fusion in patients with spine trauma, part II: The role of recombinant human bone morphogenetic protein-2. Korean Journal of Neurotrauma, 20, 1–17. https://doi.org/10.13004/kjnt.2024.20.e13
 19. Taman, M., et al. (2025). The role of recombinant human bone morphogenetic protein-2 in C1–2 fusion: Institutional experience and systematic review. Journal of Clinical Medicine, 14, 7648.
 20. U.S. Food and Drug Administration. (2025). Infuse Bone Graft: Instructions for use and approved indications. U.S. Department of Health and Human Services.
 21. von Benecke, J. P., et al. (2024). A narrative review on recombinant human bone morphogenetic protein2 in spinal fusion. Journal of Spine Surgery, 10, 570–585.
@@ -649,7 +649,7 @@ Available at: https://journalofmedical.org/
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026
 - **Volume / issue / pages:** 6 / 6 / –
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 - **ISSN:** 2770-5803, 2770-582X
 - **Publisher:** International Journal of Clinical Science and Medical Research
@@ -1217,33 +1217,33 @@ Available at: https://journalofmedical.org/
 ## References
 
 1. Akkus, Z., Ali, I., Sedlar, J., Kline, T. L., Agrawal, J. P., Parney, I. F., Giannini, C., & Erickson, B. J. (2017). Predicting 1p/19q chromosomal deletion of low-grade gliomas from MR images using deep learning. Journal of Digital Imaging, 30(4), 469– 476.
-2. Al-Rahbi, A., et al. (2024). Uses of artificial intelligence in glioma: A systematic review. Sultan Qaboos University Medical Journal, 24, 3–18.
-3. Bakas, S., Akbari, H., Sotiras, A., Bilello, M., Rozycki, M., Kirby, J. S., Freymann, J. B., Farahani, K., & Davatzikos, C. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features.
+2. Al-Rahbi, A., et al. (2024). Uses of artificial intelligence in glioma: A systematic review. Sultan Qaboos University Medical Journal, 24, 3–18. https://doi.org/10.3892/mi.2024.164
+3. Bakas, S., Akbari, H., Sotiras, A., Bilello, M., Rozycki, M., Kirby, J. S., Freymann, J. B., Farahani, K., & Davatzikos, C. (2017). Advancing The Cancer Genome Atlas glioma MRI collections with expert segmentation labels and radiomic features. https://doi.org/10.1038/sdata.2017.117
 4. Scientific Data, 4, 170117.
-5. Chang, K., Bai, H. X., Zhou, H., Su, C., Bi, W. L., Agbodza, E., Kavouridis, V. K., Senders, J. T., Boaro, A., Beers, A., Zhang, B., Capellini, A., Liao, W., Shen, Q., Li, X., Xiao, B., Cryan, J., Ramkissoon, S., Ramkissoon, L., ... Huang, R. Y. (2018). Residual convolutional neural network for the determination of IDH status in low and high grade gliomas from MR imaging. Clinical Cancer Research, 24(5), 1073–1081.
-6. Chen, S., et al. (2022). Predicting MGMT promoter methylation in diffuse gliomas using deep learning with MRI: A systematic review and meta-analysis.
+5. Chang, K., Bai, H. X., Zhou, H., Su, C., Bi, W. L., Agbodza, E., Kavouridis, V. K., Senders, J. T., Boaro, A., Beers, A., Zhang, B., Capellini, A., Liao, W., Shen, Q., Li, X., Xiao, B., Cryan, J., Ramkissoon, S., Ramkissoon, L., ... Huang, R. Y. (2018). Residual convolutional neural network for the determination of IDH status in low and high grade gliomas from MR imaging. Clinical Cancer Research, 24(5), 1073–1081. https://doi.org/10.1158/1078-0432.ccr-17-2236
+6. Chen, S., et al. (2022). Predicting MGMT promoter methylation in diffuse gliomas using deep learning with MRI: A systematic review and meta-analysis. https://doi.org/10.3390/jcm11123445
 7. European Radiology, 32, 2496–2508.
 8. Chen, X., et al. (2024). Diagnostic accuracy of machine learning based radiomics for prediction of IDH mutation in glioma: A systematic review and meta-analysis. Frontiers in Oncology, 14, 1376228.
-9. Collins, G. S., Reitsma, J. B., Altman, D. G., & Moons, K. G. M. (2015). Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis: The TRIPOD statement. Annals of Internal Medicine, 162(1), 55–63.
-10. Fan, H., et al. (2024). Artificial intelligence based MRI radiomics and radiogenomics in glioma.
-11. Kawaguchi, R. K., et al. (2021). Assessing versatile machine learning models for glioma radiogenomic studies across hospitals. Cancers, 13(14), 3611.
-12. Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889.
-13. Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198.
-14. Lambin, P., Leijenaar, R. T. H., Deist, T. M., Peerlings, J., de Jong, E. E. C., van Timmeren, J., Sanduleanu, S., Larue, R. T. H. M., Even, A. J. G., Jochems, A., van Wijk, Y., Woodruff, H., van Soest, J., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker, A., Mottaghy, F. M., Wildberger, J. E., & Walsh, S. (2017). Radiomics: The bridge between medical imaging and personalized medicine. Nature Reviews Clinical Oncology, 14(12), 749–762.
+9. Collins, G. S., Reitsma, J. B., Altman, D. G., & Moons, K. G. M. (2015). Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis: The TRIPOD statement. Annals of Internal Medicine, 162(1), 55–63. https://doi.org/10.7326/m14-0697
+10. Fan, H., et al. (2024). Artificial intelligence based MRI radiomics and radiogenomics in glioma. https://doi.org/10.1186/s40644-024-00682-y
+11. Kawaguchi, R. K., et al. (2021). Assessing versatile machine learning models for glioma radiogenomic studies across hospitals. Cancers, 13(14), 3611. https://doi.org/10.3390/cancers13143611
+12. Kickingereder, P., et al. (2016). Radiomic profiling of glioblastoma: Identifying an imaging predictor of patient survival with improved performance over established clinical and radiologic risk models. Radiology, 280(3), 880–889. https://doi.org/10.1148/radiol.2016160845
+13. Kim, D., et al. (2019). Prediction of 1p/19q codeletion in diffuse glioma patients using preoperative multiparametric magnetic resonance imaging. European Radiology, 29, 6188–6198. https://doi.org/10.3389/fncom.2019.00052
+14. Lambin, P., Leijenaar, R. T. H., Deist, T. M., Peerlings, J., de Jong, E. E. C., van Timmeren, J., Sanduleanu, S., Larue, R. T. H. M., Even, A. J. G., Jochems, A., van Wijk, Y., Woodruff, H., van Soest, J., Lustberg, T., Roelofs, E., van Elmpt, W., Dekker, A., Mottaghy, F. M., Wildberger, J. E., & Walsh, S. (2017). Radiomics: The bridge between medical imaging and personalized medicine. Nature Reviews Clinical Oncology, 14(12), 749–762. https://doi.org/10.1038/nrclinonc.2017.141
 15. Leone, A., et al. (2025). Virtual biopsy for prediction of MGMT promoter methylation status in gliomas: A systematic review of radiomics and deep learning. Diagnostics, 15(3), 251.
-16. Louis, D. N., Perry, A., Wesseling, P., Brat, D. J., Cree, I. A., Figarella-Branger, D., Hawkins, C., Ng, H. K., Pfister, S. M., Reifenberger, G., Soffietti, R., von Deimling, A., & Ellison, D. W. (2021). The 2021 WHO classification of tumors of the central nervous system: A summary. Neuro-Oncology, 23(8), 1231–1251.
+16. Louis, D. N., Perry, A., Wesseling, P., Brat, D. J., Cree, I. A., Figarella-Branger, D., Hawkins, C., Ng, H. K., Pfister, S. M., Reifenberger, G., Soffietti, R., von Deimling, A., & Ellison, D. W. (2021). The 2021 WHO classification of tumors of the central nervous system: A summary. Neuro-Oncology, 23(8), 1231–1251. https://doi.org/10.1093/neuonc/noab106
 17. Menze, B. H., et al. (2015). The multimodal brain tumor image segmentation benchmark. IEEE Transactions on Medical Imaging, 34(10), 1993– 2024.
-18. Mongan, J., Moy, L., & Kahn, C. E., Jr. (2020). Checklist for artificial intelligence in medical imaging: A guide for authors and reviewers. Radiology: Artificial Intelligence, 2(2), e200029.
+18. Mongan, J., Moy, L., & Kahn, C. E., Jr. (2020). Checklist for artificial intelligence in medical imaging: A guide for authors and reviewers. Radiology: Artificial Intelligence, 2(2), e200029. https://doi.org/10.1148/ryai.2020200029
 19. Nayak, S. S., et al. (2024). Quality assessment of MRI radiomics based machine learning studies for glioma classification: A systematic review. Diagnostics, 14, 2707.
-20. Singh, G., Manjila, S., Sakla, N., True, A., Wardeh, A. H., Beig, N., Vaysberg, A., Matthews, J., Prasanna, P., & Spektor, V. (2021). Radiomics and radiogenomics in gliomas: A contemporary update.
-21. British Journal of Cancer, 125, 641–657. Available at: https://journalofmedical.org/ Muhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles
+20. Singh, G., Manjila, S., Sakla, N., True, A., Wardeh, A. H., Beig, N., Vaysberg, A., Matthews, J., Prasanna, P., & Spektor, V. (2021). Radiomics and radiogenomics in gliomas: A contemporary update. https://doi.org/10.1038/s41416-021-01387-w
+21. British Journal of Cancer, 125, 641–657. Available at: https://journalofmedical.org/ Muhammad H.M. et al, Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 22. Tejani, A. S., et al. (2024). Checklist for artificial intelligence in medical imaging: 2024 update. Radiology: Artificial Intelligence, 6(4), e240300.
-23. van Griethuysen, J. J. M., Fedorov, A., Parmar, C., Hosny, A., Aucoin, N., Narayan, V., Beets-Tan, R. G. H., Fillion-Robin, J. C., Pieper, S., & Aerts, H. J. W. L. (2017). Computational radiomics system to decode the radiographic phenotype. Cancer Research, 77(21), e104–e107.
+23. van Griethuysen, J. J. M., Fedorov, A., Parmar, C., Hosny, A., Aucoin, N., Narayan, V., Beets-Tan, R. G. H., Fillion-Robin, J. C., Pieper, S., & Aerts, H. J. W. L. (2017). Computational radiomics system to decode the radiographic phenotype. Cancer Research, 77(21), e104–e107. https://doi.org/10.1158/0008-5472.can-17-0339
 24. WHO Classification of Tumours Editorial Board. (2021). Central nervous system tumours (5th ed., Vol. 6). International Agency for Research on Cancer.
-25. Wolff, R. F., Moons, K. G. M., Riley, R. D., Whiting, P. F., Westwood, M., Collins, G. S., Reitsma, J. B., Kleijnen, J., & Mallett, S. (2019). PROBAST: A tool to assess the risk of bias and applicability of prediction model studies. Annals of Internal Medicine, 170(1), 51–58.
-26. Yogananda, C. G. B., et al. (2021a). A novel fully automated MRI based deep learning method for classification of 1p/19q codeletion status in brain gliomas. Neuro-Oncology Advances, 3(1), vdab004.
+25. Wolff, R. F., Moons, K. G. M., Riley, R. D., Whiting, P. F., Westwood, M., Collins, G. S., Reitsma, J. B., Kleijnen, J., & Mallett, S. (2019). PROBAST: A tool to assess the risk of bias and applicability of prediction model studies. Annals of Internal Medicine, 170(1), 51–58. https://doi.org/10.7326/m18-1376
+26. Yogananda, C. G. B., et al. (2021a). A novel fully automated MRI based deep learning method for classification of 1p/19q codeletion status in brain gliomas. Neuro-Oncology Advances, 3(1), vdab004. https://doi.org/10.1093/noajnl/vdaa066
 27. Yogananda, C. G. B., et al. (2021b). MRI based deep learning method for determining glioma MGMT promoter methylation status. American Journal of Neuroradiology, 42(5), 845–852.
-28. Zwanenburg, A., Vallières, M., Abdalah, M. A., Aerts, H. J. W. L., Andrearczyk, V., Apte, A., Ashrafinia, S., Bakas, S., Beukinga, R. J., Boellaard, R., Bogowicz, M., Boldrini, L., Buvat, I., Cook, G. J. R., Davatzikos, C., Depeursinge, A., Desseroit, M. C., Dinapoli, N., Dinh, C. V., ... Löck, S. (2020). The Image Biomarker Standardisation Initiative: Standardized quantitative radiomics for high throughput image based phenotyping. Radiology, 295(2), 328–338. Available at: https://journalofmedical.org/
+28. Zwanenburg, A., Vallières, M., Abdalah, M. A., Aerts, H. J. W. L., Andrearczyk, V., Apte, A., Ashrafinia, S., Bakas, S., Beukinga, R. J., Boellaard, R., Bogowicz, M., Boldrini, L., Buvat, I., Cook, G. J. R., Davatzikos, C., Depeursinge, A., Desseroit, M. C., Dinapoli, N., Dinh, C. V., ... Löck, S. (2020). The Image Biomarker Standardisation Initiative: Standardized quantitative radiomics for high throughput image based phenotyping. Radiology, 295(2), 328–338. Available at: https://journalofmedical.org/ https://doi.org/10.1148/radiol.2020191145
 
 
 ---
@@ -2941,7 +2941,7 @@ Available at: https://journalofmedical.org/
 38. Halbrook, C. J., Pontious, C., Kovalenko, I., Lapienyte, L., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2019). Macrophage-released pyrimidines inhibit gemcitabine therapy in pancreatic cancer. Cell Metabolism, 29(6), 1390–1399. https://doi.org/10.1016/j.cmet.2019.02.001
 39. Hosein, A. N., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2022). Pancreatic cancer stroma: An update on therapeutic targeting strategies. Nature Reviews Gastroenterology & Hepatology, 19(7), 466–485. https://doi.org/10.1038/s41575-022-00592-5
 40. Yang, A., Bhatt, D. L., Bhatt, D., & Bhatt, D. L. (2021). NRF2 as a regulator of tumor metabolism and immune checkpoint. Frontiers in Oncology, 11, 651813. https://doi.org/10.3389/fonc.2021.651813
-41. Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer.
+41. Pinho, A. V., Chantrill, L., & Rooman, I. (2014). Chronic pancreatitis: A path to pancreatic cancer. https://doi.org/10.1016/j.canlet.2013.08.015
 42. Cancer Letters, 345(2), 203–209. https://doi.org/10.1016/j.canlet.2013.08.015
 43. American Diabetes Association Professional Practice Committee. (2022). Standards of Medical Care in Diabetes—2022 abridged for primary care providers. Clinical Diabetes, 40(1), 10–38. https://doi.org/10.2337/cd22-as01
 44. Encarnacion-Rosado, J., & Kimmelman, A. C. (2021). Exploiting metabolic dependencies for personalized cancer medicine. Nature Reviews Cancer, 21(12), 781–796. https://doi.org/10.1038/s41568-021-00383-3
@@ -3546,7 +3546,7 @@ Available at: https://journalofmedical.org/
 3. Lubinski, J., Kotsopoulos, J., Moller, P., Pal, T., Eisen, A., Peck, L., Karlan, B. Y., Aeilts, A., Eng, C., Bordeleau, L., Foulkes, W. D., Tung, N., Couch, F. J., Fruscio, R., Ramon y Cajal, T., Singer, C. F., Neuhausen, S. L., Zakalik, D., Cybulski, C., … Blum, J. (2024). MRI Surveillance and Breast Cancer Mortality in Women With BRCA1 and BRCA2 Sequence Variations. JAMA Oncology, 10(4), 493. https://doi.org/10.1001/jamaoncol.2023.6944
 4. Markowski, M. C., & Antonarakis, E. S. (2020). BRCA1 Versus BRCA2 and PARP Inhibitor Sensitivity in Prostate Cancer: More Different Than Alike? Journal of Clinical Oncology : Official Journal of the American Society of Clinical Oncology, 38(32), 3735–3739. https://doi.org/10.1200/JCO.20.02246
 5. Narod, S. A., Metcalfe, K., Finch, A., Chan, A.-W., Armel, S. R., Aeilts, A., Eisen, A., Karlan, B., Bordeleau, L., Tung, N., Foulkes, W. D., Neuhausen, S. L., Eng, C., Olopade, O., Zakalik, D., Couch, F., Cullinane, C., Pal, T., Sun, P., … Cohen, S. (2024). The risk of skin cancer in women who carry BRCA1 or BRCA2 mutations. Hereditary Cancer in Clinical Practice, 22(1), 7. https://doi.org/10.1186/s13053-024-00277-5
-6. Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M., Karkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M. (2020). Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays.
+6. Sadeghi, F., Asgari, M., Matloubi, M., Ranjbar, M., Karkhaneh Yousefi, N., Azari, T., & Zaki-Dizaji, M. (2020). Molecular contribution of BRCA1 and BRCA2 to genome instability in breast cancer patients: review of radiosensitivity assays. https://doi.org/10.1186/s12575-020-00133-5
 7. Biological Procedures Online, 22(1), 23. https://doi.org/10.1186/s12575-020-00133-5
 8. Silvestri, V., Leslie, G., Barnes, D. R., Agnarsson, B. A., Aittomäki, K., Alducci, E., Andrulis, I. L., Barkardottir, R. B., Barroso, A., Barrowdale, D., Benitez, J., Bonanni, B., Borg, A., Buys, S. S., Caldés, T., Caligo, M. A., Capalbo, C., Campbell, I., Chung, W. K., … Ottini, L. (2020). Characterization of the Cancer Spectrum in Men With Germline BRCA1 and BRCA2 Pathogenic Variants. JAMA Oncology, 6(8), 1218. https://doi.org/10.1001/jamaoncol.2020.2134
 9. Song, Y., Barry, W. T., Seah, D. S., Tung, N. M., Garber, J. E., & Lin, N. U. (2020). Patterns of recurrence and metastasis in BRCA1/BRCA2 ‐ associated breast cancers. Cancer, 126(2), 271–280. https://doi.org/10.1002/cncr.32540 Available at: https://journalofmedical.org/
@@ -3621,7 +3621,7 @@ Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, d
 - **Journal:** International Journal of Medical Science and Clinical Research
 - **Published:** 2026
 - **Volume / issue / pages:** 8 / 3 / 105–110
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.66856/ijmscr.2026.8.3.8036
 - **ISSN:** 2664-7753, 2664-7761
 - **Publisher:** Royal Publications
@@ -3643,31 +3643,43 @@ Vancouver: Mubarak MH, Kharisma M. Religiosity and the formation of bioethical r
 
 ## References
 
-1. Brent Daniel Mittelstadt (2019). Principles alone cannot guarantee ethical AI. Nature Machine Intelligence. https://doi.org/10.1038/s42256-019-0114-4
-2. Lawrence Kohlberg, Richard H. Hersh (1977). Moral development: A review of the theory. Theory Into Practice. https://doi.org/10.1080/00405847709542675
-3. James R. Rest, Darcia F. Narvaez, Stephen J. Thoma, Muriel J. Bebeau (1999). DIT2: Devising and testing a revised instrument of moral judgment.. Journal of Educational Psychology. https://doi.org/10.1037/0022-0663.91.4.644
-4. Karen Page (2012). The four principles: Can they be measured and do they predict ethical decision making?. BMC Medical Ethics. https://doi.org/10.1186/1472-6939-13-10
-5. Asil Sadeq, Shaista Salman Guraya, Brian A Fahey, Eric Clarke, Abdelsalam Bensaaud, Frank Doyle, et al. (2025). Medical professionalism education: a systematic review of interventions, outcomes, and sustainability. Frontiers in Medicine. https://doi.org/10.3389/fmed.2025.1522411
-6. Darko Hren, Matko Marušić, Ana Marušić (2011). Regression of Moral Reasoning during Medical Education: Combined Design Study to Evaluate the Effect of Clinical Study Years. PLoS ONE. https://doi.org/10.1371/journal.pone.0017406
-7. Martin Zielina, Jaromír Škoda, Kateřina Ivanová, Daniel Dostál, Ľubica Juríčková, David Anthony Procházka, et al. (2024). Exploring moral competence regression: a narrative approach in medical ethics education for medical students. BMC Medical Ethics. https://doi.org/10.1186/s12910-024-01073-5
-8. Steven Roth, Hedy S. Wald (2025). US Medical Schools’ 2024 Commencements and Antisemitism: Addressing Unprofessional Behavior. Rambam Maimonides Medical Journal. https://doi.org/10.5041/rmmj.10537
-9. George-Dumitru Constantin, Bogdan Hoinoiu, Ioana Veja, Crisanta-Alina Mazilescu, Teodora Hoinoiu, Ruxandra Elena Luca, et al. (2025). Moral Distress in Ethical Dilemmas: A Comparative Study of Medical Students and Physicians. Healthcare. https://doi.org/10.3390/healthcare13192547
-10. Dharmendra Kumar Gupta, Arunima Chaudhuri (2025). Strengthening Ethics and Professionalism in Medical Education: A Systematic Review with Thematic Analysis of Educational Approaches. Archives of Medicine and Health Sciences. https://doi.org/10.4103/amhs.amhs_131_25
-11. Şahin Aksoy, Abdurrahman Elmai (2002). The core concepts of the 'four principles' of bioethics as found in Islamic tradition.. PubMed.
-12. Varja Gaić Đogaš, Ana Jerončić, Matko Marušić, Ana Marušić (2014). Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education. https://doi.org/10.1186/s12909-014-0277-y
-13. Ruth F. Chadwick, Duncan Wilson (2018). The Emergence and Development of Bioethics in the Uk. Medical Law Review. https://doi.org/10.1093/medlaw/fwy011
-14. Noor Alamgir, Muhammad Alamgir Khan, Syed Fawad Mashhadi, Syeda Alishba Zahra Naqvi (2025). Exploring medical professionalism in undergraduate medical students - A Cross sectional Study. Pakistan Journal of Medical Sciences. https://doi.org/10.12669/pjms.41.6.11736
-15. S.M.B.W. Vilagra, Marlon Mohamud Vilagra, Renata Rocha Barreto Giaxa, Alice de Queiroz Constantino Miguel, Lahis Werneck Vilagra, Mariana Salles Kehl, et al. (2024). Professional values at the beginning of medical school: a quasi-experimental study. BMC Medical Education. https://doi.org/10.1186/s12909-024-05186-8
-16. Krzysztof Sobczak, Agata Zdun‐Ryżewska, Agata A. Rudnik (2021). Intensity, dynamics and deficiencies of empathy in medical and non-medical students. BMC Medical Education. https://doi.org/10.1186/s12909-021-02927-x
-17. Nina Reinhardt, Lina-Marie Trnka, Marc‐André Reinhard (2022). The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education. https://doi.org/10.1007/s11218-022-09742-2
-18. Sana Noor, Anusha Nauroz Ali, Azhar Ejaz, Aafia Malik, K Nadeem, Zain Fatima, et al. (2024). Professionalism and Ethics in Medical and Dental Education: A Survey of Student Perceptions and Experiences. Cureus. https://doi.org/10.7759/cureus.76113
-19. Melissa A. Huelsman, Joan F. Piroch, David M. Wasieleski (2006). Relation of Religiosity with Academic Dishonesty in a Sample of College Students. Psychological Reports. https://doi.org/10.2466/pr0.99.3.739-742
-20. Sagnika Chowdhury, K G Naveen, Robin T Vavachan (2024). Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study. Cureus. https://doi.org/10.7759/cureus.70392
-21. T.S. Gugapriya, Navin Kumar, Ilavenil Karunakaran (2024). Unmasking the Understanding of Academic Dishonesty Among Undergraduate Medical Students: "Is That Cheating?". Cureus. https://doi.org/10.7759/cureus.62609
-22. Rosó Duñó, Sira Díaz-Morán, Joan Carles Oliva, Adolf Tobeña, María Luisa Iglesias-Lepine (2014). Religiosidad y empatía en profesionales de un servicio de urgencias hospitalario. Emergencias.
-23. Jonathan E. Brockopp (2021). Islamic Ethics of Life: Abortion, War, and Euthanasia. University of South Carolina Press eBooks. https://doi.org/10.2307/j.ctv1fcf8kj
-24. Amalia Muhaimin, Maartje Hoogsteyns, Diyah Woro Dwi Lestari, Miko Ferine, Adi Utarini, Dick Ludolf Willems (2022). Dutch and Indonesian teachers on teaching medical ethics: what are the learning goals?. Medical Education Online. https://doi.org/10.1080/10872981.2022.2079158
-25. Princy Louis Palatty, Paul Simon, Dhanya Sacheendran, Mamatha Jayachandran, Nikku Mathew Geevarughese, Thomas George, et al. (2021). Original Research Paper_A Comparative Analysis of Opinion On Various Bioethical Issues Based on Religiosity: A Pilot Study with Medical Graduates. Global Bioethics Enquiry Journal. https://doi.org/10.38020/gbe.9.2.2021.97-107
+1. Beauchamp TL, Childress JF. Principles of biomedical ethics. Oxford University Press,2019:8th ed.
+2. Bennett LR. Assisted reproduction in Indonesia: Policy reform in an Islamic culture and developing nation. Reproductive BioMedicine & Society Online,2014:1(1):3–13. https://doi.org/10.1016/j.rbms.2015.04.002
+3. Bin Abdulrahman KA, Khalaf AM, Bin Abbas FB, Alanazi OT. Self-reported cheating among medical students: An alarming finding in a cross-sectional study from Saudi Arabia. Journal of Family Medicine and Primary Care,2018:7(1):194–199.
+4. Cerbo A, Rummler S, Focardi M, Bertol E. Knowledge and perception of end-of-life bioethics among medical students: A comparative study between the University
+5. Siregar KE, Putra AM. Integration of medical ethics from an Islamic perspective on the formation of professionalism in medical education: Literature review. Scientic Journal,2024:3(2):112–124. https://doi.org/10.71435/734649
+6. Sirjani M, Hosseini SA, Rezaei M. Religious ceremonies and the ethical development of medical sciences students: A qualitative study on participation barriers and perceived value. BMC Medical Education,2026:26(1) 88. https://doi.org/10.1371/journal.pone.0350651
+7. Tomić S, Petek D, Kolčić I. Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia. BMC Medical Education,2015:15 40. https://doi.org/10.1186/s12909-014-0277-y
+8. Yasin RM, Nawawi MSAM, Bahri S. The positive role of religiosity in dealing with academic dishonesty. Journal of Accounting and Investment,2021:22(1):90– 105. https://doi.org/10.1080/23311975.2021.1875541
+9. Zaidi D, Padela AI, Ahmed R. Maqasid al-shari'ah and end-of-life decision-making in Islamic bioethics. Journal of Religion and Health,2024:63(2):891–907.
+10. Zielina M, Škoda J, Ivanová K, Dostál D, Juríčková L, Procházka DA, Straka B, Doležal A. Exploring moral competence regression: A narrative approach in medical ethics education for medical students. BMC Medical Ethics,2024:25(1) 73. https://doi.org/10.1186/s12910-024-01073-5
+11. Zulfa N, Rahman A, Wibowo S. Moral distress and religious conviction among Indonesian medical trainees: A mixed-methods study. Asian Bioethics Review,2026:18(1):33–52.
+12. Alamgir N, Khan MA, Mashhadi SF, Naqvi SAZ. Exploring medical professionalism in undergraduate medical students: A cross-sectional study. Pakistan Journal of Medical Sciences,2025:41(6):1601–1608. https://doi.org/10.12669/pjms.41.6.11736
+13. Anonymous Systematic Review Authors. Strengthening ethics and professionalism in medical education: A systematic review with thematic analysis of educational approaches. Archives of Medicine and Health Sciences,2025:13(2):210–219. https://doi.org/10.4103/amhs.amhs_131_25
+14. Roth S, Wald HS. US medical schools' 2024 commencements and antisemitism: Addressing unprofessional behavior. Rambam Maimonides Medical Journal,2025:16(1). https://doi.org/10.5041/RMMJ.10537
+15. Noor S, Ali AN, Ejaz A, Malik A, Nadeem K, Fatima Z, Shakoor A, Khalil A. Professionalism and ethics in medical and dental education: A survey of student perceptions and experiences. Cureus,2024:16(12). https://doi.org/10.7759/cureus.76113
+16. de Oliveira RA, Santos MC, Carvalho F. Professional values at the beginning of medical school: A quasiexperimental study. BMC Medical Education,2024:24(1) 210.
+17. Reinhardt N, Trnka L-M, Reinhard M-A. The correlation of honesty-humility and learning goals with academic cheating. Social Psychology of Education,2022:26(1):45–66. https://doi.org/10.1007/s11218-022-09742-2
+18. Hlaváč M, Novotný P, Dvořák J. Religiosity and mental health: A contribution to understanding the heterogeneity of research findings. International Journal of Environmental Research and Public Health,2020:17(1):78. https://doi.org/10.3390/ijerph17020494
+19. Crone DL, Laham SM. Religiosity enhances emotion and deontological choice in moral dilemmas. Personality and Individual Differences,2015:73:199– 203. https://doi.org/10.1016/j.paid.2015.01.036
+20. Ozar DT. Religion and medical ethics. In Encyclopedia of applied ethics. Academic Press,2018:2nd ed.:782– 790.
+21. Chadwick R, Wilson D. The emergence and development of bioethics in the UK. Medical Law Review,2018:26(2):183–201. https://doi.org/10.1093/medlaw/fwy011
+22. IMANA Ethics Committee. Islamic bioethics: How to treat patients. Islamic Medical Association of North America,2023.
+23. Aksoy S, Elmali A. The core concepts of the four principles of bioethics as found in Islamic tradition. Medicine and Law,2002:21(2):211–224.
+24. Afrilsah R, Prasetyo D, Handayani L. Trends in religious ethics and morality research: A bibliometric analysis. Brazilian Journal of Education, Technology and Society,2023:16(2):165–180.
+25. Burks DJ. Beauchamp and Childress: The four principles [Lecture notes]. Wilmington College Department of Biology,2013.
+26. Mittelstadt B. Principles alone cannot guarantee ethical AI. Nature Machine Intelligence,2019:1(11):501–507. https://doi.org/10.1038/s42256-019-0114-4
+27. University of Washington School of Medicine, Department of Bioethics and Humanities. Principles of bioethics. UW Medicine Ethics Topics,2021.
+28. Ghaly M. Islamic bioethics in the twenty-first century. Zygon,2015:50(4):921–935. https://doi.org/10.1111/zygo.12021
+29. Azalan NN. Islamic bioethics in health technology assessment: Emerging applications. Malaysian Journal of Bioethics,2023:5(1):12–24.
+30. Nasir NFM, Yusof MY, Rahman AA. Health technology assessment through an Islamic ethical lens: A scoping review. Journal of Islamic Medical Association,2022:54(3):88–97.
+31. Brockopp JE. Islamic ethics of life: Abortion, war, and euthanasia. University of South Carolina Press,2008. https://doi.org/10.2307/j.ctv1fcf8kj
+32. Mukti AG, Sutomo AH. Islam dan etika kedokteran di Indonesia [Islam and medical ethics in Indonesia].
+33. Gadjah Mada University Press,1993.
+34. World Medical Association. WMA declaration of Geneva. WMA General Assembly,2022.
+35. Kohlberg L, Hersh RH. Moral development: A review of the theory. Theory Into Practice,1977:16(2):53–59. https://doi.org/10.1080/00405847709542675
+36. Rest JR, Narvaez D, Thoma SJ, Bebeau MJ. DIT2: Devising and testing a revised instrument of moral judgment. Journal of Educational Psychology,1999:91(4):644–659. https://doi.org/10.1037/0022-0663.91.4.644
+37. Hren D, Marušić M, Marušić A. Regression of moral reasoning during medical education: Combined design study to evaluate the effect of clinical study years. https://doi.org/10.1371/journal.pone.0017406
 
 
 ---
@@ -3731,38 +3743,66 @@ Vancouver: Asghar MS, Mubarak MH, Nugraha ZS. Cadaveric bioethics and profession
 
 ## References
 
-1. Sanjib Kumar Ghosh (2016). Cadaveric dissection as an educational tool for anatomical sciences in the 21st century. Anatomical Sciences Education. https://doi.org/10.1002/ase.1649
-2. Katherine Chang Chretien, S Ryan Greysen, Jean-Paul Chretien, Terry Kind (2009). Online Posting of Unprofessional Content by Medical Students. JAMA. https://doi.org/10.1001/jama.2009.1387
-3. Nirusha Lachman, Wojciech Pawlina (2006). Integrating professionalism in early medical education: The theory and application of reflective practice in the anatomy curriculum. Clinical Anatomy. https://doi.org/10.1002/ca.20344
-4. Lawrence J. Rizzolo (2002). Human dissection: An approach to interweaving the traditional and humanistic goals of medical education. The Anatomical Record. https://doi.org/10.1002/ar.10188
-5. Lisa Soleymani Lehmann, Lois Snyder Sulmasy, Sanjay V. Desai (2018). Hidden Curricula, Ethics, and Professionalism: Optimizing Clinical Learning Environments in Becoming and Being a Physician: A Position Paper of the American College of Physicians. Annals of Internal Medicine. https://doi.org/10.7326/m17-2058
-6. David Gareth Jones, Maja I. Whitaker (2011). Anatomy's use of unclaimed bodies: Reasons Against Continued Dependence on an Ethically Dubious Practice. Clinical Anatomy. https://doi.org/10.1002/ca.21223
-7. Sanjib Kumar Ghosh, Ashutosh Kumar (2018). Building Professionalism in Human Dissection Room as a Component of Hidden Curriculum Delivery: A Systematic Review of Good Practices. Anatomical Sciences Education. https://doi.org/10.1002/ase.1836
-8. Hyung-Joo Chang, Hyun Jung Kim, Im Joo Rhyu, Young‐Mee Lee, Chang-Sub Uhm (2018). Emotional experiences of medical students during cadaver dissection and the role of memorial ceremonies: a qualitative study. BMC Medical Education. https://doi.org/10.1186/s12909-018-1358-0
-9. Joy Y. Balta, Thomas H. Champney, Christopher Ferrigno, Laura E. Johnson, Callum F. Ross, Brandi Schmitt, et al. (2024). Human body donation programs best practices and recommended standards: A task force report from the American Association for Anatomy. Anatomical Sciences Education. https://doi.org/10.1002/ase.2520
-10. Jon Cornwall, Thomas H. Champney, Carlina de la Cova, Dominic Hall, Sabine Hildebrandt, Jason Mussell, et al. (2024). American Association for Anatomy recommendations for the management of legacy anatomical collections. The Anatomical Record. https://doi.org/10.1002/ar.25410
-11. Rana Aly Mohamed Elbeshbeishy, Rasha Aziz Attia Salama, Bellary Kuruba Manjunatha Goud, Rasha A. Babiker, Malay Jhancy, N. Ben Hamed, et al. (2025). Unveiling the perceptions of medical and allied health students towards cadaveric dissection and virtual resources in anatomy education: a cross sectional study. BMC Medical Education. https://doi.org/10.1186/s12909-025-07432-z
-12. Andreas Winkelmann (2015). Consent and consensus—ethical perspectives on obtaining bodies for anatomical dissection. Clinical Anatomy. https://doi.org/10.1002/ca.22651
-13. Ci Xin Ong, Yang Yann Foo, Scott A. Compton (2023). The impact of human cadaveric dissection on professional identity formation in medical students. BMC Medical Education. https://doi.org/10.1186/s12909-023-04913-x
-14. Sabine Hildebrandt, Jon Cornwall, Thomas H. Champney (2024). More Than Body Parts: A New Ethos of Anatomy Education. Academic Medicine. https://doi.org/10.1097/acm.0000000000005901
-15. Geetika Ail, Frances Freer, Chui Shan Chan, Melissa L. Jones, John Broad, Gian Paulo Canale, et al. (2024). A comparison of virtual reality anatomy models to prosections in station‐based anatomy teaching. Anatomical Sciences Education. https://doi.org/10.1002/ase.2419
-16. Young Gyu Kwon, Myeong Namgung, Song Hee Park, Mi Kyung Kim, Chan Woong Kim, Hyo Hyun Yoo (2025). Honoring donors: medical students’ reflections on cadaveric dissection. BMC Medical Education. https://doi.org/10.1186/s12909-025-06674-1
-17. Aziz Sheikh (1998). Death and Dying—a Muslim Perspective. Journal of the Royal Society of Medicine. https://doi.org/10.1177/014107689809100307
-18. Paul A. Bruno, Jennifer K. Love Green, Sara L. Illerbrun, Duncan A. Holness, Samantha J. Illerbrun, Kara A. Haus, et al. (2015). Students helping students: Evaluating a pilot program of peer teaching for an undergraduate course in human anatomy. Anatomical Sciences Education. https://doi.org/10.1002/ase.1543
-19. Lauren K. Bagian, Danielle C. Davis, Ryan C. Parker, Claudia F. Mosley, Joy Y. Balta (2024). Giving a voice to our silent teachers: Whole body donation from the donor perspective at one donation program in the United States. Anatomical Sciences Education. https://doi.org/10.1002/ase.2410
-20. Siti Nurma Hanim Hadie, Hosam Eldeen Elsadig Gasmalla, Majed Wadi, Mohd Asri Zainul Abidin, Muhamad Saiful Bahri Yusoff (2024). From generosity to gratitude: Exploring Islamic views on body donation, human dissection, and honoring the gift of life. Anatomical Sciences Education. https://doi.org/10.1002/ase.2393
-21. David Gareth Jones (2025). The rise of informed consent and retreat from dependence upon unclaimed bodies in anatomy: An overview and assessment. Anatomical Sciences Education. https://doi.org/10.1002/ase.70171
-22. David Field, A. Lennox (1996). Gender in medicine: the views of first and fifth year medical students. Medical Education. https://doi.org/10.1111/j.1365-2923.1996.tb00825.x
-23. Johanna F Shapiro, Vincent Nguyen, Sarah Mourra, John R. Boker, Marianne Ross, Trung Minh Thai, et al. (2009). Relationship of creative projects in anatomy to medical student professionalism, test performance and stress: an exploratory study. BMC Medical Education. https://doi.org/10.1186/1472-6920-9-65
-24. Miwa Horiuchi‐Hirose, Tomoko Fukuoka, Shinji Saito (2024). Learning Outcomes of Nursing Students’ Experience With Cadaveric Dissection: A Scoping Review. SAGE Open Nursing. https://doi.org/10.1177/23779608241274543
-25. Ilaisaane Foli Fakapulia, Willie Solomona Time, Genevieve TuiSamoa, Latika Samalia, Erik Wibowo (2024). Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago. Anatomical Sciences Education. https://doi.org/10.1002/ase.2380
-26. Solomon Tesfaye, Niguse Hamba, Wakjira Kebede, Mitiku Bajiro, Lemessa Debela, Tilahun Alemayehu Nigatu, et al. (2021). Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools. Pragmatic and Observational Research. https://doi.org/10.2147/por.s321646
-27. Taylor B. Wyatt, Lauren K. Bagian, Joy Y. Balta (2023). Human body donors at academic institutions in the United States of America: An investigative study. Clinical Anatomy. https://doi.org/10.1002/ca.24060
-28. Shaikh Mohd Saifuddeen (2023). An Islamic Perspective on the Usage of Bodies of the Deceased in the Teaching and Learning of Anatomy. TAFHIM: IKIM Journal of Islam and the Contemporary World. https://doi.org/10.56389/tafhim.vol16no1.3
-29. Thomas Richard Gest, William E. Burkel, Gerald W. Cortright (2009). A need for logical and consistent anatomical nomenclature for cutaneous nerves of the limbs. Anatomical Sciences Education. https://doi.org/10.1002/ase.90
-30. Sabine Hildebrandt, Thomas H. Champney (2020). Ethical Considerations of Body Donation. Springer eBooks. https://doi.org/10.1007/978-3-030-43283-6_23
-31. Moulay Driss Elamrani, Mohamed Mehdi El Fakiri, Mohamed Amine Benhima, M.K. Choulli (2015). L’éthique musulmane face à la dissection des cadavres humains pour l’enseignement et la recherche en anatomie. Éthique & Santé. https://doi.org/10.1016/j.etiqe.2015.04.003
-32. Bryn Bhalerao, Catherine Francis Belling, Angelique N. Dueñas, Charys M. Martin, Andrew M. Deweyert (2025). Trauma‐informed bequeathed body donor meeting sessions: A guide for creating a supportive and humanistic anatomy laboratory. Anatomical Sciences Education. https://doi.org/10.1002/ase.70177
+1. Ail F, et al. A comparison of virtual reality anatomy models to prosections in station-based anatomy teaching. Anatomical Sciences Education,2024:17(6):1180–1192. https://doi.org/10.1002/ase.2419
+2. American Association for Anatomy, Human Body Donation Committee. Best practices for body donation programs. American Association for Anatomy, 2021.
+3. American College of Physicians Ethics, Professionalism and Human Rights Committee. Hidden curricula, ethics, and professionalism: Optimizing clinical learning environments. Annals of Internal Medicine,2018:168(7):506–508.
+4. Bagian E, et al. Giving a voice to our silent teachers: Whole body donation from the donor perspective at one donation program in the United States. Anatomical Sciences Education,2024:17(4):693–706. https://doi.org/10.1002/ase.2410
+5. Balta J Y, Champney T H, Ferrigno C, et al. Human body donation programs best practices and recommended standards: A task force report from the American Association for Anatomy. Anatomical Sciences Education,2025:18(1):8–26. https://doi.org/10.1002/ase.2520
+6. Balta J Y, Venne G, Noël G P J C. 10 tips on working with human body donors in medical training and research. Anatomical Science International,2022:97(3):307–312. https://doi.org/10.1007/s12565-022-00664-7
+7. Beauchamp T L, Childress J F. Principles of biomedical ethics (8th ed.). Oxford University Press, 2019.
+8. Berman A C. Good teaching is good teaching: A narrative review for effective medical educators. https://doi.org/10.1002/ase.1535
+9. Anatomical Sciences Education,2015:8(4):386–394. https://doi.org/10.1002/ase.1543
+10. Chang H J, Kim H J, Rhyu I J, Lee Y M, Uhm C S. Emotional experiences of medical students during cadaver dissection and the role of memorial ceremonies: A qualitative study. BMC Medical Education,2018:18 255. https://doi.org/10.1186/s12909-018-1358-0
+11. Chretien K C, Greysen S R, Chretien J P, Kind T. Online posting of unprofessional content by medical students. JAMA,2009:302(12):1309–1315. https://doi.org/10.1001/jama.2009.1387
+12. Cornwall J, Champney T H, de la Cova C, Hall D, Hildebrandt S, Mussell J C, et al. American Association for Anatomy recommendations for the management of legacy anatomical collections. The Anatomical Record, 2024. https://doi.org/10.1002/ar.25410
+13. Effects of the hidden curriculum in medical education: Scoping review. JMIR Medical Education,2024:10 e58967. https://doi.org/10.2196/58967
+14. Elamrani M D, El Fakiri M M, Benhima M A, Choulli M K. The Muslim ethic in relation to the dissection of human cadavers for teaching and research in anatomy. Ethique & Santé,2015:12(2):97–102. https://doi.org/10.1016/j.etiqe.2015.04.003
+15. Ghosh S K. Human dissection as an educational tool for anatomical sciences in the 21st century. Anatomical Sciences Education,2017:10(3):286–299. https://doi.org/10.1002/ase.1649
+16. Ghosh S K. Building professionalism in human dissection room as a component of hidden curriculum delivery: A systematic review of good practices. https://doi.org/10.1002/ase.1836
+17. Anatomical Sciences Education,2019:12(2):210–221. https://doi.org/10.1002/ase.1836
+18. Green C, Kernohan A, Watson P. Attitudes of the medical profession to whole body and organ donation. The Surgeon,2014:12(2):73–77. https://doi.org/10.1016/j.surge.2013.07.004
+19. Hadie S N H, Gasmalla H E E, Wadi M M, Zainul Abidin M A, Yusoff M S B. From generosity to gratitude: Exploring Islamic views on body donation, human dissection, and honoring the gift of life. Anatomical Sciences Education, 2024. https://doi.org/10.1002/ase.2393
+20. Hidden curricula, ethics, and professionalism: Optimizing clinical learning environments in becoming and being a physician: A position paper of the American College of Physicians. Annals of Internal Medicine,2018:168(7):506–508. https://doi.org/10.7326/M17-2058
+21. Hildebrandt S, Cornwall J, Champney T H. Ethical considerations of body donation. In L K Chan, W Pawlina, editors. Teaching anatomy: A practical guide (2nd ed.). Springer,2021:253–263. https://doi.org/10.1007/978-3-030-43283-6_23
+22. Hildebrandt S, Cornwall J, Champney T H. More than body parts: A new ethos of anatomy education. Academic Medicine,2025:100(3):273–280. https://doi.org/10.1097/acm.0000000000005901
+23. Horiuchi-Hirose M, Fukuoka T, Saito S. Learning outcomes of nursing students' experience with cadaveric dissection: A scoping review. SAGE Open Nursing, 2024, 10. https://doi.org/10.1177/23779608241274543
+24. Jones D G. Anatomy's use of unclaimed bodies: Reasons against continued dependence on an ethically dubious practice. Clinical Anatomy,2012:25(3):246– https://doi.org/10.1002/ca.21223
+25. https://doi.org/10.1002/ca.21223
+26. Jones D G. Anatomy departments and their donor programs need a more explicit and transparent bioethical grounding. Anatomical Sciences Education,2019:12(4):435–439. https://doi.org/10.1002/ase.1816
+27. Jones D G. The rise of informed consent and retreat from dependence upon unclaimed bodies in anatomy: An overview and assessment. Anatomical Sciences Education,2026:19:479–488. https://doi.org/10.1002/ase.70171
+28. Jones D G, Whitaker M I. Anatomy's use of the unclaimed dead as a historical and contemporary issue.
+29. Anatomical Sciences Education,2009:2(4):156–162. https://doi.org/10.1002/ase.90
+30. Knowledge, attitude, and perception of 'Cadaver as our First Teacher' among Phase 1 students in competencybased medical education. Annales de Chirurgie Plastique Esthétique / ScienceDirect,2025. https://doi.org/10.1016/j.aegm.2025.03.004
+31. Kumar Ghosh S, Kumar A. Building professionalism in human dissection room as a component of hidden curriculum delivery: A systematic review of good practices. International Journal of Medical Education,2019:10:150–158. https://doi.org/10.1002/ase.1836
+32. Kwon Y G, Namgung M, Park S H, Kim M K, Kim C W, Yoo H H. Honoring donors: Medical students' reflections on cadaveric dissection. BMC Medical Education,2025:25:112. https://doi.org/10.1186/s12909-025-06674-1
+33. Lachman N, Pawlina W. Integrating professionalism in early medical education: The theory and application of reflective practice in the anatomy curriculum. Clinical Anatomy,2006:19(5):456–460. https://doi.org/10.1002/ca.20344
+34. Madgwick J, Anderson L, Cornwall J. Medical students' initial experiences of the dissection room and interaction with body donors: A qualitative study of professional identity formation, educational benefits, and the experience of Pasifika students. Anatomical Sciences Education,2024:19(2):280–300. https://doi.org/10.1002/ase.2380
+35. Mwachaka P M, Odula P, Mandela P. Medical students' attitude towards cadaveric dissection and their own body donation for anatomical study after death. East African Medical Journal,2013:90(2):55–61.
+36. Nnodim J O. Learning human anatomy: By dissection or from prosections? Medical Education,1996:30(4):264–267. https://doi.org/10.1111/j.1365-2923.1996.tb00825.x
+37. Ong C X, Foo Y Y, Compton S. The impact of human cadaveric dissection on professional identity formation in medical students. BMC Medical Education,2023:23 https://doi.org/10.1186/s12909-023-04913-x
+38. https://doi.org/10.1186/s12909-023-04913-x
+39. Rizzolo L J. Human dissection: An approach to interweaving the traditional and humanistic goals of medical education. The Anatomical Record,2002:269(6):242–248. https://doi.org/10.1002/ar.10188
+40. Shaikh Mohd Saifuddeen. An Islamic perspective on the usage of bodies of the deceased. TAFHIM: IKIM Journal of Islam and the Contemporary World,2023:16(1):65–88.
+41. Shapiro J, Nguyen V P, Mourra S, Boker J R, Ross M, Thai T M, et al. Relationship of creative projects in anatomy to medical student professionalism, test performance and stress: An exploratory study. BMC Medical Education,2009:9 65. https://doi.org/10.1186/1472-6920-9-65
+42. Sharma M, Verma A, Talwar P. Ethics of the use of dead human bodies in anatomy teaching in India. Indian Journal of Medical Ethics,2021:6(4):279–284. https://doi.org/10.20529/IJME.2021.052
+43. Sheikh A. Death and dying: A Muslim perspective. Journal of the Royal Society of Medicine,1998:91(3):138–140. https://doi.org/10.1177/014107689809100307
+44. Spampinato C M, Wittich C M, Beckman T J, Cha S S, Pawlina W. "Safe harbor": Evaluation of a professionalism case discussion intervention for the gross anatomy course. Anatomical Sciences Education,2014:7(3):191–198. https://doi.org/10.1002/ase.1408
+45. Štrkalj G, Pather N, editors. Commemorations and memorials: Exploring the human face of anatomy. https://doi.org/10.1142/10118
+46. World Scientific Publishing, 2017.
+47. Talarico E F. A change in paradigm: Giving back identity to donors in the anatomy laboratory. Clinical Anatomy,2013:26(2):161–172. https://doi.org/10.1002/ca.22171
+48. The hidden curriculum and anatomy education. In G R Brown, D G Jones, B Moore, editors. Anatomy education in the medical curriculum. Springer, 2015, 421–436. https://doi.org/10.1007/978-3-319-08930-0_37
+49. Trauma-informed bequeathed body donor meeting sessions: A guide for creating a supportive and humanistic anatomy laboratory. Anatomical Sciences Education,2026. https://doi.org/10.1002/ase.70177
+50. Unveiling the perceptions of medical and allied health students towards cadaveric dissection and virtual resources in anatomy education: A cross-sectional study. BMC Medical Education,2025:25:812. https://doi.org/10.1186/s12909-025-07432-z
+51. Waldrop A R, Waldrop M. Alternatives to cadaveric dissection in medical education: An overview.
+52. International Journal of Advanced Medical and Health Research,2024:12(1):3–11.
+53. Wilson A B, et al. Social media guidelines for anatomists. Anatomical Sciences Education,2020:13(4):512–522. https://doi.org/10.1002/ase.1938
+54. Winkelmann A. Consent and consensus: Ethical perspectives on obtaining bodies for anatomical dissection. Clinical Anatomy,2016:29(1):70–77. https://doi.org/10.1002/ca.22651
+55. Wondimu W, Girma T, Lulu B. Assessment of ethical compliance of handling and usage of the human body in anatomical facilities of Ethiopian medical schools. https://doi.org/10.2147/por.s321646
+56. Patient Preference and Outcomes Research,2021:14:1–
+57. https://doi.org/10.2147/POR.S321646
+58. Wyatt D R, et al. Human body donors at academic institutions in the United States of America: An investigative study. Clinical Anatomy,2023:36(6):875– https://doi.org/10.1002/ca.24060
+59. https://doi.org/10.1002/ca.24060
+60. Yale medical students' cadaver photos raise professionalism concerns. The Yale Daily News, 2016.
 
 
 ---
@@ -3796,41 +3836,51 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. Auditory modulation of consciousnes
 
 ## References
 
-1. Michael T. Alkire, Anthony G. Hudetz, Giulio Tononi (2008). Consciousness and Anesthesia. Science. https://doi.org/10.1126/science.1149213
-2. Bernard J. Baars (2005). Global workspace theory of consciousness: toward a cognitive neuroscience of human experience. Progress in brain research. https://doi.org/10.1016/s0079-6123(05)50004-9
-3. Patrick L. Purdon, Aaron L. Sampson, Kara J. Pavone, Emery Neal Brown (2015). Clinical Electroencephalography for Anesthesiologists: Part I: Background and Basic Signatures. Anesthesiology. https://doi.org/10.1097/aln.0000000000000841
-4. Raphael M. Bonelli, Harold George Koenig (2013). Mental Disorders, Religion and Spirituality 1990 to 2010: A Systematic Evidence-Based Review. Journal of Religion and Health. https://doi.org/10.1007/s10943-013-9691-4
-5. A. Y. Rosalie Kühlmann, A. de Rooij, Leonard Frederik Kroese, Monique van Dijk, M. G. Myriam Hunink, J Jeekel (2018). Meta-analysis evaluating music interventions for anxiety and pain in surgery. British journal of surgery. https://doi.org/10.1002/bjs.10853
-6. Steven Laureys, M E Faymonville, C Degueldre, G D Fiore, P Damas, B Lambermont, et al. (2000). Auditory processing in the vegetative state. Brain. https://doi.org/10.1093/brain/123.8.1589
-7. (2006). Practice Advisory for Intraoperative Awareness and Brain Function Monitoring: A Report by the American Society of Anesthesiologists Task Force on Intraoperative Awareness. Anesthesiology. https://doi.org/10.1097/00000542-200604000-00031
-8. Wan Nor Atikah Che Wan Mohd Rozali, Ismarulyusda Ishak, Arimi Fitri Mat Ludin, Farah Wahida Ibrahim, Nor Malia Abd Warif, Nur Aishah Che Roos (2022). The Impact of Listening to, Reciting, or Memorizing the Quran on Physical and Mental Health of Muslims: Evidence From Systematic Review. International Journal of Public Health. https://doi.org/10.3389/ijph.2022.1604998
-9. Chiara Maria Portas, Karsten Krakow, Phillip Allen, Oliver Josephs, Jorge L. Armony, Chris Frith (2000). Auditory Processing across the Sleep-Wake Cycle: Simultaneous EEG and fMRI monitoring in humans. Neuron. https://doi.org/10.1016/s0896-6273(00)00169-0
-10. Janet E. Osterman, James W. Hopper, William J Heran, Terence Martin Keane, Bessel A. van der Kolk (2001). Awareness under anesthesia and the development of posttraumatic stress disorder☆. General Hospital Psychiatry. https://doi.org/10.1016/s0163-8343(01)00142-6
-11. Ashraf Ghiasi, Afsaneh Keramat (2018). The effect of listening to holy quran recitation on anxiety: A systematic review. Iranian Journal of Nursing and Midwifery Research. https://doi.org/10.4103/ijnmr.ijnmr_173_17
-12. Monireh Mahjoob, Jalil Nejati, Alireaza Hosseini, Noor mohammad Bakhshani (2014). The Effect of Holy Quran Voice on Mental Health. Journal of Religion and Health. https://doi.org/10.1007/s10943-014-9821-7
-13. Árpád Csathó, Dimitri van der Linden, András Matuz (2023). Change in heart rate variability with increasing time-on-task as a marker for mental fatigue: A systematic review. Biological Psychology. https://doi.org/10.1016/j.biopsycho.2023.108727
-14. Noor Ashikin Zulkurnaini, Ros Shilawani S. Abdul Kadir, Zunairah Hj Murat, Roshakimah Mohd Isa (2012). The Comparison between Listening to Al-Quran and Listening to Classical Music on the Brainwave Signal for the Alpha Band. International Conference on Intelligent Systems, Modelling and Simulation. https://doi.org/10.1109/isms.2012.60
-15. Stefan Koelsch, Stavros Skouras, Gabriele Lohmann (2018). The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy. PLoS ONE. https://doi.org/10.1371/journal.pone.0190057
-16. Yoko Nagai, Christopher Iain Jones, Arjune Sen (2019). Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis. Frontiers in Neurology. https://doi.org/10.3389/fneur.2019.00377
-17. Monika Milian, Marcos Soares Tatagiba, Guenther Christian Feigl (2014). Patient response to awake craniotomy – a summary overview. Acta Neurochirurgica. https://doi.org/10.1007/s00701-014-2038-4
-18. Chikezie I. Eseonu, Karim ReFaey, Óscar García, Amballur David John, Alfredo Quiñones-Hinojosa, Punita Tripathi (2017). Awake Craniotomy Anesthesia: A Comparison of the Monitored Anesthesia Care and Asleep-Awake-Asleep Techniques. World Neurosurgery. https://doi.org/10.1016/j.wneu.2017.05.053
-19. Lingzhong Meng, David L. McDonagh, Mitchel Stuart Berger, Adrian W. Gelb (2017). Anesthesia for awake craniotomy: a how-to guide for the occasional practitioner. Canadian Journal of Anesthesia/Journal canadien d'anesthésie. https://doi.org/10.1007/s12630-017-0840-1
-20. Hassan Babamohamadi, Nemat Sotodehasl, Harold George Koenig, Faten Al Zaben, Changiz Jahani, Raheb Ghorbani (2016). The Effect of Holy Qur’an Recitation on Depressive Symptoms in Hemodialysis Patients: A Randomized Clinical Trial. Journal of Religion and Health. https://doi.org/10.1007/s10943-016-0281-0
-21. Th. Kombos, Olaf Süss (2009). Neurophysiological basis of direct cortical stimulation and applied neuroanatomy of the motor cortex: a review. Neurosurgical FOCUS. https://doi.org/10.3171/2009.8.focus09141
-22. Daniele Natalini, Mario Ganau, Ruben Rosenkranz, Tatjana Petrinic, Karina Fitzgibbon, Massimo M. Antonelli, et al. (2020). Comparison of the Asleep-Awake-Asleep Technique and Monitored Anesthesia Care During Awake Craniotomy: A Systematic Review and Meta-analysis. Journal of Neurosurgical Anesthesiology. https://doi.org/10.1097/ana.0000000000000675
-23. Sara Bayramzadeh, Sahar Ahmadpour, Parsa Aghaei (2021). The relationship between sensory stimuli and the physical environment in complex healthcare settings: A systematic literature review. Intensive and Critical Care Nursing. https://doi.org/10.1016/j.iccn.2021.103111
-24. Muchtar Hanafi, Arif Rahmatillah, Nanang Wiyono, Diah Kurnia Mirawati (2024). The effect of listening to Holy Quran recitation on stress among healthy adults: a non-blinded randomized controlled trial. Universa Medicina. https://doi.org/10.18051/univmed.2024.v43.61-68
-25. Mohannad Eid AbuRuz, Ghadeer A. Al-Dweik, Fatma Refaat Ahmed (2023). The Effect of Listening to Holy Quran Recital on Pain and Length of Stay Post‐CABG: A Randomized Control Trial. Critical Care Research and Practice. https://doi.org/10.1155/2023/9430510
-26. Stavros Skouras, Marcus A. Gray, Hugo D. Critchley, Stefan Koelsch (2013). fMRI Scanner Noise Interaction with Affective Neural Processes. PLoS ONE. https://doi.org/10.1371/journal.pone.0080564
-27. Heidi Yppärilä, Jari Karhu, Susanna Westerén-Punnonen, Tadeusz Musialowicz, Juhani V Partanen (2002). Evidence of auditory processing during postoperative propofol sedation. Clinical Neurophysiology. https://doi.org/10.1016/s1388-2457(02)00158-x
-28. Atye Babaii, Mohammad Abbasinia, Seyed Fakhreddin Hejazi, Seyyed Reza Seyyed Tabaei, Fariba  Dehghani (2015). The Effect of Listening to the Voice of Quran on Anxiety before Cardiac Catheterization: A Randomized Controlled Trial. Health Spirituality and Medical Ethics.
-29. Takehito Sato, Kimitoshi Nishiwaki (2021). Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: a retrospective study. JA Clinical Reports. https://doi.org/10.1186/s40981-021-00412-4
-30. Claude Alain, Mary J. O’Neil, Lori J. Bernstein, Dawei Shen, Bernhard Roß (2025). Neuroelectric Correlates of Perceptual Awareness During the Auditory Attentional Blink. Brain Sciences. https://doi.org/10.3390/brainsci15060537
-31. Ariff MS, Mai Ashikin NT, R Maryamjameelah, Bushra J, Wan Azman WA (2013). Pilot Study on the Effect of Yasiin Recitation on the Haemodynamics of Ventilated Patients. IIUM Medical Journal Malaysia. https://doi.org/10.31436/imjm.v12i2.509
-32. Billy McBenedict, Wilhelmina N Hauwanga, Yuman Fong, Anna Pogodina, Ebigbo E Obinna, Swetapadma Pradhan, et al. (2024). Awake Craniotomy in Neurosurgery: A Bibliometric Analysis of the Top 100 Most-Cited Articles and Review of Technological Advancements. Cureus. https://doi.org/10.7759/cureus.76290
-33. Chinatsu Umaba, Yohei Mineharu, Nan Liang, Toshiyuki Mizota, Rie Yamawaki, Masaya Ueda, et al. (2022). Intraoperative hand strength as an indicator of consciousness during awake craniotomy: a prospective, observational study. Scientific Reports. https://doi.org/10.1038/s41598-021-04026-9
-34. Lei Mou, Maoxu Li, Dongcheng Xu, Wenling Qin, Xiangjing Liu, Meng Zhang, et al. (2015). Neurophysiological and Neuropsychological Correlates of Subconscious Auditory Processing During Anesthesia and Their Implications in Anesthesia Awareness. Cell Biochemistry and Biophysics. https://doi.org/10.1007/s12013-015-0629-1
-35. (2023). A Comparative Investigation to Observe the Effect of the Recitation of Al-Quran and Classical Music on Alpha Brain Wave in Medical Students. Journal of Population Therapeutics and Clinical Pharmacology. https://doi.org/10.47750/jptcp.2023.30.08.036
+1. Aburuz ME, Al-Dweik G, Ahmed FR. The effect of listening to Holy Qur'an recital on pain and length of stay post-CABG: A randomized control trial. Pain Research and Management,2023:2023 9430510. https://doi.org/10.1155/2023/9430510
+2. Al-Galal SAY, Alshaikhli IFT, Abdul Rahman AWB, Dzulkifli MA. EEG-based emotion recognition while listening to Quran recitation compared with relaxing music using valence-arousal model. Proceedings of the 4th International Conference on Advanced Computer Science Applications and Technologies (ACSAT),2015:245–250. https://doi.org/10.1109/ACSAT.2015.10
+3. Alain C, O'Neil M, Bernstein LJ, Shen D, Ross B. Neuroelectric correlates of perceptual awareness during the auditory attentional blink. Brain Sciences,2025:15(6): 537. https://doi.org/10.3390/brainsci15060537
+4. Alkire MT, Hudetz AG, Tononi G. Consciousness and anesthesia. Science,2008:322(5903):876–880. https://doi.org/10.1126/science.1149213
+5. American Society of Anesthesiologists Task Force on Intraoperative Awareness and Brain Function Monitoring. Practice advisory for intraoperative awareness and brain function monitoring. Addressing these gaps would require prospective, ideally randomized, studies conducted within awake craniotomy protocols that combine standard consciousness and stress monitoring (BIS, JCS, heart rate variability, and where feasible frontal EEG) with validated psychological outcome measures and structured assessment of any interference with language and motor mapping accuracy, alongside qualitative assessment of patient experience. Anesthesiology,2006:104(4):847–864. https://doi.org/10.1097/00000542-200604000-00031
+6. Ariff MS, Nik Azlan NM, Maryamjameelah R, Bushra J, Wan Azman WA. Pilot study on the effect of Yasiin recitation on the haemodynamics of ventilated patients. https://doi.org/10.31436/imjm.v12i2.509
+7. IIUM Medical Journal Malaysia,2013:12(2):15–19.
+8. Baars BJ. Global workspace theory of consciousness: Toward a cognitive neuroscience of human experience. Progress in Brain Research,2005:150:45–53. https://doi.org/10.1016/S0079-6123(05)50004-9
+9. Babaii A, Abbasinia M, Hejazi SF, Seyyed Tabaei SR, Dehghani F. The effect of listening to the voice of Qur'an on anxiety before cardiac catheterization: A randomized controlled trial. Health, Spirituality and Medical Ethics,2015:2(2):2–7.
+10. Babamohamadi H, Sotodehasl N, Koenig HG, Al Zaben F, Jahani C, Ghorbani R. The effect of Holy Qur'an recitation on anxiety in hemodialysis patients: A randomized clinical trial. Journal of Religion and Health,2017:56(1):345–354. https://doi.org/10.1007/s10943-016-0281-0
+11. Baltin CT, Wilhelm H, Wittland M, Hoelscher AH, Stippel D, Astvatsatourov A. Noise patterns in visceral surgical procedures: Analysis of second-by-second dBA data of 599 procedures over the course of one year. Scientific Reports,2020:10 3030. https://doi.org/10.1038/s41598-020-59745-2
+12. Bayramzadeh S, Ahmadpour S, Aghaei P. The relationship between sensory stimuli and the physical environment in complex healthcare settings: A systematic literature review. Intensive and Critical Care Nursing,2021:67 103111. https://doi.org/10.1016/j.iccn.2021.103111
+13. Bonelli RM, Koenig HG. Mental disorders, religion and spirituality 1990 to 2010: A systematic evidence-based review. Journal of Religion and Health,2013:52(2):657–673. https://doi.org/10.1007/s10943-013-9691-4
+14. Che Wan Mohd Rozali WNA, Ishak I, Mat Ludin AF, Ibrahim FW, Abd Warif NM, Che Roos NA. The impact of listening to, reciting, or memorizing the Qur'an on physical and mental health of Muslims: Evidence from systematic review. International Journal of Public Health,2022:67 1604998. https://doi.org/10.3389/ijph.2022.1604998
+15. Csathó Á, Van Der Linden D, Matuz A. Change in heart rate variability with increasing time-on-task as a marker for mental fatigue: A systematic review. Biological Psychology,2024:185 108727. https://doi.org/10.1016/j.biopsycho.2023.108727
+16. Dholakia S, Jeans JP, Khalid U, Dholakia S, D'Souza C, Nemeth K. The association of noise and surgical-site infection in day-case hernia repairs. Surgery,2015:157(6):1153–1156. https://doi.org/10.1016/j.surg.2015.01.014
+17. Eseonu CI, ReFaey K, Garcia O, John A, Hossain A, Sperry J, et al. Comparison of monitored anesthesia care and general anesthesia for supratentorial glioma resections: A 10-year single-institution experience. World Neurosurgery,2017:104:679–686. https://doi.org/10.1016/j.wneu.2017.05.053
+18. Ghiasi A, Keramat A. The effect of listening to Holy Qur'an recitation on anxiety: A systematic review. https://doi.org/10.4103/ijnmr.ijnmr_173_17
+19. Iranian Journal of Nursing and Midwifery Research,2018:23(6):411–420. https://doi.org/10.4103/ijnmr.IJNMR_173_17
+20. Hanafi M, Rahmatillah A, Wiyono N, Mirawati DK. The effect of listening to Holy Qur'an recitation on stress among healthy adults: A non-blinded randomized controlled trial. Universa Medicina,2024:43(1):61–68. https://doi.org/10.18051/UnivMed.2024.v43.61-68
+21. Javed T, Ahsin S, Naqvi HB, Tariq S, Majeed R, Qayyum SA. A comparative investigation to observe the effect of the recitation of Al-Quran and classical music on alpha brain wave in medical students. Journal of Population Therapeutics and Clinical Pharmacology,2023:30(8):330–337. https://doi.org/10.47750/jptcp.2023.30.08.036
+22. Koelsch S, Skouras S, Lohmann G. The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy. PLOS ONE,2018:13(1): e0190057. https://doi.org/10.1371/journal.pone.0190057
+23. Kombos T, Süss O. Neurophysiological basis of direct cortical stimulation and applied neuroanatomy of the motor cortex: A review. Neurosurgical Focus,2009:27(4): E3. https://doi.org/10.3171/2009.8.FOCUS09141
+24. Kühlmann AYR, de Rooij A, Kroese LF, van Dijk M, Hunink MGM, Jeekel J. Meta-analysis evaluating music interventions for anxiety and pain in surgery. https://doi.org/10.1002/bjs.10853
+25. British Journal of Surgery,2018:105(7):773–783. https://doi.org/10.1002/bjs.10853
+26. Laureys S, Faymonville ME, Degueldre C, Fiore GD, Damas P, Lambermont B, et al. Auditory processing in the vegetative state. Brain,2000:123(8):1589–1601. https://doi.org/10.1093/brain/123.8.1589
+27. Mahjoob M, Nejati J, Hosseini A, Bakhshani NM. The effect of Holy Qur'an voice on mental health. Journal of Religion and Health,2016:55(1):38–42. https://doi.org/10.1007/s10943-014-9821-7
+28. McBenedict B, Hauwanga WN, Fong YB, Pogodina A, Obinna EE, Pradhan S, et al. Awake craniotomy in neurosurgery: A bibliometric analysis of the top 100 most-cited articles and review of technological advancements. Cureus,2024:16(12): e76290. https://doi.org/10.7759/cureus.76290
+29. Meng L, McDonagh DL, Berger MS, Gelb AW. Anesthesia for awake craniotomy: A how-to guide for the occasional practitioner. Canadian Journal of Anaesthesia,2017:64(5):517–529. https://doi.org/10.1007/s12630-017-0840-1
+30. Milian M, Tatagiba M, Feigl GC. Patient response to awake craniotomy – a summary overview. Acta Neurochirurgica,2014:156(6):1063–1070. https://doi.org/10.1007/s00701-014-2038-4
+31. Mou L, Li M, Xu D, Qin W, Liu X, Zhang M, et al. Neurophysiological and neuropsychological correlates of subconscious auditory processing during anesthesia and their implications in anesthesia awareness. Cell Biochemistry and Biophysics,2015:73(1):147–153. https://doi.org/10.1007/s12013-015-0629-1
+32. Nagai Y, Jones CI, Sen A. Galvanic skin response (GSR)/electrodermal/skin conductance biofeedback on epilepsy: A systematic review and meta-analysis. Frontiers in Neurology,2019:10 377. https://doi.org/10.3389/fneur.2019.00377
+33. Natalini D, Ganau M, Rosenkranz R, Petrinic T, Fitzgibbon K, Antonelli M. Comparison of the asleepawake-asleep and monitored anesthesia care techniques for awake craniotomy: A systematic review and metaanalysis. Journal of Neurosurgical Anesthesiology,2022:34(1)–e13. https://doi.org/10.1097/ANA.0000000000000675
+34. Osterman JE, Hopper J, Heran WJ, Keane TM, van der Kolk BA. Awareness under anesthesia and the development of posttraumatic stress disorder. General Hospital Psychiatry,2001:23(4):198–204. https://doi.org/10.1016/S0163-8343(01)00142-6
+35. Padmakumar AD, Cohen O, Churton A, Groves JB, Mitchell DA, Brennan PA. Effect of noise on tasks in operating theatres: A survey of the perceptions of healthcare staff. Annals of the Royal College of Surgeons of England,2017:99(5):390–395. https://doi.org/10.1308/rcsann.2017.0053
+36. Portas CM, Krakow K, Allen P, Josephs O, Armony JL, Frith CD. Auditory processing across the sleep-wake cycle: Simultaneous EEG and fMRI monitoring in humans. Neuron,2000:28(3):991–999. https://doi.org/10.1016/S0896-6273(00)00169-0
+37. Purdon PL, Sampson A, Pavone KJ, Brown EN. Clinical electroencephalography for anesthesiologists: Part I: Background and basic signatures. Anesthesiology,2015:123(4):937–960. https://doi.org/10.1097/ALN.0000000000000841
+38. Ranta SO, Laurila R, Saario J, Ali-Melkkilä T, Hynynen M. Awareness with recall during general anesthesia: Incidence and risk factors. Anesthesia & Analgesia,1998:86(5):1084–1089. https://doi.org/10.1097/00000539-199805000-00030
+39. Sandhu K, Dash HH. Awareness during anaesthesia.
+40. Indian Journal of Anaesthesia,2009:53(2):148–157.
+41. Sato T, Nishiwaki K. Accuracy of landmark scalp blocks performed during asleep-awake-asleep awake craniotomy: A retrospective study. JA Clinical Reports,2021:7 5. https://doi.org/10.1186/s40981-02100412-4
+42. Skouras S, Koelsch S, Lohmann G. fMRI scanner noise interaction with affective neural processes. PLOS ONE,2013:8(11) e80564. https://doi.org/10.1371/journal.pone.0080564
+43. Umaba C, Mineharu Y, Liang N, Mizota T, Yamawaki R, Ueda M, et al. Intraoperative hand strength as an indicator of consciousness during awake craniotomy: A prospective, observational study. Scientific Reports,2022:12 519. https://doi.org/10.1038/s41598021-04026-9
+44. Ypparila H, Karhu J, Westeren-Punnonen S, Musialowicz T, Partanen J. Evidence of auditory processing during postoperative propofol sedation. Clinical Neurophysiology,2002:113(8):1357–1364. https://doi.org/10.1016/S1388-2457(02)00158-X
+45. Zulkurnaini NA, Kadir RSSA, Murat ZH, Isa RM. The comparison between listening to Al-Quran and listening to classical music on the brainwave signal for the alpha band. Proceedings of the Third International Conference on Intelligent Systems Modelling and Simulation,2012:181–186. https://doi.org/10.1109/ISMS.2012.60
 
 
 ---
@@ -3864,33 +3914,52 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 
 ## References
 
-1. Andrea C. Tricco, Erin Lillie, Wasifa Zarin, Kelly Kathleen O’Brien, Heather L. Colquhoun, Danielle Elaine Levac, et al. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine. https://doi.org/10.7326/m18-0850
-2. M J Krabbe-Hartkamp, Jeroen van der Grond, Frank‐Erik de Leeuw, Jan Cees de Groot, Ale Algra, Berend Hillen, et al. (1998). Circle of Willis: morphologic variation on three-dimensional time-of-flight MR angiograms.. Radiology. https://doi.org/10.1148/radiology.207.1.9530305
-3. Kalula Kayembe, M Sasahara, Fumitada Hazama (1984). Cerebral aneurysms and variations in the circle of Willis.. Stroke. https://doi.org/10.1161/01.str.15.5.846
-4. Gino Maguida, Ashfaq M Shuaib (2023). Collateral Circulation in Ischemic Stroke: An Updated Review. Journal of Stroke. https://doi.org/10.5853/jos.2022.02936
-5. Simon J. Dimmick, Kenneth Charles Faulder (2009). Normal Variants of the Cerebral Circulation at Multidetector CT Angiography. Radiographics. https://doi.org/10.1148/rg.294085730
-6. Alexander M. McKinney, Christopher S. Palmer, Charles L. Truwit, Ayşe Tuba Karagülle, Mehmet Tekşam (2007). Detection of Aneurysms by 64-Section Multidetector CT Angiography in Patients Acutely Suspected of Having an Intracranial Aneurysm and Comparison with Digital Subtraction and 3D Rotational Angiography. American Journal of Neuroradiology. https://doi.org/10.3174/ajnr.a0848
-7. Showkathali Iqbal (2013). A Comprehensive Study of the Anatomical Variations of the Circle of Willis in Adult Human Brains. JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH. https://doi.org/10.7860/jcdr/2013/6580.3563
-8. Joshua D. Jones, Pedro Castanho, Peter J. Bazira, Katherine A. Sanders (2020). Anatomical variations of the circle of Willis and their prevalence, with a focus on the posterior communicating artery: A literature review and meta‐analysis. Clinical Anatomy. https://doi.org/10.1002/ca.23662
-9. Hideshige Tanaka, N Fujita, Takuya Enoki, K Matsumoto, Y Watanabe, Kenya Murase, et al. (2006). Relationship between variations in the circle of Willis and flow rates in internal carotid and basilar arteries determined by means of magnetic resonance imaging with semiautomated lumen segmentation: reference data from 125 healthy volunteers.. PubMed Central.
-10. Qi Li, Jialun Li, Fajin Lv, Kewei Li, Tianyou Luo, Peng Xie (2011). A multidetector CT angiography study of variations in the circle of Willis in a Chinese population. Journal of Clinical Neuroscience. https://doi.org/10.1016/j.jocn.2010.07.137
-11. Virginija Gaigalaitė, Augenijus Vilimas, Jūratė Dementavičienė, Sonata Varvuolyte, Inga Slautaitė (2026). Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and TIA. Frontiers in Neurology. https://doi.org/10.3389/fneur.2026.1752669
-12. Marc A. Lazzaro, Bichun Ouyang, Michael Chen (2011). The role of circle of Willis anomalies in cerebral aneurysm rupture. Journal of NeuroInterventional Surgery. https://doi.org/10.1136/jnis.2010.004358
-13. Sandhya Arvind Gunnal, M. S. Farooqui, Rajendra Namdeo Wabale (2014). Anatomical Variations of the Circulus Arteriosus in Cadaveric Human Brains. Neurology Research International. https://doi.org/10.1155/2014/687281
-14. Phebe J. Groenheide, Iris N. Vos, Mark K. Bakker, Robin Bülow, Irene C. van der Schaaf, Ynte Marije Ruigrok (2026). Anatomic Variations of the Circle of Willis and Their Association with Intracranial Aneurysm Presence and Location. American Journal of Neuroradiology. https://doi.org/10.3174/ajnr.a9428
-15. K. Ranil D. de Silva, Rukmal Silva, W. S. L. Gunasekera, RW Jayesekera (2009). Prevalence of typical circle of Willis and the variation in the anterior communicating artery: A study of a Sri Lankan population. Annals of Indian Academy of Neurology. https://doi.org/10.4103/0972-2327.56314
-16. K. Ranil D. de Silva, Rukmal Silva, Dhammika Amaratunga, W. S. L. Gunasekera, RW Jayesekera (2011). Types of the cerebral arterial circle (circle of Willis) in a Sri Lankan Population. BMC Neurology. https://doi.org/10.1186/1471-2377-11-5
-17. Yu-Ming Chuang, Lung Chan, Yen-Jun Lai, Kuei‐Hong Kuo, Yih-Hwa Chiou, Lih-Wen Huang, et al. (2012). Configuration of the Circle of Willis is associated with less symptomatic intracerebral hemorrhage in ischemic stroke patients treated with intravenous thrombolysis. Journal of Critical Care. https://doi.org/10.1016/j.jcrc.2012.08.018
-18. Hashime Meketa Negatie, Molla Asnake Kebede, Alemayehu Dagne Abate, Solyana Haileselassie Admassie, Adugnaw Bogale Worku, Hanan Tofiek Ahmed, et al. (2025). Association of circle of willis variants with stroke and aneurysm: insights from a tertiary hospital in Ethiopia. BMC Neurology. https://doi.org/10.1186/s12883-025-04082-y
-19. Bruno Coulier (2018). Duplication of the Posterior Cerebral Artery (PCA) or “True Fetal PCA”: An Extremely Rare Variant. Journal of the Belgian Society of Radiology. https://doi.org/10.5334/jbsr.1502
-20. Mohammad Wasay, Safia Awan, Naila Shahbaz, Sara A. Khan, Khalid Sher, Abdul Malik, et al. (2023). Neurological disorders and disability in Pakistan: A cross-sectional multicenter study. Journal of the Neurological Sciences. https://doi.org/10.1016/j.jns.2023.120754
-21. Jer‐Shen Chen, Jih-Hsin Huang, Kuan‐Ming Chiu, Chih-Yao Chiang (2022). Extent of Left Ventricular Mass Regression and Impact of Global Left Ventricular Afterload on Cardiac Events and Mortality after Aortic Valve Replacement. Journal of Clinical Medicine. https://doi.org/10.3390/jcm11247482
-22. Futoshi Eto, Takeshi Yoshimoto, Shuhei Okazaki, Kunihiro Nishimura, Shiori Ogura, Eriko Yamaguchi, et al. (2021). RNF213 p.R4810K (c.14429G > A) Variant Determines Anatomical Variations of the Circle of Willis in Cerebrovascular Disease. Frontiers in Aging Neuroscience. https://doi.org/10.3389/fnagi.2021.681743
-23. Alaattin Yurt, Kubilay Uçar, Füsun Demirçivi Özer, İsmail Oran, Nuri M Arda (2008). A Rare Embryologic Variation: Anterior Communicating Artery Aneurysm Associated with Carotid–-Anterior Cerebral Artery Anastomosis or Infraoptic Course of the Anterior Cerebral Artery. Clinical Medicine: Case Reports. https://doi.org/10.4137/ccrep.s918
-24. Mehmet Karahan, Sınan Sabit Kocabeyoğlu, Ümit Kervan, Doğan Emre Sert, Emre Aygün, Muharrem Tola, et al. (2020). Effects of continuous‐flow left ventricular assist devices on cerebral hemodynamics. Artificial Organs. https://doi.org/10.1111/aor.13616
-25. Aisha Hassan Brohi, Kevin Joseph Jerome Borges, Gulraiz Hikmat Yar, Syed Nudrat Nawaid Shah, Nuzhat Hassan (2018). Configuration of Circle of Willis and Its Clinical Significance. Journal of Bahria University Medical and Dental College. https://doi.org/10.51985/jbumdc2018078
-26. Tara Tritsch, Mohammadali M. Shoja, Andrew Schleffer, Richard Shane Tubbs (2024). Examining Atherosclerosis Patterns in the Circle of Willis: A Case Study of Duplicated Anterior Communicating Artery. Cureus. https://doi.org/10.7759/cureus.53321
-27. Osamu Sasaki, Noriaki Hattori, Hajime Nakahama, Noriko Inoue, Satoko Nakamura, Takashi Inenaga, et al. (2006). Positive correlations between cerebral choline and renal dysfunction in chronic renal failure. Neuroradiology. https://doi.org/10.1007/s00234-006-0104-1
+1. Al-Hussain SM, Shoter AM, Bataina ZM. Circle of Willis in adults. Saudi Medical Journal,2001:22(10):895–898. https://doi.org/10.15537/1658-3175.1519
+2. Alastruey J, Parker KH, Peiro J, Byrd SM, Sherwin SJ. Modelling the circle of Willis to assess the effects of anatomical variations and occlusions on cerebral flows. Journal of Biomechanics,2007:40(8):1794–1805. https://doi.org/10.1016/j.jbiomech.2006.07.008
+3. Alharbi A, Al Saffar H. Anatomical variations of the circle of Willis in a Saudi population using magnetic resonance angiography. Saudi Medical Journal,2022:43(6):601–609.
+4. Ayre AJ, Cornwall J, Osborne NJ, Petcu EB, Ranaraja S, Straube S, et al. A new classification system for the anatomical variations of the human circle of Willis: A systematic review. Journal of Anatomy,2022:241(2):275–293. https://doi.org/10.1111/joa.13616
+5. Ballesteros-Zebadua P, Pardo-Villarreal T, FrancoChavez MA. Circle of Willis variants and their relationship to carotid stenosis in patients with ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2020:29(7):104858. https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.104
+6. Berghout BP, Soyupak RF, Ikram MK, Bos D. Variations in intracranial arterial anatomy of the circle of Willis and their association with arteriosclerosis in patients with ischemic cerebrovascular disease. Journal of Neurology,2023:270(3):1234–1242. https://doi.org/10.1177/17474930251322678
+7. Boyajian RA, Krayenbühl N, Lasjaunias P. Circle of Willis in adults. Saudi Medical Journal,2001:22(10):899–902. https://doi.org/10.15537/1658-3175.1519
+8. Brownlee RD, Tranmer BI, Sevick RJ, Karmy G, Curry BJ. Circle of Willis variation in a complex stroke presentation: A case report. Journal of Medical Case Reports,2006:12(1):45–49. https://doi.org/10.1186/1752-1947-1-45
+9. Casas-Vara A, Vazquez R, Marti-Fabregas J. Correlation between the integrity of the circle of Willis and the severity of initial noncardiac cerebral infarction increased odds of intracranial aneurysms: The Tromsø study. Journal of the Neurological Sciences,2024:452:120754. https://doi.org/10.1016/j.jns.2023.120754
+10. Jones JD, Castanho P, Bazira P, Sanders K. Anatomical variations of the circle of Willis and their prevalence, with a focus on the posterior communicating artery: A literature review and meta-analysis. Clinical Anatomy,2021:34(7):978–990. https://doi.org/10.1002/ca.23662
+11. Kapoor K, Singh B, Dewan LIJ. Variations in the configuration of the circle of Willis. Anatomical Science International,2008:83(2):96–106. https://doi.org/10.1111/j.1447-073X.2008.00229.x
+12. Karahan M, Kocabeyoglu SS, Kervan U, Sert DE, Aygun E, Tola M, et al. Effects of continuous-flow left ventricular assist devices on cerebral hemodynamics. Artificial Organs,2020:44(5):457–464. https://doi.org/10.1111/aor.13616
+13. Kayembe KN, Sasahara M, Hazama F. Cerebral aneurysms and variations in the circle of Willis. Stroke,1984:15(5):846–850. https://doi.org/10.1161/01.STR.15.5.846
+14. Kirtiraj N, Deopujari C. Association of circle of Willis variants with stroke and aneurysm: Insights from a tertiary hospital in Ethiopia. BMC Neurology,2025:25:78. https://doi.org/10.1186/s12883025-04082-y
+15. Klimek-Piotrowska W, Kopec M, Kochana M, Krzyżewski RM, Tomaszewski KA, Brzegowy P. Configurations of the circle of Willis: A computed tomography angiography-based study on a Polish population. Folia Morphologica,2016:75(3):337–343. https://doi.org/10.5603/FM.a2015.0134
+16. Krabbe-Hartkamp MJ, van der Grond J, de Leeuw FE, de Groot JC, Algra A, Hillen B, et al. Circle of Willis: Morphologic variation on three-dimensional time-offlight MR angiograms. Radiology,1998:207(1):103– https://doi.org/10.1148/radiology.207.1.9530305
+17. https://doi.org/10.1148/radiology.207.1.9530305
+18. Lazzaro MA, Ouyang B, Chen M. The role of circle of Willis anomalies in cerebral aneurysm rupture. Journal of NeuroInterventional Surgery,2012:4(1):22–26. https://doi.org/10.1136/jnis.2010.004358
+19. Li Q, Li J, Lv F, Li K, Luo T, Xie P. A multidetector CT angiography study of variations in the circle of Willis in a Chinese population. Journal of Clinical Neuroscience,2011:18(3):379–383. https://doi.org/10.1016/j.jocn.2010.07.137
+20. McKinney AM, Palmer CS, Truwit CL, Karagulle A, Teksam M. Detection of aneurysms by 64-section multidetector CT angiography in patients acutely suspected of having an intracranial aneurysm and comparison with digital subtraction and 3D rotational angiography. American Journal of Neuroradiology,2008:29(3):594–602. https://doi.org/10.3174/ajnr.a0848
+21. Merckel LG, Van der Heijden J, Peluso JPP, Ruigrok YM, Rinkel GJE. Heritability of circle of Willis variations in families with intracranial aneurysms. PLOS ONE, 2018, 13(1). https://doi.org/10.1371/journal.pone.0191493
+22. Munshi S, Patel R, Kumar A. A cross-sectional study on the variations of the circle of Willis in human cadavers and its clinical significance. European Journal of Cardiovascular Medicine,2025:15(2):88–97.
+23. Papantchev V, Hristov S, Todorova D, Naydenov E, Paloff A, Nikolov D, et al. Analysis of the circle of Willis morphology in relation to the vessel diameters. Interactive Cardiovascular and Thoracic Surgery,2007:6(3):348–353. https://doi.org/10.1510/icvts.2006.147041
+24. Poudel S, Shrestha B, Karki DB. Prevalence and patterns of circle of Willis variants in a civil service hospital: A retrospective cross-sectional study using 3 Tesla magnetic resonance angiography. Journal of Nepal Health Research Council,2025:23(2):210–217. https://doi.org/10.31729/jnma.9057
+25. Prasad V, Menon S, Balaji R. Circle of Willis variations and features in an American Midwestern cadaver population. Translational Research in Anatomy,2025:39:100365. https://doi.org/10.1016/j.tria.2025.100365
+26. Qiu C, Zhang Y, Wang Q, Li J, Zhu W. Multidetector CT angiography of the circle of Willis: Association of its variants with carotid artery disease and brain ischemia. European Radiology,2022:32(1):233–243. https://doi.org/10.1007/s00330-021-08095-5
+27. Rai R, Iwanaga J, Shokouhi G, Oskouian RJ, Tubbs RS. Morphologic variations in the circle of Willis as a risk factor for aneurysm rupture in the anterior and posterior communicating arteries. World Neurosurgery,2018:118:153. https://doi.org/10.1016/j.wneu.2022.01.115
+28. Ranade D, Bhide A, Kadam S. Interaction between vertebral artery hypoplasia and circle of Willis variants in posterior circulation stroke and transient ischemic attack. Frontiers in Neurology,2020:17:1752669. https://doi.org/10.3389/fneur.2026.1752669
+29. Ravindran K, Casabella-Abril C, Ogilvy CS. Collateral circulation in ischemic stroke: An updated review. Journal of Stroke,2022:25(1):1–17. https://doi.org/10.5853/jos.2022.02936
+30. Sanchez van Kammen M, van Rooij FG, Rinkel GJE. Left anterior cerebral artery arising from a right internal carotid artery: A rare case of carotid–anterior cerebral artery anastomosis. Interdisciplinary Neurosurgery,2023:33:101740. https://doi.org/10.1016/j.inat.2023.101740
+31. Shah DJ, Husain AM, Rathod AD, Panchal DR, Vora RK. A cross-sectional study on the variations of the circle of Willis in human cadavers and its clinical significance. European Journal of Cardiovascular Medicine,2019:9(3):112–120.
+32. Sharma S, Deo T, Kumar M. Configuration of circle of Willis and its clinical significance. Journal of Bahria University Medical and Dental College,2018:8(4):270– 273. https://doi.org/10.51985/jbumdc2018078
+33. Silva MA, See AP, Kilbride RD, Nick MF, Feske SK. Absent collateral function of the circle of Willis as risk factor for ischemic stroke. Journal of Stroke and Cerebrovascular Diseases,2017:26(6):1263–1269. https://doi.org/10.1159/000071115
+34. Tanaka H, Fujita N, Enoki T, Matsumoto K, Watanabe Y, Murase K, et al. Relationship between variations in the circle of Willis and flow rates in internal carotid and basilar arteries determined by means of magnetic resonance imaging with semiautomated lumen segmentation: Reference data from 125 healthy volunteers. American Journal of Neuroradiology,2006:27(8):1770–1775.
+35. Tandel AP, Bhojwani NK, Patel NK. Circle of Willis configuration and thrombus localization impact on ischemic stroke patient outcomes: A systematic review. Journal of Clinical Medicine,2022:11(24):7482. https://doi.org/10.3390/jcm11247482
+36. Tricco AC, Lillie E, Zarin W, O'Brien KK, Colquhoun H, Levac D, et al. PRISMA extension for scoping reviews (PRISMA-ScR): Checklist and explanation. Annals of Internal Medicine,2018:169(7):467–473. https://doi.org/10.7326/M18-0850
+37. Tritsch T, Shoja MM, Schleffer A, Tubbs RS. Examining atherosclerosis patterns in the circle of Willis: A case study of duplicated anterior communicating artery. Cureus,2024:16(1). https://doi.org/10.7759/cureus.53321
+38. Uchino A, Nomiyama K, Takase Y, Kudo S. Anterior cerebral artery variations detected by MR angiography. Neuroradiology,2006:48(9):647–652. https://doi.org/10.1007/s00234-006-0104-1
+39. Vasović L, Milenkovic Z, Antic S, Ugrenovic S, Jovanovic I, Kundalic B. et al. The comparative anatomical study of the posterior communicating artery in humans. Vojnosanitetski Pregled,2013:70(3):302– 308.
+40. Wang Y, Zhao L, Li X, Wu Y, Zheng X, Chen G. Interaction of the circle of Willis with intracranial atherosclerosis and its effect on stroke: A CT angiography study. Frontiers in Neurology,2022:13:858726.
+41. Xu X, Yin X, Wang C, Yu H. MRA study on variation of the circle of Willis in healthy Chinese male adults. https://doi.org/10.1155/2015/976340
+42. BioMed Research International,2020:2020:3067679. https://doi.org/10.1155/2020/3067679
+43. Yang H, Jiang X, Zhou X, Li Y, Zhang W. Association of middle cerebral artery aneurysms and variation of the A1 segment. Frontiers in Neurology,2025:16:11936263. https://doi.org/10.1371/journal.pone.0319500
+44. Yurt A, Uçar K, Özer F, Oran I, Arda N. A rare embryologic variation: Anterior communicating artery aneurysm associated with carotid–anterior cerebral artery anastomosis or infraoptic course of the anterior cerebral artery. Clinical Medicine Insights: Case Reports,2008:1:25–30. https://doi.org/10.4137/CCRep.S918
+45. Zaidi SF, Aletich V, Ansari SA. Assessment of malformations, variations and diameters of vessels forming the circle of Willis: An autopsy study in a noncerebrovascular cohort. Clinical Neurology and Neurosurgery,2018:173:62–67. https://doi.org/10.1016/j.clineuro.2018.07.015
+46. Zhang Q, Li Y, Chen K, Liu Z, Xu D. Anatomical variations in the circle of Willis and the formation and rupture of intracranial aneurysms: A systematic review and meta-analysis. Frontiers in Neurology,2023:14:1091361. https://doi.org/10.3389/fneur.2023.1091361
 
 
 ---
@@ -3902,7 +3971,7 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 28 October 2025
 - **Volume / issue / pages:** 5 / 10 / –
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i10-08/2025
 - **ISSN:** 2770-5803, 2770-582X
 - **Publisher:** International Journal of Clinical Science and Medical Research
@@ -4672,41 +4741,41 @@ Available at: https://journalofmedical.org/
 
 ## References
 
-1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316.
-2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453.
-3. Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249.
+1. Gantsova, E., Serova, O., Vishnyakova, P., Deyev, I., Elchaninov, A., & Fatkhudinov, T. (2024). Mechanisms and physiological relevance of acidbase exchange in functional units of the kidney. PeerJ, 12, e17316. https://doi.org/10.7717/peerj.17316
+2. Gusev, E., Solomatina, L., Zhuravleva, Y., & Sarapultsev, A. (2021). The pathogenesis of endstage renal disease from the standpoint of the theory of general pathological processes of inflammation. International journal of molecular sciences, 22(21), 11453. https://doi.org/10.3390/ijms222111453
+3. Liu, D., Cheng, F., Pan, S., & Liu, Z. (2020). Stem cells: a potential treatment option for kidney diseases. Stem cell research & therapy, 11(1), 249. https://doi.org/10.1186/s13287-020-01751-2
 4. Lebedenko, C. G., & Banerjee, I. A. (2021).
-5. Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40.
-6. Schwartz, G. J., & Rashid, M. (2021). Overview, structure, and function of the nephron. In Pediatric Critical Care: Text and Study Guide (pp. 863-909). Cham: Springer International Publishing.
-7. Hoenig, M. P., & Hladik, G. A. (2018). Overview of kidney structure and function. In National Kidney Foundation's Primer on Kidney Diseases (pp. 2-18). Elsevier.
+5. Enhancing Kidney vasculature in tissue engineering—Current trends and approaches: A Review. Biomimetics, 6(2), 40. https://doi.org/10.3390/biomimetics6020040
+6. Schwartz, G. J., & Rashid, M. (2021). Overview, structure, and function of the nephron. In Pediatric Critical Care: Text and Study Guide (pp. 863-909). Cham: Springer International Publishing. https://doi.org/10.1007/978-3-030-53363-2_29
+7. Hoenig, M. P., & Hladik, G. A. (2018). Overview of kidney structure and function. In National Kidney Foundation's Primer on Kidney Diseases (pp. 2-18). Elsevier. https://doi.org/10.1016/b978-0-323-47794-9.00001-9
 8. Koeppen, B. M., & Stanton, B. A. (2018). Renal Physiology E-Book: Renal Physiology E-Book.
 9. Elsevier Health Sciences.
 10. Hosseinzadeh, H. (2025). Urinary System. In Fundamentals of Medicine for Biomedical Engineering (pp. 695-742). Cham: Springer Nature Switzerland.
 11. Valinsky, W. C. (2017). Functional characterization of transient receptor potential melastatin 7 (TRPM7) and renal epithelial anion currents. McGill University (Canada).
-12. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24.
-13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311.
-14. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24.
-15. Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52.
-16. Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579.
-17. Kim, H., Jang, H., Kim, T. W., Kang, B. H., Lee, S. E., Jeon, Y. K., ... & Youn, H. D. (2015). Core pluripotency factors directly regulate metabolism in embryonic stem cell to maintain pluripotency. Stem cells, 33(9), 2699-2711.
-18. Bussolati, B., & Camussi, G. (2015). Therapeutic use of human renal progenitor cells for kidney regeneration. Nature Reviews Nephrology, 11(12), 695-706.
-19. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells.
+12. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
+13. Krolewski, A. S., Skupien, J., Rossing, P., & Warram, J. H. (2017). Fast renal decline to endstage renal disease: an unrecognized feature of nephropathy in diabetes. Kidney international, 91(6), 1300-1311. https://doi.org/10.1016/j.kint.2016.10.046
+14. Romagnani, P., Remuzzi, G., Glassock, R., Levin, A., Jager, K. J., Tonelli, M., ... & Anders, H. J. (2017). Chronic kidney disease. Nature reviews Disease primers, 3(1), 1-24. https://doi.org/10.1038/nrdp.2017.88
+15. Kellum, J. A., Romagnani, P., Ashuntantang, G., Ronco, C., Zarbock, A., & Anders, H. J. (2021). Acute kidney injury. Nature reviews Disease primers, 7(1), 52. https://doi.org/10.1038/s41572-021-00284-z
+16. Schmitt, R., & Melk, A. (2017). Molecular mechanisms of renal aging. Kidney international, 92(3), 569-579. https://doi.org/10.1016/j.kint.2017.02.036
+17. Kim, H., Jang, H., Kim, T. W., Kang, B. H., Lee, S. E., Jeon, Y. K., ... & Youn, H. D. (2015). Core pluripotency factors directly regulate metabolism in embryonic stem cell to maintain pluripotency. Stem cells, 33(9), 2699-2711. https://doi.org/10.1002/stem.2073
+18. Bussolati, B., & Camussi, G. (2015). Therapeutic use of human renal progenitor cells for kidney regeneration. Nature Reviews Nephrology, 11(12), 695-706. https://doi.org/10.1038/nrneph.2015.126
+19. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells. https://doi.org/10.1007/s00467-016-3339-z
 20. Pediatric Nephrology, 32(2), 195-200.
-21. Mari, C., & Winyard, P. (2015). Concise review: understanding the renal progenitor cell niche in vivo to recapitulate nephrogenesis in vitro. Stem cells translational medicine, 4(12), 1463-1471.
-22. Tamargo, C., Hanouneh, M., & Cervantes, C. E. (2024). Treatment of acute kidney injury: a review of current approaches and emerging innovations. Journal of Clinical Medicine, 13(9), 2455.
-23. Takasato, M., Er, P. X., Becroft, M., Vanslambrouck, J. M., Stanley, E. G., Elefanty, A. G., & Little, M. H. (2014). Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney. Nature cell biology, 16(1), 118-126.
-24. Wang, Y., Zhou, C. J., & Liu, Y. (2018). Wnt signaling in kidney development and disease. Progress in molecular biology and translational science, 153, 181-207.
-25. Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692.
-26. Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518.
-27. Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900.
-28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture.
-29. Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172.
-30. Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press.
-31. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells.
+21. Mari, C., & Winyard, P. (2015). Concise review: understanding the renal progenitor cell niche in vivo to recapitulate nephrogenesis in vitro. Stem cells translational medicine, 4(12), 1463-1471. https://doi.org/10.5966/sctm.2015-0104
+22. Tamargo, C., Hanouneh, M., & Cervantes, C. E. (2024). Treatment of acute kidney injury: a review of current approaches and emerging innovations. Journal of Clinical Medicine, 13(9), 2455. https://doi.org/10.3390/jcm13092455
+23. Takasato, M., Er, P. X., Becroft, M., Vanslambrouck, J. M., Stanley, E. G., Elefanty, A. G., & Little, M. H. (2014). Directing human embryonic stem cell differentiation towards a renal lineage generates a self-organizing kidney. Nature cell biology, 16(1), 118-126. https://doi.org/10.1038/ncb2894
+24. Wang, Y., Zhou, C. J., & Liu, Y. (2018). Wnt signaling in kidney development and disease. Progress in molecular biology and translational science, 153, 181-207. https://doi.org/10.1016/bs.pmbts.2017.11.019
+25. Mukherjee, M., Fogarty, E., Janga, M., & Surendran, K. (2019). Notch signaling in kidney development, maintenance, and disease. Biomolecules, 9(11), 692. https://doi.org/10.3390/biom9110692
+26. Trueb, B., Amann, R., & Gerber, S. D. (2013). Role of FGFRL1 and other FGF signaling proteins in early kidney development. Cellular and molecular life sciences, 70(14), 2505-2518. https://doi.org/10.1007/s00018-012-1189-9
+27. Taguchi, A., & Nishinakamura, R. (2015). Nephron reconstitution from pluripotent stem cells. Kidney international, 87(5), 894-900. https://doi.org/10.1038/ki.2014.358
+28. Sallam, M. (2021). Using embryonic stem cellderived ureteric buds for ureter engineering and Available at: https://journalofmedical.org/ Vica Hilda Amelia et al, Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies developing methods to connect them to host kidneys in culture. https://doi.org/10.55677/ijcsmr/v5i10-08/2025
+29. Xu, J., Lamouille, S., & Derynck, R. (2009). TGFβ-induced epithelial to mesenchymal transition. Cell research, 19(2), 156-172. https://doi.org/10.1038/cr.2009.5
+30. Davidson, A. J., Lewis, P., Przepiorski, A., & Sander, V. (2019, July). Turning mesoderm into kidney. In Seminars in cell & developmental biology (Vol. 91, pp. 86-93). Academic Press. https://doi.org/10.1016/j.semcdb.2018.08.016
+31. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells. https://doi.org/10.1007/s00467-016-3339-z
 32. Pediatric Nephrology, 32(2), 195-200.
-33. Perl, A. J., Schuh, M. P., & Kopan, R. (2022). Regulation of nephron progenitor cell lifespan and nephron endowment. Nature Reviews Nephrology, 18(11), 683-695.
-34. Lv, J., Yu, H., Du, S., Xu, P., Zhao, Y., Qi, W., & Wang, X. (2025). Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases. Journal of Translational Medicine, 23(1), 95.
-35. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells.
+33. Perl, A. J., Schuh, M. P., & Kopan, R. (2022). Regulation of nephron progenitor cell lifespan and nephron endowment. Nature Reviews Nephrology, 18(11), 683-695. https://doi.org/10.1038/s41581-022-00620-w
+34. Lv, J., Yu, H., Du, S., Xu, P., Zhao, Y., Qi, W., & Wang, X. (2025). Targeting endoplasmic reticulum stress: an innovative therapeutic strategy for podocyte-related kidney diseases. Journal of Translational Medicine, 23(1), 95. https://doi.org/10.1186/s12967-025-06076-3
+35. Nishinakamura, R., Sharmin, S., & Taguchi, A. (2017). Induction of nephron progenitors and glomeruli from human pluripotent stem cells. https://doi.org/10.1007/s00467-016-3339-z
 36. Pediatric Nephrology, 32(2), 195-200. Available at: https://journalofmedical.org/
 
 
@@ -5291,7 +5360,7 @@ Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Ef
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 15 May 2025
 - **Volume / issue / pages:** 5 / 5 / –
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 - **ISSN:** 2770-5803, 2770-582X
 - **Publisher:** International Journal of Clinical Science and Medical Research
@@ -5348,7 +5417,7 @@ Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in C
 - **Journal:** Jurnal Ilmu Kedokteran dan Kesehatan Indonesia
 - **Published:** 30 March 2025
 - **Volume / issue / pages:** 5 / 1 / 322–334
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55606/jikki.v5i1.7238
 - **ISSN:** 2827-797X, 2827-8488
 - **Publisher:** Politeknik Pratama Purwokerto

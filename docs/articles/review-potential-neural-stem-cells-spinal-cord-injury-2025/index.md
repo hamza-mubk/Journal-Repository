@@ -5,7 +5,7 @@
 - **Journal:** Jurnal Ilmu Kedokteran dan Kesehatan Indonesia
 - **Published:** 30 March 2025
 - **Volume / issue / pages:** 5 / 1 / 322–334
-- **Type:** Research article
+- **Type:** Review article
 - **DOI:** https://doi.org/10.55606/jikki.v5i1.7238
 - **ISSN:** 2827-797X, 2827-8488
 - **Publisher:** Politeknik Pratama Purwokerto
