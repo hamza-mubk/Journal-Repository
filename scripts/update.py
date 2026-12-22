@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import os
+from collections import Counter
 import re
 import shutil
 import subprocess
@@ -360,31 +361,38 @@ REF_HEAD = re.compile(r"^\s*(references|reference list|bibliography|literature c
 DOI_RE = re.compile(r"\b(10\.\d{4,9}/[^\s\"<>]+[^\s\"<>.,;)\]])", re.I)
 
 
+PARSER_VERSION = 2
+AUTHOR_START = re.compile(r"^(?:[A-Z][A-Za-z'\u2019\-]+(?:\s(?:van|de|der|von|da|del|[A-Z][a-z]+))?,\s?(?:[A-Z]\.|[A-Z][a-z]+)|[A-Z][A-Za-z'\u2019\-]+\s[A-Z]{1,3}[,.])")
+
+
 def parse_references(text: str) -> list[dict]:
     heads = list(REF_HEAD.finditer(text))
     if not heads:
         return []
-    block = text[heads[-1].end():]
-    block = re.sub(r"\f", "\n", block)
-    lines = [l.rstrip() for l in block.splitlines()]
+    freq = Counter(l.strip() for l in text.splitlines() if len(l.strip()) > 15)
+    block = text[heads[-1].end():].replace("\f", "\n")
+    lines = [l.strip() for l in block.splitlines()]
+    lines = [l for l in lines if l and not re.fullmatch(r"(page\s*)?\d{1,4}", l, flags=re.I) and freq.get(l, 0) < 2]
+    numbered = sum(1 for l in lines if re.match(r"^(\[\d{1,3}\]|\d{1,3}[.)])\s+", l)) >= 3
+    start_num = re.compile(r"^(\[\d{1,3}\]|\d{1,3}[.)])\s+")
     entries: list[str] = []
     cur = ""
-    start_num = re.compile(r"^\s*(\[\d{1,3}\]|\d{1,3}[.)])\s+")
-    for l in lines:
-        s = l.strip()
-        if not s:
-            continue
-        if re.fullmatch(r"(page\s*)?\d{1,4}", s, flags=re.I):
-            continue
-        if start_num.match(s):
+    for s in lines:
+        if numbered:
+            new_entry = bool(start_num.match(s))
+            s2 = start_num.sub("", s)
+        else:
+            looks_done = bool(re.search(r"(\(?(19|20)\d{2}[a-z]?\)?)", cur)) and (cur.endswith(".") or re.search(r"(doi\.org/|doi:)\S+$", cur, re.I) or re.search(r"\d$", cur))
+            new_entry = bool(AUTHOR_START.match(s)) and (not cur or looks_done)
+            s2 = s
+        if new_entry:
             if cur:
                 entries.append(cur)
-            cur = start_num.sub("", s)
-        elif cur and (cur.endswith(".") and re.match(r"^[A-Z][A-Za-z'\-]+,?\s+([A-Z]\.?|[A-Z][a-z]+)", s) and not start_num.match(lines[0] if lines else "")):
-            entries.append(cur)
-            cur = s
+            cur = s2
+        elif cur:
+            cur = cur[:-1] + s2 if (cur.endswith("-") and not re.search(r"(doi|https?)\S*-$", cur)) else cur + ("" if cur.endswith("/") else " ") + s2
         else:
-            cur = (cur + (" " if not cur.endswith("-") else "") + s).strip() if cur else s
+            cur = s2
     if cur:
         entries.append(cur)
     out = []
@@ -395,16 +403,6 @@ def parse_references(text: str) -> list[dict]:
         m = DOI_RE.search(e) or DOI_RE.search(e.replace(" ", ""))
         out.append({"text": e, "doi": norm_doi(m.group(1)) if m else None, "source": "pdf"})
     return out[:400]
-
-
-def manual_pdf(rec: dict) -> Path | None:
-    """A PDF the owner put in data/pdfs/, named by OpenAlex id or by DOI with / replaced by _."""
-    folder = DATA / "pdfs"
-    names = [rec.get("openalex_id"), (rec.get("doi") or "").replace("/", "_")]
-    for n in names:
-        if n and (folder / (n + ".pdf")).exists():
-            return folder / (n + ".pdf")
-    return None
 
 
 def pdf_matches(data: bytes, title: str) -> bool:
@@ -511,10 +509,12 @@ def mirror_pdf(rec: dict) -> None:
         rec["fulltext_file"] = str(txt_path.relative_to(ROOT))
         text = txt_path.read_text(encoding="utf-8", errors="ignore")
         rec["fulltext_words"] = len(text.split())
-        if not rec.get("references"):
+        refs_now = rec.get("references") or []
+        if not refs_now or (refs_now[0].get("source") == "pdf" and rec.get("references_parser", 1) < PARSER_VERSION):
             refs = parse_references(text)
-            if refs:
+            if refs and len(refs) >= len(refs_now):
                 rec["references"] = refs
+        rec["references_parser"] = PARSER_VERSION
 
 
 # ---------------------------------------------------------------- reference enrichment
