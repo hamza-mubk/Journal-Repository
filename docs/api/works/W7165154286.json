@@ -281,13 +281,13 @@
       "doi": null,
       "resolved": false,
       "source": "pdf",
-      "text": "Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of Spine Surgery. Advance online publication."
+      "text": "Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of"
     },
     {
       "doi": null,
       "resolved": false,
       "source": "pdf",
-      "text": "Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of Spine Surgery. Advance online publication."
+      "text": "Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of"
     },
     {
       "doi": null,
@@ -299,7 +299,7 @@
       "doi": null,
       "resolved": false,
       "source": "pdf",
-      "text": "Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal. Advance online publication."
+      "text": "Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal."
     },
     {
       "doi": "10.1039/d4bm00848k",
@@ -633,7 +633,7 @@
       },
       "resolved": true,
       "source": "pdf",
-      "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication."
+      "text": "Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal."
     },
     {
       "doi": "10.1016/j.spinee.2020.04.012",
@@ -773,9 +773,10 @@
       "doi": null,
       "resolved": false,
       "source": "pdf",
-      "text": "Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215. Available at: https://journalofmedical.org/"
+      "text": "Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215."
     }
   ],
+  "references_parser": 2,
   "related_works": [
     "W2435415123",
     "W2898367372",
@@ -796,7 +797,7 @@
     "Spinal Fractures and Fixation Techniques"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",

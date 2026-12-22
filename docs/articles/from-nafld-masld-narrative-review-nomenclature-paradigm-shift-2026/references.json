@@ -1,0 +1,897 @@
+[
+  {
+    "id": "ref1",
+    "type": "article",
+    "title": "A (AASLD). New MASLD nomenclature. 2023 [cited Jul 16]. Available from: https://www.aasld.org/new-masld-nomenclature",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref2",
+    "type": "article",
+    "title": "American Association for the Study of Liver Diseases. Resmetirom therapy for metabolic dysfunctionassociated steatohepatitis: An update to the 2023 AASLD practice guidance. Hepatology. 2025;81(1).",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref3",
+    "type": "book-chapter",
+    "title": "Nonalcoholic Fatty Liver Disease and Hepatocellular Carcinoma",
+    "container-title": "Nonalcoholic Fatty Liver Disease (NAFLD)",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "page": "137-163",
+    "DOI": "10.2174/9781681084657117010011",
+    "URL": "https://doi.org/10.2174/9781681084657117010011",
+    "publisher": "BENTHAM SCIENCE PUBLISHERS",
+    "note": "American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022."
+  },
+  {
+    "id": "ref4",
+    "type": "article",
+    "title": "American Journal of Managed Care. FDA approves semaglutide for MASH with fibrosis. 2025 Aug.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref5",
+    "type": "article",
+    "title": "Applied Clinical Trials Online. Efruxifermin shows long-term promise in MASH-related cirrhosis despite missing primary endpoint in phase IIb trial. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref6",
+    "type": "article-journal",
+    "title": "Metabolic dysfunction-associated steatotic liver disease, cardiometabolic risk factors, and cardiovascular disease",
+    "author": [
+      {
+        "family": "Kyhl",
+        "given": "Lærke Kristine"
+      },
+      {
+        "family": "Nordestgaard",
+        "given": "Børge Grønne"
+      },
+      {
+        "family": "Tybjærg-Hansen",
+        "given": "Anne"
+      },
+      {
+        "family": "Nielsen",
+        "given": "Sune Fallgaard"
+      }
+    ],
+    "container-title": "Atherosclerosis",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "411",
+    "page": "120551",
+    "DOI": "10.1016/j.atherosclerosis.2025.120551",
+    "URL": "https://doi.org/10.1016/j.atherosclerosis.2025.120551",
+    "publisher": "Elsevier BV",
+    "note": "Atherosclerosis. Metabolic dysfunction-associated steatotic liver disease, cardiometabolic risk factors, and cardiovascular disease. 2025."
+  },
+  {
+    "id": "ref7",
+    "type": "article-journal",
+    "title": "Bariatric–metabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): a multicentre, open-label, randomised trial",
+    "author": [
+      {
+        "family": "Verrastro",
+        "given": "Ornella"
+      },
+      {
+        "family": "Panunzi",
+        "given": "Simona"
+      },
+      {
+        "family": "Castagneto-Gissey",
+        "given": "Lidia"
+      },
+      {
+        "family": "De Gaetano",
+        "given": "Andrea"
+      },
+      {
+        "family": "Lembo",
+        "given": "Erminia"
+      },
+      {
+        "family": "Capristo",
+        "given": "Esmeralda"
+      },
+      {
+        "family": "Guidone",
+        "given": "Caterina"
+      },
+      {
+        "family": "Angelini",
+        "given": "Giulia"
+      },
+      {
+        "family": "Pennestrì",
+        "given": "Francesco"
+      },
+      {
+        "family": "Sessa",
+        "given": "Luca"
+      },
+      {
+        "family": "Vecchio",
+        "given": "Fabio Maria"
+      },
+      {
+        "family": "Riccardi",
+        "given": "Laura"
+      },
+      {
+        "family": "Zocco",
+        "given": "Maria Assunta"
+      },
+      {
+        "family": "Boskoski",
+        "given": "Ivo"
+      },
+      {
+        "family": "Casella-Mariolo",
+        "given": "James R"
+      },
+      {
+        "family": "Marini",
+        "given": "Pierluigi"
+      },
+      {
+        "family": "Pompili",
+        "given": "Maurizio"
+      },
+      {
+        "family": "Casella",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Fiori",
+        "given": "Enrico"
+      },
+      {
+        "family": "Rubino",
+        "given": "Francesco"
+      },
+      {
+        "family": "Bornstein",
+        "given": "Stefan R"
+      },
+      {
+        "family": "Raffaelli",
+        "given": "Marco"
+      },
+      {
+        "family": "Mingrone",
+        "given": "Geltrude"
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "401",
+    "issue": "10390",
+    "page": "1786-1797",
+    "DOI": "10.1016/s0140-6736(23)00634-7",
+    "URL": "https://doi.org/10.1016/s0140-6736(23)00634-7",
+    "publisher": "Elsevier BV",
+    "note": "BRAVES Trial Collaborative Group. Bariatricmetabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): A multicentre, open-label, randomised trial. Lancet. 2023."
+  },
+  {
+    "id": "ref8",
+    "type": "article-journal",
+    "title": "Converging Pathways between Metabolic Dysfunction–Associated Steatotic Liver Disease (MASLD) and Diabetes in Children",
+    "author": [
+      {
+        "family": "Faienza",
+        "given": "Maria Felicia"
+      },
+      {
+        "family": "Farella",
+        "given": "Ilaria"
+      },
+      {
+        "family": "Khalil",
+        "given": "Mohamad"
+      },
+      {
+        "family": "Portincasa",
+        "given": "Piero"
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "25",
+    "issue": "18",
+    "page": "9924",
+    "DOI": "10.3390/ijms25189924",
+    "URL": "https://doi.org/10.3390/ijms25189924",
+    "publisher": "MDPI AG",
+    "note": "Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924."
+  },
+  {
+    "id": "ref9",
+    "type": "article-journal",
+    "title": "Deep metabolic phenotyping of humans with protein-altering variants in TM6SF2 using a genome-first approach",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Helen Ye Rim"
+      },
+      {
+        "family": "Vitali",
+        "given": "Cecilia"
+      },
+      {
+        "family": "Zhang",
+        "given": "David"
+      },
+      {
+        "family": "Hand",
+        "given": "Nicholas J."
+      },
+      {
+        "family": "Phillips",
+        "given": "Michael C."
+      },
+      {
+        "family": "Creasy",
+        "given": "Kate Townsend"
+      },
+      {
+        "family": "Scorletti",
+        "given": "Eleonora"
+      },
+      {
+        "family": "Park",
+        "given": "Joseph"
+      },
+      {
+        "family": "Regeneron Centre",
+        "given": null
+      },
+      {
+        "family": "Schneider",
+        "given": "Kai Markus"
+      },
+      {
+        "family": "Rader",
+        "given": "Daniel J."
+      },
+      {
+        "family": "Schneider",
+        "given": "Carolin Victoria"
+      }
+    ],
+    "container-title": "JHEP Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "1",
+    "page": "101243",
+    "DOI": "10.1016/j.jhepr.2024.101243",
+    "URL": "https://doi.org/10.1016/j.jhepr.2024.101243",
+    "publisher": "Elsevier BV",
+    "note": "Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024."
+  },
+  {
+    "id": "ref10",
+    "type": "posted-content",
+    "title": "Diagnosis and Management of Lean Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review",
+    "author": [
+      {
+        "family": "Njei",
+        "given": "Basile"
+      },
+      {
+        "family": "Ameyaw",
+        "given": "Prince"
+      },
+      {
+        "family": "Al-Ajlouni",
+        "given": "Yazan A."
+      },
+      {
+        "family": "Njei",
+        "given": "Lea-Pearl"
+      },
+      {
+        "family": "Boateng",
+        "given": "Sarpong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.21203/rs.3.rs-3940574/v1",
+    "URL": "https://doi.org/10.21203/rs.3.rs-3940574/v1",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Diagnosis and management of lean metabolic dysfunction-associated steatotic liver disease (MASLD): A systematic review. PMC. 2024;11560387."
+  },
+  {
+    "id": "ref11",
+    "type": "article",
+    "title": "Epic Research. “Lean MASLD” typically clustered near obese BMI threshold. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref12",
+    "type": "article-journal",
+    "title": "MAFLD: A Consensus-Driven Proposed Nomenclature for Metabolic Associated Fatty Liver Disease",
+    "author": [
+      {
+        "family": "Eslam",
+        "given": "Mohammed"
+      },
+      {
+        "family": "Sanyal",
+        "given": "Arun J."
+      },
+      {
+        "family": "George",
+        "given": "Jacob"
+      },
+      {
+        "family": "Sanyal",
+        "given": "Arun"
+      },
+      {
+        "family": "Neuschwander-Tetri",
+        "given": "Brent"
+      },
+      {
+        "family": "Tiribelli",
+        "given": "Claudio"
+      },
+      {
+        "family": "Kleiner",
+        "given": "David E."
+      },
+      {
+        "family": "Brunt",
+        "given": "Elizabeth"
+      },
+      {
+        "family": "Bugianesi",
+        "given": "Elisabetta"
+      },
+      {
+        "family": "Yki-Järvinen",
+        "given": "Hannele"
+      },
+      {
+        "family": "Grønbæk",
+        "given": "Henning"
+      },
+      {
+        "family": "Cortez-Pinto",
+        "given": "Helena"
+      },
+      {
+        "family": "George",
+        "given": "Jacob"
+      },
+      {
+        "family": "Fan",
+        "given": "Jiangao"
+      },
+      {
+        "family": "Valenti",
+        "given": "Luca"
+      },
+      {
+        "family": "Abdelmalek",
+        "given": "Manal"
+      },
+      {
+        "family": "Romero-Gomez",
+        "given": "Manuel"
+      },
+      {
+        "family": "Rinella",
+        "given": "Mary"
+      },
+      {
+        "family": "Arrese",
+        "given": "Marco"
+      },
+      {
+        "family": "Eslam",
+        "given": "Mohammed"
+      },
+      {
+        "family": "Bedossa",
+        "given": "Pierre"
+      },
+      {
+        "family": "Newsome",
+        "given": "Philip N."
+      },
+      {
+        "family": "Anstee",
+        "given": "Quentin M."
+      },
+      {
+        "family": "Jalan",
+        "given": "Rajiv"
+      },
+      {
+        "family": "Bataller",
+        "given": "Ramon"
+      },
+      {
+        "family": "Loomba",
+        "given": "Rohit"
+      },
+      {
+        "family": "Sookoian",
+        "given": "Silvia"
+      },
+      {
+        "family": "Sarin",
+        "given": "Shiv K."
+      },
+      {
+        "family": "Harrison",
+        "given": "Stephen"
+      },
+      {
+        "family": "Kawaguchi",
+        "given": "Takumi"
+      }
+    ],
+    "container-title": "Gastroenterology",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "158",
+    "issue": "7",
+    "page": "1999-2014.e1",
+    "DOI": "10.1053/j.gastro.2019.11.312",
+    "URL": "https://doi.org/10.1053/j.gastro.2019.11.312",
+    "publisher": "Elsevier BV",
+    "note": "Eslam M, Sanyal AJ, George J, et al. MAFLD: A consensus-driven proposed nomenclature for metabolic associated fatty liver disease. Gastroenterology. 2020;158(7):1999–2014."
+  },
+  {
+    "id": "ref13",
+    "type": "article",
+    "title": "European Association for the Study of the Liver. EASL clinical practice guidelines on the management of hepatocellular carcinoma. J Hepatol. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref14",
+    "type": "article",
+    "title": "Eur J Intern Med. Non-invasive testing and riskstratification in patients with MASLD. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref15",
+    "type": "article",
+    "title": "Extrahepatic manifestations of metabolic dysfunctionassociated steatotic liver disease: An updated clinical overview. PMC. 2025;12574986.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref16",
+    "type": "article",
+    "title": "Front Med. Global, regional and national burden of MASLD in adolescents and adults aged 15–49 years from 1990 to 2021. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref17",
+    "type": "article",
+    "title": "Front Nutr. Italian style coffee consumption and MASLD: A cohort study in Southern Italy. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref18",
+    "type": "article-journal",
+    "title": "Occupational and lifestyle risk factors associated with metabolic fatty liver disease among university staff in Indonesia",
+    "author": [
+      {
+        "family": "Husaema",
+        "given": "Mutmainnah"
+      },
+      {
+        "family": "Saleh",
+        "given": "Lalu Muhammad"
+      },
+      {
+        "family": "Naiem",
+        "given": "Muhammad Furqaan"
+      },
+      {
+        "family": "Wahyu",
+        "given": "Atjo"
+      },
+      {
+        "family": "D",
+        "given": "Darmawansyah"
+      }
+    ],
+    "container-title": "Frontiers in Public Health",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "13",
+    "DOI": "10.3389/fpubh.2025.1739931",
+    "URL": "https://doi.org/10.3389/fpubh.2025.1739931",
+    "publisher": "Frontiers Media SA",
+    "note": "Front Public Health. Occupational and lifestyle risk factors associated with metabolic fatty liver disease among university staff in Indonesia. 2026."
+  },
+  {
+    "id": "ref19",
+    "type": "article-journal",
+    "title": "Non-invasive assessment of liver fibrosis in MASLD: the need of sex-adjusted scores",
+    "author": [
+      {
+        "family": "Novielli",
+        "given": "Fabio"
+      },
+      {
+        "family": "De Matteis",
+        "given": "Carlo"
+      },
+      {
+        "family": "Moschetta",
+        "given": "Antonio"
+      },
+      {
+        "family": "Crudele",
+        "given": "Lucilla"
+      }
+    ],
+    "container-title": "Expert Review of Gastroenterology &amp; Hepatology",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "10",
+    "page": "1081-1100",
+    "DOI": "10.1080/17474124.2025.2557243",
+    "URL": "https://doi.org/10.1080/17474124.2025.2557243",
+    "publisher": "Informa UK Limited",
+    "note": "Expert Rev Gastroenterol Hepatol. Non-invasive assessment of liver fibrosis in MASLD: The need of sex-adjusted scores. 2025."
+  },
+  {
+    "id": "ref20",
+    "type": "article-journal",
+    "title": "Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype: A randomized controlled trial",
+    "author": [
+      {
+        "family": "Dogay Us",
+        "given": "Gediz"
+      },
+      {
+        "family": "Innocenti",
+        "given": "Francesco"
+      },
+      {
+        "family": "Koc",
+        "given": "Ozgur Muhammet"
+      },
+      {
+        "family": "Alagoz",
+        "given": "Ayse Eylul"
+      },
+      {
+        "family": "Yumuk",
+        "given": "Volkan Demirhan"
+      },
+      {
+        "family": "Gungor",
+        "given": "Zeynep Banu"
+      },
+      {
+        "family": "Koek",
+        "given": "Ger H."
+      }
+    ],
+    "container-title": "Hepatology Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "12",
+    "DOI": "10.1097/hc9.0000000000000856",
+    "URL": "https://doi.org/10.1097/hc9.0000000000000856",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "note": "Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025."
+  },
+  {
+    "id": "ref21",
+    "type": "article-journal",
+    "title": "Correction to ‘Impact of\n                    <scp>PNPLA3 I148M</scp>\n                    on Clinical Outcomes in Patients With\n                    <scp>MASLD</scp>\n                    ’",
+    "container-title": "Liver International",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "46",
+    "issue": "9",
+    "DOI": "10.1111/liv.70792",
+    "URL": "https://doi.org/10.1111/liv.70792",
+    "publisher": "Wiley",
+    "note": "Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615."
+  },
+  {
+    "id": "ref22",
+    "type": "article",
+    "title": "Institute for Health Metrics and Evaluation. Global burden of MASLD, 1990–2023, and projections to 2050. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref23",
+    "type": "article",
+    "title": "Intern Emerg Med. Global burden and risk factors of MASLD: Trends and predictions. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref24",
+    "type": "article",
+    "title": "Joszt L. FDA approves resmetirom, first treatment for NASH with liver fibrosis. Am J Manag Care. 2024 Mar 14.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref25",
+    "type": "article-journal",
+    "title": "Identifying and Linking Patients At Risk for MASLD with Advanced Fibrosis to Care in Primary Care",
+    "author": [
+      {
+        "family": "Xiao",
+        "given": "Ted G."
+      },
+      {
+        "family": "Witek",
+        "given": "Lauren"
+      },
+      {
+        "family": "Bundy",
+        "given": "Richa A."
+      },
+      {
+        "family": "Moses",
+        "given": "Adam"
+      },
+      {
+        "family": "Obermiller",
+        "given": "Corey S."
+      },
+      {
+        "family": "Schreiner",
+        "given": "Andrew D."
+      },
+      {
+        "family": "Dharod",
+        "given": "Ajay"
+      },
+      {
+        "family": "Russo",
+        "given": "Mark W."
+      },
+      {
+        "family": "Rudnick",
+        "given": "Sean R."
+      }
+    ],
+    "container-title": "Journal of General Internal Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "40",
+    "issue": "3",
+    "page": "629-636",
+    "DOI": "10.1007/s11606-024-08955-9",
+    "URL": "https://doi.org/10.1007/s11606-024-08955-9",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "J Gen Intern Med. Identifying and linking patients at risk for MASLD with advanced fibrosis to care. 2024."
+  },
+  {
+    "id": "ref26",
+    "type": "article",
+    "title": "J Pediatr Gastroenterol Nutr. Paediatric steatotic liver disease: A multisociety statement. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref27",
+    "type": "article",
+    "title": "Lassailly G, et al. Resolution of MASH after bariatric surgery improves 15-year survival. Clin Gastroenterol Hepatol. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref28",
+    "type": "article",
+    "title": "Lavrado N, et al. Impact of PNPLA3 and TM6SF2 polymorphisms on MASLD prognosis. Liver Int. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref29",
+    "type": "article",
+    "title": "Li J, Zou B, Yeo YH, et al. Prevalence and outcomes of NAFLD in Asia: A systematic review. Lancet Gastroenterol Hepatol. 2019;4(5):389–398.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref30",
+    "type": "article",
+    "title": "Medscape. Surveillance strategies for hepatocellular carcinoma: New update. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref31",
+    "type": "article",
+    "title": "Mitra S, De A, Chowdhury A. Epidemiology of fatty liver diseases. Transl Gastroenterol Hepatol. 2020.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref32",
+    "type": "article",
+    "title": "Clinical Gastroenterology and Hepatology. Novel noninvasive tests for liver fibrosis in MASLD. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref33",
+    "type": "article",
+    "title": "Nutr Metab. Clinical characteristics of lean and nonlean NAFLD. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref34",
+    "type": "article",
+    "title": "Obesity Medicine Association. Pediatric MASLD consensus update. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref35",
+    "type": "article",
+    "title": "Obstructive sleep apnea and MASLD in type 2 diabetes. Sci Rep. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref36",
+    "type": "article",
+    "title": "PatSnap. Lanifibranor NATiV3 phase III MASH trial readout. 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref37",
+    "type": "article",
+    "title": "Postgrad Med. Guideline-based management of MASLD in primary care. 2024.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref38",
+    "type": "article",
+    "title": "Resmetirom in the management of MASLD and MASH. PMC. 2025;12387789.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref39",
+    "type": "article",
+    "title": "Rinella ME, Lazarus JV, Yki-Järvinen H, et al. A multisociety Delphi consensus statement on new fatty liver disease nomenclature. J Hepatol. 2023;79(6):1542–1556.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref40",
+    "type": "article",
+    "title": "Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, et al. AASLD Practice Guidance on NAFLD. Hepatology. 2023;77(5):1797–1835.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref41",
+    "type": "article-journal",
+    "title": "Risk-stratified hepatocellular carcinoma surveillance in non-cirrhotic patients with MASLD",
+    "author": [
+      {
+        "family": "Mi",
+        "given": "Ke"
+      },
+      {
+        "family": "Ye",
+        "given": "Tingdan"
+      },
+      {
+        "family": "Zhu",
+        "given": "Lin"
+      },
+      {
+        "family": "Pan",
+        "given": "Calvin Q"
+      }
+    ],
+    "container-title": "Gastroenterology Report",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "13",
+    "DOI": "10.1093/gastro/goaf018",
+    "URL": "https://doi.org/10.1093/gastro/goaf018",
+    "publisher": "Oxford University Press (OUP)",
+    "note": "Risk-stratified hepatocellular carcinoma surveillance in non-cirrhotic MASLD patients. PubMed. 2025;39980834."
+  },
+  {
+    "id": "ref42",
+    "type": "article",
+    "title": "Safety and efficacy of efruxifermin in MASH: A systematic review. PMC. 2025;12421389.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref43",
+    "type": "article",
+    "title": "Seko Y, et al. Clinical utility of PNPLA3 and TM6SF2 variants in MASLD. Liver Int. 2025.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref44",
+    "type": "article",
+    "title": "Springer Medicine. MASLD in children—a distinct phenotype? 2026.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref45",
+    "type": "article",
+    "title": "Tacke F, Horn P, Wong VW, et al. EASL-EASDEASO clinical practice guidelines on MASLD. J Hepatol. 2024;81(3):492–542.",
+    "note": "Unstructured reference as printed"
+  },
+  {
+    "id": "ref46",
+    "type": "article",
+    "title": "Unrecognized fibrosis risk in MASLD: AI-augmented stratification. PMC. 2026.",
+    "note": "Unstructured reference as printed"
+  }
+]

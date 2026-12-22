@@ -3234,6 +3234,7 @@
       "text": "Kimmelman, A. C., & White, E. (2017). Autophagy and tumor metabolism. Cell Metabolism, 25(5), 1037–1043. https://doi.org/10.1016/j.cmet.2017.04.004 Available at: https://journalofmedical.org/"
     }
   ],
+  "references_parser": 2,
   "related_works": [
     "W2922490226",
     "W4297023627",
@@ -3255,7 +3256,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "6",
   "year": 2026
 }

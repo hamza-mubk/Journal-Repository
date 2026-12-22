@@ -11,7 +11,8 @@
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8034.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8034.pdf
 - **OpenAlex:** https://openalex.org/W7213462445
 - **Keywords:** circle of Willis, anatomical variation, cerebrovascular risk, stroke topography, intracranial aneurysm, posterior communicating artery hypoplasia, collateral circulation, infarct size, neurosurgical planning
 

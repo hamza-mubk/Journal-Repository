@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org/storage/articles/pdf/articles_20260618_104420.pdf
 - **OpenAlex:** https://openalex.org/W7165134127
 - **Keywords:** glioma, radiogenomics, radiomics, machine learning, IDH mutation, 1p/19q codeletion, MGMT promoter methylation, ATRX loss, magnetic resonance imaging, deep learning, neuropathology, overfitting
 

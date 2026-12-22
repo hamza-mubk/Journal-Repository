@@ -11,7 +11,8 @@
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8033.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8033.pdf
 - **OpenAlex:** https://openalex.org/W7213360978
 - **Keywords:** awake craniotomy, Quranic recitation, intraoperative communication, auditory evoked potentials, event-related potentials, disorders of consciousness, perioperative anxiety, cortisol, ACTH, alpha activity, autonomic stability, intraoperative brain mapping, neurophysiological model
 

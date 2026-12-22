@@ -69,8 +69,4916 @@
   "pdf_mirrored": false,
   "publication_date": "2026-01-01",
   "publisher": "Royal Publications",
-  "publisher_pdf_url": null,
+  "publisher_pdf_checked": true,
+  "publisher_pdf_url": "https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8027.pdf",
   "referenced_works": [],
+  "references": [
+    {
+      "doi": "10.1126/science.aba3432",
+      "metadata": {
+        "authors": [
+          "Frank M. Aarestrup",
+          "Mark E. J. Woolhouse"
+        ],
+        "authors_structured": [
+          {
+            "family": "Aarestrup",
+            "given": "Frank M."
+          },
+          {
+            "family": "Woolhouse",
+            "given": "Mark E. J."
+          }
+        ],
+        "doi": "10.1126/science.aba3432",
+        "issue": "6478",
+        "journal": "Science",
+        "pages": "630-632",
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "title": "Using sewage for surveillance of antimicrobial resistance",
+        "type": "journal-article",
+        "volume": "367",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Aarestrup FM, Woolhouse MEJ. Using sewage for surveillance of antimicrobial resistance. Science,2020:367(6478):630–632."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Abera Dinssa D, Gebremicael G, Mengistu Y, et al. Longitudinal wastewater-based surveillance of SARSCoV-2 during 2023 in Ethiopia. Frontiers in Public Health,2024:12:1394798."
+    },
+    {
+      "doi": "10.1186/s42522-025-00145-9",
+      "metadata": {
+        "authors": [
+          "Jyoti Acharya",
+          "Runa Jha",
+          "Ranjan Raj Bhatta",
+          "Lilee Shrestha",
+          "Barun Kumar Sharma",
+          "Sharmila Chapagain",
+          "Tulsi Ram Gompo",
+          "Nisha Rijal",
+          "Priya Jha",
+          "Sarah L. Baines",
+          "Louise M. Judd",
+          "Lisa Ioannidis",
+          "Benjamin P. Howden",
+          "Palpasa Kansakar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Acharya",
+            "given": "Jyoti"
+          },
+          {
+            "family": "Jha",
+            "given": "Runa"
+          },
+          {
+            "family": "Bhatta",
+            "given": "Ranjan Raj"
+          },
+          {
+            "family": "Shrestha",
+            "given": "Lilee"
+          },
+          {
+            "family": "Sharma",
+            "given": "Barun Kumar"
+          },
+          {
+            "family": "Chapagain",
+            "given": "Sharmila"
+          },
+          {
+            "family": "Gompo",
+            "given": "Tulsi Ram"
+          },
+          {
+            "family": "Rijal",
+            "given": "Nisha"
+          },
+          {
+            "family": "Jha",
+            "given": "Priya"
+          },
+          {
+            "family": "Baines",
+            "given": "Sarah L."
+          },
+          {
+            "family": "Judd",
+            "given": "Louise M."
+          },
+          {
+            "family": "Ioannidis",
+            "given": "Lisa"
+          },
+          {
+            "family": "Howden",
+            "given": "Benjamin P."
+          },
+          {
+            "family": "Kansakar",
+            "given": "Palpasa"
+          }
+        ],
+        "doi": "10.1186/s42522-025-00145-9",
+        "issue": "1",
+        "journal": "One Health Outlook",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Extended spectrum beta-lactamase producing Escherichia coli and antimicrobial resistance gene sharing at the interface of human, poultry and environment: results of ESBL tricycle surveillance in Kathmandu, Nepal",
+        "type": "journal-article",
+        "volume": "7",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Acharya J, Jha R, Bhatta RR, Shrestha L, Sharma BK, Chapagain S, et al. Extended spectrum beta-lactamase producing Escherichia coli and antimicrobial resistance gene sharing at the interface of human, poultry and environment: Results of ESBL tricycle surveillance in Kathmandu, Nepal. One Health Outlook,2025:7:25."
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2024.171566",
+      "metadata": {
+        "authors": [
+          "Carly Adams",
+          "Megan Bias",
+          "Rory M. Welsh",
+          "Jenna Webb",
+          "Heather Reese",
+          "Stephen Delgado",
+          "John Person",
+          "Rachel West",
+          "Soo Shin",
+          "Amy Kirby"
+        ],
+        "authors_structured": [
+          {
+            "family": "Adams",
+            "given": "Carly"
+          },
+          {
+            "family": "Bias",
+            "given": "Megan"
+          },
+          {
+            "family": "Welsh",
+            "given": "Rory M."
+          },
+          {
+            "family": "Webb",
+            "given": "Jenna"
+          },
+          {
+            "family": "Reese",
+            "given": "Heather"
+          },
+          {
+            "family": "Delgado",
+            "given": "Stephen"
+          },
+          {
+            "family": "Person",
+            "given": "John"
+          },
+          {
+            "family": "West",
+            "given": "Rachel"
+          },
+          {
+            "family": "Shin",
+            "given": "Soo"
+          },
+          {
+            "family": "Kirby",
+            "given": "Amy"
+          }
+        ],
+        "doi": "10.1016/j.scitotenv.2024.171566",
+        "issue": null,
+        "journal": "Science of The Total Environment",
+        "pages": "171566",
+        "publisher": "Elsevier BV",
+        "title": "The National Wastewater Surveillance System (NWSS): From inception to widespread coverage, 2020–2022, United States",
+        "type": "journal-article",
+        "volume": "924",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Adams C, Bias M, Welsh RM, et al. The National Wastewater Surveillance System (NWSS): From inception to widespread coverage, 2020–2022, United States. Science of the Total Environment,2024:924:171566."
+    },
+    {
+      "doi": "10.3389/fenvs.2021.797992",
+      "metadata": {
+        "authors": [
+          "Anthony A. Adegoke",
+          "Chibuzor E. Madu",
+          "Poovendhree Reddy",
+          "Thor A. Stenström",
+          "Anthony I. Okoh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Adegoke",
+            "given": "Anthony A."
+          },
+          {
+            "family": "Madu",
+            "given": "Chibuzor E."
+          },
+          {
+            "family": "Reddy",
+            "given": "Poovendhree"
+          },
+          {
+            "family": "Stenström",
+            "given": "Thor A."
+          },
+          {
+            "family": "Okoh",
+            "given": "Anthony I."
+          }
+        ],
+        "doi": "10.3389/fenvs.2021.797992",
+        "issue": null,
+        "journal": "Frontiers in Environmental Science",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Prevalence of Vancomycin Resistant Enterococcus in Wastewater Treatment Plants and Their Recipients for Reuse Using PCR and MALDI-ToF MS",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Adegoke AA, Madu CE, Reddy P, Stenström TA, Okoh AI. Prevalence of vancomycin resistant Enterococcus in wastewater treatment plants and their recipients for reuse using PCR and MALDI-ToF MS. Frontiers in Environmental Science,2022:9:797992."
+    },
+    {
+      "doi": "10.1371/journal.pone.0297921",
+      "metadata": {
+        "authors": [
+          "Samuel Ajulo",
+          "Babafela Awosile"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ajulo",
+            "given": "Samuel"
+          },
+          {
+            "family": "Awosile",
+            "given": "Babafela"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0297921",
+        "issue": "2",
+        "journal": "PLOS ONE",
+        "pages": "e0297921",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Global antimicrobial resistance and use surveillance system (GLASS 2022): Investigating the relationship between antimicrobial resistance and antimicrobial consumption data across the participating countries",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ajulo S, Awosile B. Global antimicrobial resistance and use surveillance system (GLASS 2022): Investigating the relationship between antimicrobial resistance and antimicrobial consumption data across the participating countries. PLOS ONE,2024:19(1): e0297921."
+    },
+    {
+      "doi": "10.1016/j.jwpe.2020.101472",
+      "metadata": {
+        "authors": [
+          "Amani A. Al Ali",
+          "Vincenzo Naddeo",
+          "Shadi W. Hasan",
+          "Ahmed F. Yousef"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al Ali",
+            "given": "Amani A."
+          },
+          {
+            "family": "Naddeo",
+            "given": "Vincenzo"
+          },
+          {
+            "family": "Hasan",
+            "given": "Shadi W."
+          },
+          {
+            "family": "Yousef",
+            "given": "Ahmed F."
+          }
+        ],
+        "doi": "10.1016/j.jwpe.2020.101472",
+        "issue": null,
+        "journal": "Journal of Water Process Engineering",
+        "pages": "101472",
+        "publisher": "Elsevier BV",
+        "title": "Correlation between bacterial community structure and performance efficiency of a full-scale wastewater treatment plant",
+        "type": "journal-article",
+        "volume": "37",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al Ali AA, Naddeo V, Hasan SW, Yousef AF. Correlation between bacterial community structure and performance efficiency of a full-scale wastewater treatment plant. Journal of Water Process Engineering,2020:37:101472."
+    },
+    {
+      "doi": "10.1038/s41598-025-91516-9",
+      "metadata": {
+        "authors": [
+          "Ahmad Ibrahim Al-Mustapha",
+          "Ananda Tiwari",
+          "Riikka Laukkanen-Ninios",
+          "Kirsi-Maarit Lehto",
+          "Sami Oikarinen",
+          "Anssi Lipponen",
+          "Tarja Pitkänen",
+          "Annamari Heikinheimo",
+          "WastPan Study Group",
+          "Viivi Heljanko",
+          "Venla Johansson",
+          "Paula Kurittu",
+          "Ahmad I. Al-Mustapha",
+          "Anna-Maria Hokajärvi",
+          "Anniina Sarekoski",
+          "Aleksi Kolehmainen",
+          "Annika Länsivaara",
+          "Rafiqul Hyder",
+          "Erja Janhonen",
+          "Soile Blomqvist",
+          "Kati Räisänen",
+          "Carita Savolainen-Kopra",
+          "Teemu Möttönen",
+          "Oskari Luomala",
+          "Aapo Juutinen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al-Mustapha",
+            "given": "Ahmad Ibrahim"
+          },
+          {
+            "family": "Tiwari",
+            "given": "Ananda"
+          },
+          {
+            "family": "Laukkanen-Ninios",
+            "given": "Riikka"
+          },
+          {
+            "family": "Lehto",
+            "given": "Kirsi-Maarit"
+          },
+          {
+            "family": "Oikarinen",
+            "given": "Sami"
+          },
+          {
+            "family": "Lipponen",
+            "given": "Anssi"
+          },
+          {
+            "family": "Pitkänen",
+            "given": "Tarja"
+          },
+          {
+            "family": "Heikinheimo",
+            "given": "Annamari"
+          },
+          {
+            "family": "WastPan Study Group",
+            "given": null
+          },
+          {
+            "family": "Heljanko",
+            "given": "Viivi"
+          },
+          {
+            "family": "Johansson",
+            "given": "Venla"
+          },
+          {
+            "family": "Kurittu",
+            "given": "Paula"
+          },
+          {
+            "family": "Al-Mustapha",
+            "given": "Ahmad I."
+          },
+          {
+            "family": "Hokajärvi",
+            "given": "Anna-Maria"
+          },
+          {
+            "family": "Sarekoski",
+            "given": "Anniina"
+          },
+          {
+            "family": "Kolehmainen",
+            "given": "Aleksi"
+          },
+          {
+            "family": "Länsivaara",
+            "given": "Annika"
+          },
+          {
+            "family": "Hyder",
+            "given": "Rafiqul"
+          },
+          {
+            "family": "Janhonen",
+            "given": "Erja"
+          },
+          {
+            "family": "Blomqvist",
+            "given": "Soile"
+          },
+          {
+            "family": "Räisänen",
+            "given": "Kati"
+          },
+          {
+            "family": "Savolainen-Kopra",
+            "given": "Carita"
+          },
+          {
+            "family": "Möttönen",
+            "given": "Teemu"
+          },
+          {
+            "family": "Luomala",
+            "given": "Oskari"
+          },
+          {
+            "family": "Juutinen",
+            "given": "Aapo"
+          }
+        ],
+        "doi": "10.1038/s41598-025-91516-9",
+        "issue": "1",
+        "journal": "Scientific Reports",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Wastewater based genomic surveillance key to population level monitoring of AmpC/ESBL producing Escherichia coli",
+        "type": "journal-article",
+        "volume": "15",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al-Mustapha AI, et al. Wastewater based genomic surveillance key to population level monitoring of AmpC/ESBL producing Escherichia coli. Scientific Reports,2025:15(1):7400."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Alcock BP, Huynh W, Chalil R, et al. CARD 2023: Expanded curation, support for machine learning, and resistance gene assembly. Nucleic Acids Research,2023:51(D1): D690–D699."
+    },
+    {
+      "doi": "10.3390/antibiotics12030523",
+      "metadata": {
+        "authors": [
+          "Tabish Ali",
+          "Sarfaraz Ahmed",
+          "Muhammad Aslam"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ali",
+            "given": "Tabish"
+          },
+          {
+            "family": "Ahmed",
+            "given": "Sarfaraz"
+          },
+          {
+            "family": "Aslam",
+            "given": "Muhammad"
+          }
+        ],
+        "doi": "10.3390/antibiotics12030523",
+        "issue": "3",
+        "journal": "Antibiotics",
+        "pages": "523",
+        "publisher": "MDPI AG",
+        "title": "Artificial Intelligence for Antimicrobial Resistance Prediction: Challenges and Opportunities towards Practical Implementation",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ali T, Ahmed S, Aslam M. Artificial intelligence for antimicrobial resistance prediction: Challenges and opportunities towards practical implementation. Antibiotics,2023:12(3):523."
+    },
+    {
+      "doi": "10.3390/w16020314",
+      "metadata": {
+        "authors": [
+          "Ahmed E. Alprol",
+          "Abdallah Tageldein Mansour",
+          "Marwa Ezz El-Din Ibrahim",
+          "Mohamed Ashour"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alprol",
+            "given": "Ahmed E."
+          },
+          {
+            "family": "Mansour",
+            "given": "Abdallah Tageldein"
+          },
+          {
+            "family": "Ibrahim",
+            "given": "Marwa Ezz El-Din"
+          },
+          {
+            "family": "Ashour",
+            "given": "Mohamed"
+          }
+        ],
+        "doi": "10.3390/w16020314",
+        "issue": "2",
+        "journal": "Water",
+        "pages": "314",
+        "publisher": "MDPI AG",
+        "title": "Artificial Intelligence Technologies Revolutionizing Wastewater Treatment: Current Trends and Future Prospective",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alprol AE, Mansour AT, El-Din Ibrahim M, Ashour M. Artificial intelligence technologies revolutionizing wastewater treatment: Current trends and future prospective. Water,2024:16(2):314."
+    },
+    {
+      "doi": "10.1007/978-981-19-9279-7_33",
+      "metadata": {
+        "authors": [
+          "P. Anand Kumar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Anand Kumar",
+            "given": "P."
+          }
+        ],
+        "doi": "10.1007/978-981-19-9279-7_33",
+        "issue": null,
+        "journal": "Handbook on Antimicrobial Resistance",
+        "pages": "711-725",
+        "publisher": "Springer Nature Singapore",
+        "title": "Antimicrobial Resistance (AMR) Surveillance Under One Health",
+        "type": "book-chapter",
+        "volume": null,
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Anand Kumar P. Antimicrobial resistance (AMR) surveillance under One Health. Handbook of antimicrobial resistance. Springer Nature,2023:711– 725."
+    },
+    {
+      "doi": "10.1093/jac/dkae275",
+      "metadata": {
+        "authors": [
+          "Sophie S Arbefeville",
+          "Tristan T Timbrook",
+          "Cherilyn D Garner"
+        ],
+        "authors_structured": [
+          {
+            "family": "Arbefeville",
+            "given": "Sophie S"
+          },
+          {
+            "family": "Timbrook",
+            "given": "Tristan T"
+          },
+          {
+            "family": "Garner",
+            "given": "Cherilyn D"
+          }
+        ],
+        "doi": "10.1093/jac/dkae275",
+        "issue": "Supplement_1",
+        "journal": "Journal of Antimicrobial Chemotherapy",
+        "pages": "i2-i8",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Evolving strategies in microbe identification—a comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods",
+        "type": "journal-article",
+        "volume": "79",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8."
+    },
+    {
+      "doi": "10.1371/journal.pone.0319460",
+      "metadata": {
+        "authors": [
+          "Carlos M. Ardila",
+          "Daniel González-Arroyave",
+          "Sergio Tobón"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ardila",
+            "given": "Carlos M."
+          },
+          {
+            "family": "González-Arroyave",
+            "given": "Daniel"
+          },
+          {
+            "family": "Tobón",
+            "given": "Sergio"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0319460",
+        "issue": "2",
+        "journal": "PLOS ONE",
+        "pages": "e0319460",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Machine learning for predicting antimicrobial resistance in critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Ardila CM, Yadalam PK, González-Arroyave D. Integrating whole genome sequencing and machine critical pathogens: A systematic review of antimicrobial susceptibility tests. PeerJ,2024:12: e18213."
+    },
+    {
+      "doi": "10.1016/j.watres.2024.122747",
+      "metadata": {
+        "authors": [
+          "Mohammed Rafi Arefin",
+          "Carolyn Prouse",
+          "Josie Wittmer",
+          "Nuhu Amin",
+          "Monique Assunção",
+          "Amber Benezra",
+          "Angela Chaudhuri",
+          "Megan Diamond",
+          "Shirish Harshe",
+          "Kimberly Hill-Tout",
+          "Vanessa Koetz",
+          "David Larsen",
+          "Cresten Mansfeldt",
+          "Lucas Melgaço",
+          "Dhiraj Nainani",
+          "Amrita V. Nair",
+          "Colleen C. Naughton",
+          "Margaret O'Donnell",
+          "Christopher Reimer",
+          "Pamela Robinson",
+          "Jacob Shelley",
+          "Vishwanath Srikantaiah"
+        ],
+        "authors_structured": [
+          {
+            "family": "Arefin",
+            "given": "Mohammed Rafi"
+          },
+          {
+            "family": "Prouse",
+            "given": "Carolyn"
+          },
+          {
+            "family": "Wittmer",
+            "given": "Josie"
+          },
+          {
+            "family": "Amin",
+            "given": "Nuhu"
+          },
+          {
+            "family": "Assunção",
+            "given": "Monique"
+          },
+          {
+            "family": "Benezra",
+            "given": "Amber"
+          },
+          {
+            "family": "Chaudhuri",
+            "given": "Angela"
+          },
+          {
+            "family": "Diamond",
+            "given": "Megan"
+          },
+          {
+            "family": "Harshe",
+            "given": "Shirish"
+          },
+          {
+            "family": "Hill-Tout",
+            "given": "Kimberly"
+          },
+          {
+            "family": "Koetz",
+            "given": "Vanessa"
+          },
+          {
+            "family": "Larsen",
+            "given": "David"
+          },
+          {
+            "family": "Mansfeldt",
+            "given": "Cresten"
+          },
+          {
+            "family": "Melgaço",
+            "given": "Lucas"
+          },
+          {
+            "family": "Nainani",
+            "given": "Dhiraj"
+          },
+          {
+            "family": "Nair",
+            "given": "Amrita V."
+          },
+          {
+            "family": "Naughton",
+            "given": "Colleen C."
+          },
+          {
+            "family": "O'Donnell",
+            "given": "Margaret"
+          },
+          {
+            "family": "Reimer",
+            "given": "Christopher"
+          },
+          {
+            "family": "Robinson",
+            "given": "Pamela"
+          },
+          {
+            "family": "Shelley",
+            "given": "Jacob"
+          },
+          {
+            "family": "Srikantaiah",
+            "given": "Vishwanath"
+          }
+        ],
+        "doi": "10.1016/j.watres.2024.122747",
+        "issue": null,
+        "journal": "Water Research",
+        "pages": "122747",
+        "publisher": "Elsevier BV",
+        "title": "Making Waves: A justice-centred framework for wastewater-based public health surveillance",
+        "type": "journal-article",
+        "volume": "268",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Arefin MR, Prouse C, Wittmer J, Amin N, Assunção M, Benezra A, et al. Making waves: A justice-centred framework for wastewater-based public health surveillance. Water Research,2025:268:122747."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Association of State and Territorial Health Officials. Framework for addressing ethical considerations in infectious diseases public health wastewater surveillance. ASTHO,2025."
+    },
+    {
+      "doi": "10.1002/bies.70034",
+      "metadata": {
+        "authors": [
+          "José L. Balcázar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Balcázar",
+            "given": "José L."
+          }
+        ],
+        "doi": "10.1002/bies.70034",
+        "issue": "8",
+        "journal": "BioEssays",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Wastewater‐Based Epidemiology as a Complementary Tool for Antimicrobial Resistance Surveillance: Overcoming Barriers to Integration",
+        "type": "journal-article",
+        "volume": "47",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Balcázar JL. Wastewater-based epidemiology as a complementary tool for antimicrobial resistance surveillance: Overcoming barriers to integration. BioEssays,2025:47(8): e70034."
+    },
+    {
+      "doi": "10.3390/antibiotics14080798",
+      "metadata": {
+        "authors": [
+          "Kenia Barrantes-Jiménez",
+          "Bradd Mendoza-Guido",
+          "Eric Morales-Mora",
+          "Luis Rivera-Montero",
+          "José Montiel-Mora",
+          "Luz Chacón-Jiménez",
+          "Keilor Rojas-Jiménez",
+          "María Arias-Andrés"
+        ],
+        "authors_structured": [
+          {
+            "family": "Barrantes-Jiménez",
+            "given": "Kenia"
+          },
+          {
+            "family": "Mendoza-Guido",
+            "given": "Bradd"
+          },
+          {
+            "family": "Morales-Mora",
+            "given": "Eric"
+          },
+          {
+            "family": "Rivera-Montero",
+            "given": "Luis"
+          },
+          {
+            "family": "Montiel-Mora",
+            "given": "José"
+          },
+          {
+            "family": "Chacón-Jiménez",
+            "given": "Luz"
+          },
+          {
+            "family": "Rojas-Jiménez",
+            "given": "Keilor"
+          },
+          {
+            "family": "Arias-Andrés",
+            "given": "María"
+          }
+        ],
+        "doi": "10.3390/antibiotics14080798",
+        "issue": "8",
+        "journal": "Antibiotics",
+        "pages": "798",
+        "publisher": "MDPI AG",
+        "title": "Influence of Seasonality and Pollution on the Presence of Antibiotic Resistance Genes and Potentially Pathogenic Bacteria in a Tropical Urban River",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Barrantes-Jiménez K, et al. Influence of seasonality and pollution on the presence of antibiotic resistance genes and potentially pathogenic bacteria in a tropical urban river. Antibiotics,2025:14(8):798."
+    },
+    {
+      "doi": "10.3390/antibiotics14080840",
+      "metadata": {
+        "authors": [
+          "Irene Beltrán de Heredia",
+          "Itziar Alkorta",
+          "Carlos Garbisu",
+          "Estilita Ruiz-Romera"
+        ],
+        "authors_structured": [
+          {
+            "family": "Beltrán de Heredia",
+            "given": "Irene"
+          },
+          {
+            "family": "Alkorta",
+            "given": "Itziar"
+          },
+          {
+            "family": "Garbisu",
+            "given": "Carlos"
+          },
+          {
+            "family": "Ruiz-Romera",
+            "given": "Estilita"
+          }
+        ],
+        "doi": "10.3390/antibiotics14080840",
+        "issue": "8",
+        "journal": "Antibiotics",
+        "pages": "840",
+        "publisher": "MDPI AG",
+        "title": "A Practical Framework for Environmental Antibiotic Resistance Monitoring in Freshwater Ecosystems",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Beltrán de Heredia I, Alkorta I, Garbisu C, RuizRomera E. A practical framework for environmental antibiotic resistance monitoring in freshwater ecosystems. Antibiotics,2025:14(8):840."
+    },
+    {
+      "doi": "10.1093/femsre/fux053",
+      "metadata": {
+        "authors": [
+          "Johan Bengtsson-Palme",
+          "Erik Kristiansson",
+          "D G Joakim Larsson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bengtsson-Palme",
+            "given": "Johan"
+          },
+          {
+            "family": "Kristiansson",
+            "given": "Erik"
+          },
+          {
+            "family": "Larsson",
+            "given": "D G Joakim"
+          }
+        ],
+        "doi": "10.1093/femsre/fux053",
+        "issue": "1",
+        "journal": "FEMS Microbiology Reviews",
+        "pages": null,
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Environmental factors influencing the development and spread of antibiotic resistance",
+        "type": "journal-article",
+        "volume": "42",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bengtsson-Palme J, Kristiansson E, Larsson DGJ. Environmental factors influencing the development and spread of antibiotic resistance. FEMS Microbiology Reviews,2018:42(1):68–80."
+    },
+    {
+      "doi": "10.1038/nrmicro3439",
+      "metadata": {
+        "authors": [
+          "Thomas U. Berendonk",
+          "Célia M. Manaia",
+          "Christophe Merlin",
+          "Despo Fatta-Kassinos",
+          "Eddie Cytryn",
+          "Fiona Walsh",
+          "Helmut Bürgmann",
+          "Henning Sørum",
+          "Madelaine Norström",
+          "Marie-Noëlle Pons",
+          "Norbert Kreuzinger",
+          "Pentti Huovinen",
+          "Stefania Stefani",
+          "Thomas Schwartz",
+          "Veljo Kisand",
+          "Fernando Baquero",
+          "José Luis Martinez"
+        ],
+        "authors_structured": [
+          {
+            "family": "Berendonk",
+            "given": "Thomas U."
+          },
+          {
+            "family": "Manaia",
+            "given": "Célia M."
+          },
+          {
+            "family": "Merlin",
+            "given": "Christophe"
+          },
+          {
+            "family": "Fatta-Kassinos",
+            "given": "Despo"
+          },
+          {
+            "family": "Cytryn",
+            "given": "Eddie"
+          },
+          {
+            "family": "Walsh",
+            "given": "Fiona"
+          },
+          {
+            "family": "Bürgmann",
+            "given": "Helmut"
+          },
+          {
+            "family": "Sørum",
+            "given": "Henning"
+          },
+          {
+            "family": "Norström",
+            "given": "Madelaine"
+          },
+          {
+            "family": "Pons",
+            "given": "Marie-Noëlle"
+          },
+          {
+            "family": "Kreuzinger",
+            "given": "Norbert"
+          },
+          {
+            "family": "Huovinen",
+            "given": "Pentti"
+          },
+          {
+            "family": "Stefani",
+            "given": "Stefania"
+          },
+          {
+            "family": "Schwartz",
+            "given": "Thomas"
+          },
+          {
+            "family": "Kisand",
+            "given": "Veljo"
+          },
+          {
+            "family": "Baquero",
+            "given": "Fernando"
+          },
+          {
+            "family": "Martinez",
+            "given": "José Luis"
+          }
+        ],
+        "doi": "10.1038/nrmicro3439",
+        "issue": "5",
+        "journal": "Nature Reviews Microbiology",
+        "pages": "310-317",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Tackling antibiotic resistance: the environmental framework",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Berendonk TU, Manaia CM, Merlin C, Fatta-Kassinos D, Cytryn E, Walsh F, et al. Tackling antibiotic resistance: The environmental framework. Nature Reviews Microbiology,2015:13(5):310–317."
+    },
+    {
+      "doi": "10.1016/j.csbj.2025.01.006",
+      "metadata": {
+        "authors": [
+          "Hazrat Bilal",
+          "Muhammad Nadeem Khan",
+          "Sabir Khan",
+          "Muhammad Shafiq",
+          "Wenjie Fang",
+          "Rahat Ullah Khan",
+          "Mujeeb Ur Rahman",
+          "Xiaohui Li",
+          "Qiao-Li Lv",
+          "Bin Xu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Bilal",
+            "given": "Hazrat"
+          },
+          {
+            "family": "Khan",
+            "given": "Muhammad Nadeem"
+          },
+          {
+            "family": "Khan",
+            "given": "Sabir"
+          },
+          {
+            "family": "Shafiq",
+            "given": "Muhammad"
+          },
+          {
+            "family": "Fang",
+            "given": "Wenjie"
+          },
+          {
+            "family": "Khan",
+            "given": "Rahat Ullah"
+          },
+          {
+            "family": "Rahman",
+            "given": "Mujeeb Ur"
+          },
+          {
+            "family": "Li",
+            "given": "Xiaohui"
+          },
+          {
+            "family": "Lv",
+            "given": "Qiao-Li"
+          },
+          {
+            "family": "Xu",
+            "given": "Bin"
+          }
+        ],
+        "doi": "10.1016/j.csbj.2025.01.006",
+        "issue": null,
+        "journal": "Computational and Structural Biotechnology Journal",
+        "pages": "423-439",
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "title": "The role of artificial intelligence and machine learning in predicting and combating antimicrobial resistance",
+        "type": "journal-article",
+        "volume": "27",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Bilal H, Khan MN, Khan S, Shafiq M, Fang W, Khan RU, et al. The role of artificial intelligence and machine learning in predicting and combating antimicrobial resistance. Computational and Structural Biotechnology Journal,2025:27:1–15."
+    },
+    {
+      "doi": "10.1038/s41598-021-83081-8",
+      "metadata": {
+        "authors": [
+          "Connor L. Brown",
+          "Ishi M. Keenum",
+          "Dongjuan Dai",
+          "Liqing Zhang",
+          "Peter J. Vikesland",
+          "Amy Pruden"
+        ],
+        "authors_structured": [
+          {
+            "family": "Brown",
+            "given": "Connor L."
+          },
+          {
+            "family": "Keenum",
+            "given": "Ishi M."
+          },
+          {
+            "family": "Dai",
+            "given": "Dongjuan"
+          },
+          {
+            "family": "Zhang",
+            "given": "Liqing"
+          },
+          {
+            "family": "Vikesland",
+            "given": "Peter J."
+          },
+          {
+            "family": "Pruden",
+            "given": "Amy"
+          }
+        ],
+        "doi": "10.1038/s41598-021-83081-8",
+        "issue": "1",
+        "journal": "Scientific Reports",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Critical evaluation of short, long, and hybrid assembly for contextual analysis of antibiotic resistance genes in complex environmental metagenomes",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Brown CL, Keenum IM, Dai D, Zhang L, Vikesland PJ, Pruden A. Critical evaluation of short, long, and hybrid assembly for contextual analysis of antibiotic resistance genes in complex environmental metagenomes. Scientific Reports,2021:11(1):3753."
+    },
+    {
+      "doi": "10.1016/j.lanmic.2025.101092",
+      "metadata": {
+        "authors": [
+          "Noemí Cajas-Corrales",
+          "Diana Vallejo-Espín",
+          "William Calero-Cáceres"
+        ],
+        "authors_structured": [
+          {
+            "family": "Cajas-Corrales",
+            "given": "Noemí"
+          },
+          {
+            "family": "Vallejo-Espín",
+            "given": "Diana"
+          },
+          {
+            "family": "Calero-Cáceres",
+            "given": "William"
+          }
+        ],
+        "doi": "10.1016/j.lanmic.2025.101092",
+        "issue": "6",
+        "journal": "The Lancet Microbe",
+        "pages": "101092",
+        "publisher": "Elsevier BV",
+        "title": "A case for global standardisation of genomics and wastewater-based epidemiology",
+        "type": "journal-article",
+        "volume": "6",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Cajas-Corrales N, Vallejo-Espín D, Calero-Cáceres W. A case for global standardisation of genomics and wastewater-based epidemiology. The Lancet Microbe,2025:6:101092."
+    },
+    {
+      "doi": "10.1016/j.envpol.2017.01.035",
+      "metadata": {
+        "authors": [
+          "William Calero-Cáceres",
+          "Javier Méndez",
+          "Julia Martín-Díaz",
+          "Maite Muniesa"
+        ],
+        "authors_structured": [
+          {
+            "family": "Calero-Cáceres",
+            "given": "William"
+          },
+          {
+            "family": "Méndez",
+            "given": "Javier"
+          },
+          {
+            "family": "Martín-Díaz",
+            "given": "Julia"
+          },
+          {
+            "family": "Muniesa",
+            "given": "Maite"
+          }
+        ],
+        "doi": "10.1016/j.envpol.2017.01.035",
+        "issue": null,
+        "journal": "Environmental Pollution",
+        "pages": "384-394",
+        "publisher": "Elsevier BV",
+        "title": "The occurrence of antibiotic resistance genes in a Mediterranean river and their persistence in the riverbed sediment",
+        "type": "journal-article",
+        "volume": "223",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Calero-Cáceres W, Méndez J, Martín-Díaz J, Muniesa M. The occurrence of antibiotic resistance genes in a Mediterranean river and their persistence in the riverbed sediment. Environmental Pollution,2017:229:927–936."
+    },
+    {
+      "doi": "10.15620/cdc:82532",
+      "metadata": {
+        "authors": [
+          "Centers for Disease Control and Prevention (U.S.)"
+        ],
+        "authors_structured": [
+          {
+            "family": "Centers for Disease Control and Prevention (U.S.)",
+            "given": null
+          }
+        ],
+        "doi": "10.15620/cdc:82532",
+        "issue": null,
+        "journal": null,
+        "pages": null,
+        "publisher": "Centers for Disease Control and Prevention (U.S.)",
+        "title": "Antibiotic resistance threats in the United States, 2019",
+        "type": "report",
+        "volume": null,
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Centers for Disease Control and Prevention. Antibiotic resistance threats in the United States, 2019. U.S. Department of Health and Human Services, CDC,2019."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Centers for Disease Control and Prevention. COVID19: U.S. impact on antimicrobial resistance, special report 2022. U.S. Department of Health and Human Services, CDC,2022."
+    },
+    {
+      "doi": "10.1016/j.envint.2022.107171",
+      "metadata": {
+        "authors": [
+          "K.K. Chau",
+          "L. Barker",
+          "E.P. Budgell",
+          "K.D. Vihta",
+          "N. Sims",
+          "B. Kasprzyk-Hordern",
+          "E. Harriss",
+          "D.W. Crook",
+          "D.S. Read",
+          "A.S. Walker",
+          "N. Stoesser"
+        ],
+        "authors_structured": [
+          {
+            "family": "Chau",
+            "given": "K.K."
+          },
+          {
+            "family": "Barker",
+            "given": "L."
+          },
+          {
+            "family": "Budgell",
+            "given": "E.P."
+          },
+          {
+            "family": "Vihta",
+            "given": "K.D."
+          },
+          {
+            "family": "Sims",
+            "given": "N."
+          },
+          {
+            "family": "Kasprzyk-Hordern",
+            "given": "B."
+          },
+          {
+            "family": "Harriss",
+            "given": "E."
+          },
+          {
+            "family": "Crook",
+            "given": "D.W."
+          },
+          {
+            "family": "Read",
+            "given": "D.S."
+          },
+          {
+            "family": "Walker",
+            "given": "A.S."
+          },
+          {
+            "family": "Stoesser",
+            "given": "N."
+          }
+        ],
+        "doi": "10.1016/j.envint.2022.107171",
+        "issue": null,
+        "journal": "Environment International",
+        "pages": "107171",
+        "publisher": "Elsevier BV",
+        "title": "Systematic review of wastewater surveillance of antimicrobial resistance in human populations",
+        "type": "journal-article",
+        "volume": "162",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Chau KK, Barker L, Budgell EP, Vihta KD, Sims N, Kasprzyk-Hordern B, et al. Systematic review of wastewater surveillance of antimicrobial resistance in human populations. Environment International,2022:162:107171."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Conforti S, et al. Strengthening policy relevance of wastewater-based surveillance for antimicrobial resistance. Environmental Science & Technology,2026."
+    },
+    {
+      "doi": "10.1128/mmbr.00016-10",
+      "metadata": {
+        "authors": [
+          "Julian Davies",
+          "Dorothy Davies"
+        ],
+        "authors_structured": [
+          {
+            "family": "Davies",
+            "given": "Julian"
+          },
+          {
+            "family": "Davies",
+            "given": "Dorothy"
+          }
+        ],
+        "doi": "10.1128/mmbr.00016-10",
+        "issue": "3",
+        "journal": "Microbiology and Molecular Biology Reviews",
+        "pages": "417-433",
+        "publisher": "American Society for Microbiology",
+        "title": "Origins and Evolution of Antibiotic Resistance",
+        "type": "journal-article",
+        "volume": "74",
+        "year": 2010
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Davies J, Davies D. Origins and evolution of antibiotic resistance. Microbiology and Molecular Biology Reviews,2010:74(3):417–433."
+    },
+    {
+      "doi": "10.1371/journal.pone.0298325",
+      "metadata": {
+        "authors": [
+          "Gihan Daw Elbait",
+          "Mariane Daou",
+          "Miral Abuoudah",
+          "Ahmed Elmekawy",
+          "Shadi W. Hasan",
+          "Dean B. Everett",
+          "Habiba Alsafar",
+          "Andreas Henschel",
+          "Ahmed F. Yousef"
+        ],
+        "authors_structured": [
+          {
+            "family": "Daw Elbait",
+            "given": "Gihan"
+          },
+          {
+            "family": "Daou",
+            "given": "Mariane"
+          },
+          {
+            "family": "Abuoudah",
+            "given": "Miral"
+          },
+          {
+            "family": "Elmekawy",
+            "given": "Ahmed"
+          },
+          {
+            "family": "Hasan",
+            "given": "Shadi W."
+          },
+          {
+            "family": "Everett",
+            "given": "Dean B."
+          },
+          {
+            "family": "Alsafar",
+            "given": "Habiba"
+          },
+          {
+            "family": "Henschel",
+            "given": "Andreas"
+          },
+          {
+            "family": "Yousef",
+            "given": "Ahmed F."
+          }
+        ],
+        "doi": "10.1371/journal.pone.0298325",
+        "issue": "4",
+        "journal": "PLOS ONE",
+        "pages": "e0298325",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Comparison of qPCR and metagenomic sequencing methods for quantifying antibiotic resistance genes in wastewater",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Daw Elbait G, Daou M, Abuoudah M, Elmekawy A, Hasan SW, Everett DB, et al. Comparison of qPCR and metagenomic sequencing methods for quantifying antibiotic resistance genes in wastewater. PLOS ONE,2024:19(4): e0298325."
+    },
+    {
+      "doi": "10.1371/journal.pmed.1002184",
+      "metadata": {
+        "authors": [
+          "Marlieke E. A. de Kraker",
+          "Andrew J. Stewardson",
+          "Stephan Harbarth"
+        ],
+        "authors_structured": [
+          {
+            "family": "de Kraker",
+            "given": "Marlieke E. A."
+          },
+          {
+            "family": "Stewardson",
+            "given": "Andrew J."
+          },
+          {
+            "family": "Harbarth",
+            "given": "Stephan"
+          }
+        ],
+        "doi": "10.1371/journal.pmed.1002184",
+        "issue": "11",
+        "journal": "PLOS Medicine",
+        "pages": "e1002184",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Will 10 Million People Die a Year due to Antimicrobial Resistance by 2050?",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2016
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "de Kraker MEA, Stewardson AJ, Harbarth S. Will 10 million people die a year due to antimicrobial resistance by 2050? PLOS Medicine,2016:13(11): e1002184."
+    },
+    {
+      "doi": "10.1007/s10916-024-02089-5",
+      "metadata": {
+        "authors": [
+          "José M. Pérez de la Lastra",
+          "Samuel J. T. Wardell",
+          "Tarun Pal",
+          "Cesar de la Fuente-Nunez",
+          "Daniel Pletzer"
+        ],
+        "authors_structured": [
+          {
+            "family": "de la Lastra",
+            "given": "José M. Pérez"
+          },
+          {
+            "family": "Wardell",
+            "given": "Samuel J. T."
+          },
+          {
+            "family": "Pal",
+            "given": "Tarun"
+          },
+          {
+            "family": "de la Fuente-Nunez",
+            "given": "Cesar"
+          },
+          {
+            "family": "Pletzer",
+            "given": "Daniel"
+          }
+        ],
+        "doi": "10.1007/s10916-024-02089-5",
+        "issue": "1",
+        "journal": "Journal of Medical Systems",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "From Data to Decisions: Leveraging Artificial Intelligence and Machine Learning in Combating Antimicrobial Resistance – a Comprehensive Review",
+        "type": "journal-article",
+        "volume": "48",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "de la Lastra JMP, Wardell SJ, Pal T, de la FuenteNunez C, Pletzer D. From data to decisions: Leveraging artificial intelligence and machine learning in combating antimicrobial resistance: A comprehensive review. Antibiotics,2024:13(4):330."
+    },
+    {
+      "doi": "10.1186/s12889-024-19158-6",
+      "metadata": {
+        "authors": [
+          "Léo Delpy",
+          "Chloe Clifford Astbury",
+          "Cécile Aenishaenslin",
+          "Arne Ruckert",
+          "Tarra L. Penney",
+          "Mary Wiktorowicz",
+          "Mamadou Ciss",
+          "Ria Benko",
+          "Marion Bordier"
+        ],
+        "authors_structured": [
+          {
+            "family": "Delpy",
+            "given": "Léo"
+          },
+          {
+            "family": "Astbury",
+            "given": "Chloe Clifford"
+          },
+          {
+            "family": "Aenishaenslin",
+            "given": "Cécile"
+          },
+          {
+            "family": "Ruckert",
+            "given": "Arne"
+          },
+          {
+            "family": "Penney",
+            "given": "Tarra L."
+          },
+          {
+            "family": "Wiktorowicz",
+            "given": "Mary"
+          },
+          {
+            "family": "Ciss",
+            "given": "Mamadou"
+          },
+          {
+            "family": "Benko",
+            "given": "Ria"
+          },
+          {
+            "family": "Bordier",
+            "given": "Marion"
+          }
+        ],
+        "doi": "10.1186/s12889-024-19158-6",
+        "issue": "1",
+        "journal": "BMC Public Health",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Integrated surveillance systems for antibiotic resistance in a One Health context: a scoping review",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Delpy L, Astbury CC, Aenishaenslin C, Ruckert A, Penney TL, Wiktorowicz M, et al. Integrated surveillance systems for antibiotic resistance in a One Health context: A scoping review. BMC Public Health,2024:24:1717."
+    },
+    {
+      "doi": "10.1016/j.envpol.2017.04.036",
+      "metadata": {
+        "authors": [
+          "Andrea Di Cesare",
+          "Ester M. Eckert",
+          "Michela Rogora",
+          "Gianluca Corno"
+        ],
+        "authors_structured": [
+          {
+            "family": "Di Cesare",
+            "given": "Andrea"
+          },
+          {
+            "family": "Eckert",
+            "given": "Ester M."
+          },
+          {
+            "family": "Rogora",
+            "given": "Michela"
+          },
+          {
+            "family": "Corno",
+            "given": "Gianluca"
+          }
+        ],
+        "doi": "10.1016/j.envpol.2017.04.036",
+        "issue": null,
+        "journal": "Environmental Pollution",
+        "pages": "473-478",
+        "publisher": "Elsevier BV",
+        "title": "Rainfall increases the abundance of antibiotic resistance genes within a riverine microbial community",
+        "type": "journal-article",
+        "volume": "226",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Di Cesare A, Eckert EM, Rogora M, Corno G. Rainfall increases the abundance of antibiotic resistance genes within a riverine microbial community. Environmental Pollution,2017:226:473–478."
+    },
+    {
+      "doi": "10.1016/j.heliyon.2020.e03899",
+      "metadata": {
+        "authors": [
+          "Kingsley Ehi Ebomah",
+          "Anthony Ifeanyi Okoh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ebomah",
+            "given": "Kingsley Ehi"
+          },
+          {
+            "family": "Okoh",
+            "given": "Anthony Ifeanyi"
+          }
+        ],
+        "doi": "10.1016/j.heliyon.2020.e03899",
+        "issue": "5",
+        "journal": "Heliyon",
+        "pages": "e03899",
+        "publisher": "Elsevier BV",
+        "title": "An African perspective on the prevalence, fate and effects of carbapenem resistance genes in hospital effluents and wastewater treatment plant (WWTP) final effluents: A critical review",
+        "type": "journal-article",
+        "volume": "6",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ebomah KE, Okoh AI. An African perspective on the prevalence, fate, and effects of carbapenem resistance genes in hospital effluents and wastewater treatment plant (WWTP) final effluents: A critical review. Heliyon,2020:6(3): e03899."
+    },
+    {
+      "doi": "10.2147/idr.s170715",
+      "metadata": {
+        "authors": [
+          "Mutshiene Deogratias Ekwanzala",
+          "John Barr Dewar",
+          "Ilunga Kamika",
+          "Maggy Ndombo Benteke Momba"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ekwanzala",
+            "given": "Mutshiene Deogratias"
+          },
+          {
+            "family": "Dewar",
+            "given": "John Barr"
+          },
+          {
+            "family": "Kamika",
+            "given": "Ilunga"
+          },
+          {
+            "family": "Momba",
+            "given": "Maggy Ndombo Benteke"
+          }
+        ],
+        "doi": "10.2147/idr.s170715",
+        "issue": null,
+        "journal": "Infection and Drug Resistance",
+        "pages": "1907-1920",
+        "publisher": "Informa UK Limited",
+        "title": "Systematic review in South Africa reveals antibiotic resistance genes shared between clinical and environmental settings",
+        "type": "journal-article",
+        "volume": "Volume 11",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ekwanzala MD, Dewar JB, Kamika I, Momba MNB. Systematic review in South Africa reveals antibiotic resistance genes shared between clinical and environmental settings. Infection and Drug Resistance,2018:11:1908–1920."
+    },
+    {
+      "doi": "10.1111/1758-2229.70008",
+      "metadata": {
+        "authors": [
+          "María Fernández Salgueiro",
+          "José Antonio Cernuda Martínez",
+          "Rick Kye Gan",
+          "Pedro Arcos González"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fernández Salgueiro",
+            "given": "María"
+          },
+          {
+            "family": "Cernuda Martínez",
+            "given": "José Antonio"
+          },
+          {
+            "family": "Gan",
+            "given": "Rick Kye"
+          },
+          {
+            "family": "Arcos González",
+            "given": "Pedro"
+          }
+        ],
+        "doi": "10.1111/1758-2229.70008",
+        "issue": "5",
+        "journal": "Environmental Microbiology Reports",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Climate change and antibiotic resistance: A scoping review",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Fernández Salgueiro M, Cernuda Martínez JA, Gan RK, Arcos González P. Climate change and antibiotic resistance: A scoping review. Environmental Microbiology Reports,2024:16(5): e70008."
+    },
+    {
+      "doi": "10.1371/journal.pone.0189621",
+      "metadata": {
+        "authors": [
+          "Raspail Carrel Founou",
+          "Luria Leslie Founou",
+          "Sabiha Yusuf Essack"
+        ],
+        "authors_structured": [
+          {
+            "family": "Founou",
+            "given": "Raspail Carrel"
+          },
+          {
+            "family": "Founou",
+            "given": "Luria Leslie"
+          },
+          {
+            "family": "Essack",
+            "given": "Sabiha Yusuf"
+          }
+        ],
+        "doi": "10.1371/journal.pone.0189621",
+        "issue": "12",
+        "journal": "PLOS ONE",
+        "pages": "e0189621",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Clinical and economic impact of antibiotic resistance in developing countries: A systematic review and meta-analysis",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Founou RC, Founou LL, Essack SY. Clinical and economic impact of antibiotic resistance in developing countries: A systematic review and meta-analysis. PLOS ONE,2017:12(12): e0189621."
+    },
+    {
+      "doi": "10.1021/acs.estlett.5c00782",
+      "metadata": {
+        "authors": [
+          "Kerry A. Hamilton",
+          "Hunter Quon",
+          "Muhammad Atif Nisar",
+          "Michael Jahne",
+          "Jay Garland",
+          "Benjamin Davis",
+          "Clinton Williams",
+          "Nicholas J. Ashbolt",
+          "Joseph N. S. Eisenberg",
+          "Qian Zhang",
+          "Satoshi Ishii"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hamilton",
+            "given": "Kerry A."
+          },
+          {
+            "family": "Quon",
+            "given": "Hunter"
+          },
+          {
+            "family": "Nisar",
+            "given": "Muhammad Atif"
+          },
+          {
+            "family": "Jahne",
+            "given": "Michael"
+          },
+          {
+            "family": "Garland",
+            "given": "Jay"
+          },
+          {
+            "family": "Davis",
+            "given": "Benjamin"
+          },
+          {
+            "family": "Williams",
+            "given": "Clinton"
+          },
+          {
+            "family": "Ashbolt",
+            "given": "Nicholas J."
+          },
+          {
+            "family": "Eisenberg",
+            "given": "Joseph N. S."
+          },
+          {
+            "family": "Zhang",
+            "given": "Qian"
+          },
+          {
+            "family": "Ishii",
+            "given": "Satoshi"
+          }
+        ],
+        "doi": "10.1021/acs.estlett.5c00782",
+        "issue": "11",
+        "journal": "Environmental Science &amp; Technology Letters",
+        "pages": "1471-1480",
+        "publisher": "American Chemical Society (ACS)",
+        "title": "Next Generation Quantitative Microbial Risk Assessment (QMRA): Bigger, Better, Faster",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hamilton KA, et al. Next generation quantitative microbial risk assessment (QMRA): Bigger, better, faster. Environmental Science & Technology Letters,2025:12:1471–1480."
+    },
+    {
+      "doi": "10.3389/fmicb.2017.01282",
+      "metadata": {
+        "authors": [
+          "Norman Hembach",
+          "Ferdinand Schmid",
+          "Johannes Alexander",
+          "Christian Hiller",
+          "Eike T. Rogall",
+          "Thomas Schwartz"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hembach",
+            "given": "Norman"
+          },
+          {
+            "family": "Schmid",
+            "given": "Ferdinand"
+          },
+          {
+            "family": "Alexander",
+            "given": "Johannes"
+          },
+          {
+            "family": "Hiller",
+            "given": "Christian"
+          },
+          {
+            "family": "Rogall",
+            "given": "Eike T."
+          },
+          {
+            "family": "Schwartz",
+            "given": "Thomas"
+          }
+        ],
+        "doi": "10.3389/fmicb.2017.01282",
+        "issue": null,
+        "journal": "Frontiers in Microbiology",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Occurrence of the mcr-1 Colistin Resistance Gene and other Clinically Relevant Antibiotic Resistance Genes in Microbial Populations at Different Municipal Wastewater Treatment Plants in Germany",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hembach N, Schmid F, Alexander J, Hiller C, Rogall ET, Schwartz T. Occurrence of the mcr-1 colistin resistance gene and other clinically relevant antibiotic resistance genes in microbial populations at different municipal wastewater treatment plants in Germany. Frontiers in Microbiology,2017:8:1282."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Hendriksen RS, Munk P, Njage P, et al. Global monitoring of antimicrobial resistance based on metagenomics analyses of urban sewage. Nature Communications,2019:10:1124."
+    },
+    {
+      "doi": "10.1016/j.envpol.2020.114200",
+      "metadata": {
+        "authors": [
+          "Patricia M.C. Huijbers",
+          "D.G. Joakim Larsson",
+          "Carl-Fredrik Flach"
+        ],
+        "authors_structured": [
+          {
+            "family": "Huijbers",
+            "given": "Patricia M.C."
+          },
+          {
+            "family": "Larsson",
+            "given": "D.G. Joakim"
+          },
+          {
+            "family": "Flach",
+            "given": "Carl-Fredrik"
+          }
+        ],
+        "doi": "10.1016/j.envpol.2020.114200",
+        "issue": null,
+        "journal": "Environmental Pollution",
+        "pages": "114200",
+        "publisher": "Elsevier BV",
+        "title": "Surveillance of antibiotic resistant Escherichia coli in human populations through urban wastewater in ten European countries",
+        "type": "journal-article",
+        "volume": "261",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Huijbers PMC, Larsson DGJ, Flach CF. Surveillance of antibiotic resistant Escherichia coli in human populations through urban wastewater in ten European countries. Environmental Pollution,2020:261:114200."
+    },
+    {
+      "doi": "10.1186/s13756-021-00931-w",
+      "metadata": {
+        "authors": [
+          "Katia Iskandar",
+          "Laurent Molinier",
+          "Souheil Hallit",
+          "Massimo Sartelli",
+          "Timothy Craig Hardcastle",
+          "Mainul Haque",
+          "Halyna Lugova",
+          "Sameer Dhingra",
+          "Paras Sharma",
+          "Salequl Islam",
+          "Irfan Mohammed",
+          "Isa Naina Mohamed",
+          "Pierre Abi Hanna",
+          "Said El Hajj",
+          "Nurul Adilla Hayat Jamaluddin",
+          "Pascale Salameh",
+          "Christine Roques"
+        ],
+        "authors_structured": [
+          {
+            "family": "Iskandar",
+            "given": "Katia"
+          },
+          {
+            "family": "Molinier",
+            "given": "Laurent"
+          },
+          {
+            "family": "Hallit",
+            "given": "Souheil"
+          },
+          {
+            "family": "Sartelli",
+            "given": "Massimo"
+          },
+          {
+            "family": "Hardcastle",
+            "given": "Timothy Craig"
+          },
+          {
+            "family": "Haque",
+            "given": "Mainul"
+          },
+          {
+            "family": "Lugova",
+            "given": "Halyna"
+          },
+          {
+            "family": "Dhingra",
+            "given": "Sameer"
+          },
+          {
+            "family": "Sharma",
+            "given": "Paras"
+          },
+          {
+            "family": "Islam",
+            "given": "Salequl"
+          },
+          {
+            "family": "Mohammed",
+            "given": "Irfan"
+          },
+          {
+            "family": "Naina Mohamed",
+            "given": "Isa"
+          },
+          {
+            "family": "Hanna",
+            "given": "Pierre Abi"
+          },
+          {
+            "family": "Hajj",
+            "given": "Said El"
+          },
+          {
+            "family": "Jamaluddin",
+            "given": "Nurul Adilla Hayat"
+          },
+          {
+            "family": "Salameh",
+            "given": "Pascale"
+          },
+          {
+            "family": "Roques",
+            "given": "Christine"
+          }
+        ],
+        "doi": "10.1186/s13756-021-00931-w",
+        "issue": "1",
+        "journal": "Antimicrobial Resistance &amp; Infection Control",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Surveillance of antimicrobial resistance in low- and middle-income countries: a scattered picture",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Iskandar K, Molinier L, Hallit S, Sartelli M, Hardcastle TC, Haque M, et al. Surveillance of antimicrobial resistance in low- and middle-income countries: A scattered picture. Antimicrobial Resistance & Infection Control,2021:10:63."
+    },
+    {
+      "doi": "10.1186/s42522-025-00170-8",
+      "metadata": {
+        "authors": [
+          "Gashaw Enbiyale Kasse",
+          "Suzanne M. Cosh",
+          "Judy Humphries",
+          "Md Shahidul Islam"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kasse",
+            "given": "Gashaw Enbiyale"
+          },
+          {
+            "family": "Cosh",
+            "given": "Suzanne M."
+          },
+          {
+            "family": "Humphries",
+            "given": "Judy"
+          },
+          {
+            "family": "Islam",
+            "given": "Md Shahidul"
+          }
+        ],
+        "doi": "10.1186/s42522-025-00170-8",
+        "issue": "1",
+        "journal": "One Health Outlook",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Leveraging artificial intelligence for One Health: opportunities and challenges in tackling antimicrobial resistance - scoping review",
+        "type": "journal-article",
+        "volume": "7",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kasse GE, Cosh SM, Humphries J, Islam MS. Leveraging artificial intelligence for One Health: Opportunities and challenges in tackling antimicrobial resistance: A scoping review. One Health Outlook,2025:7(1):51."
+    },
+    {
+      "doi": "10.3390/microorganisms13020238",
+      "metadata": {
+        "authors": [
+          "Mohammad Shehryaar Khan",
+          "Christian Wurzbacher",
+          "Anna Uchaikina",
+          "Boris Pleshkov",
+          "Olga Mirshina",
+          "Jörg E. Drewes"
+        ],
+        "authors_structured": [
+          {
+            "family": "Khan",
+            "given": "Mohammad Shehryaar"
+          },
+          {
+            "family": "Wurzbacher",
+            "given": "Christian"
+          },
+          {
+            "family": "Uchaikina",
+            "given": "Anna"
+          },
+          {
+            "family": "Pleshkov",
+            "given": "Boris"
+          },
+          {
+            "family": "Mirshina",
+            "given": "Olga"
+          },
+          {
+            "family": "Drewes",
+            "given": "Jörg E."
+          }
+        ],
+        "doi": "10.3390/microorganisms13020238",
+        "issue": "2",
+        "journal": "Microorganisms",
+        "pages": "238",
+        "publisher": "MDPI AG",
+        "title": "A Perspective on Wastewater and Environmental Surveillance as a Public Health Tool for Low- and Middle-Income Countries",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Khan MS, Wurzbacher C, Uchaikina A, Pleshkov B, Mirshina O, Drewes JE. A perspective on wastewater and environmental surveillance as a public health tool for lowand middle-income countries. Microorganisms,2025:13(2):238."
+    },
+    {
+      "doi": "10.1038/s44259-025-00154-8",
+      "metadata": {
+        "authors": [
+          "Uli Klümper",
+          "Peiju Fang",
+          "Bing Li",
+          "Yu Xia",
+          "Dominic Frigon",
+          "Kerry A. Hamilton",
+          "Hunter Quon",
+          "Thomas U. Berendonk",
+          "Magali de la Cruz Barron"
+        ],
+        "authors_structured": [
+          {
+            "family": "Klümper",
+            "given": "Uli"
+          },
+          {
+            "family": "Fang",
+            "given": "Peiju"
+          },
+          {
+            "family": "Li",
+            "given": "Bing"
+          },
+          {
+            "family": "Xia",
+            "given": "Yu"
+          },
+          {
+            "family": "Frigon",
+            "given": "Dominic"
+          },
+          {
+            "family": "Hamilton",
+            "given": "Kerry A."
+          },
+          {
+            "family": "Quon",
+            "given": "Hunter"
+          },
+          {
+            "family": "Berendonk",
+            "given": "Thomas U."
+          },
+          {
+            "family": "de la Cruz Barron",
+            "given": "Magali"
+          }
+        ],
+        "doi": "10.1038/s44259-025-00154-8",
+        "issue": "1",
+        "journal": "npj Antimicrobials and Resistance",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Towards the integration of antibiotic resistance gene mobility into environmental surveillance and risk assessment",
+        "type": "journal-article",
+        "volume": "3",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Klümper U, et al. Towards the integration of antibiotic resistance gene mobility into environmental surveillance and risk assessment. npj Antimicrobials and Resistance,2025:3:81."
+    },
+    {
+      "doi": "10.1016/j.watres.2024.121989",
+      "metadata": {
+        "authors": [
+          "Margaret E. Knight",
+          "Gordon Webster",
+          "William B. Perry",
+          "Amy Baldwin",
+          "Laura Rushton",
+          "Daniel A. Pass",
+          "Gareth Cross",
+          "Isabelle Durance",
+          "Windi Muziasari",
+          "Peter Kille",
+          "Kata Farkas",
+          "Andrew J. Weightman",
+          "Davey L. Jones"
+        ],
+        "authors_structured": [
+          {
+            "family": "Knight",
+            "given": "Margaret E."
+          },
+          {
+            "family": "Webster",
+            "given": "Gordon"
+          },
+          {
+            "family": "Perry",
+            "given": "William B."
+          },
+          {
+            "family": "Baldwin",
+            "given": "Amy"
+          },
+          {
+            "family": "Rushton",
+            "given": "Laura"
+          },
+          {
+            "family": "Pass",
+            "given": "Daniel A."
+          },
+          {
+            "family": "Cross",
+            "given": "Gareth"
+          },
+          {
+            "family": "Durance",
+            "given": "Isabelle"
+          },
+          {
+            "family": "Muziasari",
+            "given": "Windi"
+          },
+          {
+            "family": "Kille",
+            "given": "Peter"
+          },
+          {
+            "family": "Farkas",
+            "given": "Kata"
+          },
+          {
+            "family": "Weightman",
+            "given": "Andrew J."
+          },
+          {
+            "family": "Jones",
+            "given": "Davey L."
+          }
+        ],
+        "doi": "10.1016/j.watres.2024.121989",
+        "issue": null,
+        "journal": "Water Research",
+        "pages": "121989",
+        "publisher": "Elsevier BV",
+        "title": "National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches",
+        "type": "journal-article",
+        "volume": "262",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989."
+    },
+    {
+      "doi": "10.1016/j.envint.2025.109260",
+      "metadata": {
+        "authors": [
+          "Margaret E. Knight",
+          "Kata Farkas",
+          "Matthew Wade",
+          "Gordon Webster",
+          "Daniel A. Pass",
+          "William Perry",
+          "Peter Kille",
+          "Andrew Singer",
+          "Davey L. Jones"
+        ],
+        "authors_structured": [
+          {
+            "family": "Knight",
+            "given": "Margaret E."
+          },
+          {
+            "family": "Farkas",
+            "given": "Kata"
+          },
+          {
+            "family": "Wade",
+            "given": "Matthew"
+          },
+          {
+            "family": "Webster",
+            "given": "Gordon"
+          },
+          {
+            "family": "Pass",
+            "given": "Daniel A."
+          },
+          {
+            "family": "Perry",
+            "given": "William"
+          },
+          {
+            "family": "Kille",
+            "given": "Peter"
+          },
+          {
+            "family": "Singer",
+            "given": "Andrew"
+          },
+          {
+            "family": "Jones",
+            "given": "Davey L."
+          }
+        ],
+        "doi": "10.1016/j.envint.2025.109260",
+        "issue": null,
+        "journal": "Environment International",
+        "pages": "109260",
+        "publisher": "Elsevier BV",
+        "title": "Wastewater-based analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges",
+        "type": "journal-article",
+        "volume": "195",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260."
+    },
+    {
+      "doi": "10.1038/s41579-021-00649-x",
+      "metadata": {
+        "authors": [
+          "D. G. Joakim Larsson",
+          "Carl-Fredrik Flach"
+        ],
+        "authors_structured": [
+          {
+            "family": "Larsson",
+            "given": "D. G. Joakim"
+          },
+          {
+            "family": "Flach",
+            "given": "Carl-Fredrik"
+          }
+        ],
+        "doi": "10.1038/s41579-021-00649-x",
+        "issue": "5",
+        "journal": "Nature Reviews Microbiology",
+        "pages": "257-269",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Antibiotic resistance in the environment",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Larsson DGJ, Flach CF. Antibiotic resistance in the environment. Nature Reviews Microbiology,2022:20(5):257–269."
+    },
+    {
+      "doi": "10.1016/j.envint.2018.04.041",
+      "metadata": {
+        "authors": [
+          "D.G. Joakim Larsson",
+          "Antoine Andremont",
+          "Johan Bengtsson-Palme",
+          "Kristian Koefoed Brandt",
+          "Ana Maria de Roda Husman",
+          "Patriq Fagerstedt",
+          "Jerker Fick",
+          "Carl-Fredrik Flach",
+          "William H. Gaze",
+          "Makoto Kuroda",
+          "Kristian Kvint",
+          "Ramanan Laxminarayan",
+          "Celia M. Manaia",
+          "Kaare Magne Nielsen",
+          "Laura Plant",
+          "Marie-Cécile Ploy",
+          "Carlos Segovia",
+          "Pascal Simonet",
+          "Kornelia Smalla",
+          "Jason Snape",
+          "Edward Topp",
+          "Arjon J. van Hengel",
+          "David W. Verner-Jeffreys",
+          "Marko P.J. Virta",
+          "Elizabeth M. Wellington",
+          "Ann-Sofie Wernersson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Larsson",
+            "given": "D.G. Joakim"
+          },
+          {
+            "family": "Andremont",
+            "given": "Antoine"
+          },
+          {
+            "family": "Bengtsson-Palme",
+            "given": "Johan"
+          },
+          {
+            "family": "Brandt",
+            "given": "Kristian Koefoed"
+          },
+          {
+            "family": "de Roda Husman",
+            "given": "Ana Maria"
+          },
+          {
+            "family": "Fagerstedt",
+            "given": "Patriq"
+          },
+          {
+            "family": "Fick",
+            "given": "Jerker"
+          },
+          {
+            "family": "Flach",
+            "given": "Carl-Fredrik"
+          },
+          {
+            "family": "Gaze",
+            "given": "William H."
+          },
+          {
+            "family": "Kuroda",
+            "given": "Makoto"
+          },
+          {
+            "family": "Kvint",
+            "given": "Kristian"
+          },
+          {
+            "family": "Laxminarayan",
+            "given": "Ramanan"
+          },
+          {
+            "family": "Manaia",
+            "given": "Celia M."
+          },
+          {
+            "family": "Nielsen",
+            "given": "Kaare Magne"
+          },
+          {
+            "family": "Plant",
+            "given": "Laura"
+          },
+          {
+            "family": "Ploy",
+            "given": "Marie-Cécile"
+          },
+          {
+            "family": "Segovia",
+            "given": "Carlos"
+          },
+          {
+            "family": "Simonet",
+            "given": "Pascal"
+          },
+          {
+            "family": "Smalla",
+            "given": "Kornelia"
+          },
+          {
+            "family": "Snape",
+            "given": "Jason"
+          },
+          {
+            "family": "Topp",
+            "given": "Edward"
+          },
+          {
+            "family": "van Hengel",
+            "given": "Arjon J."
+          },
+          {
+            "family": "Verner-Jeffreys",
+            "given": "David W."
+          },
+          {
+            "family": "Virta",
+            "given": "Marko P.J."
+          },
+          {
+            "family": "Wellington",
+            "given": "Elizabeth M."
+          },
+          {
+            "family": "Wernersson",
+            "given": "Ann-Sofie"
+          }
+        ],
+        "doi": "10.1016/j.envint.2018.04.041",
+        "issue": null,
+        "journal": "Environment International",
+        "pages": "132-138",
+        "publisher": "Elsevier BV",
+        "title": "Critical knowledge gaps and research needs related to the environmental dimensions of antibiotic resistance",
+        "type": "journal-article",
+        "volume": "117",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Larsson DGJ, Andremont A, Bengtsson-Palme J, Brandt KK, de Roda Husman AM, Fagerstedt P, et al. Critical knowledge gaps and research needs related to the environmental dimensions of antibiotic resistance. Environment International,2018:117:132–138."
+    },
+    {
+      "doi": "10.1016/s1473-3099(13)70318-9",
+      "metadata": {
+        "authors": [
+          "Ramanan Laxminarayan",
+          "Adriano Duse",
+          "Chand Wattal",
+          "Anita K M Zaidi",
+          "Heiman F L Wertheim",
+          "Nithima Sumpradit",
+          "Erika Vlieghe",
+          "Gabriel Levy Hara",
+          "Ian M Gould",
+          "Herman Goossens",
+          "Christina Greko",
+          "Anthony D So",
+          "Maryam Bigdeli",
+          "Göran Tomson",
+          "Will Woodhouse",
+          "Eva Ombaka",
+          "Arturo Quizhpe Peralta",
+          "Farah Naz Qamar",
+          "Fatima Mir",
+          "Sam Kariuki",
+          "Zulfiqar A Bhutta",
+          "Anthony Coates",
+          "Richard Bergstrom",
+          "Gerard D Wright",
+          "Eric D Brown",
+          "Otto Cars"
+        ],
+        "authors_structured": [
+          {
+            "family": "Laxminarayan",
+            "given": "Ramanan"
+          },
+          {
+            "family": "Duse",
+            "given": "Adriano"
+          },
+          {
+            "family": "Wattal",
+            "given": "Chand"
+          },
+          {
+            "family": "Zaidi",
+            "given": "Anita K M"
+          },
+          {
+            "family": "Wertheim",
+            "given": "Heiman F L"
+          },
+          {
+            "family": "Sumpradit",
+            "given": "Nithima"
+          },
+          {
+            "family": "Vlieghe",
+            "given": "Erika"
+          },
+          {
+            "family": "Hara",
+            "given": "Gabriel Levy"
+          },
+          {
+            "family": "Gould",
+            "given": "Ian M"
+          },
+          {
+            "family": "Goossens",
+            "given": "Herman"
+          },
+          {
+            "family": "Greko",
+            "given": "Christina"
+          },
+          {
+            "family": "So",
+            "given": "Anthony D"
+          },
+          {
+            "family": "Bigdeli",
+            "given": "Maryam"
+          },
+          {
+            "family": "Tomson",
+            "given": "Göran"
+          },
+          {
+            "family": "Woodhouse",
+            "given": "Will"
+          },
+          {
+            "family": "Ombaka",
+            "given": "Eva"
+          },
+          {
+            "family": "Peralta",
+            "given": "Arturo Quizhpe"
+          },
+          {
+            "family": "Qamar",
+            "given": "Farah Naz"
+          },
+          {
+            "family": "Mir",
+            "given": "Fatima"
+          },
+          {
+            "family": "Kariuki",
+            "given": "Sam"
+          },
+          {
+            "family": "Bhutta",
+            "given": "Zulfiqar A"
+          },
+          {
+            "family": "Coates",
+            "given": "Anthony"
+          },
+          {
+            "family": "Bergstrom",
+            "given": "Richard"
+          },
+          {
+            "family": "Wright",
+            "given": "Gerard D"
+          },
+          {
+            "family": "Brown",
+            "given": "Eric D"
+          },
+          {
+            "family": "Cars",
+            "given": "Otto"
+          }
+        ],
+        "doi": "10.1016/s1473-3099(13)70318-9",
+        "issue": "12",
+        "journal": "The Lancet Infectious Diseases",
+        "pages": "1057-1098",
+        "publisher": "Elsevier BV",
+        "title": "Antibiotic resistance—the need for global solutions",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Laxminarayan R, Duse A, Wattal C, Zaidi AKM, Wertheim HFL, Sumpradit N, et al. Antibiotic resistance: The need for global solutions. The Lancet Infectious Diseases,2013:13(12):1057–1098."
+    },
+    {
+      "doi": "10.1007/s15010-017-1007-2",
+      "metadata": {
+        "authors": [
+          "Christoph Lübbert",
+          "Christian Baars",
+          "Anil Dayakar",
+          "Norman Lippmann",
+          "Arne C. Rodloff",
+          "Martina Kinzig",
+          "Fritz Sörgel"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lübbert",
+            "given": "Christoph"
+          },
+          {
+            "family": "Baars",
+            "given": "Christian"
+          },
+          {
+            "family": "Dayakar",
+            "given": "Anil"
+          },
+          {
+            "family": "Lippmann",
+            "given": "Norman"
+          },
+          {
+            "family": "Rodloff",
+            "given": "Arne C."
+          },
+          {
+            "family": "Kinzig",
+            "given": "Martina"
+          },
+          {
+            "family": "Sörgel",
+            "given": "Fritz"
+          }
+        ],
+        "doi": "10.1007/s15010-017-1007-2",
+        "issue": "4",
+        "journal": "Infection",
+        "pages": "479-491",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Environmental pollution with antimicrobial agents from bulk drug manufacturing industries in Hyderabad, South India, is associated with dissemination of extended-spectrum beta-lactamase and carbapenemase-producing pathogens",
+        "type": "journal-article",
+        "volume": "45",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Lübbert C, Baars C, Dayakar A, Lippmann N, Rodloff AC, Kinzig M, et al. Environmental pollution with antimicrobial agents from bulk drug manufacturing industries in Hyderabad, South India, is associated with dissemination of extended-spectrum beta-lactamase and carbapenemase-producing pathogens. Infection,2017:45:479–491."
+    },
+    {
+      "doi": "10.3390/microorganisms13122739",
+      "metadata": {
+        "authors": [
+          "Diamantina Lymperatou",
+          "Revekka Konstantopoulou",
+          "Michalis Mentsis",
+          "Natalia Atzemoglou",
+          "Christina Diamanti",
+          "Ioannis Tzourtzos",
+          "Katerina K. Naka",
+          "Michail Mitsis",
+          "Gartzonika Konstantina",
+          "Haralampos Milionis",
+          "Evangelia Ntzani",
+          "Eirini Christaki"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lymperatou",
+            "given": "Diamantina"
+          },
+          {
+            "family": "Konstantopoulou",
+            "given": "Revekka"
+          },
+          {
+            "family": "Mentsis",
+            "given": "Michalis"
+          },
+          {
+            "family": "Atzemoglou",
+            "given": "Natalia"
+          },
+          {
+            "family": "Diamanti",
+            "given": "Christina"
+          },
+          {
+            "family": "Tzourtzos",
+            "given": "Ioannis"
+          },
+          {
+            "family": "Naka",
+            "given": "Katerina K."
+          },
+          {
+            "family": "Mitsis",
+            "given": "Michail"
+          },
+          {
+            "family": "Konstantina",
+            "given": "Gartzonika"
+          },
+          {
+            "family": "Milionis",
+            "given": "Haralampos"
+          },
+          {
+            "family": "Ntzani",
+            "given": "Evangelia"
+          },
+          {
+            "family": "Christaki",
+            "given": "Eirini"
+          }
+        ],
+        "doi": "10.3390/microorganisms13122739",
+        "issue": "12",
+        "journal": "Microorganisms",
+        "pages": "2739",
+        "publisher": "MDPI AG",
+        "title": "Hospital Wastewater Surveillance and Antimicrobial Resistance: A Narrative Review",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Lymperatou D, Konstantopoulou R, Mentsis M, Atzemoglou N, Diamanti M, et al. Hospital wastewater surveillance and antimicrobial resistance: A narrative review. Microorganisms,2025:13(12):2739."
+    },
+    {
+      "doi": "10.3390/microorganisms13092073",
+      "metadata": {
+        "authors": [
+          "Hannah B. Malcom",
+          "Devin A. Bowes"
+        ],
+        "authors_structured": [
+          {
+            "family": "Malcom",
+            "given": "Hannah B."
+          },
+          {
+            "family": "Bowes",
+            "given": "Devin A."
+          }
+        ],
+        "doi": "10.3390/microorganisms13092073",
+        "issue": "9",
+        "journal": "Microorganisms",
+        "pages": "2073",
+        "publisher": "MDPI AG",
+        "title": "Use of Wastewater to Monitor Antimicrobial Resistance Trends in Communities and Implications for Wastewater-Based Epidemiology: A Review of the Recent Literature",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Malcom HB, Bowes DA. Use of wastewater to monitor antimicrobial resistance trends in communities and implications for wastewater-based epidemiology: A review of the recent literature. Microorganisms,2025:13(9):2073."
+    },
+    {
+      "doi": "10.1016/j.tim.2016.11.014",
+      "metadata": {
+        "authors": [
+          "Célia M. Manaia"
+        ],
+        "authors_structured": [
+          {
+            "family": "Manaia",
+            "given": "Célia M."
+          }
+        ],
+        "doi": "10.1016/j.tim.2016.11.014",
+        "issue": "3",
+        "journal": "Trends in Microbiology",
+        "pages": "173-181",
+        "publisher": "Elsevier BV",
+        "title": "Assessing the Risk of Antibiotic Resistance Transmission from the Environment to Humans: Non-Direct Proportionality between Abundance and Risk",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Manaia CM. Assessing the risk of antibiotic resistance transmission from the environment to humans: Nondirect proportionality between abundance and risk. Trends in Microbiology,2017:25(3):173–181."
+    },
+    {
+      "doi": "10.3390/molecules23040795",
+      "metadata": {
+        "authors": [
+          "Christy Manyi-Loh",
+          "Sampson Mamphweli",
+          "Edson Meyer",
+          "Anthony Okoh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Manyi-Loh",
+            "given": "Christy"
+          },
+          {
+            "family": "Mamphweli",
+            "given": "Sampson"
+          },
+          {
+            "family": "Meyer",
+            "given": "Edson"
+          },
+          {
+            "family": "Okoh",
+            "given": "Anthony"
+          }
+        ],
+        "doi": "10.3390/molecules23040795",
+        "issue": "4",
+        "journal": "Molecules",
+        "pages": "795",
+        "publisher": "MDPI AG",
+        "title": "Antibiotic Use in Agriculture and Its Consequential Resistance in Environmental Sources: Potential Public Health Implications",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Manyi-Loh C, Mamphweli S, Meyer E, Okoh A. Antibiotic use in agriculture and its consequential resistance in environmental sources: Potential public health implications. Molecules,2018:23(4):795."
+    },
+    {
+      "doi": "10.1038/nrmicro3399",
+      "metadata": {
+        "authors": [
+          "José L. Martínez",
+          "Teresa M. Coque",
+          "Fernando Baquero"
+        ],
+        "authors_structured": [
+          {
+            "family": "Martínez",
+            "given": "José L."
+          },
+          {
+            "family": "Coque",
+            "given": "Teresa M."
+          },
+          {
+            "family": "Baquero",
+            "given": "Fernando"
+          }
+        ],
+        "doi": "10.1038/nrmicro3399",
+        "issue": "2",
+        "journal": "Nature Reviews Microbiology",
+        "pages": "116-123",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "What is a resistance gene? Ranking risk in resistomes",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2014
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Martinez JL, Coque TM, Baquero F. What is a resistance gene? Ranking risk in resistomes. Nature Reviews Microbiology,2015:13(2):116–123."
+    },
+    {
+      "doi": "10.1371/journal.pone.0218650",
+      "metadata": {
+        "authors": [
+          "Dimitria A. Mathys",
+          "Dixie F. Mollenkopf",
+          "Sydnee M. Feicht",
+          "Rachael J. Adams",
+          "Amy L. Albers",
+          "David M. Stuever",
+          "Susan V. Grooters",
+          "Gregory A. Ballash",
+          "Joshua B. Daniels",
+          "Thomas E. Wittum"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mathys",
+            "given": "Dimitria A."
+          },
+          {
+            "family": "Mollenkopf",
+            "given": "Dixie F."
+          },
+          {
+            "family": "Feicht",
+            "given": "Sydnee M."
+          },
+          {
+            "family": "Adams",
+            "given": "Rachael J."
+          },
+          {
+            "family": "Albers",
+            "given": "Amy L."
+          },
+          {
+            "family": "Stuever",
+            "given": "David M."
+          },
+          {
+            "family": "Grooters",
+            "given": "Susan V."
+          },
+          {
+            "family": "Ballash",
+            "given": "Gregory A."
+          },
+          {
+            "family": "Daniels",
+            "given": "Joshua B."
+          },
+          {
+            "family": "Wittum",
+            "given": "Thomas E."
+          }
+        ],
+        "doi": "10.1371/journal.pone.0218650",
+        "issue": "6",
+        "journal": "PLOS ONE",
+        "pages": "e0218650",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "Carbapenemase-producing Enterobacteriaceae and Aeromonas spp. present in wastewater treatment plant effluent and nearby surface waters in the US",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Mathys DA, Mollenkopf DF, Feicht SM, et al. Carbapenemase-producing Enterobacteriaceae and Aeromonas spp. present in wastewater treatment plant effluent and nearby surface waters in the US. PLOS ONE,2019:14(6): e0218650."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Meinen A, Tomczyk S, Wiegand FN, Abu Sin M, Eckmanns T, Haller S. Antimicrobial resistance in Germany and Europe: A systematic review on the increasing threat accelerated by climate change. Robert Koch Institute,2023."
+    },
+    {
+      "doi": "10.1002/tqem.70115",
+      "metadata": {
+        "authors": [
+          "Timoth Mkilima"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mkilima",
+            "given": "Timoth"
+          }
+        ],
+        "doi": "10.1002/tqem.70115",
+        "issue": "1",
+        "journal": "Environmental Quality Management",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Wastewater as a Sentinel for Emerging Antimicrobial Resistance Threats: A Review",
+        "type": "journal-article",
+        "volume": "35",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Mkilima T. Wastewater as a sentinel for emerging antimicrobial resistance threats: A review. Environmental Quality Management,2025."
+    },
+    {
+      "doi": "10.3389/fpubh.2025.1652535",
+      "metadata": {
+        "authors": [
+          "Bradd Mendoza-Guido",
+          "Jose R. Montiel-Mora",
+          "Cristina Ureña-Salazar",
+          "Kenia Barrantes",
+          "Luz Chacón"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mendoza-Guido",
+            "given": "Bradd"
+          },
+          {
+            "family": "Montiel-Mora",
+            "given": "Jose R."
+          },
+          {
+            "family": "Ureña-Salazar",
+            "given": "Cristina"
+          },
+          {
+            "family": "Barrantes",
+            "given": "Kenia"
+          },
+          {
+            "family": "Chacón",
+            "given": "Luz"
+          }
+        ],
+        "doi": "10.3389/fpubh.2025.1652535",
+        "issue": null,
+        "journal": "Frontiers in Public Health",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Molecular epidemiology of aquatic environments: challenges from sampling to implementation of surveillance programs",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Montiel-Mora JR, et al. Molecular epidemiology of aquatic environments: Challenges from sampling to implementation of surveillance programs. Frontiers in Public Health,2025:13:1652535."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Munk P, Brinch C, Møller FD, Petersen TN, Hendriksen RS, Seyfarth AM, et al. Genomic analysis of sewage from 101 countries reveals global landscape of antimicrobial resistance. Nature Communications,2022:13:7251."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Murray CJ, Ikuta KS, Sharara F, et al. Global burden of bacterial antimicrobial resistance in 2019: A systematic analysis. The Lancet,2022:399(10325):629–655."
+    },
+    {
+      "doi": "10.17226/27516",
+      "metadata": {
+        "authors": [
+          "Committee on Community Wastewater-based Infectious Disease Surveillance",
+          "Water Science and Technology Board",
+          "Division on Earth and Life Studies",
+          "Board on Population Health and Public Health Practice",
+          "Health and Medicine Division",
+          "National Academies of Sciences, Engineering, and Medicine"
+        ],
+        "authors_structured": [
+          {
+            "family": "Committee on Community Wastewater-based Infectious Disease Surveillance",
+            "given": null
+          },
+          {
+            "family": "Water Science and Technology Board",
+            "given": null
+          },
+          {
+            "family": "Division on Earth and Life Studies",
+            "given": null
+          },
+          {
+            "family": "Board on Population Health and Public Health Practice",
+            "given": null
+          },
+          {
+            "family": "Health and Medicine Division",
+            "given": null
+          },
+          {
+            "family": "National Academies of Sciences, Engineering, and Medicine",
+            "given": null
+          }
+        ],
+        "doi": "10.17226/27516",
+        "issue": null,
+        "journal": null,
+        "pages": null,
+        "publisher": "National Academies Press",
+        "title": "Increasing the Utility of Wastewater-based Disease Surveillance for Public Health Action",
+        "type": "edited-book",
+        "volume": null,
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "National Academies of Sciences, Engineering, and Medicine. Increasing the utility of wastewater-based disease surveillance for public health action: A phase 2 report. The National Academies Press,2024."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "O’Neill J. Tackling drug-resistant infections globally: Final report and recommendations. Review on Antimicrobial Resistance, HM Government and Wellcome Trust,2016."
+    },
+    {
+      "doi": "10.1126/sciadv.aau9124",
+      "metadata": {
+        "authors": [
+          "Katariina M. M. Pärnänen",
+          "Carlos Narciso-da-Rocha",
+          "David Kneis",
+          "Thomas U. Berendonk",
+          "Damiano Cacace",
+          "Thi Thuy Do",
+          "Christian Elpers",
+          "Despo Fatta-Kassinos",
+          "Isabel Henriques",
+          "Thomas Jaeger",
+          "Antti Karkman",
+          "Jose Luis Martinez",
+          "Stella G. Michael",
+          "Irene Michael-Kordatou",
+          "Kristin O’Sullivan",
+          "Sara Rodriguez-Mozaz",
+          "Thomas Schwartz",
+          "Hongjie Sheng",
+          "Henning Sørum",
+          "Robert D. Stedtfeld",
+          "James M. Tiedje",
+          "Saulo Varela Della Giustina",
+          "Fiona Walsh",
+          "Ivone Vaz-Moreira",
+          "Marko Virta",
+          "Célia M. Manaia"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pärnänen",
+            "given": "Katariina M. M."
+          },
+          {
+            "family": "Narciso-da-Rocha",
+            "given": "Carlos"
+          },
+          {
+            "family": "Kneis",
+            "given": "David"
+          },
+          {
+            "family": "Berendonk",
+            "given": "Thomas U."
+          },
+          {
+            "family": "Cacace",
+            "given": "Damiano"
+          },
+          {
+            "family": "Do",
+            "given": "Thi Thuy"
+          },
+          {
+            "family": "Elpers",
+            "given": "Christian"
+          },
+          {
+            "family": "Fatta-Kassinos",
+            "given": "Despo"
+          },
+          {
+            "family": "Henriques",
+            "given": "Isabel"
+          },
+          {
+            "family": "Jaeger",
+            "given": "Thomas"
+          },
+          {
+            "family": "Karkman",
+            "given": "Antti"
+          },
+          {
+            "family": "Martinez",
+            "given": "Jose Luis"
+          },
+          {
+            "family": "Michael",
+            "given": "Stella G."
+          },
+          {
+            "family": "Michael-Kordatou",
+            "given": "Irene"
+          },
+          {
+            "family": "O’Sullivan",
+            "given": "Kristin"
+          },
+          {
+            "family": "Rodriguez-Mozaz",
+            "given": "Sara"
+          },
+          {
+            "family": "Schwartz",
+            "given": "Thomas"
+          },
+          {
+            "family": "Sheng",
+            "given": "Hongjie"
+          },
+          {
+            "family": "Sørum",
+            "given": "Henning"
+          },
+          {
+            "family": "Stedtfeld",
+            "given": "Robert D."
+          },
+          {
+            "family": "Tiedje",
+            "given": "James M."
+          },
+          {
+            "family": "Giustina",
+            "given": "Saulo Varela Della"
+          },
+          {
+            "family": "Walsh",
+            "given": "Fiona"
+          },
+          {
+            "family": "Vaz-Moreira",
+            "given": "Ivone"
+          },
+          {
+            "family": "Virta",
+            "given": "Marko"
+          },
+          {
+            "family": "Manaia",
+            "given": "Célia M."
+          }
+        ],
+        "doi": "10.1126/sciadv.aau9124",
+        "issue": "3",
+        "journal": "Science Advances",
+        "pages": null,
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "title": "Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence",
+        "type": "journal-article",
+        "volume": "5",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124."
+    },
+    {
+      "doi": "10.3390/mi16080934",
+      "metadata": {
+        "authors": [
+          "Debora Pinamonti",
+          "Jasmina Vidic",
+          "Michela Maifreni",
+          "Alessia Cossettini",
+          "Vincent Leguillier",
+          "Marisa Manzano"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pinamonti",
+            "given": "Debora"
+          },
+          {
+            "family": "Vidic",
+            "given": "Jasmina"
+          },
+          {
+            "family": "Maifreni",
+            "given": "Michela"
+          },
+          {
+            "family": "Cossettini",
+            "given": "Alessia"
+          },
+          {
+            "family": "Leguillier",
+            "given": "Vincent"
+          },
+          {
+            "family": "Manzano",
+            "given": "Marisa"
+          }
+        ],
+        "doi": "10.3390/mi16080934",
+        "issue": "8",
+        "journal": "Micromachines",
+        "pages": "934",
+        "publisher": "MDPI AG",
+        "title": "Water-Mediated Dissemination and Detection of Antibiotic Resistance Across Livestock, Agri-Food, and Aquaculture Systems",
+        "type": "journal-article",
+        "volume": "16",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934."
+    },
+    {
+      "doi": "10.3390/antibiotics13040307",
+      "metadata": {
+        "authors": [
+          "Rafaela Pinto-de-Sá",
+          "Bernardo Sousa-Pinto",
+          "Sofia Costa-de-Oliveira"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pinto-de-Sá",
+            "given": "Rafaela"
+          },
+          {
+            "family": "Sousa-Pinto",
+            "given": "Bernardo"
+          },
+          {
+            "family": "Costa-de-Oliveira",
+            "given": "Sofia"
+          }
+        ],
+        "doi": "10.3390/antibiotics13040307",
+        "issue": "4",
+        "journal": "Antibiotics",
+        "pages": "307",
+        "publisher": "MDPI AG",
+        "title": "Brave New World of Artificial Intelligence: Its Use in Antimicrobial Stewardship—A Systematic Review",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pinto-de-Sá R, Sousa-Pinto B, Costa-de-Oliveira S. Brave new world of artificial intelligence: Its use in antimicrobial stewardship: A systematic review. Antibiotics,2024:13(4):307."
+    },
+    {
+      "doi": "10.1002/bies.70001",
+      "metadata": {
+        "authors": [
+          "Aubin Pitiot",
+          "Camille Rolin",
+          "Carole Seguin‐Devaux",
+          "Jacques Zimmer"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pitiot",
+            "given": "Aubin"
+          },
+          {
+            "family": "Rolin",
+            "given": "Camille"
+          },
+          {
+            "family": "Seguin‐Devaux",
+            "given": "Carole"
+          },
+          {
+            "family": "Zimmer",
+            "given": "Jacques"
+          }
+        ],
+        "doi": "10.1002/bies.70001",
+        "issue": "6",
+        "journal": "BioEssays",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Fighting Antibiotic Resistance: Insights Into Human Barriers and New Opportunities",
+        "type": "journal-article",
+        "volume": "47",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pitiot A, Rolin C, Seguin-Devaux C, Zimmer J. Fighting antibiotic resistance: Insights into human barriers and new opportunities. BioEssays,2025:47: e70001."
+    },
+    {
+      "doi": "10.1021/es060413l",
+      "metadata": {
+        "authors": [
+          "Amy Pruden",
+          "Ruoting Pei",
+          "Heather Storteboom",
+          "Kenneth H. Carlson"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pruden",
+            "given": "Amy"
+          },
+          {
+            "family": "Pei",
+            "given": "Ruoting"
+          },
+          {
+            "family": "Storteboom",
+            "given": "Heather"
+          },
+          {
+            "family": "Carlson",
+            "given": "Kenneth H."
+          }
+        ],
+        "doi": "10.1021/es060413l",
+        "issue": "23",
+        "journal": "Environmental Science &amp; Technology",
+        "pages": "7445-7450",
+        "publisher": "American Chemical Society (ACS)",
+        "title": "Antibiotic Resistance Genes as Emerging Contaminants:  Studies in Northern Colorado",
+        "type": "journal-article",
+        "volume": "40",
+        "year": 2006
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pruden A, Pei R, Storteboom H, Carlson KH. Antibiotic resistance genes as emerging contaminants: Studies in northern Colorado. Environmental Science & Technology,2006:40(23):7445–7450."
+    },
+    {
+      "doi": "10.1016/j.onehlt.2025.101139",
+      "metadata": {
+        "authors": [
+          "Rhiannon Punch",
+          "Rayane Azani",
+          "Claire Ellison",
+          "Anna Majury",
+          "Paul D. Hynds",
+          "Sarah Jane Payne",
+          "R. Stephen Brown"
+        ],
+        "authors_structured": [
+          {
+            "family": "Punch",
+            "given": "Rhiannon"
+          },
+          {
+            "family": "Azani",
+            "given": "Rayane"
+          },
+          {
+            "family": "Ellison",
+            "given": "Claire"
+          },
+          {
+            "family": "Majury",
+            "given": "Anna"
+          },
+          {
+            "family": "Hynds",
+            "given": "Paul D."
+          },
+          {
+            "family": "Payne",
+            "given": "Sarah Jane"
+          },
+          {
+            "family": "Brown",
+            "given": "R. Stephen"
+          }
+        ],
+        "doi": "10.1016/j.onehlt.2025.101139",
+        "issue": null,
+        "journal": "One Health",
+        "pages": "101139",
+        "publisher": "Elsevier BV",
+        "title": "The surveillance of antimicrobial resistance in wastewater from a one health perspective: A global scoping and temporal review (2014–2024)",
+        "type": "journal-article",
+        "volume": "21",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Punch R, et al. The surveillance of antimicrobial resistance in wastewater from a One Health perspective: A global scoping and temporal review (2014–2024). One Health,2025:21:101139."
+    },
+    {
+      "doi": "10.2807/1560-7917.es.2018.23.6.17-00672",
+      "metadata": {
+        "authors": [
+          "Ana Rita Rebelo",
+          "Valeria Bortolaia",
+          "Jette S Kjeldgaard",
+          "Susanne K Pedersen",
+          "Pimlapas Leekitcharoenphon",
+          "Inge M Hansen",
+          "Beatriz Guerra",
+          "Burkhard Malorny",
+          "Maria Borowiak",
+          "Jens Andre Hammerl",
+          "Antonio Battisti",
+          "Alessia Franco",
+          "Patricia Alba",
+          "Agnes Perrin-Guyomard",
+          "Sophie A Granier",
+          "Cristina De Frutos Escobar",
+          "Surbhi Malhotra-Kumar",
+          "Laura Villa",
+          "Alessandra Carattoli",
+          "Rene S Hendriksen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rebelo",
+            "given": "Ana Rita"
+          },
+          {
+            "family": "Bortolaia",
+            "given": "Valeria"
+          },
+          {
+            "family": "Kjeldgaard",
+            "given": "Jette S"
+          },
+          {
+            "family": "Pedersen",
+            "given": "Susanne K"
+          },
+          {
+            "family": "Leekitcharoenphon",
+            "given": "Pimlapas"
+          },
+          {
+            "family": "Hansen",
+            "given": "Inge M"
+          },
+          {
+            "family": "Guerra",
+            "given": "Beatriz"
+          },
+          {
+            "family": "Malorny",
+            "given": "Burkhard"
+          },
+          {
+            "family": "Borowiak",
+            "given": "Maria"
+          },
+          {
+            "family": "Hammerl",
+            "given": "Jens Andre"
+          },
+          {
+            "family": "Battisti",
+            "given": "Antonio"
+          },
+          {
+            "family": "Franco",
+            "given": "Alessia"
+          },
+          {
+            "family": "Alba",
+            "given": "Patricia"
+          },
+          {
+            "family": "Perrin-Guyomard",
+            "given": "Agnes"
+          },
+          {
+            "family": "Granier",
+            "given": "Sophie A"
+          },
+          {
+            "family": "De Frutos Escobar",
+            "given": "Cristina"
+          },
+          {
+            "family": "Malhotra-Kumar",
+            "given": "Surbhi"
+          },
+          {
+            "family": "Villa",
+            "given": "Laura"
+          },
+          {
+            "family": "Carattoli",
+            "given": "Alessandra"
+          },
+          {
+            "family": "Hendriksen",
+            "given": "Rene S"
+          }
+        ],
+        "doi": "10.2807/1560-7917.es.2018.23.6.17-00672",
+        "issue": "6",
+        "journal": "Eurosurveillance",
+        "pages": null,
+        "publisher": "European Centre for Disease Control and Prevention (ECDC)",
+        "title": "Multiplex PCR for detection of plasmid-mediated colistin resistance determinants, mcr-1, mcr-2, mcr-3, mcr-4 and mcr-5 for surveillance purposes",
+        "type": "journal-article",
+        "volume": "23",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rebelo AR, et al. Multiplex PCR for detection of plasmid-mediated colistin resistance determinants, mcr1, mcr-2, mcr-3, mcr-4 and mcr-5 for surveillance purposes. Eurosurveillance,2018:23(6):17-00672."
+    },
+    {
+      "doi": "10.1007/s11356-023-29434-4",
+      "metadata": {
+        "authors": [
+          "Moustaq Karim Khan Rony",
+          "Priyanka Das Sharmi",
+          "Hasnat M. Alamgir"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rony",
+            "given": "Moustaq Karim Khan"
+          },
+          {
+            "family": "Sharmi",
+            "given": "Priyanka Das"
+          },
+          {
+            "family": "Alamgir",
+            "given": "Hasnat M."
+          }
+        ],
+        "doi": "10.1007/s11356-023-29434-4",
+        "issue": "45",
+        "journal": "Environmental Science and Pollution Research",
+        "pages": "101896-101902",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Addressing antimicrobial resistance in low and middle-income countries: overcoming challenges and implementing effective strategies",
+        "type": "journal-article",
+        "volume": "30",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rony MKK, Sharmi PD, Alamgir HM. Addressing antimicrobial resistance in low and middle-income countries: Overcoming challenges and implementing effective strategies. Environmental Science and Pollution Research,2023:30(45):101896–101901."
+    },
+    {
+      "doi": "10.3390/antibiotics12030452",
+      "metadata": {
+        "authors": [
+          "Aikaterini Sakagianni",
+          "Christina Koufopoulou",
+          "Georgios Feretzakis",
+          "Dimitris Kalles",
+          "Vassilios S. Verykios",
+          "Pavlos Myrianthefs",
+          "Georgios Fildisis"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sakagianni",
+            "given": "Aikaterini"
+          },
+          {
+            "family": "Koufopoulou",
+            "given": "Christina"
+          },
+          {
+            "family": "Feretzakis",
+            "given": "Georgios"
+          },
+          {
+            "family": "Kalles",
+            "given": "Dimitris"
+          },
+          {
+            "family": "Verykios",
+            "given": "Vassilios S."
+          },
+          {
+            "family": "Myrianthefs",
+            "given": "Pavlos"
+          },
+          {
+            "family": "Fildisis",
+            "given": "Georgios"
+          }
+        ],
+        "doi": "10.3390/antibiotics12030452",
+        "issue": "3",
+        "journal": "Antibiotics",
+        "pages": "452",
+        "publisher": "MDPI AG",
+        "title": "Using Machine Learning to Predict Antimicrobial Resistance―A Literature Review",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sakagianni A, Koufopoulou C, Feretzakis G, Kalles D, Verykios VS, Myrianthefs P. Using machine learning to predict antimicrobial resistance: A literature review. Antibiotics,2023:12(3):452."
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2020.136499",
+      "metadata": {
+        "authors": [
+          "Laura Schages",
+          "Florian Wichern",
+          "Rainer Kalscheuer",
+          "Dirk Bockmühl"
+        ],
+        "authors_structured": [
+          {
+            "family": "Schages",
+            "given": "Laura"
+          },
+          {
+            "family": "Wichern",
+            "given": "Florian"
+          },
+          {
+            "family": "Kalscheuer",
+            "given": "Rainer"
+          },
+          {
+            "family": "Bockmühl",
+            "given": "Dirk"
+          }
+        ],
+        "doi": "10.1016/j.scitotenv.2020.136499",
+        "issue": null,
+        "journal": "Science of The Total Environment",
+        "pages": "136499",
+        "publisher": "Elsevier BV",
+        "title": "Winter is coming – Impact of temperature on the variation of beta-lactamase and mcr genes in a wastewater treatment plant",
+        "type": "journal-article",
+        "volume": "712",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Schages L, Wichern F, Kalscheuer R, Bockmühl D. Winter is coming: Impact of temperature on the variation of beta-lactamase and mcr genes in a wastewater treatment plant. Science of the Total Environment,2020:712:136499."
+    },
+    {
+      "doi": "10.1371/journal.pone.0313927",
+      "metadata": {
+        "authors": [
+          "Hannes Schenk",
+          "Wolfgang Rauch",
+          "Alessandro Zulli",
+          "Alexandria B. Boehm"
+        ],
+        "authors_structured": [
+          {
+            "family": "Schenk",
+            "given": "Hannes"
+          },
+          {
+            "family": "Rauch",
+            "given": "Wolfgang"
+          },
+          {
+            "family": "Zulli",
+            "given": "Alessandro"
+          },
+          {
+            "family": "Boehm",
+            "given": "Alexandria B."
+          }
+        ],
+        "doi": "10.1371/journal.pone.0313927",
+        "issue": "11",
+        "journal": "PLOS ONE",
+        "pages": "e0313927",
+        "publisher": "Public Library of Science (PLoS)",
+        "title": "SARS-CoV-2 surveillance in US wastewater: Leading indicators and data variability analysis in 2023–2024",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Schenk H, Rauch W, Zulli A, Boehm AB. SARS-CoV2 surveillance in US wastewater: Leading indicators and data variability analysis in 2023–2024. PLOS ONE,2024:19(11): e0313927."
+    },
+    {
+      "doi": "10.1177/15248399241275617",
+      "metadata": {
+        "authors": [
+          "Rebecca Schneider",
+          "Kirsten Weisbeck",
+          "Komal Sheth",
+          "Porter Sikes",
+          "Kaavya Domakonda",
+          "Lauren Stadler",
+          "Katherine B. Ensor",
+          "Rachel Shaw",
+          "Cody Berkobien",
+          "Allison Wheeler",
+          "Catherine D. Johnson",
+          "Corinne Lengsfeld",
+          "Loren Hopkins"
+        ],
+        "authors_structured": [
+          {
+            "family": "Schneider",
+            "given": "Rebecca"
+          },
+          {
+            "family": "Weisbeck",
+            "given": "Kirsten"
+          },
+          {
+            "family": "Sheth",
+            "given": "Komal"
+          },
+          {
+            "family": "Sikes",
+            "given": "Porter"
+          },
+          {
+            "family": "Domakonda",
+            "given": "Kaavya"
+          },
+          {
+            "family": "Stadler",
+            "given": "Lauren"
+          },
+          {
+            "family": "Ensor",
+            "given": "Katherine B."
+          },
+          {
+            "family": "Shaw",
+            "given": "Rachel"
+          },
+          {
+            "family": "Berkobien",
+            "given": "Cody"
+          },
+          {
+            "family": "Wheeler",
+            "given": "Allison"
+          },
+          {
+            "family": "Johnson",
+            "given": "Catherine D."
+          },
+          {
+            "family": "Lengsfeld",
+            "given": "Corinne"
+          },
+          {
+            "family": "Hopkins",
+            "given": "Loren"
+          }
+        ],
+        "doi": "10.1177/15248399241275617",
+        "issue": "4",
+        "journal": "Health Promotion Practice",
+        "pages": "630-636",
+        "publisher": "SAGE Publications",
+        "title": "Assessment of Public Health Agency and Utility Training Needs for CDC National Wastewater Surveillance System Jurisdictions in the United States",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Schneider R, Weisbeck K, Sheth K, Sikes P, Domakonda K, Stadler L, et al. Assessment of public health agency and utility training needs for CDC national wastewater surveillance system jurisdictions in the United States. Health Promotion Practice,2024:26:630–636."
+    },
+    {
+      "doi": "10.1080/17460913.2025.2567804",
+      "metadata": {
+        "authors": [
+          "Rubens R Sousa-Carmo",
+          "Nilton Lincopan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sousa-Carmo",
+            "given": "Rubens R"
+          },
+          {
+            "family": "Lincopan",
+            "given": "Nilton"
+          }
+        ],
+        "doi": "10.1080/17460913.2025.2567804",
+        "issue": "13",
+        "journal": "Future Microbiology",
+        "pages": "849-854",
+        "publisher": "Informa UK Limited",
+        "title": "Importance of wastewater-based and environmental surveillance for monitoring resistance to next-generation antibiotics",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sousa-Carmo RR, Lincopan N. Importance of wastewater-based and environmental surveillance for monitoring resistance to next-generation antibiotics. Expert Review of Anti-infective Therapy,2025."
+    },
+    {
+      "doi": "10.1093/femsec/fiy130",
+      "metadata": {
+        "authors": [
+          "Robert D Stedtfeld",
+          "Xueping Guo",
+          "Tiffany M Stedtfeld",
+          "Hongjie Sheng",
+          "Maggie R Williams",
+          "Kristin Hauschild",
+          "Santosh Gunturu",
+          "Leo Tift",
+          "Fang Wang",
+          "Adina Howe",
+          "Benli Chai",
+          "Daqiang Yin",
+          "James R Cole",
+          "James M Tiedje",
+          "Syed A Hashsham"
+        ],
+        "authors_structured": [
+          {
+            "family": "Stedtfeld",
+            "given": "Robert D"
+          },
+          {
+            "family": "Guo",
+            "given": "Xueping"
+          },
+          {
+            "family": "Stedtfeld",
+            "given": "Tiffany M"
+          },
+          {
+            "family": "Sheng",
+            "given": "Hongjie"
+          },
+          {
+            "family": "Williams",
+            "given": "Maggie R"
+          },
+          {
+            "family": "Hauschild",
+            "given": "Kristin"
+          },
+          {
+            "family": "Gunturu",
+            "given": "Santosh"
+          },
+          {
+            "family": "Tift",
+            "given": "Leo"
+          },
+          {
+            "family": "Wang",
+            "given": "Fang"
+          },
+          {
+            "family": "Howe",
+            "given": "Adina"
+          },
+          {
+            "family": "Chai",
+            "given": "Benli"
+          },
+          {
+            "family": "Yin",
+            "given": "Daqiang"
+          },
+          {
+            "family": "Cole",
+            "given": "James R"
+          },
+          {
+            "family": "Tiedje",
+            "given": "James M"
+          },
+          {
+            "family": "Hashsham",
+            "given": "Syed A"
+          }
+        ],
+        "doi": "10.1093/femsec/fiy130",
+        "issue": "9",
+        "journal": "FEMS Microbiology Ecology",
+        "pages": null,
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Primer set 2.0 for highly parallel qPCR array targeting antibiotic resistance genes and mobile genetic elements",
+        "type": "journal-article",
+        "volume": "94",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Stedtfeld RD, Guo X, Stedtfeld TM, Sheng H, Williams MR, Hauschild K, et al. Primer set 2.0 for highly parallel qPCR array targeting antibiotic resistance genes and mobile genetic elements. FEMS Microbiology Ecology,2018:94(9): fiy130."
+    },
+    {
+      "doi": "10.1093/cid/ciaf216",
+      "metadata": {
+        "authors": [
+          "Alexander J Sundermann",
+          "Praveen Kumar",
+          "Marissa P Griffith",
+          "Kady D Waggle",
+          "Vatsala Rangachar Srinivasa",
+          "Nathan Raabe",
+          "Emma G Mills",
+          "Hunter Coyle",
+          "Deena Ereifej",
+          "Hannah M Creager",
+          "Ashley Ayres",
+          "Daria Van Tyne",
+          "Lora Lee Pless",
+          "Graham M Snyder",
+          "Mark Roberts",
+          "Lee H Harrison"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sundermann",
+            "given": "Alexander J"
+          },
+          {
+            "family": "Kumar",
+            "given": "Praveen"
+          },
+          {
+            "family": "Griffith",
+            "given": "Marissa P"
+          },
+          {
+            "family": "Waggle",
+            "given": "Kady D"
+          },
+          {
+            "family": "Rangachar Srinivasa",
+            "given": "Vatsala"
+          },
+          {
+            "family": "Raabe",
+            "given": "Nathan"
+          },
+          {
+            "family": "Mills",
+            "given": "Emma G"
+          },
+          {
+            "family": "Coyle",
+            "given": "Hunter"
+          },
+          {
+            "family": "Ereifej",
+            "given": "Deena"
+          },
+          {
+            "family": "Creager",
+            "given": "Hannah M"
+          },
+          {
+            "family": "Ayres",
+            "given": "Ashley"
+          },
+          {
+            "family": "Van Tyne",
+            "given": "Daria"
+          },
+          {
+            "family": "Pless",
+            "given": "Lora Lee"
+          },
+          {
+            "family": "Snyder",
+            "given": "Graham M"
+          },
+          {
+            "family": "Roberts",
+            "given": "Mark"
+          },
+          {
+            "family": "Harrison",
+            "given": "Lee H"
+          }
+        ],
+        "doi": "10.1093/cid/ciaf216",
+        "issue": "1",
+        "journal": "Clinical Infectious Diseases",
+        "pages": "134-141",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Real-Time Genomic Surveillance for Enhanced Healthcare Outbreak Detection and Control: Clinical and Economic Impact",
+        "type": "journal-article",
+        "volume": "82",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sundermann AJ, Kumar P, Griffith MP, Waggle KD, Rangachar Srinivasa V, Raabe N, et al. Real-time genomic surveillance for enhanced healthcare outbreak detection and control: Clinical and economic impact. Clinical Infectious Diseases,2025."
+    },
+    {
+      "doi": "10.1017/ice.2025.10355",
+      "metadata": {
+        "authors": [
+          "Alexander Sundermann",
+          "Jieshi Chen",
+          "Melissa Saul",
+          "Kathleen Shutt",
+          "Marissa Griffith",
+          "Graham Snyder",
+          "Lora Lee Pless",
+          "Artur Dubrawski",
+          "Lee Harrison"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sundermann",
+            "given": "Alexander"
+          },
+          {
+            "family": "Chen",
+            "given": "Jieshi"
+          },
+          {
+            "family": "Saul",
+            "given": "Melissa"
+          },
+          {
+            "family": "Shutt",
+            "given": "Kathleen"
+          },
+          {
+            "family": "Griffith",
+            "given": "Marissa"
+          },
+          {
+            "family": "Snyder",
+            "given": "Graham"
+          },
+          {
+            "family": "Pless",
+            "given": "Lora Lee"
+          },
+          {
+            "family": "Dubrawski",
+            "given": "Artur"
+          },
+          {
+            "family": "Harrison",
+            "given": "Lee"
+          }
+        ],
+        "doi": "10.1017/ice.2025.10355",
+        "issue": "2",
+        "journal": "Infection Control &amp; Hospital Epidemiology",
+        "pages": "170-174",
+        "publisher": "Cambridge University Press (CUP)",
+        "title": "Artificial intelligence enhances genomic surveillance in healthcare outbreak investigations",
+        "type": "journal-article",
+        "volume": "47",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sundermann A, Chen J, Saul M, Shutt K, Griffith M, Snyder G, et al. Artificial intelligence enhances genomic surveillance in healthcare outbreak investigations. Infection Control & Hospital Epidemiology,2025:1–5."
+    },
+    {
+      "doi": "10.1186/s40793-024-00658-2",
+      "metadata": {
+        "authors": [
+          "Absar Talat",
+          "Yasir Bashir",
+          "Nadeem Khalil",
+          "Connor L. Brown",
+          "Dinesh Gupta",
+          "Asad Ullah Khan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Talat",
+            "given": "Absar"
+          },
+          {
+            "family": "Bashir",
+            "given": "Yasir"
+          },
+          {
+            "family": "Khalil",
+            "given": "Nadeem"
+          },
+          {
+            "family": "Brown",
+            "given": "Connor L."
+          },
+          {
+            "family": "Gupta",
+            "given": "Dinesh"
+          },
+          {
+            "family": "Khan",
+            "given": "Asad Ullah"
+          }
+        ],
+        "doi": "10.1186/s40793-024-00658-2",
+        "issue": "1",
+        "journal": "Environmental Microbiome",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Antimicrobial resistance transmission in the environmental settings through traditional and UV-enabled advanced wastewater treatment plants: a metagenomic insight",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Talat A, Bashir Y, Khalil N, et al. Antimicrobial resistance transmission in the environmental settings through traditional and UV-enabled advanced wastewater treatment plants: A metagenomic insight. Environmental Microbiome,2025:20(1):27."
+    },
+    {
+      "doi": "10.1128/spectrum.02711-21",
+      "metadata": {
+        "authors": [
+          "Adela Teban-Man",
+          "Edina Szekeres",
+          "Peiju Fang",
+          "Uli Klümper",
+          "Adriana Hegedus",
+          "Andreea Baricz",
+          "Thomas Ulrich Berendonk",
+          "Marcel Pârvu",
+          "Cristian Coman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Teban-Man",
+            "given": "Adela"
+          },
+          {
+            "family": "Szekeres",
+            "given": "Edina"
+          },
+          {
+            "family": "Fang",
+            "given": "Peiju"
+          },
+          {
+            "family": "Klümper",
+            "given": "Uli"
+          },
+          {
+            "family": "Hegedus",
+            "given": "Adriana"
+          },
+          {
+            "family": "Baricz",
+            "given": "Andreea"
+          },
+          {
+            "family": "Berendonk",
+            "given": "Thomas Ulrich"
+          },
+          {
+            "family": "Pârvu",
+            "given": "Marcel"
+          },
+          {
+            "family": "Coman",
+            "given": "Cristian"
+          }
+        ],
+        "doi": "10.1128/spectrum.02711-21",
+        "issue": "2",
+        "journal": "Microbiology Spectrum",
+        "pages": null,
+        "publisher": "American Society for Microbiology",
+        "title": "Municipal Wastewaters Carry Important Carbapenemase Genes Independent of Hospital Input and Can Mirror Clinical Resistance Patterns",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Teban-Man A, et al. Municipal wastewaters carry important carbapenemase genes independent of hospital input and can mirror clinical resistance patterns. Microbiology Spectrum,2022:10(2): e02711-21."
+    },
+    {
+      "doi": "10.1126/science.aaw1944",
+      "metadata": {
+        "authors": [
+          "Thomas P. Van Boeckel",
+          "João Pires",
+          "Reshma Silvester",
+          "Cheng Zhao",
+          "Julia Song",
+          "Nicola G. Criscuolo",
+          "Marius Gilbert",
+          "Sebastian Bonhoeffer",
+          "Ramanan Laxminarayan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Van Boeckel",
+            "given": "Thomas P."
+          },
+          {
+            "family": "Pires",
+            "given": "João"
+          },
+          {
+            "family": "Silvester",
+            "given": "Reshma"
+          },
+          {
+            "family": "Zhao",
+            "given": "Cheng"
+          },
+          {
+            "family": "Song",
+            "given": "Julia"
+          },
+          {
+            "family": "Criscuolo",
+            "given": "Nicola G."
+          },
+          {
+            "family": "Gilbert",
+            "given": "Marius"
+          },
+          {
+            "family": "Bonhoeffer",
+            "given": "Sebastian"
+          },
+          {
+            "family": "Laxminarayan",
+            "given": "Ramanan"
+          }
+        ],
+        "doi": "10.1126/science.aaw1944",
+        "issue": "6459",
+        "journal": "Science",
+        "pages": null,
+        "publisher": "American Association for the Advancement of Science (AAAS)",
+        "title": "Global trends in antimicrobial resistance in animals in low- and middle-income countries",
+        "type": "journal-article",
+        "volume": "365",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Van Boeckel TP, Pires J, Silvester R, Zhao C, Song J, Criscuolo NG, et al. Global trends in antimicrobial resistance in animals in low- and middle-income countries. Science,2019:365(6459): eaaw1944."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Ventola CL. The antibiotic resistance crisis: Part 1: Causes and threats. Pharmacy and Therapeutics,2015:40(4):277–283."
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2023.163785",
+      "metadata": {
+        "authors": [
+          "Vijay S. Wadi",
+          "Mariane Daou",
+          "Noora Zayed",
+          "Maryam AlJabri",
+          "Hamad H. Alsheraifi",
+          "Saeed S. Aldhaheri",
+          "Miral Abuoudah",
+          "Mohammad Alhammadi",
+          "Malika Aldhuhoori",
+          "Alvaro Lopes",
+          "Abdulrahman Alalawi",
+          "Ahmed F. Yousef",
+          "Shadi W. Hasan",
+          "Habiba Alsafar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wadi",
+            "given": "Vijay S."
+          },
+          {
+            "family": "Daou",
+            "given": "Mariane"
+          },
+          {
+            "family": "Zayed",
+            "given": "Noora"
+          },
+          {
+            "family": "AlJabri",
+            "given": "Maryam"
+          },
+          {
+            "family": "Alsheraifi",
+            "given": "Hamad H."
+          },
+          {
+            "family": "Aldhaheri",
+            "given": "Saeed S."
+          },
+          {
+            "family": "Abuoudah",
+            "given": "Miral"
+          },
+          {
+            "family": "Alhammadi",
+            "given": "Mohammad"
+          },
+          {
+            "family": "Aldhuhoori",
+            "given": "Malika"
+          },
+          {
+            "family": "Lopes",
+            "given": "Alvaro"
+          },
+          {
+            "family": "Alalawi",
+            "given": "Abdulrahman"
+          },
+          {
+            "family": "Yousef",
+            "given": "Ahmed F."
+          },
+          {
+            "family": "Hasan",
+            "given": "Shadi W."
+          },
+          {
+            "family": "Alsafar",
+            "given": "Habiba"
+          }
+        ],
+        "doi": "10.1016/j.scitotenv.2023.163785",
+        "issue": null,
+        "journal": "Science of The Total Environment",
+        "pages": "163785",
+        "publisher": "Elsevier BV",
+        "title": "Long-term study on wastewater SARS-CoV-2 surveillance across United Arab Emirates",
+        "type": "journal-article",
+        "volume": "887",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wadi VS, Daou M, Zayed N, AlJabri M, Alsheraifi HH, Aldhaheri SS, et al. Long-term study on wastewater SARS-CoV-2 surveillance across United Arab Emirates. Science of the Total Environment,2023:887:163785."
+    },
+    {
+      "doi": "10.1016/s1473-3099(11)70059-7",
+      "metadata": {
+        "authors": [
+          "Timothy R Walsh",
+          "Janis Weeks",
+          "David M Livermore",
+          "Mark A Toleman"
+        ],
+        "authors_structured": [
+          {
+            "family": "Walsh",
+            "given": "Timothy R"
+          },
+          {
+            "family": "Weeks",
+            "given": "Janis"
+          },
+          {
+            "family": "Livermore",
+            "given": "David M"
+          },
+          {
+            "family": "Toleman",
+            "given": "Mark A"
+          }
+        ],
+        "doi": "10.1016/s1473-3099(11)70059-7",
+        "issue": "5",
+        "journal": "The Lancet Infectious Diseases",
+        "pages": "355-362",
+        "publisher": "Elsevier BV",
+        "title": "Dissemination of NDM-1 positive bacteria in the New Delhi environment and its implications for human health: an environmental point prevalence study",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2011
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Walsh TR, Weeks J, Livermore DM, Toleman MA. Dissemination of NDM-1 positive bacteria in the New Delhi environment and its implications for human health: An environmental point prevalence study. The Lancet Infectious Diseases,2011:11(5):355–362."
+    },
+    {
+      "doi": "10.1038/s41467-018-03205-z",
+      "metadata": {
+        "authors": [
+          "Ruobing Wang",
+          "Lucy van Dorp",
+          "Liam P. Shaw",
+          "Phelim Bradley",
+          "Qi Wang",
+          "Xiaojuan Wang",
+          "Longyang Jin",
+          "Qing Zhang",
+          "Yuqing Liu",
+          "Adrien Rieux",
+          "Thamarai Dorai-Schneiders",
+          "Lucy Anne Weinert",
+          "Zamin Iqbal",
+          "Xavier Didelot",
+          "Hui Wang",
+          "Francois Balloux"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wang",
+            "given": "Ruobing"
+          },
+          {
+            "family": "van Dorp",
+            "given": "Lucy"
+          },
+          {
+            "family": "Shaw",
+            "given": "Liam P."
+          },
+          {
+            "family": "Bradley",
+            "given": "Phelim"
+          },
+          {
+            "family": "Wang",
+            "given": "Qi"
+          },
+          {
+            "family": "Wang",
+            "given": "Xiaojuan"
+          },
+          {
+            "family": "Jin",
+            "given": "Longyang"
+          },
+          {
+            "family": "Zhang",
+            "given": "Qing"
+          },
+          {
+            "family": "Liu",
+            "given": "Yuqing"
+          },
+          {
+            "family": "Rieux",
+            "given": "Adrien"
+          },
+          {
+            "family": "Dorai-Schneiders",
+            "given": "Thamarai"
+          },
+          {
+            "family": "Weinert",
+            "given": "Lucy Anne"
+          },
+          {
+            "family": "Iqbal",
+            "given": "Zamin"
+          },
+          {
+            "family": "Didelot",
+            "given": "Xavier"
+          },
+          {
+            "family": "Wang",
+            "given": "Hui"
+          },
+          {
+            "family": "Balloux",
+            "given": "Francois"
+          }
+        ],
+        "doi": "10.1038/s41467-018-03205-z",
+        "issue": "1",
+        "journal": "Nature Communications",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The global distribution and spread of the mobilized colistin resistance gene mcr-1",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wang R, van Dorp L, Shaw LP, Bradley P, Wang Q, Wang X, et al. The global distribution and spread of the mobilized colistin resistance gene mcr-1. Nature Communications,2018:9:1179."
+    },
+    {
+      "doi": "10.1016/j.envint.2024.109029",
+      "metadata": {
+        "authors": [
+          "Maryem Wardi",
+          "Ahmed Belmouden",
+          "Mohamed Aghrouch",
+          "Abdellah Lotfy",
+          "Youssef Idaghdour",
+          "Zohra Lemkhente"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wardi",
+            "given": "Maryem"
+          },
+          {
+            "family": "Belmouden",
+            "given": "Ahmed"
+          },
+          {
+            "family": "Aghrouch",
+            "given": "Mohamed"
+          },
+          {
+            "family": "Lotfy",
+            "given": "Abdellah"
+          },
+          {
+            "family": "Idaghdour",
+            "given": "Youssef"
+          },
+          {
+            "family": "Lemkhente",
+            "given": "Zohra"
+          }
+        ],
+        "doi": "10.1016/j.envint.2024.109029",
+        "issue": null,
+        "journal": "Environment International",
+        "pages": "109029",
+        "publisher": "Elsevier BV",
+        "title": "Wastewater genomic surveillance to track infectious disease-causing pathogens in low-income countries: Advantages, limitations, and perspectives",
+        "type": "journal-article",
+        "volume": "192",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wardi M, Belmouden A, Aghrouch M, Lotfy A, Idaghdour Y, Lemkhente Z. Wastewater genomic surveillance to track infectious disease-causing pathogens in low-income countries: Advantages, limitations, and perspectives. Environment International,2024:192:109029."
+    },
+    {
+      "doi": "10.1177/23996544241313454",
+      "metadata": {
+        "authors": [
+          "Josie Wittmer",
+          "Carolyn Prouse",
+          "Mohammed Rafi Arefin"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wittmer",
+            "given": "Josie"
+          },
+          {
+            "family": "Prouse",
+            "given": "Carolyn"
+          },
+          {
+            "family": "Arefin",
+            "given": "Mohammed Rafi"
+          }
+        ],
+        "doi": "10.1177/23996544241313454",
+        "issue": "6",
+        "journal": "Environment and Planning C: Politics and Space",
+        "pages": "1070-1088",
+        "publisher": "SAGE Publications",
+        "title": "Digitalizing sewage: The politics of producing, sharing, and operationalizing data from wastewater-based surveillance",
+        "type": "journal-article",
+        "volume": "43",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wittmer J, Prouse C, Arefin MR. Digitalizing sewage: The politics of producing, sharing, and operationalizing data from wastewater-based surveillance. Transactions of the Institute of British Geographers,2025."
+    },
+    {
+      "doi": "10.1098/rstb.2014.0083",
+      "metadata": {
+        "authors": [
+          "Mark Woolhouse",
+          "Melissa Ward",
+          "Bram van Bunnik",
+          "Jeremy Farrar"
+        ],
+        "authors_structured": [
+          {
+            "family": "Woolhouse",
+            "given": "Mark"
+          },
+          {
+            "family": "Ward",
+            "given": "Melissa"
+          },
+          {
+            "family": "van Bunnik",
+            "given": "Bram"
+          },
+          {
+            "family": "Farrar",
+            "given": "Jeremy"
+          }
+        ],
+        "doi": "10.1098/rstb.2014.0083",
+        "issue": "1670",
+        "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+        "pages": "20140083",
+        "publisher": "The Royal Society",
+        "title": "Antimicrobial resistance in humans, livestock and the wider environment",
+        "type": "journal-article",
+        "volume": "370",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Woolhouse M, Ward M, van Bunnik B, Farrar J. Antimicrobial resistance in humans, livestock and the wider environment. Philosophical Transactions of the Royal Society B: Biological Sciences,2015:370(1670):20140083."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Health Organization. Global action plan on antimicrobial resistance. World Health Organization,2015."
+    },
+    {
+      "doi": "10.4103/jms.jms_25_17",
+      "metadata": {
+        "authors": [
+          "SaurabhRamBihariLal Shrivastava",
+          "PrateekSaurabh Shrivastava",
+          "Jegadeesh Ramasamy"
+        ],
+        "authors_structured": [
+          {
+            "family": "Shrivastava",
+            "given": "SaurabhRamBihariLal"
+          },
+          {
+            "family": "Shrivastava",
+            "given": "PrateekSaurabh"
+          },
+          {
+            "family": "Ramasamy",
+            "given": "Jegadeesh"
+          }
+        ],
+        "doi": "10.4103/jms.jms_25_17",
+        "issue": "1",
+        "journal": "Journal of Medical Society",
+        "pages": "76",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "World health organization releases global priority list of antibiotic-resistant bacteria to guide research, discovery, and development of new antibiotics",
+        "type": "journal-article",
+        "volume": "32",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "World Health Organization. Global priority list of antibiotic-resistant bacteria to guide research, discovery, and development of new antibiotics. World Health Organization,2017."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Health Organization. Critically important antimicrobials for human medicine (6th rev.). World Health Organization,2019."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Health Organization. Global antimicrobial resistance and use surveillance system (GLASS) tricycle protocol: A roadmap to a One Health approach for integrated surveillance of antimicrobial resistance for low- and middle-income countries. World Health Organization,2021."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Health Organization. Global antimicrobial resistance and use surveillance system (GLASS) report: Antimicrobial use data for 2022. World Health Organization,2024."
+    },
+    {
+      "doi": "10.2471/b09585",
+      "metadata": {
+        "authors": [
+          "World Health Organization"
+        ],
+        "authors_structured": [
+          {
+            "family": "World Health Organization",
+            "given": null
+          }
+        ],
+        "doi": "10.2471/b09585",
+        "issue": null,
+        "journal": null,
+        "pages": null,
+        "publisher": "World Health Organization",
+        "title": "Global antibiotic resistance surveillance report 2025",
+        "type": "monograph",
+        "volume": null,
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "World Health Organization. Global antibiotic resistance surveillance report 2025: WHO Global Antimicrobial Resistance and Use Surveillance System (GLASS): Summary. World Health Organization,2025."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Zhou HW, Zhang T, Ma JH, Fang Y, Wang HY, Huang ZX, et al. Occurrence of plasmid- and chromosomecarried mcr-1 in waterborne Enterobacteriaceae in China. Antimicrobial Agents and Chemotherapy,2017:61(8): e00017-17."
+    }
+  ],
   "related_works": [
     "W4407238558",
     "W2784446823",
@@ -91,7 +4999,7 @@
     "Antibiotic Resistance in Bacteria"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/",
@@ -99,7 +5007,6 @@
   "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8027",
   "license_url": null,
   "license_label": null,
-  "references": [],
   "citations": {
     "apa": "Amelia, V. H., Mubarak, M. H., & Jeem, Y. A. (2026). Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026). International Journal of Medical Science and Clinical Research, 8(3), 43–56. https://doi.org/10.66856/ijmscr.2026.8.3.8027",
     "vancouver": "Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026). International Journal of Medical Science and Clinical Research. 2026;8(3):43-56. doi:10.66856/ijmscr.2026.8.3.8027",

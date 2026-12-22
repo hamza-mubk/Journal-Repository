@@ -11,7 +11,8 @@
 - **Publisher:** Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia
 - **Licence:** CC BY-SA https://creativecommons.org/licenses/by-sa/4.0
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/
-- **PDF:** https://international.arikesi.or.id/index.php/IJHM/article/download/97/171
+- **PDF (this repository):** –
+- **PDF (publisher):** https://international.arikesi.or.id/index.php/IJHM/article/download/97/171
 - **OpenAlex:** https://openalex.org/W4403199676
 - **Keywords:** estrogen therapy, BRCA1 mutation, breast cancer progression, transgender women, gender-affirming hormone therapy, estrogen receptor signaling, PI3K/Akt signaling, MAPK signaling, fibroadenoma, tumor microenvironment, metastasis, cancer screening, DNA repair
 

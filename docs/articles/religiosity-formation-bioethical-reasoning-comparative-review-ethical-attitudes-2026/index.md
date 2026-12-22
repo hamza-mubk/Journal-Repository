@@ -11,7 +11,8 @@
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8036.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8036.pdf
 - **OpenAlex:** https://openalex.org/W7213937204
 - **Keywords:** religiosity, medical students, medical professionalism, end-of-life decisions, withdrawal of life-sustaining treatment, assisted dying, academic dishonesty, empathy, moral sensitivity, virtue ethics, Islamic bioethics, institutional culture
 

@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org/storage/articles/pdf/articles_20260618_103211.pdf
 - **OpenAlex:** https://openalex.org/W7165154286
 - **Keywords:** spinal fusion, bone graft substitutes, osteobiologics, allograft, demineralized bone matrix, rhBMP-2, bone marrow aspirate, growth factor delivery, lumbar fusion, graft volume, fusion rate, comparative effectiveness
 
@@ -615,10 +616,10 @@ Available at: https://journalofmedical.org/
 ## References
 
 1. Ambrosio, L., et al. (2025). Efficacy and safety of osteobiologics for lumbar spinal fusion: A systematic review and network meta-analysis. The Spine Journal. Advance online publication. https://doi.org/10.2106/jbjs.25.00440
-2. Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of Spine Surgery. Advance online publication.
-3. Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of Spine Surgery. Advance online publication.
+2. Antonacci, C. L., et al. (2024). Use of ceramic synthetic allografts in spine surgery. Journal of
+3. Apaydin, A. S., et al. (2024). Synthetic osteobiologics in spine surgery: A review. Journal of
 4. Biddau, D. T., et al. (2024). Bone graft substitutes used in anterior lumbar interbody fusion: A contemporary review. Journal of Spine Surgery, 10, 687–702.
-5. Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal. Advance online publication.
+5. Butler, M., et al. (2026). Understanding spine biologics: A systematic review of demineralized bone matrix in spinal fusion. Global Spine Journal.
 6. Cheers, G. M., et al. (2024). Advances in implants and bone graft types for lumbar spinal fusion. Bone & Joint Research, 13, 456–472. https://doi.org/10.1039/d4bm00848k
 7. Goldman, S. N., et al. (2024). Efficacy of an allograft cellular bone matrix as an alternative to autograft in anterior cervical discectomy and fusion. Journal of Spine Surgery, 10, 547–559.
 8. Imam, M. A., et al. (2017). A systematic review of the clinical applications and complications of bone marrow aspirate concentrate in orthopaedic surgery. SICOT-J, 3, 17. https://doi.org/10.1051/sicotj/2017007
@@ -627,7 +628,7 @@ Available at: https://journalofmedical.org/
 11. Lambrechts, M. J., et al. (2024). Cellular bone matrix in spine surgery: Are they worth the risk? A systematic review. Global Spine Journal, 14, 1755– 1768. https://doi.org/10.1177/21925682231205099
 12. Lansford, T., et al. (2024). High lumbar spinal fusion rates using cellular bone allograft in a prospective multicenter study. International Journal of Spine Surgery, 18, 512–523.
 13. Lee, H. R., et al. (2024). Meta-analysis on efficacy and complications of bone morphogenetic protein-2 in posterior cervical fusion. World Neurosurgery, 181, e189–e200. https://doi.org/10.1016/j.wneu.2023.09.035
-14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. Advance online publication. https://doi.org/10.3340/jkns.2025.0025
+14. Lee, J. H., et al. (2025). Low-dose bone morphogenetic protein use in spinal fusion: A review of efficacy and safety. Asian Spine Journal. https://doi.org/10.3340/jkns.2025.0025
 15. Lytle, E. J., et al. (2020). The minimally effective dose of bone morphogenetic protein in posterior lumbar interbody fusion: A systematic review and meta-analysis. The Spine Journal, 20(8), 1286– 1304. https://doi.org/10.1016/j.spinee.2020.04.012
 16. Nabizadeh, N., et al. (2021). Changes in recombinant human bone morphogenetic protein-2 utilization in posterior lumbar fusion. Global Spine Journal, 11, 1127–1134.
 17. Salamanna, F., et al. (2024). Efficacy of using autologous cells with graft substitutes for spinal fusion: A systematic review and meta-analysis. Journal of Orthopaedic Translation, 48, 58–71.
@@ -637,7 +638,7 @@ Available at: https://journalofmedical.org/
 21. von Benecke, J. P., et al. (2024). A narrative review on recombinant human bone morphogenetic protein2 in spinal fusion. Journal of Spine Surgery, 10, 570–585.
 22. Wang, J. C., et al. (2018). Prospective randomized controlled trial of an anorganic bone mineral with P15 peptide in anterior cervical discectomy and fusion. The Spine Journal, 18, 914–923.
 23. Youssef, J. A., et al. (2019). Current use of biologics in spine surgery. Global Spine Journal, 9(1 Suppl), 7S–13S.
-24. Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215. Available at: https://journalofmedical.org/
+24. Zhang, H., et al. (2021). Bone graft substitutes for spinal fusion: A systematic review of clinical evidence. European Spine Journal, 30, 2199–2215.
 
 
 ---
@@ -655,7 +656,8 @@ Available at: https://journalofmedical.org/
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org/storage/articles/pdf/articles_20260618_104420.pdf
 - **OpenAlex:** https://openalex.org/W7165134127
 - **Keywords:** glioma, radiogenomics, radiomics, machine learning, IDH mutation, 1p/19q codeletion, MGMT promoter methylation, ATRX loss, magnetic resonance imaging, deep learning, neuropathology, overfitting
 
@@ -1261,7 +1263,8 @@ Available at: https://journalofmedical.org/
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org/storage/articles/pdf/articles_20260611_124413.pdf
 - **OpenAlex:** https://openalex.org/W7164572275
 - **Keywords:** pancreatic ductal adenocarcinoma, KRAS mutation, KRAS G12D, KRAS G12V, diabetes mellitus, high fructose corn syrup, pancreatic carcinogenesis, O-GlcNAcylation, hexosamine biosynthetic pathway, genomic instability, metabolic reprogramming, aerobic glycolysis, pentose phosphate pathway, hyperinsulinemia, pancreatic intraepithelial neoplasia, desmoplasia, tumor microenvironment
 
@@ -2964,7 +2967,8 @@ Available at: https://journalofmedical.org/
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org//storage/articles/pdf/articles_20260427_064114.pdf
 - **OpenAlex:** https://openalex.org/W7155987109
 - **Keywords:** CDH1, E-cadherin, breast cancer, gene expression, differential gene expression, tumor suppressor, reproducibility, tumor versus normal tissue comparison
 
@@ -3567,7 +3571,8 @@ Available at: https://journalofmedical.org/
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/wastewater-based-epidemiology-sentinel-surveillance-tool-antimicrobial-resistance-2026/
-- **PDF:** at the publisher
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8027.pdf
 - **OpenAlex:** https://openalex.org/W7172526786
 - **Keywords:** wastewater-based epidemiology, antimicrobial resistance surveillance, low- and middle-income countries, sentinel surveillance, environmental surveillance, metagenomics, stigma, implementation barriers, equity
 
@@ -3580,6 +3585,109 @@ Antimicrobial resistance (AMR) is projected to remain one of the defining public
 APA: Amelia, V. H., Mubarak, M. H., & Jeem, Y. A. (2026). Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026). International Journal of Medical Science and Clinical Research, 8(3), 43–56. https://doi.org/10.66856/ijmscr.2026.8.3.8027
 
 Vancouver: Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a sentinel surveillance tool for antimicrobial resistance in low- and middle-income countries: A critical narrative review of methodological advances, implementation barriers, and equity considerations (2019–2026). International Journal of Medical Science and Clinical Research. 2026;8(3):43-56. doi:10.66856/ijmscr.2026.8.3.8027
+
+## References
+
+1. Aarestrup FM, Woolhouse MEJ. Using sewage for surveillance of antimicrobial resistance. Science,2020:367(6478):630–632. https://doi.org/10.1126/science.aba3432
+2. Abera Dinssa D, Gebremicael G, Mengistu Y, et al. Longitudinal wastewater-based surveillance of SARSCoV-2 during 2023 in Ethiopia. Frontiers in Public Health,2024:12:1394798.
+3. Acharya J, Jha R, Bhatta RR, Shrestha L, Sharma BK, Chapagain S, et al. Extended spectrum beta-lactamase producing Escherichia coli and antimicrobial resistance gene sharing at the interface of human, poultry and environment: Results of ESBL tricycle surveillance in Kathmandu, Nepal. One Health Outlook,2025:7:25. https://doi.org/10.1186/s42522-025-00145-9
+4. Adams C, Bias M, Welsh RM, et al. The National Wastewater Surveillance System (NWSS): From inception to widespread coverage, 2020–2022, United States. Science of the Total Environment,2024:924:171566. https://doi.org/10.1016/j.scitotenv.2024.171566
+5. Adegoke AA, Madu CE, Reddy P, Stenström TA, Okoh AI. Prevalence of vancomycin resistant Enterococcus in wastewater treatment plants and their recipients for reuse using PCR and MALDI-ToF MS. Frontiers in Environmental Science,2022:9:797992. https://doi.org/10.3389/fenvs.2021.797992
+6. Ajulo S, Awosile B. Global antimicrobial resistance and use surveillance system (GLASS 2022): Investigating the relationship between antimicrobial resistance and antimicrobial consumption data across the participating countries. PLOS ONE,2024:19(1): e0297921. https://doi.org/10.1371/journal.pone.0297921
+7. Al Ali AA, Naddeo V, Hasan SW, Yousef AF. Correlation between bacterial community structure and performance efficiency of a full-scale wastewater treatment plant. Journal of Water Process Engineering,2020:37:101472. https://doi.org/10.1016/j.jwpe.2020.101472
+8. Al-Mustapha AI, et al. Wastewater based genomic surveillance key to population level monitoring of AmpC/ESBL producing Escherichia coli. Scientific Reports,2025:15(1):7400. https://doi.org/10.1038/s41598-025-91516-9
+9. Alcock BP, Huynh W, Chalil R, et al. CARD 2023: Expanded curation, support for machine learning, and resistance gene assembly. Nucleic Acids Research,2023:51(D1): D690–D699.
+10. Ali T, Ahmed S, Aslam M. Artificial intelligence for antimicrobial resistance prediction: Challenges and opportunities towards practical implementation. Antibiotics,2023:12(3):523. https://doi.org/10.3390/antibiotics12030523
+11. Alprol AE, Mansour AT, El-Din Ibrahim M, Ashour M. Artificial intelligence technologies revolutionizing wastewater treatment: Current trends and future prospective. Water,2024:16(2):314. https://doi.org/10.3390/w16020314
+12. Anand Kumar P. Antimicrobial resistance (AMR) surveillance under One Health. Handbook of antimicrobial resistance. Springer Nature,2023:711– 725. https://doi.org/10.1007/978-981-19-9279-7_33
+13. Arbefeville SS, Timbrook TT, Garner CD. Evolving strategies in microbe identification: A comprehensive review of biochemical, MALDI-TOF MS and molecular testing methods. Journal of Antimicrobial Chemotherapy,2024:79(Suppl. 1): i2–i8. https://doi.org/10.1093/jac/dkae275
+14. Ardila CM, González-Arroyave D, Tobón S. Machine critical and high-priority pathogens: A systematic review considering antimicrobial susceptibility tests in real-world healthcare settings. PLOS ONE,2025:20(2): e0319460. https://doi.org/10.1371/journal.pone.0319460
+15. Ardila CM, Yadalam PK, González-Arroyave D. Integrating whole genome sequencing and machine critical pathogens: A systematic review of antimicrobial susceptibility tests. PeerJ,2024:12: e18213.
+16. Arefin MR, Prouse C, Wittmer J, Amin N, Assunção M, Benezra A, et al. Making waves: A justice-centred framework for wastewater-based public health surveillance. Water Research,2025:268:122747. https://doi.org/10.1016/j.watres.2024.122747
+17. Association of State and Territorial Health Officials. Framework for addressing ethical considerations in infectious diseases public health wastewater surveillance. ASTHO,2025.
+18. Balcázar JL. Wastewater-based epidemiology as a complementary tool for antimicrobial resistance surveillance: Overcoming barriers to integration. BioEssays,2025:47(8): e70034. https://doi.org/10.1002/bies.70034
+19. Barrantes-Jiménez K, et al. Influence of seasonality and pollution on the presence of antibiotic resistance genes and potentially pathogenic bacteria in a tropical urban river. Antibiotics,2025:14(8):798. https://doi.org/10.3390/antibiotics14080798
+20. Beltrán de Heredia I, Alkorta I, Garbisu C, RuizRomera E. A practical framework for environmental antibiotic resistance monitoring in freshwater ecosystems. Antibiotics,2025:14(8):840. https://doi.org/10.3390/antibiotics14080840
+21. Bengtsson-Palme J, Kristiansson E, Larsson DGJ. Environmental factors influencing the development and spread of antibiotic resistance. FEMS Microbiology Reviews,2018:42(1):68–80. https://doi.org/10.1093/femsre/fux053
+22. Berendonk TU, Manaia CM, Merlin C, Fatta-Kassinos D, Cytryn E, Walsh F, et al. Tackling antibiotic resistance: The environmental framework. Nature Reviews Microbiology,2015:13(5):310–317. https://doi.org/10.1038/nrmicro3439
+23. Bilal H, Khan MN, Khan S, Shafiq M, Fang W, Khan RU, et al. The role of artificial intelligence and machine learning in predicting and combating antimicrobial resistance. Computational and Structural Biotechnology Journal,2025:27:1–15. https://doi.org/10.1016/j.csbj.2025.01.006
+24. Brown CL, Keenum IM, Dai D, Zhang L, Vikesland PJ, Pruden A. Critical evaluation of short, long, and hybrid assembly for contextual analysis of antibiotic resistance genes in complex environmental metagenomes. Scientific Reports,2021:11(1):3753. https://doi.org/10.1038/s41598-021-83081-8
+25. Cajas-Corrales N, Vallejo-Espín D, Calero-Cáceres W. A case for global standardisation of genomics and wastewater-based epidemiology. The Lancet Microbe,2025:6:101092. https://doi.org/10.1016/j.lanmic.2025.101092
+26. Calero-Cáceres W, Méndez J, Martín-Díaz J, Muniesa M. The occurrence of antibiotic resistance genes in a Mediterranean river and their persistence in the riverbed sediment. Environmental Pollution,2017:229:927–936. https://doi.org/10.1016/j.envpol.2017.01.035
+27. Centers for Disease Control and Prevention. Antibiotic resistance threats in the United States, 2019. U.S. Department of Health and Human Services, CDC,2019. https://doi.org/10.15620/cdc:82532
+28. Centers for Disease Control and Prevention. COVID19: U.S. impact on antimicrobial resistance, special report 2022. U.S. Department of Health and Human Services, CDC,2022.
+29. Chau KK, Barker L, Budgell EP, Vihta KD, Sims N, Kasprzyk-Hordern B, et al. Systematic review of wastewater surveillance of antimicrobial resistance in human populations. Environment International,2022:162:107171. https://doi.org/10.1016/j.envint.2022.107171
+30. Conforti S, et al. Strengthening policy relevance of wastewater-based surveillance for antimicrobial resistance. Environmental Science & Technology,2026.
+31. Davies J, Davies D. Origins and evolution of antibiotic resistance. Microbiology and Molecular Biology Reviews,2010:74(3):417–433. https://doi.org/10.1128/mmbr.00016-10
+32. Daw Elbait G, Daou M, Abuoudah M, Elmekawy A, Hasan SW, Everett DB, et al. Comparison of qPCR and metagenomic sequencing methods for quantifying antibiotic resistance genes in wastewater. PLOS ONE,2024:19(4): e0298325. https://doi.org/10.1371/journal.pone.0298325
+33. de Kraker MEA, Stewardson AJ, Harbarth S. Will 10 million people die a year due to antimicrobial resistance by 2050? PLOS Medicine,2016:13(11): e1002184. https://doi.org/10.1371/journal.pmed.1002184
+34. de la Lastra JMP, Wardell SJ, Pal T, de la FuenteNunez C, Pletzer D. From data to decisions: Leveraging artificial intelligence and machine learning in combating antimicrobial resistance: A comprehensive review. Antibiotics,2024:13(4):330. https://doi.org/10.1007/s10916-024-02089-5
+35. Delpy L, Astbury CC, Aenishaenslin C, Ruckert A, Penney TL, Wiktorowicz M, et al. Integrated surveillance systems for antibiotic resistance in a One Health context: A scoping review. BMC Public Health,2024:24:1717. https://doi.org/10.1186/s12889-024-19158-6
+36. Di Cesare A, Eckert EM, Rogora M, Corno G. Rainfall increases the abundance of antibiotic resistance genes within a riverine microbial community. Environmental Pollution,2017:226:473–478. https://doi.org/10.1016/j.envpol.2017.04.036
+37. Ebomah KE, Okoh AI. An African perspective on the prevalence, fate, and effects of carbapenem resistance genes in hospital effluents and wastewater treatment plant (WWTP) final effluents: A critical review. Heliyon,2020:6(3): e03899. https://doi.org/10.1016/j.heliyon.2020.e03899
+38. Ekwanzala MD, Dewar JB, Kamika I, Momba MNB. Systematic review in South Africa reveals antibiotic resistance genes shared between clinical and environmental settings. Infection and Drug Resistance,2018:11:1908–1920. https://doi.org/10.2147/idr.s170715
+39. Fernández Salgueiro M, Cernuda Martínez JA, Gan RK, Arcos González P. Climate change and antibiotic resistance: A scoping review. Environmental Microbiology Reports,2024:16(5): e70008. https://doi.org/10.1111/1758-2229.70008
+40. Founou RC, Founou LL, Essack SY. Clinical and economic impact of antibiotic resistance in developing countries: A systematic review and meta-analysis. PLOS ONE,2017:12(12): e0189621. https://doi.org/10.1371/journal.pone.0189621
+41. Hamilton KA, et al. Next generation quantitative microbial risk assessment (QMRA): Bigger, better, faster. Environmental Science & Technology Letters,2025:12:1471–1480. https://doi.org/10.1021/acs.estlett.5c00782
+42. Hembach N, Schmid F, Alexander J, Hiller C, Rogall ET, Schwartz T. Occurrence of the mcr-1 colistin resistance gene and other clinically relevant antibiotic resistance genes in microbial populations at different municipal wastewater treatment plants in Germany. Frontiers in Microbiology,2017:8:1282. https://doi.org/10.3389/fmicb.2017.01282
+43. Hendriksen RS, Munk P, Njage P, et al. Global monitoring of antimicrobial resistance based on metagenomics analyses of urban sewage. Nature Communications,2019:10:1124.
+44. Huijbers PMC, Larsson DGJ, Flach CF. Surveillance of antibiotic resistant Escherichia coli in human populations through urban wastewater in ten European countries. Environmental Pollution,2020:261:114200. https://doi.org/10.1016/j.envpol.2020.114200
+45. Iskandar K, Molinier L, Hallit S, Sartelli M, Hardcastle TC, Haque M, et al. Surveillance of antimicrobial resistance in low- and middle-income countries: A scattered picture. Antimicrobial Resistance & Infection Control,2021:10:63. https://doi.org/10.1186/s13756-021-00931-w
+46. Kasse GE, Cosh SM, Humphries J, Islam MS. Leveraging artificial intelligence for One Health: Opportunities and challenges in tackling antimicrobial resistance: A scoping review. One Health Outlook,2025:7(1):51. https://doi.org/10.1186/s42522-025-00170-8
+47. Khan MS, Wurzbacher C, Uchaikina A, Pleshkov B, Mirshina O, Drewes JE. A perspective on wastewater and environmental surveillance as a public health tool for lowand middle-income countries. Microorganisms,2025:13(2):238. https://doi.org/10.3390/microorganisms13020238
+48. Klümper U, et al. Towards the integration of antibiotic resistance gene mobility into environmental surveillance and risk assessment. npj Antimicrobials and Resistance,2025:3:81. https://doi.org/10.1038/s44259-025-00154-8
+49. Knight ME, et al. National-scale antimicrobial resistance surveillance in wastewater: A comparative analysis of HT qPCR and metagenomic approaches. Water Research,2024:262:121989. https://doi.org/10.1016/j.watres.2024.121989
+50. Knight ME, Farkas K, Wade M, et al. Wastewaterbased analysis of antimicrobial resistance at UK airports: Evaluating the potential opportunities and challenges. Environment International,2025:195:109260. https://doi.org/10.1016/j.envint.2025.109260
+51. Larsson DGJ, Flach CF. Antibiotic resistance in the environment. Nature Reviews Microbiology,2022:20(5):257–269. https://doi.org/10.1038/s41579-021-00649-x
+52. Larsson DGJ, Andremont A, Bengtsson-Palme J, Brandt KK, de Roda Husman AM, Fagerstedt P, et al. Critical knowledge gaps and research needs related to the environmental dimensions of antibiotic resistance. Environment International,2018:117:132–138. https://doi.org/10.1016/j.envint.2018.04.041
+53. Laxminarayan R, Duse A, Wattal C, Zaidi AKM, Wertheim HFL, Sumpradit N, et al. Antibiotic resistance: The need for global solutions. The Lancet Infectious Diseases,2013:13(12):1057–1098. https://doi.org/10.1016/s1473-3099(13)70318-9
+54. Lübbert C, Baars C, Dayakar A, Lippmann N, Rodloff AC, Kinzig M, et al. Environmental pollution with antimicrobial agents from bulk drug manufacturing industries in Hyderabad, South India, is associated with dissemination of extended-spectrum beta-lactamase and carbapenemase-producing pathogens. Infection,2017:45:479–491. https://doi.org/10.1007/s15010-017-1007-2
+55. Lymperatou D, Konstantopoulou R, Mentsis M, Atzemoglou N, Diamanti M, et al. Hospital wastewater surveillance and antimicrobial resistance: A narrative review. Microorganisms,2025:13(12):2739. https://doi.org/10.3390/microorganisms13122739
+56. Malcom HB, Bowes DA. Use of wastewater to monitor antimicrobial resistance trends in communities and implications for wastewater-based epidemiology: A review of the recent literature. Microorganisms,2025:13(9):2073. https://doi.org/10.3390/microorganisms13092073
+57. Manaia CM. Assessing the risk of antibiotic resistance transmission from the environment to humans: Nondirect proportionality between abundance and risk. Trends in Microbiology,2017:25(3):173–181. https://doi.org/10.1016/j.tim.2016.11.014
+58. Manyi-Loh C, Mamphweli S, Meyer E, Okoh A. Antibiotic use in agriculture and its consequential resistance in environmental sources: Potential public health implications. Molecules,2018:23(4):795. https://doi.org/10.3390/molecules23040795
+59. Martinez JL, Coque TM, Baquero F. What is a resistance gene? Ranking risk in resistomes. Nature Reviews Microbiology,2015:13(2):116–123. https://doi.org/10.1038/nrmicro3399
+60. Mathys DA, Mollenkopf DF, Feicht SM, et al. Carbapenemase-producing Enterobacteriaceae and Aeromonas spp. present in wastewater treatment plant effluent and nearby surface waters in the US. PLOS ONE,2019:14(6): e0218650. https://doi.org/10.1371/journal.pone.0218650
+61. Meinen A, Tomczyk S, Wiegand FN, Abu Sin M, Eckmanns T, Haller S. Antimicrobial resistance in Germany and Europe: A systematic review on the increasing threat accelerated by climate change. Robert Koch Institute,2023.
+62. Mkilima T. Wastewater as a sentinel for emerging antimicrobial resistance threats: A review. Environmental Quality Management,2025. https://doi.org/10.1002/tqem.70115
+63. Montiel-Mora JR, et al. Molecular epidemiology of aquatic environments: Challenges from sampling to implementation of surveillance programs. Frontiers in Public Health,2025:13:1652535. https://doi.org/10.3389/fpubh.2025.1652535
+64. Munk P, Brinch C, Møller FD, Petersen TN, Hendriksen RS, Seyfarth AM, et al. Genomic analysis of sewage from 101 countries reveals global landscape of antimicrobial resistance. Nature Communications,2022:13:7251.
+65. Murray CJ, Ikuta KS, Sharara F, et al. Global burden of bacterial antimicrobial resistance in 2019: A systematic analysis. The Lancet,2022:399(10325):629–655.
+66. National Academies of Sciences, Engineering, and Medicine. Increasing the utility of wastewater-based disease surveillance for public health action: A phase 2 report. The National Academies Press,2024. https://doi.org/10.17226/27516
+67. O’Neill J. Tackling drug-resistant infections globally: Final report and recommendations. Review on Antimicrobial Resistance, HM Government and Wellcome Trust,2016.
+68. Pärnänen KMM, Narciso-da-Rocha C, Kneis D, et al. Antibiotic resistance in European wastewater treatment plants mirrors the pattern of clinical antibiotic resistance prevalence. Science Advances,2019:5(3): eaau9124. https://doi.org/10.1126/sciadv.aau9124
+69. Pinamonti D, et al. Water-mediated dissemination and detection of antibiotic resistance across livestock, agrifood, and aquaculture systems. Micromachines,2025:16(8):934. https://doi.org/10.3390/mi16080934
+70. Pinto-de-Sá R, Sousa-Pinto B, Costa-de-Oliveira S. Brave new world of artificial intelligence: Its use in antimicrobial stewardship: A systematic review. Antibiotics,2024:13(4):307. https://doi.org/10.3390/antibiotics13040307
+71. Pitiot A, Rolin C, Seguin-Devaux C, Zimmer J. Fighting antibiotic resistance: Insights into human barriers and new opportunities. BioEssays,2025:47: e70001. https://doi.org/10.1002/bies.70001
+72. Pruden A, Pei R, Storteboom H, Carlson KH. Antibiotic resistance genes as emerging contaminants: Studies in northern Colorado. Environmental Science & Technology,2006:40(23):7445–7450. https://doi.org/10.1021/es060413l
+73. Punch R, et al. The surveillance of antimicrobial resistance in wastewater from a One Health perspective: A global scoping and temporal review (2014–2024). One Health,2025:21:101139. https://doi.org/10.1016/j.onehlt.2025.101139
+74. Rebelo AR, et al. Multiplex PCR for detection of plasmid-mediated colistin resistance determinants, mcr1, mcr-2, mcr-3, mcr-4 and mcr-5 for surveillance purposes. Eurosurveillance,2018:23(6):17-00672. https://doi.org/10.2807/1560-7917.es.2018.23.6.17-00672
+75. Rony MKK, Sharmi PD, Alamgir HM. Addressing antimicrobial resistance in low and middle-income countries: Overcoming challenges and implementing effective strategies. Environmental Science and Pollution Research,2023:30(45):101896–101901. https://doi.org/10.1007/s11356-023-29434-4
+76. Sakagianni A, Koufopoulou C, Feretzakis G, Kalles D, Verykios VS, Myrianthefs P. Using machine learning to predict antimicrobial resistance: A literature review. Antibiotics,2023:12(3):452. https://doi.org/10.3390/antibiotics12030452
+77. Schages L, Wichern F, Kalscheuer R, Bockmühl D. Winter is coming: Impact of temperature on the variation of beta-lactamase and mcr genes in a wastewater treatment plant. Science of the Total Environment,2020:712:136499. https://doi.org/10.1016/j.scitotenv.2020.136499
+78. Schenk H, Rauch W, Zulli A, Boehm AB. SARS-CoV2 surveillance in US wastewater: Leading indicators and data variability analysis in 2023–2024. PLOS ONE,2024:19(11): e0313927. https://doi.org/10.1371/journal.pone.0313927
+79. Schneider R, Weisbeck K, Sheth K, Sikes P, Domakonda K, Stadler L, et al. Assessment of public health agency and utility training needs for CDC national wastewater surveillance system jurisdictions in the United States. Health Promotion Practice,2024:26:630–636. https://doi.org/10.1177/15248399241275617
+80. Sousa-Carmo RR, Lincopan N. Importance of wastewater-based and environmental surveillance for monitoring resistance to next-generation antibiotics. Expert Review of Anti-infective Therapy,2025. https://doi.org/10.1080/17460913.2025.2567804
+81. Stedtfeld RD, Guo X, Stedtfeld TM, Sheng H, Williams MR, Hauschild K, et al. Primer set 2.0 for highly parallel qPCR array targeting antibiotic resistance genes and mobile genetic elements. FEMS Microbiology Ecology,2018:94(9): fiy130. https://doi.org/10.1093/femsec/fiy130
+82. Sundermann AJ, Kumar P, Griffith MP, Waggle KD, Rangachar Srinivasa V, Raabe N, et al. Real-time genomic surveillance for enhanced healthcare outbreak detection and control: Clinical and economic impact. Clinical Infectious Diseases,2025. https://doi.org/10.1093/cid/ciaf216
+83. Sundermann A, Chen J, Saul M, Shutt K, Griffith M, Snyder G, et al. Artificial intelligence enhances genomic surveillance in healthcare outbreak investigations. Infection Control & Hospital Epidemiology,2025:1–5. https://doi.org/10.1017/ice.2025.10355
+84. Talat A, Bashir Y, Khalil N, et al. Antimicrobial resistance transmission in the environmental settings through traditional and UV-enabled advanced wastewater treatment plants: A metagenomic insight. Environmental Microbiome,2025:20(1):27. https://doi.org/10.1186/s40793-024-00658-2
+85. Teban-Man A, et al. Municipal wastewaters carry important carbapenemase genes independent of hospital input and can mirror clinical resistance patterns. Microbiology Spectrum,2022:10(2): e02711-21. https://doi.org/10.1128/spectrum.02711-21
+86. Van Boeckel TP, Pires J, Silvester R, Zhao C, Song J, Criscuolo NG, et al. Global trends in antimicrobial resistance in animals in low- and middle-income countries. Science,2019:365(6459): eaaw1944. https://doi.org/10.1126/science.aaw1944
+87. Ventola CL. The antibiotic resistance crisis: Part 1: Causes and threats. Pharmacy and Therapeutics,2015:40(4):277–283.
+88. Wadi VS, Daou M, Zayed N, AlJabri M, Alsheraifi HH, Aldhaheri SS, et al. Long-term study on wastewater SARS-CoV-2 surveillance across United Arab Emirates. Science of the Total Environment,2023:887:163785. https://doi.org/10.1016/j.scitotenv.2023.163785
+89. Walsh TR, Weeks J, Livermore DM, Toleman MA. Dissemination of NDM-1 positive bacteria in the New Delhi environment and its implications for human health: An environmental point prevalence study. The Lancet Infectious Diseases,2011:11(5):355–362. https://doi.org/10.1016/s1473-3099(11)70059-7
+90. Wang R, van Dorp L, Shaw LP, Bradley P, Wang Q, Wang X, et al. The global distribution and spread of the mobilized colistin resistance gene mcr-1. Nature Communications,2018:9:1179. https://doi.org/10.1038/s41467-018-03205-z
+91. Wardi M, Belmouden A, Aghrouch M, Lotfy A, Idaghdour Y, Lemkhente Z. Wastewater genomic surveillance to track infectious disease-causing pathogens in low-income countries: Advantages, limitations, and perspectives. Environment International,2024:192:109029. https://doi.org/10.1016/j.envint.2024.109029
+92. Wittmer J, Prouse C, Arefin MR. Digitalizing sewage: The politics of producing, sharing, and operationalizing data from wastewater-based surveillance. Transactions of the Institute of British Geographers,2025. https://doi.org/10.1177/23996544241313454
+93. Woolhouse M, Ward M, van Bunnik B, Farrar J. Antimicrobial resistance in humans, livestock and the wider environment. Philosophical Transactions of the Royal Society B: Biological Sciences,2015:370(1670):20140083. https://doi.org/10.1098/rstb.2014.0083
+94. World Health Organization. Global action plan on antimicrobial resistance. World Health Organization,2015.
+95. World Health Organization. Global priority list of antibiotic-resistant bacteria to guide research, discovery, and development of new antibiotics. World Health Organization,2017. https://doi.org/10.4103/jms.jms_25_17
+96. World Health Organization. Critically important antimicrobials for human medicine (6th rev.). World Health Organization,2019.
+97. World Health Organization. Global antimicrobial resistance and use surveillance system (GLASS) tricycle protocol: A roadmap to a One Health approach for integrated surveillance of antimicrobial resistance for low- and middle-income countries. World Health Organization,2021.
+98. World Health Organization. Global antimicrobial resistance and use surveillance system (GLASS) report: Antimicrobial use data for 2022. World Health Organization,2024.
+99. World Health Organization. Global antibiotic resistance surveillance report 2025: WHO Global Antimicrobial Resistance and Use Surveillance System (GLASS): Summary. World Health Organization,2025. https://doi.org/10.2471/b09585
+100. Zhou HW, Zhang T, Ma JH, Fang Y, Wang HY, Huang ZX, et al. Occurrence of plasmid- and chromosomecarried mcr-1 in waterborne Enterobacteriaceae in China. Antimicrobial Agents and Chemotherapy,2017:61(8): e00017-17.
 
 
 ---
@@ -3597,7 +3705,8 @@ Vancouver: Amelia VH, Mubarak MH, Jeem YA. Wastewater-based epidemiology as a se
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/
-- **PDF:** at the publisher
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8028.pdf
 - **OpenAlex:** https://openalex.org/W7172408138
 - **Keywords:** chronic obstructive pulmonary disease, emphysema, small airway fibrosis, vascular remodeling, oxidative stress, cellular senescence, alpha-1 antitrypsin deficiency, tobacco smoke, airway biomarkers, circulating biomarkers, systemic comorbidities, cardiovascular comorbidity, eosinophilic COPD, dupilumab, mepolizumab, triple combination therapy, pulmonary rehabilitation, treatable traits, precision medicine, endotypes
 
@@ -3610,6 +3719,93 @@ Chronic obstructive pulmonary disease (COPD) remains one of the leading causes o
 APA: Amelia, V. H., Mubarak, M. H., & Fidianingsih, I. (2026). The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review. International Journal of Medical Science and Clinical Research, 8(3), 32–42. https://doi.org/10.66856/ijmscr.2026.8.3.8028
 
 Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review. International Journal of Medical Science and Clinical Research. 2026;8(3):32-42. doi:10.66856/ijmscr.2026.8.3.8028
+
+## References
+
+1. Adam R, Bianchi L, De Vitis C. Alpha-1 antitrypsin deficiency in bronchiectasis: Evidence for an overlooked entity beyond COPD — a retrospective observational study. ERJ Open Research,2025:11(5):00512–2025. https://doi.org/10.1097/md.0000000000047298
+2. Adeloye D, Song P, Zhu Y, Campbell H, Sheikh A, Rudan I, et al. Global, regional, and national prevalence of, and risk factors for, chronic obstructive pulmonary disease (COPD) in 2019: A systematic review and modelling analysis. The Lancet Respiratory Medicine,2022:10(5):447–458. https://doi.org/10.1016/s2213-2600(21)00511-7
+3. Agustí A, Hogg JC. Update on the pathogenesis of chronic obstructive pulmonary disease. New England Journal of Medicine,2019:381(13):1248–1256. symptoms. American Review of Respiratory Disease,1988:138(2):327–336. https://doi.org/10.1056/nejmra1900475
+4. Burney P, Jithoo A, Kato B, Janson C, Mannino D, Nizankowska-Mogilnicka E, et al. Chronic obstructive pulmonary disease mortality and prevalence: The associations with smoking and poverty — a BOLD analysis. Thorax,2014:69(5):465–473. https://doi.org/10.1136/thoraxjnl-2013-204460
+5. Calverley PMA, Anderson JA, Celli B, Ferguson GT, Jenkins C, Jones PW, et al. Salmeterol and fluticasone propionate and survival in chronic obstructive pulmonary disease. New England Journal of Medicine,2007:356(8):775–789. https://doi.org/10.1056/nejmoa063070
+6. Cardoso AL, Fernandes A, Aguilar-Pimentel JA, de Angelis MH, Guedes JR, Brito MA, et al. Aging lung: Molecular drivers and impact on respiratory diseases — a narrative clinical review. Antioxidants,2024:13(12):1480. https://doi.org/10.3390/antiox13121480
+7. Cazzola M, Rogliani P, Matera MG. Triple versus LAMA/LABA combination therapy for patients with COPD: A systematic review and meta-analysis. Respiratory Research,2021:22:171. https://doi.org/10.1186/s12931-021-01777-x
+8. Celli BR, Cote CG, Marin JM, Casanova C, Montes de Oca M, Mendez RA, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(10):1005–1012. https://doi.org/10.1056/nejmoa021322
+9. Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036. https://doi.org/10.1097/cm9.0000000000001724
+10. Choi S, Hoffman EA, Wenzel SE, Castro M, Lin CL. Differentiation of quantitative CT imaging phenotypes in asthma versus COPD. BMJ Open Respiratory Research,2017:4(1): e000252. https://doi.org/10.1136/bmjresp-2017-000252corr1
+11. Christenson SA, Smith BM, Bafadhel M, Putcha N. Chronic obstructive pulmonary disease. The Lancet,2022:399(10342):2227–2242. https://doi.org/10.1016/s0140-6736(22)00470-6
+12. Diagnostic Challenges and Pathogenetic Differences in Biomass-Smoke-Induced versus Tobacco-SmokeInduced COPD Study Group. Diagnostic challenges and pathogenetic differences in biomass-smoke-induced versus tobacco-smoke-induced COPD: A comparative review. Journal of Clinical Medicine,2024:13(19):5730. https://doi.org/10.3390/diagnostics14192154
+13. Divo MJ, Casanova C, Marin JM, Pinto-Plata VM, deTorres JP, Zulueta JJ, et al. Comorbidities of COPD: Mechanisms and treatment. Update 2023. Medical Research Archives,2023:11(6):1–19.
+14. Edgar RG, Patel M, Bayliss S, Crossley D, Sapey E, Turner AM. Treatment of lung disease in alpha-1 antitrypsin deficiency: A systematic review. International Journal of Chronic Obstructive Pulmonary Disease,2017:12:1295–1308. https://doi.org/10.2147/copd.s130440
+15. Ellingsen J, Janson C, Bröms K, Hårdstedt M, Högman M, Lisspers K, et al. CRP, fibrinogen, white blood cells, and blood cell indices as prognostic biomarkers of future COPD exacerbation frequency: The TIE cohort study. Journal of Clinical Medicine,2024:13(13):3855. https://doi.org/10.3390/jcm13133855
+16. Ferrante di Ruffano L, Alonso-Coello P, Marušić A. Retrospective study for correlation analysis of nutritional status with osteoporosis, sarcopenia and cognitive impairment in elderly patients with coronary heart disease. Frontiers in Nutrition,2024:11:1349732. https://doi.org/10.3389/fcvm.2023.1335572
+17. Ferreira G, Feuerstein N, Pereira J. Effectiveness of pulmonary rehabilitation performed through exercise training for patients with stable COPD: A meta-analysis of randomized controlled trials. Fisioterapia em Movimento,2022:35:e35125. https://doi.org/10.2478/sjph-2022-0031
+18. Fletcher C, Peto R. The natural history of chronic airflow obstruction. British Medical Journal,1977:1(6077):1645–1648. https://doi.org/10.1136/bmj.1.6077.1645
+19. Franciosi AN, Fraughen D, Carroll TP, McElvaney NG. Alpha-1 antitrypsin deficiency: Genetics, clinical manifestations, AI prognostics, and advanced imaging in liver disease. World Journal of Hepatology,2025:17(9):1–18.
+20. Fricker M, Lokwani R. COPD: The role of neutrophils in inflammation, pathophysiology, and as drug targets. Clinical Science,2025:139(20):1199–1214. https://doi.org/10.1042/cs20255452
+21. Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263. https://doi.org/10.3390/antiox12061210
+22. GBD Chronic Respiratory Disease Collaborators. Prevalence and attributable health burden of chronic respiratory diseases, 1990–2021: Findings from the Global Burden of Disease Study 2021. The Lancet Respiratory Medicine,2024:12(11):891–908. https://doi.org/10.1186/s12889-025-21680-0
+23. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024. https://doi.org/10.1111/j.1440-1843.2005.00692.x
+24. Halpin DMG. COPD drug development in 2025: Trouble ahead? Apria Clinical Education Hub,2025.
+25. Han MK, Kazerooni EA, Lynch DA, Liu LX, Murray S, Curtis JL, et al. Chronic obstructive pulmonary disease exacerbations in the COPDGene study: Associated radiologic phenotypes. Radiology,2011:261(1):274–282. https://doi.org/10.1148/radiol.11110173
+26. Hogg JC, Chu F, Utokaparch S, Woods R, Elliott WM, Buzatu L, et al. The nature of small-airway obstruction in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(26):2645–2653. https://doi.org/10.1056/nejmoa032158
+27. Kim SW, Lee JH, Oh YM. Editorial: Osteoporosis, sarcopenia and muscle-bone crosstalk in COPD. Frontiers in Physiology,2022:13:1005826. https://doi.org/10.3389/fphys.2022.1040693
+28. Kim YH, Kim JH, Kim YS. Fibrinogen as a potential biomarker for clinical phenotype in patients with Thoracic Disease,2018:10(11):6317–6328.
+29. Kirby M, Tanabe N, Vasilescu DM, Cooper JD, McDonough JE, Verleden SE, et al. Seeing is believing — on the utility of CT in phenotyping chronic obstructive pulmonary disease. British Journal of Radiology,2025:98(1171):812–823. https://doi.org/10.1093/bjr/tqaf160
+30. Lipson DA, Barnhart F, Brealey N, Brooks J, Criner GJ, Day NC, et al. Once-daily single-inhaler triple versus dual therapy in patients with COPD. New England Journal of Medicine,2018:378(18):1671–1680. https://doi.org/10.1056/nejmoa1713901
+31. Liu X, Zhao Y, Sun H. Quantitative CT analysis of small airway remodeling in patients with chronic Chronic Obstructive Pulmonary Disease,2021:16:3405– 3415.
+32. Lötters F, van Tol B, Kwakkel G, Gosselink R. Effects of controlled inspiratory muscle training in patients with COPD: A meta-analysis. European Respiratory Journal,2002:20(3):570–576. https://doi.org/10.1183/09031936.02.00237402
+33. MacNee W. Environmental exposures and lung aging: Molecular mechanisms and implications for improving respiratory health. Current Environmental Health Reports,2021:8(4):314–325. https://doi.org/10.1007/s40572-021-00328-2
+34. Malinovschi A, Stockley RA. The next frontier for biomarkers in COPD precision medicine. Expert Review of Precision Medicine and Drug Development,2026:11(1):1–14.
+35. McDonald VM, Holland AE. Treatable traits models of care. Respirology,2024:29(1):24–35. https://doi.org/10.1111/resp.14644
+36. Micheletto C, Bagnasco D, Milanese M. Short-term effects of dupilumab in eosinophilic COPD. Journal of Clinical Medicine,2025:14(24):8677.
+37. Moher D, Liberati A, Tetzlaff J, Altman DG. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ,2021:372: n71.
+38. Montes de Oca M, Perez-Padilla R, Celli B, Aaron SD, Wehrmeister FC, Amaral AFS, et al. The global burden of COPD: Epidemiology and effect of prevention strategies. The Lancet Respiratory Medicine,2025:13(8):709–724. https://doi.org/10.1016/s2213-2600(24)00339-4
+39. Nolan CM, Kon SSC, Man WD-C. Impact of pulmonary rehabilitation programme design on effectiveness in COPD: A systematic review and component network meta-analysis. eClinicalMedicine,2025:87:103433. https://doi.org/10.1016/j.eclinm.2025.103433
+40. O'Brien K, Geddes EL, Reid WD, Brooks D, Crowe J. Inspiratory muscle training compared with other rehabilitation interventions in chronic obstructive pulmonary disease: A systematic review update. Journal of Cardiopulmonary Rehabilitation and Prevention,2008:28(2):128–141. https://doi.org/10.1097/01.hcr.0000314208.40170.00
+41. Ortiz-Quintero B, Martínez-Espinosa I, Pérez-Padilla R. Mechanisms of lung damage and development of COPD due to household biomass-smoke exposure: Inflammation, oxidative stress, microRNAs, and gene polymorphisms. Cells,2023:12(1):67. https://doi.org/10.3390/cells12010067
+42. Palummo F, Pisano G, Terrenato I. Alpha-1 antitrypsin deficiency-associated chronic obstructive pulmonary disease. Medicina,2026:62(4):639. https://doi.org/10.3390/medicina62040639
+43. Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215. https://doi.org/10.3390/nu18030543
+44. Papi A, Faner R, Torres A. Applications of artificial intelligence in alpha-1 antitrypsin deficiency: A systematic review from a respiratory medicine perspective. Diagnostics,2025:15(20):2612. https://doi.org/10.3390/medicina61101768
+45. Porszasz J, Emtner M, Goto S, Somfay A, Whipp BJ, Casaburi R. Exercise training decreases ventilatory requirements and exercise-induced hyperinflation at submaximal intensities in patients with COPD. Chest,2005:128(4):2025–2034. https://doi.org/10.1378/chest.128.4.2025
+46. Qi Y, Zhang X, Wang L. Inflammatory and immune mechanisms in COPD: Current status and therapeutic prospects. Journal of Inflammation Research,2024:17:6603–6618. https://doi.org/10.2147/jir.s478568
+47. Rabe KF, Martinez FJ, Ferguson GT, Wang C, Singh D, Wedzicha JA, et al. Triple inhaled therapy at two glucocorticoid doses in moderate-to-very-severe COPD. New England Journal of Medicine,2020:383(1):35–48. https://doi.org/10.1056/nejmoa1916046
+48. Rennard SI, Drummond MB. Early chronic obstructive pulmonary disease: Definition, assessment, and prevention. The Lancet,2015:385(9979):1778–1788. https://doi.org/10.1016/s0140-6736(15)60647-x
+49. Riha C, Papadopoulos NG, Brightling CE. Multicriteria decision analysis of biologics in chronic obstructive pulmonary disease. Therapeutic Advances in Respiratory Disease,2025:19:1–15.
+50. Rossi A, Vitacca M, Blasi F. Beyond triple therapy: Anti-type 2 biologic therapies for eosinophilic COPD and respiratory comorbidities — a review of clinical evidence. Current Allergy and Asthma Reports,2026:26:12. https://doi.org/10.1007/s11882-026-01271-8
+51. Roversi S, Fabbri LM, Sin DD, Hawkins NM, Agustí A. Cardiovascular comorbidities in chronic obstructive pulmonary disease (COPD) — current considerations for clinical practice. Journal of Clinical Medicine,2019:8(1):69. https://doi.org/10.3390/jcm8010069
+52. Sandhaus RA, Turner AM, Stocks J. Pulmonary function decline in alpha-1 antitrypsin deficiency: A systematic review. International Journal of Chronic Obstructive Pulmonary Disease,2021:21:15–32.
+53. Santos NCD, Miravitlles M, Camelier AA, Almeida Vde C, Maciel RRBT, Camelier FWR. Prevalence and impact of comorbidities in individuals with chronic obstructive pulmonary disease: A systematic review. Tuberculosis and Respiratory Diseases,2022:85(3):205– 220. https://doi.org/10.4046/trd.2021.0179
+54. Sciurba FC, Bhatt SP, Criner GJ, Christenson SA, Boen K, Bhattacharya I, et al. Mepolizumab for exacerbationprone COPD with an eosinophilic phenotype. New England Journal of Medicine,2025:392(11):1059–1071.
+55. Sethi S, Suki B. The COURSE trial and beyond: Rethinking chronic obstructive pulmonary disease exacerbation management with biologics. Journal of Thoracic Disease,2025:17(9):6120–6131. https://doi.org/10.21037/jtd-2025-705
+56. Silverman EK. Genetics of COPD. Annual Review of Physiology,2020:82:413–431.
+57. Sin DD, Man SFP. Why are patients with chronic obstructive pulmonary disease at increased risk of cardiovascular diseases? The potential role of systemic inflammation in chronic obstructive pulmonary disease. Circulation,2003:107(11):1514–1519. https://doi.org/10.1161/01.cir.0000056767.69054.b3
+58. Souto-Miranda S, Saraiva I, Spruit MA, Marques A. Core outcome set for pulmonary rehabilitation of patients with COPD: Results of a modified Delphi survey. Thorax,2023:78(12):1240–1247. https://doi.org/10.1136/thorax-2023-220522
+59. Spruit MA, Singh SJ, Garvey C, ZuWallack R, Nici L, Rochester C, et al. An official American Thoracic Society/European Respiratory Society statement: Key concepts and advances in pulmonary rehabilitation. Medicine,2013:188(8):e13–e64.
+60. Stockley RA, Halpin DMG, Celli BR, Singh D. Chronic obstructive pulmonary disease biomarkers and their interpretation. American Journal of Respiratory and Critical Care Medicine,2019:199(10):1195–1204. https://doi.org/10.1164/rccm.201810-1860so
+61. Stoller JK, Aboussouan LS. A review of alpha-1 antitrypsin deficiency. American Journal of Respiratory and Critical Care Medicine,2012:185(3):246–259. https://doi.org/10.1164/rccm.201108-1428ci
+62. Stolz D, Mkorombindo T, Schumann DM, Agusti A, Ash SY, Bafadhel M, et al. Towards the elimination of chronic obstructive pulmonary disease: A Lancet Commission. The Lancet,2022(10356):921–972. https://doi.org/10.1016/s0140-6736(22)01273-9
+63. Suzuki M, Makita H, Konno S. Different inhaled corticosteroid doses in triple therapy for chronic obstructive pulmonary disease: Systematic review and
+64. Yılmaz İ, Bahçecioğlu SN. GOLD 2026: Transforming COPD management with early intervention, multidimensional assessment, and personalized care. Journal of Clinical Medicine,2026:(6):1980. https://doi.org/10.1007/s40265-026-02303-3
+65. Zhang R, Liu Y. A meta-analysis of the effects of pulmonary rehabilitation on exercise tolerance and quality of life in patients with chronic obstructive pulmonary diseases. New Medicine,2025:29(2):88–97.
+66. Zhang Y, Liu H, Chen S. Airway remodeling in chronic obstructive pulmonary disease: Characteristics and opportunities. Frontiers in Physiology,2024:16:1620112. https://doi.org/10.3389/fmed.2025.1556868
+67. Zhao Q, Wang T, Li F. Inflammation mechanism and research progress of COPD. Frontiers in Immunology,2024:15:1404615. https://doi.org/10.3389/fimmu.2024.1404615
+68. Zhou J, Xu D, Feng Y. Peribronchial inflammatory cell assessment in COPD lung tissues. Journal of Cellular and Molecular Medicine,2025:29(1):e70229. https://doi.org/10.1111/jcmm.70229
+69. Zhu X, Yin S, Xu L. Unraveling the immune landscape of chronic obstructive pulmonary disease: Insights into inflammatory cell subtypes, pathogenesis, and treatment strategies. International Journal of Chronic Obstructive Pulmonary Disease,2025:20:1091–1108. https://doi.org/10.3390/ijms26073365
+70. Zuo Y, Li C, Sun J. Exome and sputum microbiota as predictive markers of frequent exacerbations in chronic Molecular Sciences,2022:23(19):11305. Bayesian network meta-analysis. Scientific Reports,2022:12:15612.
+71. Tashkin DP, Celli B, Senn S, Burkhart D, Kesten S, Menjoge S, et al. A 4-year trial of tiotropium in chronic obstructive pulmonary disease. New England Journal of Medicine,2008:359(15):1543–1554. https://doi.org/10.1056/nejmoa0805800
+72. Thawanaphong S, Bhatt SP, Hansel NN. Contemporary concise review 2024: Chronic obstructive pulmonary disease. Respirology,2025:30(7):553–567. https://doi.org/10.1111/resp.70062
+73. Townend J, Minelli C, Mortimer K, Obaseki DO, Al Ghobain M, Cherkaski H, et al. The association between chronic airflow obstruction and poverty in 12 sites of the multinational BOLD study. European Respiratory Journal,2017:49(6):1601880. https://doi.org/10.1183/13993003.01880-2016
+74. van der Bie S, Haaksma ME, Vermin B, van Assema H, van Gorp ECM, Langerak T, et al. A systematic review of the pulmonary microbiome in patients with acute exacerbation COPD requiring ICU admission. Journal of Clinical Medicine,2024:13(2):472. https://doi.org/10.3390/jcm13020472
+75. Vestbo J, Anderson JA, Brook RD, Calverley PMA, Celli BR, Crim C, et al. Fluticasone furoate and vilanterol and survival in chronic obstructive pulmonary disease with heightened cardiovascular risk (SUMMIT): A double-blind randomised controlled trial. The Lancet,2016:387(10030):1817–1826. https://doi.org/10.1016/s0140-6736(16)30069-1
+76. Vestbo J, Hurd SS, Agustí AG, Jones PW, Vogelmeier C, Anzueto A, et al. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: GOLD executive summary. Medicine,2013:187(4):347–365. https://doi.org/10.1164/rccm.201204-0596pp
+77. Vitenberga-Verza Z, Pilmane M. The emerging biomarkers in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2025:14(10):3412.
+78. Wang Y, Li T, Zhao X. Meta-analysis of the effect of aerobic exercise combined with respiratory training on stable chronic obstructive pulmonary disease. Journal of Cardiothoracic Surgery,2025:20:2519598. https://doi.org/10.1080/15412555.2025.2519598
+79. Wang Z, Bafadhel M, Haldar K, Spivak A, Mayhew D, Miller BE, et al. Characteristics of the sputum microbiome in COPD exacerbations and correlations between clinical indices. Journal of Translational Medicine,2022:20:39. https://doi.org/10.1186/s12967-022-03278-x
+80. Wedzicha JA, Seemungal TAR. COPD exacerbations: Defining their cause and prevention. The Lancet,2007:370(9589):786–796. https://doi.org/10.1016/s0140-6736(07)61382-8
+81. World Health Organization. Chronic obstructive pulmonary disease (COPD) fact sheet. World Health Organization,2024.
+82. Xia X, Liu S, Tan Q. Sarcopenia and cardiovascular diseases: A systematic review and meta-analysis. Journal of Cachexia, Sarcopenia and Muscle,2023:14(3):1183–1198. https://doi.org/10.1002/jcsm.13221
+83. Xie J, Zhu Y, Wang Y, Mo Y, Shi X, Liang W-M, et al. Effects of pulmonary rehabilitation combined with inspiratory muscle training on lung function and exercise capacity in older patients with COPD: A systematic review and meta-analysis. Frontiers in Medicine,2025:12:1621375. https://doi.org/10.3389/fmed.2025.1621375
+84. Yan Z, Chen B, Yang F. Microbiome-host interactions in the pathogenesis of acute exacerbation of chronic obstructive pulmonary disease. Frontiers in Cellular and Infection Microbiology,2024:14:1386201. https://doi.org/10.3389/fcimb.2024.1386201
 
 
 ---
@@ -3627,7 +3823,8 @@ Vancouver: Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, d
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8036.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8036.pdf
 - **OpenAlex:** https://openalex.org/W7213937204
 - **Keywords:** religiosity, medical students, medical professionalism, end-of-life decisions, withdrawal of life-sustaining treatment, assisted dying, academic dishonesty, empathy, moral sensitivity, virtue ethics, Islamic bioethics, institutional culture
 
@@ -3697,7 +3894,8 @@ Vancouver: Mubarak MH, Kharisma M. Religiosity and the formation of bioethical r
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/from-nafld-masld-narrative-review-nomenclature-paradigm-shift-2026/
-- **PDF:** at the publisher
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8025.pdf
 - **OpenAlex:** https://openalex.org/W7169558340
 - **Keywords:** non-alcoholic fatty liver disease, nomenclatural changes, metabolic syndrome, cardiometabolic risk, hepatic steatosis, FIB-4, HCC surveillance, resmetirom, semaglutide, steatohepatitis, internal medicine management
 
@@ -3710,6 +3908,55 @@ For nearly three decades, the hepatic manifestation of metabolic syndrome was de
 APA: Asghar, M. S., & Mubarak, M. H. (2026). From NAFLD to MASLD: A narrative review of the nomenclature paradigm shift and its practical implications for internal medicine. International Journal of Medical Science and Clinical Research, 8(3), 8–15. https://doi.org/10.66856/ijmscr.2026.8.3.8025
 
 Vancouver: Asghar MS, Mubarak MH. From NAFLD to MASLD: A narrative review of the nomenclature paradigm shift and its practical implications for internal medicine. International Journal of Medical Science and Clinical Research. 2026;8(3):8-15. doi:10.66856/ijmscr.2026.8.3.8025
+
+## References
+
+1. A (AASLD). New MASLD nomenclature. 2023 [cited Jul 16]. Available from: https://www.aasld.org/new-masld-nomenclature
+2. American Association for the Study of Liver Diseases. Resmetirom therapy for metabolic dysfunctionassociated steatohepatitis: An update to the 2023 AASLD practice guidance. Hepatology. 2025;81(1).
+3. American Gastroenterological Association. Screening and surveillance for hepatocellular carcinoma in patients with nonalcoholic fatty liver disease (NAFLD): A clinical practice update. 2022. https://doi.org/10.2174/9781681084657117010011
+4. American Journal of Managed Care. FDA approves semaglutide for MASH with fibrosis. 2025 Aug.
+5. Applied Clinical Trials Online. Efruxifermin shows long-term promise in MASH-related cirrhosis despite missing primary endpoint in phase IIb trial. 2026.
+6. Atherosclerosis. Metabolic dysfunction-associated steatotic liver disease, cardiometabolic risk factors, and cardiovascular disease. 2025. https://doi.org/10.1016/j.atherosclerosis.2025.120551
+7. BRAVES Trial Collaborative Group. Bariatricmetabolic surgery versus lifestyle intervention plus best medical care in non-alcoholic steatohepatitis (BRAVES): A multicentre, open-label, randomised trial. Lancet. 2023. https://doi.org/10.1016/s0140-6736(23)00634-7
+8. Converging pathways between metabolic dysfunctionassociated steatotic liver disease (MASLD) and diabetes in children. Int J Mol Sci. 2024:25:9924. https://doi.org/10.3390/ijms25189924
+9. Deep metabolic phenotyping of humans with proteinaltering variants in TM6SF2 using a genome-first approach. JHEP Rep. 2024. https://doi.org/10.1016/j.jhepr.2024.101243
+10. Diagnosis and management of lean metabolic dysfunction-associated steatotic liver disease (MASLD): A systematic review. PMC. 2024;11560387. https://doi.org/10.21203/rs.3.rs-3940574/v1
+11. Epic Research. “Lean MASLD” typically clustered near obese BMI threshold. 2026.
+12. Eslam M, Sanyal AJ, George J, et al. MAFLD: A consensus-driven proposed nomenclature for metabolic associated fatty liver disease. Gastroenterology. 2020;158(7):1999–2014. https://doi.org/10.1053/j.gastro.2019.11.312
+13. European Association for the Study of the Liver. EASL clinical practice guidelines on the management of hepatocellular carcinoma. J Hepatol. 2024.
+14. Eur J Intern Med. Non-invasive testing and riskstratification in patients with MASLD. 2024.
+15. Extrahepatic manifestations of metabolic dysfunctionassociated steatotic liver disease: An updated clinical overview. PMC. 2025;12574986.
+16. Front Med. Global, regional and national burden of MASLD in adolescents and adults aged 15–49 years from 1990 to 2021. 2025.
+17. Front Nutr. Italian style coffee consumption and MASLD: A cohort study in Southern Italy. 2026.
+18. Front Public Health. Occupational and lifestyle risk factors associated with metabolic fatty liver disease among university staff in Indonesia. 2026. https://doi.org/10.3389/fpubh.2025.1739931
+19. Expert Rev Gastroenterol Hepatol. Non-invasive assessment of liver fibrosis in MASLD: The need of sex-adjusted scores. 2025. https://doi.org/10.1080/17474124.2025.2557243
+20. Hepatol Commun. Mediterranean and low-fat diets are equally effective in MASLD resolution at 12 weeks regardless of PNPLA3 genotype. 2025. https://doi.org/10.1097/hc9.0000000000000856
+21. Impact of PNPLA3 I148M on clinical outcomes in patients with MASLD. PMC. 2025;11815615. https://doi.org/10.1111/liv.70792
+22. Institute for Health Metrics and Evaluation. Global burden of MASLD, 1990–2023, and projections to 2050. 2026.
+23. Intern Emerg Med. Global burden and risk factors of MASLD: Trends and predictions. 2025.
+24. Joszt L. FDA approves resmetirom, first treatment for NASH with liver fibrosis. Am J Manag Care. 2024 Mar 14.
+25. J Gen Intern Med. Identifying and linking patients at risk for MASLD with advanced fibrosis to care. 2024. https://doi.org/10.1007/s11606-024-08955-9
+26. J Pediatr Gastroenterol Nutr. Paediatric steatotic liver disease: A multisociety statement. 2024.
+27. Lassailly G, et al. Resolution of MASH after bariatric surgery improves 15-year survival. Clin Gastroenterol Hepatol. 2024.
+28. Lavrado N, et al. Impact of PNPLA3 and TM6SF2 polymorphisms on MASLD prognosis. Liver Int. 2024.
+29. Li J, Zou B, Yeo YH, et al. Prevalence and outcomes of NAFLD in Asia: A systematic review. Lancet Gastroenterol Hepatol. 2019;4(5):389–398.
+30. Medscape. Surveillance strategies for hepatocellular carcinoma: New update. 2026.
+31. Mitra S, De A, Chowdhury A. Epidemiology of fatty liver diseases. Transl Gastroenterol Hepatol. 2020.
+32. Clinical Gastroenterology and Hepatology. Novel noninvasive tests for liver fibrosis in MASLD. 2025.
+33. Nutr Metab. Clinical characteristics of lean and nonlean NAFLD. 2025.
+34. Obesity Medicine Association. Pediatric MASLD consensus update. 2026.
+35. Obstructive sleep apnea and MASLD in type 2 diabetes. Sci Rep. 2025.
+36. PatSnap. Lanifibranor NATiV3 phase III MASH trial readout. 2026.
+37. Postgrad Med. Guideline-based management of MASLD in primary care. 2024.
+38. Resmetirom in the management of MASLD and MASH. PMC. 2025;12387789.
+39. Rinella ME, Lazarus JV, Yki-Järvinen H, et al. A multisociety Delphi consensus statement on new fatty liver disease nomenclature. J Hepatol. 2023;79(6):1542–1556.
+40. Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, et al. AASLD Practice Guidance on NAFLD. Hepatology. 2023;77(5):1797–1835.
+41. Risk-stratified hepatocellular carcinoma surveillance in non-cirrhotic MASLD patients. PubMed. 2025;39980834. https://doi.org/10.1093/gastro/goaf018
+42. Safety and efficacy of efruxifermin in MASH: A systematic review. PMC. 2025;12421389.
+43. Seko Y, et al. Clinical utility of PNPLA3 and TM6SF2 variants in MASLD. Liver Int. 2025.
+44. Springer Medicine. MASLD in children—a distinct phenotype? 2026.
+45. Tacke F, Horn P, Wong VW, et al. EASL-EASDEASO clinical practice guidelines on MASLD. J Hepatol. 2024;81(3):492–542.
+46. Unrecognized fibrosis risk in MASLD: AI-augmented stratification. PMC. 2026.
 
 
 ---
@@ -3727,7 +3974,8 @@ Vancouver: Asghar MS, Mubarak MH. From NAFLD to MASLD: A narrative review of the
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8037.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8037.pdf
 - **OpenAlex:** https://openalex.org/W7213883974
 - **Keywords:** cadaveric dissection, anatomy education, bioethics, professionalism, informed consent, professional identity formation, Islamic bioethics, commemorative ceremony, virtual dissection, medical students
 
@@ -3820,7 +4068,8 @@ Vancouver: Asghar MS, Mubarak MH, Nugraha ZS. Cadaveric bioethics and profession
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8033.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8033.pdf
 - **OpenAlex:** https://openalex.org/W7213360978
 - **Keywords:** awake craniotomy, Quranic recitation, intraoperative communication, auditory evoked potentials, event-related potentials, disorders of consciousness, perioperative anxiety, cortisol, ACTH, alpha activity, autonomic stability, intraoperative brain mapping, neurophysiological model
 
@@ -3898,7 +4147,8 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. Auditory modulation of consciousnes
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/systematic-review-anatomical-variations-circle-willis-implications-cerebrovascular-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8034.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8034.pdf
 - **OpenAlex:** https://openalex.org/W7213462445
 - **Keywords:** circle of Willis, anatomical variation, cerebrovascular risk, stroke topography, intracranial aneurysm, posterior communicating artery hypoplasia, collateral circulation, infarct size, neurosurgical planning
 
@@ -3977,7 +4227,8 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf
+- **PDF (publisher):** https://journalofmedical.org//storage/articles/pdf/articles_20251028_085651.pdf
 - **OpenAlex:** https://openalex.org/W4415611744
 - **Keywords:** nephron regeneration, embryonic stem cells, kidney regeneration, stem cell therapy, renal progenitor cells, podocytes, proximal tubular epithelial cells, renal endothelial cells, diabetic nephropathy, glomerulonephritis, acute kidney injury, chronic kidney disease, end-stage renal disease, immunocompatibility, pluripotency
 
@@ -4794,7 +5045,8 @@ Available at: https://journalofmedical.org/
 - **Publisher:** Universitas Pancasakti Makassar
 - **Licence:** CC BY-NC-SA http://creativecommons.org/licenses/by-nc-sa/4.0
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025.pdf
+- **PDF (publisher):** https://journal.unpacti.ac.id/index.php/pjphsr/article/download/2004/1171
 - **OpenAlex:** https://openalex.org/W4415149948
 - **Keywords:** acupuncture, resistant hypertension, electroacupuncture, adjunctive therapy, blood pressure control, quality of life, treatment safety, adverse events, complementary therapy
 
@@ -5347,8 +5599,35 @@ Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Ef
 
 ## References
 
-1. Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490 Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety Yanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401 diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10.
-2. Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251 Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety
+1. Arvanitis, L.V., Mewaldt, C., Krawisz, A., Secemsky, E.A., 2024. Approach to Resistant Hypertension: A Review of Recent Pharmacological Advances. Curr. Treat. Options Cardiovasc. Med. 27, 6. https://doi.org/10.1007/s11936-024-01062-2
+2. Biffi, A., Quarti-Trevano, F., Vanoli, J., Dell’Oro, R., Corrao, G., Mancia, G., Grassi, G., 2024. Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis. Hypertens. Res. 47, 1962–1969. https://doi.org/10.1038/s41440-024-01704-9
+3. Brant, L.C.C., Passaglia, L.G., Pinto-Filho, M.M., de Castilho, F.M., Ribeiro, A.L.P., Nascimento, B.R., 2022. The Burden of Resistant Hypertension Across the World. Curr. Hypertens. Rep. 24, 55–66. https://doi.org/10.1007/s11906-022-01173-w
+4. Carey, R.M., Calhoun, D.A., Bakris, G.L., et.al, 2018. Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement from the American Heart Association. Hypertension 72. https://doi.org/10.1161/HYP.0000000000000084
+5. Emara, T., Helmy, Z., Abdelatief, A., Essam El-Sayed Felaya, E.-S., 2025. Effect of electroacupuncture on blood pressure and quality of life in patients with primary hypertension: a randomised controlled trial. Adv. Rehabil. 39, 1–14. https://doi.org/10.5114/areh.2025.149192
+6. Fan, M., Dai, G., Li, R., Wu, X., 2023. Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses. Cardiovasc. Ther. 2023, 2722727. https://doi.org/10.1155/2023/2722727
+7. Foley, C., Litscher, G., 2022. A Biophysical Model for Cardiovascular Effects of Acupuncture— Underlying Mechanisms Based on First Principles. Med. Acupunct. 34, 353–370. https://doi.org/10.1089/acu.2022.0050
+8. Giollo-Junior, L.T., Cosenso-Martin, L.N., Da Silva Lopes, V., Paz Landim, M., Barufi Fernandes, L.A., Aparecido De Oliveira, K., Spaziani, A.O., Santos, A.P., Silva, M.A., Yugar-Toledo, J.C., Vilela-Martin, J.F., 2023. The Effect of Transcutaneous Electrical Nerve Stimulation in Peripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case Report. Vasc. Health Risk Manag. Volume 19, 317–323. https://doi.org/10.2147/VHRM.S408082
+9. Hamvas, Sz., Hegyi, P., Kiss, Sz., Lohner, Sz., McQueen, D., Havasi, M., 2023. Acupuncture increases parasympathetic tone, modulating HRV − Systematic review and meta-analysis. Complement. Ther. Med. 72, 102905. https://doi.org/10.1016/j.ctim.2022.102905
+10. Huang, C.-C., Kotha, P., Tu, C.-H., Huang, M.-C., Chen, Y.-H., Lin, J.-G., 2024. Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention. Am. J. Chin. Med. https://doi.org/10.1142/S0192415X24500617
+11. Huang, K.-Y., Chang, C.-H., Yu, K.-C., Hsu, C.-H., 2022. Assessment of quality of life and activities of daily living among elderly patients with hypertension and impaired physical mobility in home health care by antihypertensive drugs plus acupuncture: A CONSORT-compliant, randomized controlled trial. Medicine (Baltimore) 101, e29077. https://doi.org/10.1097/MD.0000000000029077
+12. Jacobsson, F., Himmelmann, A., Bergbrant, A., Svensson, A., Mannheimer, C., 2000. The effect of transcutaneous electric nerve stimulation in patients with therapy-resistant hypertension. J. Hum. Hypertens. 14, 795–798. https://doi.org/10.1038/sj.jhh.1001112
+13. Kim, T.-H., Lee, M.S., Birch, S., Alræk, T., Norheim, A.J., Kang, J.W., 2023. Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies. Heliyon 9. https://doi.org/10.1016/j.heliyon.2023.e20577
+14. Li, N., Guo, Y., Gong, Y., Zhang, Y., Fan, W., Yao, K., Chen, Zhihan, Dou, B., Lin, X., Chen, B., Chen, Zelin, Xu, Z., Lyu, Z., 2021. The Anti-Inflammatory Actions and Mechanisms of Acupuncture from Acupoint to Target Organs via Neuro-Immune Regulation. J. Inflamm. Res. https://doi.org/10.2147/jir.s341581
+15. Li, P., Tjen-A-Looi, S.C., Guo, Z.-L., Longhurst, J.C., 2010. An arcuate-ventrolateral periaqueductal gray reciprocal circuit participates in electroacupuncture cardiovascular inhibition. Auton. Neurosci. 158, 13–23. https://doi.org/10.1016/j.autneu.2010.05.006
+16. Li, Y.-W., Li, W., Wang, S.-T., Gong, Y.-N., Dou, B.-M., Lyu, Z.-X., Ulloa, L., Wang, S.-J., Xu, Z.-F., Guo, Y., 2022. The autonomic nervous system: A potential link to the efficacy of acupuncture. Front. Neurosci. 16. https://doi.org/10.3389/fnins.2022.1038945
+17. Liu, X., Wang, X., Ma, H., Zhang, W., 2022. Mechanisms underlying acupuncture therapy in chronic kidney disease: A narrative overview of preclinical studies and clinical trials. Front. Nephrol. 2. https://doi.org/10.3389/fneph.2022.1006506
+18. Shanks, J., Ramchandra, R., 2021. Angiotensin II and the Cardiac Parasympathetic Nervous System in Hypertension. Int. J. Mol. Sci. 22, 12305. https://doi.org/10.3390/ijms222212305
+19. Silverdal, J., Mourtzinis, G., Stener-Victorin, E., Mannheimer, C., Manhem, K., 2012. Antihypertensive effect of low-frequency transcutaneous electrical nerve stimulation (TENS) in comparison with drug treatment. Blood Press. 21, 306–310. https://doi.org/10.3109/08037051.2012.680737
+20. Tolu-Akinnawo, O., Ray, D.N., Awosanya, T., Nzerue, C., Okafor, H., 2024. Hypertension and Device-Based Therapies for Resistant Hypertension: An Up-to-Date Review. Cureus. https://doi.org/10.7759/cureus.66304
+21. Wang, S., Fang, R., Huang, L., Zhou, L., Liu, H., Cai, M., Sha’aban, A., Yu, C., Akkaif, M.A., 2024. Acupuncture in Traditional Chinese Medicine: A Complementary Approach for Cardiovascular Health. J. Multidiscip. Healthc. 17, 3459–3473. https://doi.org/10.2147/JMDH.S476319
+22. Wang, S.-H., Xu, J.-T., Hu, X.-J., Cui, J., 2021. Acupuncture combined with western medicine for the treatment of hypertension: A protocol for an updated systematic review and metaanalysis. Medicine (Baltimore) 100, e26412. https://doi.org/10.1097/MD.0000000000026412
+23. Xu, M., Yang, C., Nian, T., Tian, C., Zhou, L., Wu, Y., Li, Y., Deng, X., Li, X., Yang, K., 2023. Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews. Chin. Med. 18, 38. https://doi.org/10.1186/s13020-023-00743-7
+24. Yunshan, L., Chengli, X., Peiming, Z., Haocheng, Q., Xudong, L., Liming, L., 2025. Integrative research on the mechanisms of acupuncture mechanics and interdisciplinary innovation. Biomed. Eng. OnLine 24, 30. https://doi.org/10.1186/s12938-025-01357-w
+25. Zhang, H., Xia, Z., Liu, Y., Yu, S., Shi, H., Meng, Y., Wu, X., 2024. Intervention of hypertension by acupuncture-related therapies: A network meta-analysis. Int. J. Older People Nurs. 19, e12613. https://doi.org/10.1111/opn.12613
+26. Zheng, C., Zhou, T., 2022. Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function, Stiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis. J. Pain Res. https://doi.org/10.2147/jpr.s351320
+27. Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490
+28. Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10.
+29. Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251
 
 
 ---
@@ -5366,7 +5645,8 @@ Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Ef
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/
-- **PDF:** https://journalofmedical.org/index.php/ijcsmr/article/download/248/175
+- **PDF (this repository):** –
+- **PDF (publisher):** https://journalofmedical.org/index.php/ijcsmr/article/download/248/175
 - **OpenAlex:** https://openalex.org/W4410445046
 - **Keywords:** PU.1, IRF8, monocyte-to-macrophage differentiation, macrophage differentiation, chromatin regulation, chromatin remodeling, transcription factor synergy, chromatin accessibility, histone modifications, chronic inflammation, autoimmune disease, cancer
 
@@ -5423,7 +5703,8 @@ Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in C
 - **Publisher:** Politeknik Pratama Purwokerto
 - **Licence:** CC BY-SA https://creativecommons.org/licenses/by-sa/4.0
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/
-- **PDF:** https://researchhub.id/index.php/jikki/article/download/7238/3912
+- **PDF (this repository):** –
+- **PDF (publisher):** https://researchhub.id/index.php/jikki/article/download/7238/3912
 - **OpenAlex:** https://openalex.org/W4412037903
 - **Keywords:** neural stem cells, spinal cord injury, neural tissue regeneration, cell transplantation, cell differentiation, sensorimotor recovery, oligodendrocytes, astrocyte activation, cell survival, clinical translation
 
@@ -5484,7 +5765,8 @@ Vancouver: Muhammad Hamza Mubarak, Evy Sulistyoningrum. A Review of The Potentia
 - **Publisher:** Asosiasi Penelitian dan Pengajar Ilmu Hukum Indonesia
 - **Licence:** CC BY-SA https://creativecommons.org/licenses/by-sa/4.0
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/
-- **PDF:** https://international.arikesi.or.id/index.php/IJHM/article/download/97/171
+- **PDF (this repository):** –
+- **PDF (publisher):** https://international.arikesi.or.id/index.php/IJHM/article/download/97/171
 - **OpenAlex:** https://openalex.org/W4403199676
 - **Keywords:** estrogen therapy, BRCA1 mutation, breast cancer progression, transgender women, gender-affirming hormone therapy, estrogen receptor signaling, PI3K/Akt signaling, MAPK signaling, fibroadenoma, tumor microenvironment, metastasis, cancer screening, DNA repair
 

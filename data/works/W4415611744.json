@@ -1694,6 +1694,7 @@
       "text": "Pediatric Nephrology, 32(2), 195-200. Available at: https://journalofmedical.org/"
     }
   ],
+  "references_parser": 2,
   "related_works": [
     "W3048109548",
     "W7159738809",
@@ -1715,7 +1716,7 @@
     "Pluripotent Stem Cells Research"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "5",
   "year": 2025
 }

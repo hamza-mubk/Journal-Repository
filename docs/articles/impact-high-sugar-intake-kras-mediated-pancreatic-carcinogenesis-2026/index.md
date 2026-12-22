@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org/storage/articles/pdf/articles_20260611_124413.pdf
 - **OpenAlex:** https://openalex.org/W7164572275
 - **Keywords:** pancreatic ductal adenocarcinoma, KRAS mutation, KRAS G12D, KRAS G12V, diabetes mellitus, high fructose corn syrup, pancreatic carcinogenesis, O-GlcNAcylation, hexosamine biosynthetic pathway, genomic instability, metabolic reprogramming, aerobic glycolysis, pentose phosphate pathway, hyperinsulinemia, pancreatic intraepithelial neoplasia, desmoplasia, tumor microenvironment
 

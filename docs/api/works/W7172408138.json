@@ -80,8 +80,3843 @@
   "pdf_mirrored": false,
   "publication_date": "2026-01-01",
   "publisher": "Royal Publications",
-  "publisher_pdf_url": null,
+  "publisher_pdf_checked": true,
+  "publisher_pdf_url": "https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8028.pdf",
   "referenced_works": [],
+  "references": [
+    {
+      "doi": "10.1097/md.0000000000047298",
+      "metadata": {
+        "authors": [
+          "Levent Özdemir",
+          "Ahmet Cemal Pazarli",
+          "Savaş Gegin",
+          "Burcu Özdemir",
+          "Esra Arslan Aksu",
+          "Mahcube Çubukçu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Özdemir",
+            "given": "Levent"
+          },
+          {
+            "family": "Pazarli",
+            "given": "Ahmet Cemal"
+          },
+          {
+            "family": "Gegin",
+            "given": "Savaş"
+          },
+          {
+            "family": "Özdemir",
+            "given": "Burcu"
+          },
+          {
+            "family": "Aksu",
+            "given": "Esra Arslan"
+          },
+          {
+            "family": "Çubukçu",
+            "given": "Mahcube"
+          }
+        ],
+        "doi": "10.1097/md.0000000000047298",
+        "issue": "4",
+        "journal": "Medicine",
+        "pages": "e47298",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Alpha-1 antitrypsin deficiency in bronchiectasis: Evidence for an overlooked entity beyond COPD: A retrospective observational study",
+        "type": "journal-article",
+        "volume": "105",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Adam R, Bianchi L, De Vitis C. Alpha-1 antitrypsin deficiency in bronchiectasis: Evidence for an overlooked entity beyond COPD — a retrospective observational study. ERJ Open Research,2025:11(5):00512–2025."
+    },
+    {
+      "doi": "10.1016/s2213-2600(21)00511-7",
+      "metadata": {
+        "authors": [
+          "Davies Adeloye",
+          "Peige Song",
+          "Yajie Zhu",
+          "Harry Campbell",
+          "Aziz Sheikh",
+          "Igor Rudan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Adeloye",
+            "given": "Davies"
+          },
+          {
+            "family": "Song",
+            "given": "Peige"
+          },
+          {
+            "family": "Zhu",
+            "given": "Yajie"
+          },
+          {
+            "family": "Campbell",
+            "given": "Harry"
+          },
+          {
+            "family": "Sheikh",
+            "given": "Aziz"
+          },
+          {
+            "family": "Rudan",
+            "given": "Igor"
+          }
+        ],
+        "doi": "10.1016/s2213-2600(21)00511-7",
+        "issue": "5",
+        "journal": "The Lancet Respiratory Medicine",
+        "pages": "447-458",
+        "publisher": "Elsevier BV",
+        "title": "Global, regional, and national prevalence of, and risk factors for, chronic obstructive pulmonary disease (COPD) in 2019: a systematic review and modelling analysis",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Adeloye D, Song P, Zhu Y, Campbell H, Sheikh A, Rudan I, et al. Global, regional, and national prevalence of, and risk factors for, chronic obstructive pulmonary disease (COPD) in 2019: A systematic review and modelling analysis. The Lancet Respiratory Medicine,2022:10(5):447–458."
+    },
+    {
+      "doi": "10.1056/nejmra1900475",
+      "metadata": {
+        "authors": [
+          "Alvar Agustí",
+          "James C. Hogg"
+        ],
+        "authors_structured": [
+          {
+            "family": "Agustí",
+            "given": "Alvar"
+          },
+          {
+            "family": "Hogg",
+            "given": "James C."
+          }
+        ],
+        "doi": "10.1056/nejmra1900475",
+        "issue": "13",
+        "journal": "New England Journal of Medicine",
+        "pages": "1248-1256",
+        "publisher": "Massachusetts Medical Society",
+        "title": "Update on the Pathogenesis of Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "381",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Agustí A, Hogg JC. Update on the pathogenesis of chronic obstructive pulmonary disease. New England Journal of Medicine,2019:381(13):1248–1256. symptoms. American Review of Respiratory Disease,1988:138(2):327–336."
+    },
+    {
+      "doi": "10.1136/thoraxjnl-2013-204460",
+      "metadata": {
+        "authors": [
+          "Peter Burney",
+          "Anamika Jithoo",
+          "Bernet Kato",
+          "Christer Janson",
+          "David Mannino",
+          "Ewa Niżankowska-Mogilnicka",
+          "Michael Studnicka",
+          "Wan Tan",
+          "Eric Bateman",
+          "Ali Koçabas",
+          "William M Vollmer",
+          "Thorarrin Gislason",
+          "Guy Marks",
+          "Parvaiz A Koul",
+          "Imed Harrabi",
+          "Louisa Gnatiuc",
+          "Sonia Buist",
+          "for the Burden of Obstructive Lung Disease (BOLD) Study"
+        ],
+        "authors_structured": [
+          {
+            "family": "Burney",
+            "given": "Peter"
+          },
+          {
+            "family": "Jithoo",
+            "given": "Anamika"
+          },
+          {
+            "family": "Kato",
+            "given": "Bernet"
+          },
+          {
+            "family": "Janson",
+            "given": "Christer"
+          },
+          {
+            "family": "Mannino",
+            "given": "David"
+          },
+          {
+            "family": "Niżankowska-Mogilnicka",
+            "given": "Ewa"
+          },
+          {
+            "family": "Studnicka",
+            "given": "Michael"
+          },
+          {
+            "family": "Tan",
+            "given": "Wan"
+          },
+          {
+            "family": "Bateman",
+            "given": "Eric"
+          },
+          {
+            "family": "Koçabas",
+            "given": "Ali"
+          },
+          {
+            "family": "Vollmer",
+            "given": "William M"
+          },
+          {
+            "family": "Gislason",
+            "given": "Thorarrin"
+          },
+          {
+            "family": "Marks",
+            "given": "Guy"
+          },
+          {
+            "family": "Koul",
+            "given": "Parvaiz A"
+          },
+          {
+            "family": "Harrabi",
+            "given": "Imed"
+          },
+          {
+            "family": "Gnatiuc",
+            "given": "Louisa"
+          },
+          {
+            "family": "Buist",
+            "given": "Sonia"
+          },
+          {
+            "family": "for the Burden of Obstructive Lung Disease (BOLD) Study",
+            "given": null
+          }
+        ],
+        "doi": "10.1136/thoraxjnl-2013-204460",
+        "issue": "5",
+        "journal": "Thorax",
+        "pages": "465-473",
+        "publisher": "BMJ",
+        "title": "Chronic obstructive pulmonary disease mortality and prevalence: the associations with smoking and poverty—a BOLD analysis",
+        "type": "journal-article",
+        "volume": "69",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Burney P, Jithoo A, Kato B, Janson C, Mannino D, Nizankowska-Mogilnicka E, et al. Chronic obstructive pulmonary disease mortality and prevalence: The associations with smoking and poverty — a BOLD analysis. Thorax,2014:69(5):465–473."
+    },
+    {
+      "doi": "10.1056/nejmoa063070",
+      "metadata": {
+        "authors": [
+          "Peter M.A. Calverley",
+          "Julie A. Anderson",
+          "Bartolome Celli",
+          "Gary T. Ferguson",
+          "Christine Jenkins",
+          "Paul W. Jones",
+          "Julie C. Yates",
+          "Jørgen Vestbo"
+        ],
+        "authors_structured": [
+          {
+            "family": "Calverley",
+            "given": "Peter M.A."
+          },
+          {
+            "family": "Anderson",
+            "given": "Julie A."
+          },
+          {
+            "family": "Celli",
+            "given": "Bartolome"
+          },
+          {
+            "family": "Ferguson",
+            "given": "Gary T."
+          },
+          {
+            "family": "Jenkins",
+            "given": "Christine"
+          },
+          {
+            "family": "Jones",
+            "given": "Paul W."
+          },
+          {
+            "family": "Yates",
+            "given": "Julie C."
+          },
+          {
+            "family": "Vestbo",
+            "given": "Jørgen"
+          }
+        ],
+        "doi": "10.1056/nejmoa063070",
+        "issue": "8",
+        "journal": "New England Journal of Medicine",
+        "pages": "775-789",
+        "publisher": "Massachusetts Medical Society",
+        "title": "Salmeterol and Fluticasone Propionate and Survival in Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "356",
+        "year": 2007
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Calverley PMA, Anderson JA, Celli B, Ferguson GT, Jenkins C, Jones PW, et al. Salmeterol and fluticasone propionate and survival in chronic obstructive pulmonary disease. New England Journal of Medicine,2007:356(8):775–789."
+    },
+    {
+      "doi": "10.3390/antiox13121480",
+      "metadata": {
+        "authors": [
+          "Paweł Górski",
+          "Adam J. Białas",
+          "Wojciech J. Piotrowski"
+        ],
+        "authors_structured": [
+          {
+            "family": "Górski",
+            "given": "Paweł"
+          },
+          {
+            "family": "Białas",
+            "given": "Adam J."
+          },
+          {
+            "family": "Piotrowski",
+            "given": "Wojciech J."
+          }
+        ],
+        "doi": "10.3390/antiox13121480",
+        "issue": "12",
+        "journal": "Antioxidants",
+        "pages": "1480",
+        "publisher": "MDPI AG",
+        "title": "Aging Lung: Molecular Drivers and Impact on Respiratory Diseases—A Narrative Clinical Review",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Cardoso AL, Fernandes A, Aguilar-Pimentel JA, de Angelis MH, Guedes JR, Brito MA, et al. Aging lung: Molecular drivers and impact on respiratory diseases — a narrative clinical review. Antioxidants,2024:13(12):1480."
+    },
+    {
+      "doi": "10.1186/s12931-021-01777-x",
+      "metadata": {
+        "authors": [
+          "Akira Koarai",
+          "Mitsuhiro Yamada",
+          "Tomohiro Ichikawa",
+          "Naoya Fujino",
+          "Tomotaka Kawayama",
+          "Hisatoshi Sugiura"
+        ],
+        "authors_structured": [
+          {
+            "family": "Koarai",
+            "given": "Akira"
+          },
+          {
+            "family": "Yamada",
+            "given": "Mitsuhiro"
+          },
+          {
+            "family": "Ichikawa",
+            "given": "Tomohiro"
+          },
+          {
+            "family": "Fujino",
+            "given": "Naoya"
+          },
+          {
+            "family": "Kawayama",
+            "given": "Tomotaka"
+          },
+          {
+            "family": "Sugiura",
+            "given": "Hisatoshi"
+          }
+        ],
+        "doi": "10.1186/s12931-021-01777-x",
+        "issue": "1",
+        "journal": "Respiratory Research",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Triple versus LAMA/LABA combination therapy for patients with COPD: a systematic review and meta-analysis",
+        "type": "journal-article",
+        "volume": "22",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Cazzola M, Rogliani P, Matera MG. Triple versus LAMA/LABA combination therapy for patients with COPD: A systematic review and meta-analysis. Respiratory Research,2021:22:171."
+    },
+    {
+      "doi": "10.1056/nejmoa021322",
+      "metadata": {
+        "authors": [
+          "Bartolome R. Celli",
+          "Claudia G. Cote",
+          "Jose M. Marin",
+          "Ciro Casanova",
+          "Maria Montes de Oca",
+          "Reina A. Mendez",
+          "Victor Pinto Plata",
+          "Howard J. Cabral"
+        ],
+        "authors_structured": [
+          {
+            "family": "Celli",
+            "given": "Bartolome R."
+          },
+          {
+            "family": "Cote",
+            "given": "Claudia G."
+          },
+          {
+            "family": "Marin",
+            "given": "Jose M."
+          },
+          {
+            "family": "Casanova",
+            "given": "Ciro"
+          },
+          {
+            "family": "Montes de Oca",
+            "given": "Maria"
+          },
+          {
+            "family": "Mendez",
+            "given": "Reina A."
+          },
+          {
+            "family": "Pinto Plata",
+            "given": "Victor"
+          },
+          {
+            "family": "Cabral",
+            "given": "Howard J."
+          }
+        ],
+        "doi": "10.1056/nejmoa021322",
+        "issue": "10",
+        "journal": "New England Journal of Medicine",
+        "pages": "1005-1012",
+        "publisher": "Massachusetts Medical Society",
+        "title": "The Body-Mass Index, Airflow Obstruction, Dyspnea, and Exercise Capacity Index in Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "350",
+        "year": 2004
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Celli BR, Cote CG, Marin JM, Casanova C, Montes de Oca M, Mendez RA, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(10):1005–1012."
+    },
+    {
+      "doi": "10.1097/cm9.0000000000001724",
+      "metadata": {
+        "authors": [
+          "Tao Li",
+          "Hao-Peng Zhou",
+          "Zhi-Jun Zhou",
+          "Li-Quan Guo",
+          "Linfu Zhou"
+        ],
+        "authors_structured": [
+          {
+            "family": "Li",
+            "given": "Tao"
+          },
+          {
+            "family": "Zhou",
+            "given": "Hao-Peng"
+          },
+          {
+            "family": "Zhou",
+            "given": "Zhi-Jun"
+          },
+          {
+            "family": "Guo",
+            "given": "Li-Quan"
+          },
+          {
+            "family": "Zhou",
+            "given": "Linfu"
+          }
+        ],
+        "doi": "10.1097/cm9.0000000000001724",
+        "issue": "17",
+        "journal": "Chinese Medical Journal",
+        "pages": "2025-2036",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Computed tomography-identified phenotypes of small airway obstructions in chronic obstructive pulmonary disease",
+        "type": "journal-article",
+        "volume": "134",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Chen H, Li W, Zhou Q. Computed tomographyidentified phenotypes of small airway obstructions in chronic obstructive pulmonary disease. Chinese Medical Journal,2024:137(9):1027–1036."
+    },
+    {
+      "doi": "10.1136/bmjresp-2017-000252corr1",
+      "metadata": {
+        "authors": [],
+        "authors_structured": [],
+        "doi": "10.1136/bmjresp-2017-000252corr1",
+        "issue": "1",
+        "journal": "BMJ Open Respiratory Research",
+        "pages": "e000252corr1",
+        "publisher": "BMJ",
+        "title": "Correction:\n                    <i>Differentiation of quantitative CT imaging phenotypes in asthma versus COPD</i>",
+        "type": "journal-article",
+        "volume": "5",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Choi S, Hoffman EA, Wenzel SE, Castro M, Lin CL. Differentiation of quantitative CT imaging phenotypes in asthma versus COPD. BMJ Open Respiratory Research,2017:4(1): e000252."
+    },
+    {
+      "doi": "10.1016/s0140-6736(22)00470-6",
+      "metadata": {
+        "authors": [
+          "Stephanie A Christenson",
+          "Benjamin M Smith",
+          "Mona Bafadhel",
+          "Nirupama Putcha"
+        ],
+        "authors_structured": [
+          {
+            "family": "Christenson",
+            "given": "Stephanie A"
+          },
+          {
+            "family": "Smith",
+            "given": "Benjamin M"
+          },
+          {
+            "family": "Bafadhel",
+            "given": "Mona"
+          },
+          {
+            "family": "Putcha",
+            "given": "Nirupama"
+          }
+        ],
+        "doi": "10.1016/s0140-6736(22)00470-6",
+        "issue": "10342",
+        "journal": "The Lancet",
+        "pages": "2227-2242",
+        "publisher": "Elsevier BV",
+        "title": "Chronic obstructive pulmonary disease",
+        "type": "journal-article",
+        "volume": "399",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Christenson SA, Smith BM, Bafadhel M, Putcha N. Chronic obstructive pulmonary disease. The Lancet,2022:399(10342):2227–2242."
+    },
+    {
+      "doi": "10.3390/diagnostics14192154",
+      "metadata": {
+        "authors": [
+          "Joytri Dutta",
+          "Sabita Singh",
+          "Mandya V. Greeshma",
+          "Padukudru Anand Mahesh",
+          "Ulaganathan Mabalirajan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Dutta",
+            "given": "Joytri"
+          },
+          {
+            "family": "Singh",
+            "given": "Sabita"
+          },
+          {
+            "family": "Greeshma",
+            "given": "Mandya V."
+          },
+          {
+            "family": "Mahesh",
+            "given": "Padukudru Anand"
+          },
+          {
+            "family": "Mabalirajan",
+            "given": "Ulaganathan"
+          }
+        ],
+        "doi": "10.3390/diagnostics14192154",
+        "issue": "19",
+        "journal": "Diagnostics",
+        "pages": "2154",
+        "publisher": "MDPI AG",
+        "title": "Diagnostic Challenges and Pathogenetic Differences in Biomass-Smoke-Induced versus Tobacco-Smoke-Induced COPD: A Comparative Review",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Diagnostic Challenges and Pathogenetic Differences in Biomass-Smoke-Induced versus Tobacco-SmokeInduced COPD Study Group. Diagnostic challenges and pathogenetic differences in biomass-smoke-induced versus tobacco-smoke-induced COPD: A comparative review. Journal of Clinical Medicine,2024:13(19):5730."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Divo MJ, Casanova C, Marin JM, Pinto-Plata VM, deTorres JP, Zulueta JJ, et al. Comorbidities of COPD: Mechanisms and treatment. Update 2023. Medical Research Archives,2023:11(6):1–19."
+    },
+    {
+      "doi": "10.2147/copd.s130440",
+      "metadata": {
+        "authors": [
+          "Ross Edgar",
+          "Mitesh Patel",
+          "Susan Bayliss",
+          "Diana Crossley",
+          "Elizabeth Sapey",
+          "Alice Turner"
+        ],
+        "authors_structured": [
+          {
+            "family": "Edgar",
+            "given": "Ross"
+          },
+          {
+            "family": "Patel",
+            "given": "Mitesh"
+          },
+          {
+            "family": "Bayliss",
+            "given": "Susan"
+          },
+          {
+            "family": "Crossley",
+            "given": "Diana"
+          },
+          {
+            "family": "Sapey",
+            "given": "Elizabeth"
+          },
+          {
+            "family": "Turner",
+            "given": "Alice"
+          }
+        ],
+        "doi": "10.2147/copd.s130440",
+        "issue": null,
+        "journal": "International Journal of Chronic Obstructive Pulmonary Disease",
+        "pages": "1295-1308",
+        "publisher": "Informa UK Limited",
+        "title": "Treatment of lung disease in alpha-1 antitrypsin deficiency: a systematic review",
+        "type": "journal-article",
+        "volume": "Volume 12",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Edgar RG, Patel M, Bayliss S, Crossley D, Sapey E, Turner AM. Treatment of lung disease in alpha-1 antitrypsin deficiency: A systematic review. International Journal of Chronic Obstructive Pulmonary Disease,2017:12:1295–1308."
+    },
+    {
+      "doi": "10.3390/jcm13133855",
+      "metadata": {
+        "authors": [
+          "Jens Ellingsen",
+          "Christer Janson",
+          "Kristina Bröms",
+          "Maria Hårdstedt",
+          "Marieann Högman",
+          "Karin Lisspers",
+          "Andreas Palm",
+          "Björn Ställberg",
+          "Andrei Malinovschi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ellingsen",
+            "given": "Jens"
+          },
+          {
+            "family": "Janson",
+            "given": "Christer"
+          },
+          {
+            "family": "Bröms",
+            "given": "Kristina"
+          },
+          {
+            "family": "Hårdstedt",
+            "given": "Maria"
+          },
+          {
+            "family": "Högman",
+            "given": "Marieann"
+          },
+          {
+            "family": "Lisspers",
+            "given": "Karin"
+          },
+          {
+            "family": "Palm",
+            "given": "Andreas"
+          },
+          {
+            "family": "Ställberg",
+            "given": "Björn"
+          },
+          {
+            "family": "Malinovschi",
+            "given": "Andrei"
+          }
+        ],
+        "doi": "10.3390/jcm13133855",
+        "issue": "13",
+        "journal": "Journal of Clinical Medicine",
+        "pages": "3855",
+        "publisher": "MDPI AG",
+        "title": "CRP, Fibrinogen, White Blood Cells, and Blood Cell Indices as Prognostic Biomarkers of Future COPD Exacerbation Frequency: The TIE Cohort Study",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ellingsen J, Janson C, Bröms K, Hårdstedt M, Högman M, Lisspers K, et al. CRP, fibrinogen, white blood cells, and blood cell indices as prognostic biomarkers of future COPD exacerbation frequency: The TIE cohort study. Journal of Clinical Medicine,2024:13(13):3855."
+    },
+    {
+      "doi": "10.3389/fcvm.2023.1335572",
+      "metadata": {
+        "authors": [
+          "Xiao Xu",
+          "Daohong Li",
+          "Shan Zhang"
+        ],
+        "authors_structured": [
+          {
+            "family": "Xu",
+            "given": "Xiao"
+          },
+          {
+            "family": "Li",
+            "given": "Daohong"
+          },
+          {
+            "family": "Zhang",
+            "given": "Shan"
+          }
+        ],
+        "doi": "10.3389/fcvm.2023.1335572",
+        "issue": null,
+        "journal": "Frontiers in Cardiovascular Medicine",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Retrospective study for correlation analysis of nutritional status with osteoporosis, sarcopenia and cognitive impairment in elderly patients with coronary heart disease",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ferrante di Ruffano L, Alonso-Coello P, Marušić A. Retrospective study for correlation analysis of nutritional status with osteoporosis, sarcopenia and cognitive impairment in elderly patients with coronary heart disease. Frontiers in Nutrition,2024:11:1349732."
+    },
+    {
+      "doi": "10.2478/sjph-2022-0031",
+      "metadata": {
+        "authors": [
+          "Dorjana Zerbo Šporin",
+          "David Domjanič",
+          "Boštjan Žvanut"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zerbo Šporin",
+            "given": "Dorjana"
+          },
+          {
+            "family": "Domjanič",
+            "given": "David"
+          },
+          {
+            "family": "Žvanut",
+            "given": "Boštjan"
+          }
+        ],
+        "doi": "10.2478/sjph-2022-0031",
+        "issue": "4",
+        "journal": "Slovenian Journal of Public Health",
+        "pages": "231-241",
+        "publisher": "Walter de Gruyter GmbH",
+        "title": "Effectiveness of pulmonary rehabilitation performed through exercise training for patients with stable COPD: A meta-analysis of randomized controlled trials",
+        "type": "journal-article",
+        "volume": "61",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ferreira G, Feuerstein N, Pereira J. Effectiveness of pulmonary rehabilitation performed through exercise training for patients with stable COPD: A meta-analysis of randomized controlled trials. Fisioterapia em Movimento,2022:35:e35125."
+    },
+    {
+      "doi": "10.1136/bmj.1.6077.1645",
+      "metadata": {
+        "authors": [
+          "C Fletcher",
+          "R Peto"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fletcher",
+            "given": "C"
+          },
+          {
+            "family": "Peto",
+            "given": "R"
+          }
+        ],
+        "doi": "10.1136/bmj.1.6077.1645",
+        "issue": "6077",
+        "journal": "BMJ",
+        "pages": "1645-1648",
+        "publisher": "BMJ",
+        "title": "The natural history of chronic airflow obstruction.",
+        "type": "journal-article",
+        "volume": "1",
+        "year": 1977
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Fletcher C, Peto R. The natural history of chronic airflow obstruction. British Medical Journal,1977:1(6077):1645–1648."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Franciosi AN, Fraughen D, Carroll TP, McElvaney NG. Alpha-1 antitrypsin deficiency: Genetics, clinical manifestations, AI prognostics, and advanced imaging in liver disease. World Journal of Hepatology,2025:17(9):1–18."
+    },
+    {
+      "doi": "10.1042/cs20255452",
+      "metadata": {
+        "authors": [
+          "Michael Fricker",
+          "Ravi Lokwani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fricker",
+            "given": "Michael"
+          },
+          {
+            "family": "Lokwani",
+            "given": "Ravi"
+          }
+        ],
+        "doi": "10.1042/cs20255452",
+        "issue": "20",
+        "journal": "Clinical Science",
+        "pages": "1199-1214",
+        "publisher": "Portland Press Ltd.",
+        "title": "COPD: the role of neutrophils in inflammation, pathophysiology, and as drug targets",
+        "type": "journal-article",
+        "volume": "139",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Fricker M, Lokwani R. COPD: The role of neutrophils in inflammation, pathophysiology, and as drug targets. Clinical Science,2025:139(20):1199–1214."
+    },
+    {
+      "doi": "10.3390/antiox12061210",
+      "metadata": {
+        "authors": [
+          "Sang-Ryul Cha",
+          "Jimin Jang",
+          "Sung-Min Park",
+          "Se Min Ryu",
+          "Seong-Joon Cho",
+          "Se-Ran Yang"
+        ],
+        "authors_structured": [
+          {
+            "family": "Cha",
+            "given": "Sang-Ryul"
+          },
+          {
+            "family": "Jang",
+            "given": "Jimin"
+          },
+          {
+            "family": "Park",
+            "given": "Sung-Min"
+          },
+          {
+            "family": "Ryu",
+            "given": "Se Min"
+          },
+          {
+            "family": "Cho",
+            "given": "Seong-Joon"
+          },
+          {
+            "family": "Yang",
+            "given": "Se-Ran"
+          }
+        ],
+        "doi": "10.3390/antiox12061210",
+        "issue": "6",
+        "journal": "Antioxidants",
+        "pages": "1210",
+        "publisher": "MDPI AG",
+        "title": "Cigarette Smoke-Induced Respiratory Response: Insights into Cellular Processes and Biomarkers",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ganesan S, Comstock AT, Sajjan US. Cigarette smokeinduced respiratory response: Insights into cellular processes and biomarkers. Antioxidants,2023:12(6):1263."
+    },
+    {
+      "doi": "10.1186/s12889-025-21680-0",
+      "metadata": {
+        "authors": [
+          "Haoshen Feng",
+          "Zhe Li",
+          "Rui Zheng"
+        ],
+        "authors_structured": [
+          {
+            "family": "Feng",
+            "given": "Haoshen"
+          },
+          {
+            "family": "Li",
+            "given": "Zhe"
+          },
+          {
+            "family": "Zheng",
+            "given": "Rui"
+          }
+        ],
+        "doi": "10.1186/s12889-025-21680-0",
+        "issue": "1",
+        "journal": "BMC Public Health",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "The global burden of chronic respiratory diseases attributable to tobacco from 1990 to 2021: a global burden of disease study 2021",
+        "type": "journal-article",
+        "volume": "25",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "GBD Chronic Respiratory Disease Collaborators. Prevalence and attributable health burden of chronic respiratory diseases, 1990–2021: Findings from the Global Burden of Disease Study 2021. The Lancet Respiratory Medicine,2024:12(11):891–908."
+    },
+    {
+      "doi": "10.1111/j.1440-1843.2005.00692.x",
+      "metadata": {
+        "authors": [
+          "The Asia Pacific COPD Roundtable Group"
+        ],
+        "authors_structured": [
+          {
+            "family": "The Asia Pacific COPD Roundtable Group",
+            "given": null
+          }
+        ],
+        "doi": "10.1111/j.1440-1843.2005.00692.x",
+        "issue": "1",
+        "journal": "Respirology",
+        "pages": "9-17",
+        "publisher": "Wiley",
+        "title": "Global Initiative for Chronic Obstructive Lung Disease strategy for the diagnosis, management and prevention of chronic obstructive pulmonary disease: An Asia–Pacific perspective",
+        "type": "journal-article",
+        "volume": "10",
+        "year": 2005
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Global Initiative for Chronic Obstructive Lung Disease. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: 2024 report. Global Initiative for Chronic Obstructive Lung Disease,2024."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Halpin DMG. COPD drug development in 2025: Trouble ahead? Apria Clinical Education Hub,2025."
+    },
+    {
+      "doi": "10.1148/radiol.11110173",
+      "metadata": {
+        "authors": [
+          "MeiLan K. Han",
+          "Ella A. Kazerooni",
+          "David A. Lynch",
+          "Lyrica X. Liu",
+          "Susan Murray",
+          "Jeffrey L. Curtis",
+          "Gerard J. Criner",
+          "Victor Kim",
+          "Russell P. Bowler",
+          "Nicola A. Hanania",
+          "Antonio R. Anzueto",
+          "Barry J. Make",
+          "John E. Hokanson",
+          "James D. Crapo",
+          "Edwin K. Silverman",
+          "Fernando J. Martinez",
+          "George R. Washko"
+        ],
+        "authors_structured": [
+          {
+            "family": "Han",
+            "given": "MeiLan K."
+          },
+          {
+            "family": "Kazerooni",
+            "given": "Ella A."
+          },
+          {
+            "family": "Lynch",
+            "given": "David A."
+          },
+          {
+            "family": "Liu",
+            "given": "Lyrica X."
+          },
+          {
+            "family": "Murray",
+            "given": "Susan"
+          },
+          {
+            "family": "Curtis",
+            "given": "Jeffrey L."
+          },
+          {
+            "family": "Criner",
+            "given": "Gerard J."
+          },
+          {
+            "family": "Kim",
+            "given": "Victor"
+          },
+          {
+            "family": "Bowler",
+            "given": "Russell P."
+          },
+          {
+            "family": "Hanania",
+            "given": "Nicola A."
+          },
+          {
+            "family": "Anzueto",
+            "given": "Antonio R."
+          },
+          {
+            "family": "Make",
+            "given": "Barry J."
+          },
+          {
+            "family": "Hokanson",
+            "given": "John E."
+          },
+          {
+            "family": "Crapo",
+            "given": "James D."
+          },
+          {
+            "family": "Silverman",
+            "given": "Edwin K."
+          },
+          {
+            "family": "Martinez",
+            "given": "Fernando J."
+          },
+          {
+            "family": "Washko",
+            "given": "George R."
+          }
+        ],
+        "doi": "10.1148/radiol.11110173",
+        "issue": "1",
+        "journal": "Radiology",
+        "pages": "274-282",
+        "publisher": "Radiological Society of North America (RSNA)",
+        "title": "Chronic Obstructive Pulmonary Disease Exacerbations in the COPDGene Study: Associated Radiologic Phenotypes",
+        "type": "journal-article",
+        "volume": "261",
+        "year": 2011
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Han MK, Kazerooni EA, Lynch DA, Liu LX, Murray S, Curtis JL, et al. Chronic obstructive pulmonary disease exacerbations in the COPDGene study: Associated radiologic phenotypes. Radiology,2011:261(1):274–282."
+    },
+    {
+      "doi": "10.1056/nejmoa032158",
+      "metadata": {
+        "authors": [
+          "James C. Hogg",
+          "Fanny Chu",
+          "Soraya Utokaparch",
+          "Ryan Woods",
+          "W. Mark Elliott",
+          "Liliana Buzatu",
+          "Ruben M. Cherniack",
+          "Robert M. Rogers",
+          "Frank C. Sciurba",
+          "Harvey O. Coxson",
+          "Peter D. Paré"
+        ],
+        "authors_structured": [
+          {
+            "family": "Hogg",
+            "given": "James C."
+          },
+          {
+            "family": "Chu",
+            "given": "Fanny"
+          },
+          {
+            "family": "Utokaparch",
+            "given": "Soraya"
+          },
+          {
+            "family": "Woods",
+            "given": "Ryan"
+          },
+          {
+            "family": "Elliott",
+            "given": "W. Mark"
+          },
+          {
+            "family": "Buzatu",
+            "given": "Liliana"
+          },
+          {
+            "family": "Cherniack",
+            "given": "Ruben M."
+          },
+          {
+            "family": "Rogers",
+            "given": "Robert M."
+          },
+          {
+            "family": "Sciurba",
+            "given": "Frank C."
+          },
+          {
+            "family": "Coxson",
+            "given": "Harvey O."
+          },
+          {
+            "family": "Paré",
+            "given": "Peter D."
+          }
+        ],
+        "doi": "10.1056/nejmoa032158",
+        "issue": "26",
+        "journal": "New England Journal of Medicine",
+        "pages": "2645-2653",
+        "publisher": "Massachusetts Medical Society",
+        "title": "The Nature of Small-Airway Obstruction in Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "350",
+        "year": 2004
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Hogg JC, Chu F, Utokaparch S, Woods R, Elliott WM, Buzatu L, et al. The nature of small-airway obstruction in chronic obstructive pulmonary disease. New England Journal of Medicine,2004:350(26):2645–2653."
+    },
+    {
+      "doi": "10.3389/fphys.2022.1040693",
+      "metadata": {
+        "authors": [
+          "Yongchang Sun",
+          "Lijiao Zhang",
+          "Hua Cai",
+          "Yahong Chen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sun",
+            "given": "Yongchang"
+          },
+          {
+            "family": "Zhang",
+            "given": "Lijiao"
+          },
+          {
+            "family": "Cai",
+            "given": "Hua"
+          },
+          {
+            "family": "Chen",
+            "given": "Yahong"
+          }
+        ],
+        "doi": "10.3389/fphys.2022.1040693",
+        "issue": null,
+        "journal": "Frontiers in Physiology",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Editorial: Osteoporosis, sarcopenia and muscle-bone crosstalk in COPD",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kim SW, Lee JH, Oh YM. Editorial: Osteoporosis, sarcopenia and muscle-bone crosstalk in COPD. Frontiers in Physiology,2022:13:1005826."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Kim YH, Kim JH, Kim YS. Fibrinogen as a potential biomarker for clinical phenotype in patients with Thoracic Disease,2018:10(11):6317–6328."
+    },
+    {
+      "doi": "10.1093/bjr/tqaf160",
+      "metadata": {
+        "authors": [
+          "Hira A Awan",
+          "Muhammad F A Chaudhary",
+          "Joseph M Reinhardt"
+        ],
+        "authors_structured": [
+          {
+            "family": "Awan",
+            "given": "Hira A"
+          },
+          {
+            "family": "Chaudhary",
+            "given": "Muhammad F A"
+          },
+          {
+            "family": "Reinhardt",
+            "given": "Joseph M"
+          }
+        ],
+        "doi": "10.1093/bjr/tqaf160",
+        "issue": "1184",
+        "journal": "British Journal of Radiology",
+        "pages": "1438-1447",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Seeing is believing—on the utility of CT in phenotyping chronic obstructive pulmonary disease",
+        "type": "journal-article",
+        "volume": "99",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kirby M, Tanabe N, Vasilescu DM, Cooper JD, McDonough JE, Verleden SE, et al. Seeing is believing — on the utility of CT in phenotyping chronic obstructive pulmonary disease. British Journal of Radiology,2025:98(1171):812–823."
+    },
+    {
+      "doi": "10.1056/nejmoa1713901",
+      "metadata": {
+        "authors": [
+          "David A. Lipson",
+          "Frank Barnhart",
+          "Noushin Brealey",
+          "Jean Brooks",
+          "Gerard J. Criner",
+          "Nicola C. Day",
+          "Mark T. Dransfield",
+          "David M.G. Halpin",
+          "MeiLan K. Han",
+          "C. Elaine Jones",
+          "Sally Kilbride",
+          "Peter Lange",
+          "David A. Lomas",
+          "Fernando J. Martinez",
+          "Dave Singh",
+          "Maggie Tabberer",
+          "Robert A. Wise",
+          "Steven J. Pascoe"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lipson",
+            "given": "David A."
+          },
+          {
+            "family": "Barnhart",
+            "given": "Frank"
+          },
+          {
+            "family": "Brealey",
+            "given": "Noushin"
+          },
+          {
+            "family": "Brooks",
+            "given": "Jean"
+          },
+          {
+            "family": "Criner",
+            "given": "Gerard J."
+          },
+          {
+            "family": "Day",
+            "given": "Nicola C."
+          },
+          {
+            "family": "Dransfield",
+            "given": "Mark T."
+          },
+          {
+            "family": "Halpin",
+            "given": "David M.G."
+          },
+          {
+            "family": "Han",
+            "given": "MeiLan K."
+          },
+          {
+            "family": "Jones",
+            "given": "C. Elaine"
+          },
+          {
+            "family": "Kilbride",
+            "given": "Sally"
+          },
+          {
+            "family": "Lange",
+            "given": "Peter"
+          },
+          {
+            "family": "Lomas",
+            "given": "David A."
+          },
+          {
+            "family": "Martinez",
+            "given": "Fernando J."
+          },
+          {
+            "family": "Singh",
+            "given": "Dave"
+          },
+          {
+            "family": "Tabberer",
+            "given": "Maggie"
+          },
+          {
+            "family": "Wise",
+            "given": "Robert A."
+          },
+          {
+            "family": "Pascoe",
+            "given": "Steven J."
+          }
+        ],
+        "doi": "10.1056/nejmoa1713901",
+        "issue": "18",
+        "journal": "New England Journal of Medicine",
+        "pages": "1671-1680",
+        "publisher": "Massachusetts Medical Society",
+        "title": "Once-Daily Single-Inhaler Triple versus Dual Therapy in Patients with COPD",
+        "type": "journal-article",
+        "volume": "378",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Lipson DA, Barnhart F, Brealey N, Brooks J, Criner GJ, Day NC, et al. Once-daily single-inhaler triple versus dual therapy in patients with COPD. New England Journal of Medicine,2018:378(18):1671–1680."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Liu X, Zhao Y, Sun H. Quantitative CT analysis of small airway remodeling in patients with chronic Chronic Obstructive Pulmonary Disease,2021:16:3405– 3415."
+    },
+    {
+      "doi": "10.1183/09031936.02.00237402",
+      "metadata": {
+        "authors": [
+          "F. Lötters",
+          "B. van Tol",
+          "G. Kwakkel",
+          "R. Gosselink"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lötters",
+            "given": "F."
+          },
+          {
+            "family": "van Tol",
+            "given": "B."
+          },
+          {
+            "family": "Kwakkel",
+            "given": "G."
+          },
+          {
+            "family": "Gosselink",
+            "given": "R."
+          }
+        ],
+        "doi": "10.1183/09031936.02.00237402",
+        "issue": "3",
+        "journal": "European Respiratory Journal",
+        "pages": "570-577",
+        "publisher": "European Respiratory Society (ERS)",
+        "title": "Effects of controlled inspiratory muscle training in patients with COPD: a meta-analysis",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2002
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Lötters F, van Tol B, Kwakkel G, Gosselink R. Effects of controlled inspiratory muscle training in patients with COPD: A meta-analysis. European Respiratory Journal,2002:20(3):570–576."
+    },
+    {
+      "doi": "10.1007/s40572-021-00328-2",
+      "metadata": {
+        "authors": [
+          "Christina M. Eckhardt",
+          "Haotian Wu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Eckhardt",
+            "given": "Christina M."
+          },
+          {
+            "family": "Wu",
+            "given": "Haotian"
+          }
+        ],
+        "doi": "10.1007/s40572-021-00328-2",
+        "issue": "4",
+        "journal": "Current Environmental Health Reports",
+        "pages": "281-293",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Environmental Exposures and Lung Aging: Molecular Mechanisms and Implications for Improving Respiratory Health",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "MacNee W. Environmental exposures and lung aging: Molecular mechanisms and implications for improving respiratory health. Current Environmental Health Reports,2021:8(4):314–325."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Malinovschi A, Stockley RA. The next frontier for biomarkers in COPD precision medicine. Expert Review of Precision Medicine and Drug Development,2026:11(1):1–14."
+    },
+    {
+      "doi": "10.1111/resp.14644",
+      "metadata": {
+        "authors": [
+          "Vanessa M. McDonald",
+          "Anne E. Holland"
+        ],
+        "authors_structured": [
+          {
+            "family": "McDonald",
+            "given": "Vanessa M."
+          },
+          {
+            "family": "Holland",
+            "given": "Anne E."
+          }
+        ],
+        "doi": "10.1111/resp.14644",
+        "issue": "1",
+        "journal": "Respirology",
+        "pages": "24-35",
+        "publisher": "Wiley",
+        "title": "Treatable traits models of care",
+        "type": "journal-article",
+        "volume": "29",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "McDonald VM, Holland AE. Treatable traits models of care. Respirology,2024:29(1):24–35."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Micheletto C, Bagnasco D, Milanese M. Short-term effects of dupilumab in eosinophilic COPD. Journal of Clinical Medicine,2025:14(24):8677."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Moher D, Liberati A, Tetzlaff J, Altman DG. The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ,2021:372: n71."
+    },
+    {
+      "doi": "10.1016/s2213-2600(24)00339-4",
+      "metadata": {
+        "authors": [
+          "Maria Montes de Oca",
+          "Rogelio Perez-Padilla",
+          "Bartolome Celli",
+          "Shawn D Aaron",
+          "Fernando C Wehrmeister",
+          "André F S Amaral",
+          "David Mannino",
+          "Jinping Zheng",
+          "Sundeep Salvi",
+          "Daniel Obaseki",
+          "A Sonia Buist",
+          "Ana Menezes"
+        ],
+        "authors_structured": [
+          {
+            "family": "de Oca",
+            "given": "Maria Montes"
+          },
+          {
+            "family": "Perez-Padilla",
+            "given": "Rogelio"
+          },
+          {
+            "family": "Celli",
+            "given": "Bartolome"
+          },
+          {
+            "family": "Aaron",
+            "given": "Shawn D"
+          },
+          {
+            "family": "Wehrmeister",
+            "given": "Fernando C"
+          },
+          {
+            "family": "Amaral",
+            "given": "André F S"
+          },
+          {
+            "family": "Mannino",
+            "given": "David"
+          },
+          {
+            "family": "Zheng",
+            "given": "Jinping"
+          },
+          {
+            "family": "Salvi",
+            "given": "Sundeep"
+          },
+          {
+            "family": "Obaseki",
+            "given": "Daniel"
+          },
+          {
+            "family": "Buist",
+            "given": "A Sonia"
+          },
+          {
+            "family": "Menezes",
+            "given": "Ana"
+          }
+        ],
+        "doi": "10.1016/s2213-2600(24)00339-4",
+        "issue": "8",
+        "journal": "The Lancet Respiratory Medicine",
+        "pages": "709-724",
+        "publisher": "Elsevier BV",
+        "title": "The global burden of COPD: epidemiology and effect of prevention strategies",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Montes de Oca M, Perez-Padilla R, Celli B, Aaron SD, Wehrmeister FC, Amaral AFS, et al. The global burden of COPD: Epidemiology and effect of prevention strategies. The Lancet Respiratory Medicine,2025:13(8):709–724."
+    },
+    {
+      "doi": "10.1016/j.eclinm.2025.103433",
+      "metadata": {
+        "authors": [
+          "Thomas J.C. Ward",
+          "Lorna Latimer",
+          "Enya Daynes",
+          "Suzanne C. Freeman",
+          "Sarah Ward",
+          "Jiaqing Xu",
+          "Muhammed Haris",
+          "Majda Bakali",
+          "Sophie Reap",
+          "Mamoon Iqbal",
+          "Lin Wang",
+          "Akash Mavilakandy",
+          "Aarinola Olaiya",
+          "Hnin Aung",
+          "Theresa C. Harvey-Dunstan",
+          "Sally J. Singh",
+          "Neil J. Greening",
+          "Rachael A. Evans",
+          "Michael C. Steiner",
+          "Alex J. Sutton"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ward",
+            "given": "Thomas J.C."
+          },
+          {
+            "family": "Latimer",
+            "given": "Lorna"
+          },
+          {
+            "family": "Daynes",
+            "given": "Enya"
+          },
+          {
+            "family": "Freeman",
+            "given": "Suzanne C."
+          },
+          {
+            "family": "Ward",
+            "given": "Sarah"
+          },
+          {
+            "family": "Xu",
+            "given": "Jiaqing"
+          },
+          {
+            "family": "Haris",
+            "given": "Muhammed"
+          },
+          {
+            "family": "Bakali",
+            "given": "Majda"
+          },
+          {
+            "family": "Reap",
+            "given": "Sophie"
+          },
+          {
+            "family": "Iqbal",
+            "given": "Mamoon"
+          },
+          {
+            "family": "Wang",
+            "given": "Lin"
+          },
+          {
+            "family": "Mavilakandy",
+            "given": "Akash"
+          },
+          {
+            "family": "Olaiya",
+            "given": "Aarinola"
+          },
+          {
+            "family": "Aung",
+            "given": "Hnin"
+          },
+          {
+            "family": "Harvey-Dunstan",
+            "given": "Theresa C."
+          },
+          {
+            "family": "Singh",
+            "given": "Sally J."
+          },
+          {
+            "family": "Greening",
+            "given": "Neil J."
+          },
+          {
+            "family": "Evans",
+            "given": "Rachael A."
+          },
+          {
+            "family": "Steiner",
+            "given": "Michael C."
+          },
+          {
+            "family": "Sutton",
+            "given": "Alex J."
+          }
+        ],
+        "doi": "10.1016/j.eclinm.2025.103433",
+        "issue": null,
+        "journal": "eClinicalMedicine",
+        "pages": "103433",
+        "publisher": "Elsevier BV",
+        "title": "Impact of pulmonary rehabilitation programme design on effectiveness in COPD: a systematic review and component network meta-analysis",
+        "type": "journal-article",
+        "volume": "87",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Nolan CM, Kon SSC, Man WD-C. Impact of pulmonary rehabilitation programme design on effectiveness in COPD: A systematic review and component network meta-analysis. eClinicalMedicine,2025:87:103433."
+    },
+    {
+      "doi": "10.1097/01.hcr.0000314208.40170.00",
+      "metadata": {
+        "authors": [
+          "Kelly O'Brien",
+          "E. Lynne Geddes",
+          "W. Darlene Reid",
+          "Dina Brooks",
+          "Jean Crowe"
+        ],
+        "authors_structured": [
+          {
+            "family": "O'Brien",
+            "given": "Kelly"
+          },
+          {
+            "family": "Geddes",
+            "given": "E. Lynne"
+          },
+          {
+            "family": "Reid",
+            "given": "W. Darlene"
+          },
+          {
+            "family": "Brooks",
+            "given": "Dina"
+          },
+          {
+            "family": "Crowe",
+            "given": "Jean"
+          }
+        ],
+        "doi": "10.1097/01.hcr.0000314208.40170.00",
+        "issue": "2",
+        "journal": "Journal of Cardiopulmonary Rehabilitation and Prevention",
+        "pages": "128-141",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Inspiratory Muscle Training Compared With Other Rehabilitation Interventions in Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "28",
+        "year": 2008
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "O'Brien K, Geddes EL, Reid WD, Brooks D, Crowe J. Inspiratory muscle training compared with other rehabilitation interventions in chronic obstructive pulmonary disease: A systematic review update. Journal of Cardiopulmonary Rehabilitation and Prevention,2008:28(2):128–141."
+    },
+    {
+      "doi": "10.3390/cells12010067",
+      "metadata": {
+        "authors": [
+          "Blanca Ortiz-Quintero",
+          "Israel Martínez-Espinosa",
+          "Rogelio Pérez-Padilla"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ortiz-Quintero",
+            "given": "Blanca"
+          },
+          {
+            "family": "Martínez-Espinosa",
+            "given": "Israel"
+          },
+          {
+            "family": "Pérez-Padilla",
+            "given": "Rogelio"
+          }
+        ],
+        "doi": "10.3390/cells12010067",
+        "issue": "1",
+        "journal": "Cells",
+        "pages": "67",
+        "publisher": "MDPI AG",
+        "title": "Mechanisms of Lung Damage and Development of COPD Due to Household Biomass-Smoke Exposure: Inflammation, Oxidative Stress, MicroRNAs, and Gene Polymorphisms",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ortiz-Quintero B, Martínez-Espinosa I, Pérez-Padilla R. Mechanisms of lung damage and development of COPD due to household biomass-smoke exposure: Inflammation, oxidative stress, microRNAs, and gene polymorphisms. Cells,2023:12(1):67."
+    },
+    {
+      "doi": "10.3390/medicina62040639",
+      "metadata": {
+        "authors": [
+          "Evangelia Fouka",
+          "Argyro Vrouvaki",
+          "Marina Moustaka Christodoulou",
+          "Stelios Loukides",
+          "Georgios Hillas"
+        ],
+        "authors_structured": [
+          {
+            "family": "Fouka",
+            "given": "Evangelia"
+          },
+          {
+            "family": "Vrouvaki",
+            "given": "Argyro"
+          },
+          {
+            "family": "Moustaka Christodoulou",
+            "given": "Marina"
+          },
+          {
+            "family": "Loukides",
+            "given": "Stelios"
+          },
+          {
+            "family": "Hillas",
+            "given": "Georgios"
+          }
+        ],
+        "doi": "10.3390/medicina62040639",
+        "issue": "4",
+        "journal": "Medicina",
+        "pages": "639",
+        "publisher": "MDPI AG",
+        "title": "Alpha-1 Antitrypsin Deficiency-Associated Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "62",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Palummo F, Pisano G, Terrenato I. Alpha-1 antitrypsin deficiency-associated chronic obstructive pulmonary disease. Medicina,2026:62(4):639."
+    },
+    {
+      "doi": "10.3390/nu18030543",
+      "metadata": {
+        "authors": [
+          "Saoussen Naas",
+          "Monika Fekete",
+          "Gabriella Szendro",
+          "Tamas Komaromi",
+          "Zsolt Rozgonyi",
+          "Erik Palmer",
+          "Lorinc Polivka",
+          "Regina Bakos",
+          "Borbala Szalai",
+          "Veronika Muller",
+          "Janos Tamas Varga"
+        ],
+        "authors_structured": [
+          {
+            "family": "Naas",
+            "given": "Saoussen"
+          },
+          {
+            "family": "Fekete",
+            "given": "Monika"
+          },
+          {
+            "family": "Szendro",
+            "given": "Gabriella"
+          },
+          {
+            "family": "Komaromi",
+            "given": "Tamas"
+          },
+          {
+            "family": "Rozgonyi",
+            "given": "Zsolt"
+          },
+          {
+            "family": "Palmer",
+            "given": "Erik"
+          },
+          {
+            "family": "Polivka",
+            "given": "Lorinc"
+          },
+          {
+            "family": "Bakos",
+            "given": "Regina"
+          },
+          {
+            "family": "Szalai",
+            "given": "Borbala"
+          },
+          {
+            "family": "Muller",
+            "given": "Veronika"
+          },
+          {
+            "family": "Varga",
+            "given": "Janos Tamas"
+          }
+        ],
+        "doi": "10.3390/nu18030543",
+        "issue": "3",
+        "journal": "Nutrients",
+        "pages": "543",
+        "publisher": "MDPI AG",
+        "title": "Multimodal Therapeutic Strategies for the Management of Sarcopenia and Frailty in Chronic Obstructive Pulmonary Disease: A Narrative Review",
+        "type": "journal-article",
+        "volume": "18",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Papadopoulos A, Kontogianni K, Anagnostopoulos N. Multimodal therapeutic strategies for the management of sarcopenia and frailty in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2024:14(20):7215."
+    },
+    {
+      "doi": "10.3390/medicina61101768",
+      "metadata": {
+        "authors": [
+          "Manuel Casal-Guisande",
+          "Laura Villar-Aguilar",
+          "Alberto Fernández-Villar",
+          "Esmeralda García-Rodríguez",
+          "Ana Casal",
+          "María Torres-Durán"
+        ],
+        "authors_structured": [
+          {
+            "family": "Casal-Guisande",
+            "given": "Manuel"
+          },
+          {
+            "family": "Villar-Aguilar",
+            "given": "Laura"
+          },
+          {
+            "family": "Fernández-Villar",
+            "given": "Alberto"
+          },
+          {
+            "family": "García-Rodríguez",
+            "given": "Esmeralda"
+          },
+          {
+            "family": "Casal",
+            "given": "Ana"
+          },
+          {
+            "family": "Torres-Durán",
+            "given": "María"
+          }
+        ],
+        "doi": "10.3390/medicina61101768",
+        "issue": "10",
+        "journal": "Medicina",
+        "pages": "1768",
+        "publisher": "MDPI AG",
+        "title": "Applications of Artificial Intelligence in Alpha-1 Antitrypsin Deficiency: A Systematic Review from a Respiratory Medicine Perspective",
+        "type": "journal-article",
+        "volume": "61",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Papi A, Faner R, Torres A. Applications of artificial intelligence in alpha-1 antitrypsin deficiency: A systematic review from a respiratory medicine perspective. Diagnostics,2025:15(20):2612."
+    },
+    {
+      "doi": "10.1378/chest.128.4.2025",
+      "metadata": {
+        "authors": [
+          "Janos Porszasz",
+          "Margareta Emtner",
+          "Shinichi Goto",
+          "Attila Somfay",
+          "Brian J. Whipp",
+          "Richard Casaburi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Porszasz",
+            "given": "Janos"
+          },
+          {
+            "family": "Emtner",
+            "given": "Margareta"
+          },
+          {
+            "family": "Goto",
+            "given": "Shinichi"
+          },
+          {
+            "family": "Somfay",
+            "given": "Attila"
+          },
+          {
+            "family": "Whipp",
+            "given": "Brian J."
+          },
+          {
+            "family": "Casaburi",
+            "given": "Richard"
+          }
+        ],
+        "doi": "10.1378/chest.128.4.2025",
+        "issue": "4",
+        "journal": "Chest",
+        "pages": "2025-2034",
+        "publisher": "Elsevier BV",
+        "title": "Exercise Training Decreases Ventilatory Requirements and Exercise-Induced Hyperinflation at Submaximal Intensities in Patients With COPD",
+        "type": "journal-article",
+        "volume": "128",
+        "year": 2005
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Porszasz J, Emtner M, Goto S, Somfay A, Whipp BJ, Casaburi R. Exercise training decreases ventilatory requirements and exercise-induced hyperinflation at submaximal intensities in patients with COPD. Chest,2005:128(4):2025–2034."
+    },
+    {
+      "doi": "10.2147/jir.s478568",
+      "metadata": {
+        "authors": [
+          "Yanan Qi",
+          "Yuanyuan Yan",
+          "Dawei Tang",
+          "Jingjing Han",
+          "Xinyi Zhu",
+          "Mengting Cui",
+          "Hongyan Wu",
+          "Yu Tao",
+          "Fangtian Fan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Qi",
+            "given": "Yanan"
+          },
+          {
+            "family": "Yan",
+            "given": "Yuanyuan"
+          },
+          {
+            "family": "Tang",
+            "given": "Dawei"
+          },
+          {
+            "family": "Han",
+            "given": "Jingjing"
+          },
+          {
+            "family": "Zhu",
+            "given": "Xinyi"
+          },
+          {
+            "family": "Cui",
+            "given": "Mengting"
+          },
+          {
+            "family": "Wu",
+            "given": "Hongyan"
+          },
+          {
+            "family": "Tao",
+            "given": "Yu"
+          },
+          {
+            "family": "Fan",
+            "given": "Fangtian"
+          }
+        ],
+        "doi": "10.2147/jir.s478568",
+        "issue": null,
+        "journal": "Journal of Inflammation Research",
+        "pages": "6603-6618",
+        "publisher": "Informa UK Limited",
+        "title": "Inflammatory and Immune Mechanisms in COPD: Current Status and Therapeutic Prospects",
+        "type": "journal-article",
+        "volume": "Volume 17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Qi Y, Zhang X, Wang L. Inflammatory and immune mechanisms in COPD: Current status and therapeutic prospects. Journal of Inflammation Research,2024:17:6603–6618."
+    },
+    {
+      "doi": "10.1056/nejmoa1916046",
+      "metadata": {
+        "authors": [
+          "Klaus F. Rabe",
+          "Fernando J. Martinez",
+          "Gary T. Ferguson",
+          "Chen Wang",
+          "Dave Singh",
+          "Jadwiga A. Wedzicha",
+          "Roopa Trivedi",
+          "Earl St. Rose",
+          "Shaila Ballal",
+          "Julie McLaren",
+          "Patrick Darken",
+          "Magnus Aurivillius",
+          "Colin Reisner",
+          "Paul Dorinsky"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rabe",
+            "given": "Klaus F."
+          },
+          {
+            "family": "Martinez",
+            "given": "Fernando J."
+          },
+          {
+            "family": "Ferguson",
+            "given": "Gary T."
+          },
+          {
+            "family": "Wang",
+            "given": "Chen"
+          },
+          {
+            "family": "Singh",
+            "given": "Dave"
+          },
+          {
+            "family": "Wedzicha",
+            "given": "Jadwiga A."
+          },
+          {
+            "family": "Trivedi",
+            "given": "Roopa"
+          },
+          {
+            "family": "St. Rose",
+            "given": "Earl"
+          },
+          {
+            "family": "Ballal",
+            "given": "Shaila"
+          },
+          {
+            "family": "McLaren",
+            "given": "Julie"
+          },
+          {
+            "family": "Darken",
+            "given": "Patrick"
+          },
+          {
+            "family": "Aurivillius",
+            "given": "Magnus"
+          },
+          {
+            "family": "Reisner",
+            "given": "Colin"
+          },
+          {
+            "family": "Dorinsky",
+            "given": "Paul"
+          }
+        ],
+        "doi": "10.1056/nejmoa1916046",
+        "issue": "1",
+        "journal": "New England Journal of Medicine",
+        "pages": "35-48",
+        "publisher": "Massachusetts Medical Society",
+        "title": "Triple Inhaled Therapy at Two Glucocorticoid Doses in Moderate-to-Very-Severe COPD",
+        "type": "journal-article",
+        "volume": "383",
+        "year": 2020
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rabe KF, Martinez FJ, Ferguson GT, Wang C, Singh D, Wedzicha JA, et al. Triple inhaled therapy at two glucocorticoid doses in moderate-to-very-severe COPD. New England Journal of Medicine,2020:383(1):35–48."
+    },
+    {
+      "doi": "10.1016/s0140-6736(15)60647-x",
+      "metadata": {
+        "authors": [
+          "Stephen I Rennard",
+          "M Bradley Drummond"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rennard",
+            "given": "Stephen I"
+          },
+          {
+            "family": "Drummond",
+            "given": "M Bradley"
+          }
+        ],
+        "doi": "10.1016/s0140-6736(15)60647-x",
+        "issue": "9979",
+        "journal": "The Lancet",
+        "pages": "1778-1788",
+        "publisher": "Elsevier BV",
+        "title": "Early chronic obstructive pulmonary disease: definition, assessment, and prevention",
+        "type": "journal-article",
+        "volume": "385",
+        "year": 2015
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rennard SI, Drummond MB. Early chronic obstructive pulmonary disease: Definition, assessment, and prevention. The Lancet,2015:385(9979):1778–1788."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Riha C, Papadopoulos NG, Brightling CE. Multicriteria decision analysis of biologics in chronic obstructive pulmonary disease. Therapeutic Advances in Respiratory Disease,2025:19:1–15."
+    },
+    {
+      "doi": "10.1007/s11882-026-01271-8",
+      "metadata": {
+        "authors": [
+          "Pier-Valerio Mari",
+          "Lorenzo Carriera",
+          "Simone Ielo",
+          "Loreta Di Michele",
+          "Davide Onofrio Fontana",
+          "Alberto Ricci",
+          "Angelo Coppola",
+          "David Selvaggio",
+          "Cristiano Caruso",
+          "Valeria Gambacorta",
+          "Davide Stivalini",
+          "Roberto Lipsi",
+          "Stefano Baglioni",
+          "Raffaele Scala",
+          "Eugenio De Corso",
+          "Veronica Ojetti"
+        ],
+        "authors_structured": [
+          {
+            "family": "Mari",
+            "given": "Pier-Valerio"
+          },
+          {
+            "family": "Carriera",
+            "given": "Lorenzo"
+          },
+          {
+            "family": "Ielo",
+            "given": "Simone"
+          },
+          {
+            "family": "Di Michele",
+            "given": "Loreta"
+          },
+          {
+            "family": "Fontana",
+            "given": "Davide Onofrio"
+          },
+          {
+            "family": "Ricci",
+            "given": "Alberto"
+          },
+          {
+            "family": "Coppola",
+            "given": "Angelo"
+          },
+          {
+            "family": "Selvaggio",
+            "given": "David"
+          },
+          {
+            "family": "Caruso",
+            "given": "Cristiano"
+          },
+          {
+            "family": "Gambacorta",
+            "given": "Valeria"
+          },
+          {
+            "family": "Stivalini",
+            "given": "Davide"
+          },
+          {
+            "family": "Lipsi",
+            "given": "Roberto"
+          },
+          {
+            "family": "Baglioni",
+            "given": "Stefano"
+          },
+          {
+            "family": "Scala",
+            "given": "Raffaele"
+          },
+          {
+            "family": "De Corso",
+            "given": "Eugenio"
+          },
+          {
+            "family": "Ojetti",
+            "given": "Veronica"
+          }
+        ],
+        "doi": "10.1007/s11882-026-01271-8",
+        "issue": "1",
+        "journal": "Current Allergy and Asthma Reports",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Beyond Triple Therapy: Anti-Type 2 Biologic Therapies for Eosinophilic COPD and Respiratory Comorbidities - a Review of Clinical Evidence",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rossi A, Vitacca M, Blasi F. Beyond triple therapy: Anti-type 2 biologic therapies for eosinophilic COPD and respiratory comorbidities — a review of clinical evidence. Current Allergy and Asthma Reports,2026:26:12."
+    },
+    {
+      "doi": "10.3390/jcm8010069",
+      "metadata": {
+        "authors": [
+          "Frederik Trinkmann",
+          "Joachim Saur",
+          "Martin Borggrefe",
+          "Ibrahim Akin"
+        ],
+        "authors_structured": [
+          {
+            "family": "Trinkmann",
+            "given": "Frederik"
+          },
+          {
+            "family": "Saur",
+            "given": "Joachim"
+          },
+          {
+            "family": "Borggrefe",
+            "given": "Martin"
+          },
+          {
+            "family": "Akin",
+            "given": "Ibrahim"
+          }
+        ],
+        "doi": "10.3390/jcm8010069",
+        "issue": "1",
+        "journal": "Journal of Clinical Medicine",
+        "pages": "69",
+        "publisher": "MDPI AG",
+        "title": "Cardiovascular Comorbidities in Chronic Obstructive Pulmonary Disease (COPD)—Current Considerations for Clinical Practice",
+        "type": "journal-article",
+        "volume": "8",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Roversi S, Fabbri LM, Sin DD, Hawkins NM, Agustí A. Cardiovascular comorbidities in chronic obstructive pulmonary disease (COPD) — current considerations for clinical practice. Journal of Clinical Medicine,2019:8(1):69."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Sandhaus RA, Turner AM, Stocks J. Pulmonary function decline in alpha-1 antitrypsin deficiency: A systematic review. International Journal of Chronic Obstructive Pulmonary Disease,2021:21:15–32."
+    },
+    {
+      "doi": "10.4046/trd.2021.0179",
+      "metadata": {
+        "authors": [
+          "Natasha Cordeiro dos Santos",
+          "Marc Miravitlles",
+          "Aquiles Assunção Camelier",
+          "Victor Durier Cavalcanti de Almeida",
+          "Roberto Rodrigues Bandeira Tosta Maciel",
+          "Fernanda Warken Rosa Camelier"
+        ],
+        "authors_structured": [
+          {
+            "family": "Santos",
+            "given": "Natasha Cordeiro dos"
+          },
+          {
+            "family": "Miravitlles",
+            "given": "Marc"
+          },
+          {
+            "family": "Camelier",
+            "given": "Aquiles Assunção"
+          },
+          {
+            "family": "Almeida",
+            "given": "Victor Durier Cavalcanti de"
+          },
+          {
+            "family": "Maciel",
+            "given": "Roberto Rodrigues Bandeira Tosta"
+          },
+          {
+            "family": "Camelier",
+            "given": "Fernanda Warken Rosa"
+          }
+        ],
+        "doi": "10.4046/trd.2021.0179",
+        "issue": "3",
+        "journal": "Tuberculosis and Respiratory Diseases",
+        "pages": "205-220",
+        "publisher": "The Korean Academy of Tuberculosis and Respiratory Diseases",
+        "title": "Prevalence and Impact of Comorbidities in Individuals with Chronic Obstructive Pulmonary Disease: A Systematic Review",
+        "type": "journal-article",
+        "volume": "85",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Santos NCD, Miravitlles M, Camelier AA, Almeida Vde C, Maciel RRBT, Camelier FWR. Prevalence and impact of comorbidities in individuals with chronic obstructive pulmonary disease: A systematic review. Tuberculosis and Respiratory Diseases,2022:85(3):205– 220."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Sciurba FC, Bhatt SP, Criner GJ, Christenson SA, Boen K, Bhattacharya I, et al. Mepolizumab for exacerbationprone COPD with an eosinophilic phenotype. New England Journal of Medicine,2025:392(11):1059–1071."
+    },
+    {
+      "doi": "10.21037/jtd-2025-705",
+      "metadata": {
+        "authors": [
+          "Fumihiro Kashizaki",
+          "Hao Chen"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kashizaki",
+            "given": "Fumihiro"
+          },
+          {
+            "family": "Chen",
+            "given": "Hao"
+          }
+        ],
+        "doi": "10.21037/jtd-2025-705",
+        "issue": "8",
+        "journal": "Journal of Thoracic Disease",
+        "pages": "6356-6363",
+        "publisher": "AME Publishing Company",
+        "title": "The COURSE trial and beyond: rethinking chronic obstructive pulmonary disease exacerbation management with biologics",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sethi S, Suki B. The COURSE trial and beyond: Rethinking chronic obstructive pulmonary disease exacerbation management with biologics. Journal of Thoracic Disease,2025:17(9):6120–6131."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Silverman EK. Genetics of COPD. Annual Review of Physiology,2020:82:413–431."
+    },
+    {
+      "doi": "10.1161/01.cir.0000056767.69054.b3",
+      "metadata": {
+        "authors": [
+          "Don D. Sin",
+          "S.F. Paul Man"
+        ],
+        "authors_structured": [
+          {
+            "family": "Sin",
+            "given": "Don D."
+          },
+          {
+            "family": "Man",
+            "given": "S.F. Paul"
+          }
+        ],
+        "doi": "10.1161/01.cir.0000056767.69054.b3",
+        "issue": "11",
+        "journal": "Circulation",
+        "pages": "1514-1519",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Why Are Patients With Chronic Obstructive Pulmonary Disease at Increased Risk of Cardiovascular Diseases?",
+        "type": "journal-article",
+        "volume": "107",
+        "year": 2003
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Sin DD, Man SFP. Why are patients with chronic obstructive pulmonary disease at increased risk of cardiovascular diseases? The potential role of systemic inflammation in chronic obstructive pulmonary disease. Circulation,2003:107(11):1514–1519."
+    },
+    {
+      "doi": "10.1136/thorax-2023-220522",
+      "metadata": {
+        "authors": [
+          "Sara Souto-Miranda",
+          "Isabel Saraiva",
+          "Martijn A Spruit",
+          "Alda Marques"
+        ],
+        "authors_structured": [
+          {
+            "family": "Souto-Miranda",
+            "given": "Sara"
+          },
+          {
+            "family": "Saraiva",
+            "given": "Isabel"
+          },
+          {
+            "family": "Spruit",
+            "given": "Martijn A"
+          },
+          {
+            "family": "Marques",
+            "given": "Alda"
+          }
+        ],
+        "doi": "10.1136/thorax-2023-220522",
+        "issue": "12",
+        "journal": "Thorax",
+        "pages": "1240-1247",
+        "publisher": "BMJ",
+        "title": "Core outcome set for pulmonary rehabilitation of patients with COPD: results of a modified Delphi survey",
+        "type": "journal-article",
+        "volume": "78",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Souto-Miranda S, Saraiva I, Spruit MA, Marques A. Core outcome set for pulmonary rehabilitation of patients with COPD: Results of a modified Delphi survey. Thorax,2023:78(12):1240–1247."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Spruit MA, Singh SJ, Garvey C, ZuWallack R, Nici L, Rochester C, et al. An official American Thoracic Society/European Respiratory Society statement: Key concepts and advances in pulmonary rehabilitation. Medicine,2013:188(8):e13–e64."
+    },
+    {
+      "doi": "10.1164/rccm.201810-1860so",
+      "metadata": {
+        "authors": [
+          "Robert A. Stockley",
+          "David M. G. Halpin",
+          "Bartolome R. Celli",
+          "Dave Singh"
+        ],
+        "authors_structured": [
+          {
+            "family": "Stockley",
+            "given": "Robert A."
+          },
+          {
+            "family": "Halpin",
+            "given": "David M. G."
+          },
+          {
+            "family": "Celli",
+            "given": "Bartolome R."
+          },
+          {
+            "family": "Singh",
+            "given": "Dave"
+          }
+        ],
+        "doi": "10.1164/rccm.201810-1860so",
+        "issue": "10",
+        "journal": "American Journal of Respiratory and Critical Care Medicine",
+        "pages": "1195-1204",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Chronic Obstructive Pulmonary Disease Biomarkers and Their Interpretation",
+        "type": "journal-article",
+        "volume": "199",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Stockley RA, Halpin DMG, Celli BR, Singh D. Chronic obstructive pulmonary disease biomarkers and their interpretation. American Journal of Respiratory and Critical Care Medicine,2019:199(10):1195–1204."
+    },
+    {
+      "doi": "10.1164/rccm.201108-1428ci",
+      "metadata": {
+        "authors": [
+          "James K. Stoller",
+          "Loutfi S. Aboussouan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Stoller",
+            "given": "James K."
+          },
+          {
+            "family": "Aboussouan",
+            "given": "Loutfi S."
+          }
+        ],
+        "doi": "10.1164/rccm.201108-1428ci",
+        "issue": "3",
+        "journal": "American Journal of Respiratory and Critical Care Medicine",
+        "pages": "246-259",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "A Review of α1-Antitrypsin Deficiency",
+        "type": "journal-article",
+        "volume": "185",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Stoller JK, Aboussouan LS. A review of alpha-1 antitrypsin deficiency. American Journal of Respiratory and Critical Care Medicine,2012:185(3):246–259."
+    },
+    {
+      "doi": "10.1016/s0140-6736(22)01273-9",
+      "metadata": {
+        "authors": [
+          "Daiana Stolz",
+          "Takudzwa Mkorombindo",
+          "Desiree M Schumann",
+          "Alvar Agusti",
+          "Samuel Y Ash",
+          "Mona Bafadhel",
+          "Chunxue Bai",
+          "James D Chalmers",
+          "Gerard J Criner",
+          "Shyamali C Dharmage",
+          "Frits M E Franssen",
+          "Urs Frey",
+          "MeiLan Han",
+          "Nadia N Hansel",
+          "Nathaniel M Hawkins",
+          "Ravi Kalhan",
+          "Melanie Konigshoff",
+          "Fanny W Ko",
+          "Trisha M Parekh",
+          "Pippa Powell",
+          "Maureen Rutten-van Mölken",
+          "Jodie Simpson",
+          "Don D Sin",
+          "Yuanlin Song",
+          "Bela Suki",
+          "Thierry Troosters",
+          "George R Washko",
+          "Tobias Welte",
+          "Mark T Dransfield"
+        ],
+        "authors_structured": [
+          {
+            "family": "Stolz",
+            "given": "Daiana"
+          },
+          {
+            "family": "Mkorombindo",
+            "given": "Takudzwa"
+          },
+          {
+            "family": "Schumann",
+            "given": "Desiree M"
+          },
+          {
+            "family": "Agusti",
+            "given": "Alvar"
+          },
+          {
+            "family": "Ash",
+            "given": "Samuel Y"
+          },
+          {
+            "family": "Bafadhel",
+            "given": "Mona"
+          },
+          {
+            "family": "Bai",
+            "given": "Chunxue"
+          },
+          {
+            "family": "Chalmers",
+            "given": "James D"
+          },
+          {
+            "family": "Criner",
+            "given": "Gerard J"
+          },
+          {
+            "family": "Dharmage",
+            "given": "Shyamali C"
+          },
+          {
+            "family": "Franssen",
+            "given": "Frits M E"
+          },
+          {
+            "family": "Frey",
+            "given": "Urs"
+          },
+          {
+            "family": "Han",
+            "given": "MeiLan"
+          },
+          {
+            "family": "Hansel",
+            "given": "Nadia N"
+          },
+          {
+            "family": "Hawkins",
+            "given": "Nathaniel M"
+          },
+          {
+            "family": "Kalhan",
+            "given": "Ravi"
+          },
+          {
+            "family": "Konigshoff",
+            "given": "Melanie"
+          },
+          {
+            "family": "Ko",
+            "given": "Fanny W"
+          },
+          {
+            "family": "Parekh",
+            "given": "Trisha M"
+          },
+          {
+            "family": "Powell",
+            "given": "Pippa"
+          },
+          {
+            "family": "Rutten-van Mölken",
+            "given": "Maureen"
+          },
+          {
+            "family": "Simpson",
+            "given": "Jodie"
+          },
+          {
+            "family": "Sin",
+            "given": "Don D"
+          },
+          {
+            "family": "Song",
+            "given": "Yuanlin"
+          },
+          {
+            "family": "Suki",
+            "given": "Bela"
+          },
+          {
+            "family": "Troosters",
+            "given": "Thierry"
+          },
+          {
+            "family": "Washko",
+            "given": "George R"
+          },
+          {
+            "family": "Welte",
+            "given": "Tobias"
+          },
+          {
+            "family": "Dransfield",
+            "given": "Mark T"
+          }
+        ],
+        "doi": "10.1016/s0140-6736(22)01273-9",
+        "issue": "10356",
+        "journal": "The Lancet",
+        "pages": "921-972",
+        "publisher": "Elsevier BV",
+        "title": "Towards the elimination of chronic obstructive pulmonary disease: a Lancet Commission",
+        "type": "journal-article",
+        "volume": "400",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Stolz D, Mkorombindo T, Schumann DM, Agusti A, Ash SY, Bafadhel M, et al. Towards the elimination of chronic obstructive pulmonary disease: A Lancet Commission. The Lancet,2022(10356):921–972."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Suzuki M, Makita H, Konno S. Different inhaled corticosteroid doses in triple therapy for chronic obstructive pulmonary disease: Systematic review and"
+    },
+    {
+      "doi": "10.1007/s40265-026-02303-3",
+      "metadata": {
+        "authors": [
+          "Mario Cazzola",
+          "Jyoti Bajpai",
+          "Luigino Calzetta",
+          "Maria Gabriella Matera",
+          "Paola Rogliani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Cazzola",
+            "given": "Mario"
+          },
+          {
+            "family": "Bajpai",
+            "given": "Jyoti"
+          },
+          {
+            "family": "Calzetta",
+            "given": "Luigino"
+          },
+          {
+            "family": "Matera",
+            "given": "Maria Gabriella"
+          },
+          {
+            "family": "Rogliani",
+            "given": "Paola"
+          }
+        ],
+        "doi": "10.1007/s40265-026-02303-3",
+        "issue": "5",
+        "journal": "Drugs",
+        "pages": "581-597",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "GOLD 2026: Transforming COPD Management with Early Intervention, Multi-dimensional Assessment, and Personalized Care",
+        "type": "journal-article",
+        "volume": "86",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Yılmaz İ, Bahçecioğlu SN. GOLD 2026: Transforming COPD management with early intervention, multidimensional assessment, and personalized care. Journal of Clinical Medicine,2026:(6):1980."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Zhang R, Liu Y. A meta-analysis of the effects of pulmonary rehabilitation on exercise tolerance and quality of life in patients with chronic obstructive pulmonary diseases. New Medicine,2025:29(2):88–97."
+    },
+    {
+      "doi": "10.3389/fmed.2025.1556868",
+      "metadata": {
+        "authors": [
+          "Minjie Pan",
+          "Xiaojing Zhou"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pan",
+            "given": "Minjie"
+          },
+          {
+            "family": "Zhou",
+            "given": "Xiaojing"
+          }
+        ],
+        "doi": "10.3389/fmed.2025.1556868",
+        "issue": null,
+        "journal": "Frontiers in Medicine",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Airway remodeling in chronic obstructive pulmonary disease: characteristics and opportunities",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhang Y, Liu H, Chen S. Airway remodeling in chronic obstructive pulmonary disease: Characteristics and opportunities. Frontiers in Physiology,2024:16:1620112."
+    },
+    {
+      "doi": "10.3389/fimmu.2024.1404615",
+      "metadata": {
+        "authors": [
+          "Jiao Xu",
+          "Qingyue Zeng",
+          "Shuangqing Li",
+          "Qiaoli Su",
+          "Hong Fan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Xu",
+            "given": "Jiao"
+          },
+          {
+            "family": "Zeng",
+            "given": "Qingyue"
+          },
+          {
+            "family": "Li",
+            "given": "Shuangqing"
+          },
+          {
+            "family": "Su",
+            "given": "Qiaoli"
+          },
+          {
+            "family": "Fan",
+            "given": "Hong"
+          }
+        ],
+        "doi": "10.3389/fimmu.2024.1404615",
+        "issue": null,
+        "journal": "Frontiers in Immunology",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Inflammation mechanism and research progress of COPD",
+        "type": "journal-article",
+        "volume": "15",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhao Q, Wang T, Li F. Inflammation mechanism and research progress of COPD. Frontiers in Immunology,2024:15:1404615."
+    },
+    {
+      "doi": "10.1111/jcmm.70229",
+      "metadata": {
+        "authors": [
+          "Maëva A. Devilliers",
+          "Lynda Saber Cherif",
+          "Laure M. G. Petit",
+          "Nathalie Lalun",
+          "Arnaud Bonnomet",
+          "Anne Durlach",
+          "Gonzague Delepine",
+          "Myriam Polette",
+          "Jeanne‐Marie Perotin",
+          "Gaëtan Deslée",
+          "Valérian Dormoy"
+        ],
+        "authors_structured": [
+          {
+            "family": "Devilliers",
+            "given": "Maëva A."
+          },
+          {
+            "family": "Saber Cherif",
+            "given": "Lynda"
+          },
+          {
+            "family": "Petit",
+            "given": "Laure M. G."
+          },
+          {
+            "family": "Lalun",
+            "given": "Nathalie"
+          },
+          {
+            "family": "Bonnomet",
+            "given": "Arnaud"
+          },
+          {
+            "family": "Durlach",
+            "given": "Anne"
+          },
+          {
+            "family": "Delepine",
+            "given": "Gonzague"
+          },
+          {
+            "family": "Polette",
+            "given": "Myriam"
+          },
+          {
+            "family": "Perotin",
+            "given": "Jeanne‐Marie"
+          },
+          {
+            "family": "Deslée",
+            "given": "Gaëtan"
+          },
+          {
+            "family": "Dormoy",
+            "given": "Valérian"
+          }
+        ],
+        "doi": "10.1111/jcmm.70229",
+        "issue": "22",
+        "journal": "Journal of Cellular and Molecular Medicine",
+        "pages": null,
+        "publisher": "Wiley",
+        "title": "Peribronchial Inflammatory Cell Assessment in <scp>COPD</scp> Lung Tissues",
+        "type": "journal-article",
+        "volume": "28",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhou J, Xu D, Feng Y. Peribronchial inflammatory cell assessment in COPD lung tissues. Journal of Cellular and Molecular Medicine,2025:29(1):e70229."
+    },
+    {
+      "doi": "10.3390/ijms26073365",
+      "metadata": {
+        "authors": [
+          "Chou-Chin Lan",
+          "Mei-Chen Yang",
+          "Wen-Lin Su",
+          "Kuo-Liang Huang",
+          "Ching-Chi Lin",
+          "Yi-Chih Huang",
+          "Chun-Yao Huang",
+          "Hsin-Yi Chen",
+          "Chih-Wei Wu",
+          "Chung Lee",
+          "Lun-Yu Jao",
+          "Yao-Kuang Wu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Lan",
+            "given": "Chou-Chin"
+          },
+          {
+            "family": "Yang",
+            "given": "Mei-Chen"
+          },
+          {
+            "family": "Su",
+            "given": "Wen-Lin"
+          },
+          {
+            "family": "Huang",
+            "given": "Kuo-Liang"
+          },
+          {
+            "family": "Lin",
+            "given": "Ching-Chi"
+          },
+          {
+            "family": "Huang",
+            "given": "Yi-Chih"
+          },
+          {
+            "family": "Huang",
+            "given": "Chun-Yao"
+          },
+          {
+            "family": "Chen",
+            "given": "Hsin-Yi"
+          },
+          {
+            "family": "Wu",
+            "given": "Chih-Wei"
+          },
+          {
+            "family": "Lee",
+            "given": "Chung"
+          },
+          {
+            "family": "Jao",
+            "given": "Lun-Yu"
+          },
+          {
+            "family": "Wu",
+            "given": "Yao-Kuang"
+          }
+        ],
+        "doi": "10.3390/ijms26073365",
+        "issue": "7",
+        "journal": "International Journal of Molecular Sciences",
+        "pages": "3365",
+        "publisher": "MDPI AG",
+        "title": "Unraveling the Immune Landscape of Chronic Obstructive Pulmonary Disease: Insights into Inflammatory Cell Subtypes, Pathogenesis, and Treatment Strategies",
+        "type": "journal-article",
+        "volume": "26",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhu X, Yin S, Xu L. Unraveling the immune landscape of chronic obstructive pulmonary disease: Insights into inflammatory cell subtypes, pathogenesis, and treatment strategies. International Journal of Chronic Obstructive Pulmonary Disease,2025:20:1091–1108."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Zuo Y, Li C, Sun J. Exome and sputum microbiota as predictive markers of frequent exacerbations in chronic Molecular Sciences,2022:23(19):11305. Bayesian network meta-analysis. Scientific Reports,2022:12:15612."
+    },
+    {
+      "doi": "10.1056/nejmoa0805800",
+      "metadata": {
+        "authors": [
+          "Donald P. Tashkin",
+          "Bartolome Celli",
+          "Stephen Senn",
+          "Deborah Burkhart",
+          "Steven Kesten",
+          "Shailendra Menjoge",
+          "Marc Decramer"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tashkin",
+            "given": "Donald P."
+          },
+          {
+            "family": "Celli",
+            "given": "Bartolome"
+          },
+          {
+            "family": "Senn",
+            "given": "Stephen"
+          },
+          {
+            "family": "Burkhart",
+            "given": "Deborah"
+          },
+          {
+            "family": "Kesten",
+            "given": "Steven"
+          },
+          {
+            "family": "Menjoge",
+            "given": "Shailendra"
+          },
+          {
+            "family": "Decramer",
+            "given": "Marc"
+          }
+        ],
+        "doi": "10.1056/nejmoa0805800",
+        "issue": "15",
+        "journal": "New England Journal of Medicine",
+        "pages": "1543-1554",
+        "publisher": "Massachusetts Medical Society",
+        "title": "A 4-Year Trial of Tiotropium in Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "359",
+        "year": 2008
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Tashkin DP, Celli B, Senn S, Burkhart D, Kesten S, Menjoge S, et al. A 4-year trial of tiotropium in chronic obstructive pulmonary disease. New England Journal of Medicine,2008:359(15):1543–1554."
+    },
+    {
+      "doi": "10.1111/resp.70062",
+      "metadata": {
+        "authors": [
+          "Sarita Thawanaphong",
+          "Parameswaran Nair"
+        ],
+        "authors_structured": [
+          {
+            "family": "Thawanaphong",
+            "given": "Sarita"
+          },
+          {
+            "family": "Nair",
+            "given": "Parameswaran"
+          }
+        ],
+        "doi": "10.1111/resp.70062",
+        "issue": "7",
+        "journal": "Respirology",
+        "pages": "574-586",
+        "publisher": "Wiley",
+        "title": "Contemporary Concise Review 2024: Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "30",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Thawanaphong S, Bhatt SP, Hansel NN. Contemporary concise review 2024: Chronic obstructive pulmonary disease. Respirology,2025:30(7):553–567."
+    },
+    {
+      "doi": "10.1183/13993003.01880-2016",
+      "metadata": {
+        "authors": [
+          "John Townend",
+          "Cosetta Minelli",
+          "Kevin Mortimer",
+          "Daniel O. Obaseki",
+          "Mohammed Al Ghobain",
+          "Hamid Cherkaski",
+          "Myriam Denguezli",
+          "Kirthi Gunesekera",
+          "Hasan Hafizi",
+          "Parvaiz A. Koul",
+          "Li C. Loh",
+          "Chakib Nejjari",
+          "Jaymini Patel",
+          "Talant Sooronbayev",
+          "Sonia A. Buist",
+          "Peter G.J. Burney"
+        ],
+        "authors_structured": [
+          {
+            "family": "Townend",
+            "given": "John"
+          },
+          {
+            "family": "Minelli",
+            "given": "Cosetta"
+          },
+          {
+            "family": "Mortimer",
+            "given": "Kevin"
+          },
+          {
+            "family": "Obaseki",
+            "given": "Daniel O."
+          },
+          {
+            "family": "Al Ghobain",
+            "given": "Mohammed"
+          },
+          {
+            "family": "Cherkaski",
+            "given": "Hamid"
+          },
+          {
+            "family": "Denguezli",
+            "given": "Myriam"
+          },
+          {
+            "family": "Gunesekera",
+            "given": "Kirthi"
+          },
+          {
+            "family": "Hafizi",
+            "given": "Hasan"
+          },
+          {
+            "family": "Koul",
+            "given": "Parvaiz A."
+          },
+          {
+            "family": "Loh",
+            "given": "Li C."
+          },
+          {
+            "family": "Nejjari",
+            "given": "Chakib"
+          },
+          {
+            "family": "Patel",
+            "given": "Jaymini"
+          },
+          {
+            "family": "Sooronbayev",
+            "given": "Talant"
+          },
+          {
+            "family": "Buist",
+            "given": "Sonia A."
+          },
+          {
+            "family": "Burney",
+            "given": "Peter G.J."
+          }
+        ],
+        "doi": "10.1183/13993003.01880-2016",
+        "issue": "6",
+        "journal": "European Respiratory Journal",
+        "pages": "1601880",
+        "publisher": "European Respiratory Society (ERS)",
+        "title": "The association between chronic airflow obstruction and poverty in 12 sites of the multinational BOLD study",
+        "type": "journal-article",
+        "volume": "49",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Townend J, Minelli C, Mortimer K, Obaseki DO, Al Ghobain M, Cherkaski H, et al. The association between chronic airflow obstruction and poverty in 12 sites of the multinational BOLD study. European Respiratory Journal,2017:49(6):1601880."
+    },
+    {
+      "doi": "10.3390/jcm13020472",
+      "metadata": {
+        "authors": [
+          "Sjoerd van der Bie",
+          "Mark E. Haaksma",
+          "Ben Vermin",
+          "Hidde van Assema",
+          "Eric C. M. van Gorp",
+          "Thomas Langerak",
+          "Henrik Endeman",
+          "Dominic Snijders",
+          "Johannes P. C. van den Akker",
+          "Marlies A. van Houten",
+          "Steven F. L. van Lelyveld",
+          "Marco Goeijenbier"
+        ],
+        "authors_structured": [
+          {
+            "family": "van der Bie",
+            "given": "Sjoerd"
+          },
+          {
+            "family": "Haaksma",
+            "given": "Mark E."
+          },
+          {
+            "family": "Vermin",
+            "given": "Ben"
+          },
+          {
+            "family": "van Assema",
+            "given": "Hidde"
+          },
+          {
+            "family": "van Gorp",
+            "given": "Eric C. M."
+          },
+          {
+            "family": "Langerak",
+            "given": "Thomas"
+          },
+          {
+            "family": "Endeman",
+            "given": "Henrik"
+          },
+          {
+            "family": "Snijders",
+            "given": "Dominic"
+          },
+          {
+            "family": "van den Akker",
+            "given": "Johannes P. C."
+          },
+          {
+            "family": "van Houten",
+            "given": "Marlies A."
+          },
+          {
+            "family": "van Lelyveld",
+            "given": "Steven F. L."
+          },
+          {
+            "family": "Goeijenbier",
+            "given": "Marco"
+          }
+        ],
+        "doi": "10.3390/jcm13020472",
+        "issue": "2",
+        "journal": "Journal of Clinical Medicine",
+        "pages": "472",
+        "publisher": "MDPI AG",
+        "title": "A Systematic Review of the Pulmonary Microbiome in Patients with Acute Exacerbation COPD Requiring ICU Admission",
+        "type": "journal-article",
+        "volume": "13",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "van der Bie S, Haaksma ME, Vermin B, van Assema H, van Gorp ECM, Langerak T, et al. A systematic review of the pulmonary microbiome in patients with acute exacerbation COPD requiring ICU admission. Journal of Clinical Medicine,2024:13(2):472."
+    },
+    {
+      "doi": "10.1016/s0140-6736(16)30069-1",
+      "metadata": {
+        "authors": [
+          "Jørgen Vestbo",
+          "Julie A Anderson",
+          "Robert D Brook",
+          "Peter M A Calverley",
+          "Bartolome R Celli",
+          "Courtney Crim",
+          "Fernando Martinez",
+          "Julie Yates",
+          "David E Newby"
+        ],
+        "authors_structured": [
+          {
+            "family": "Vestbo",
+            "given": "Jørgen"
+          },
+          {
+            "family": "Anderson",
+            "given": "Julie A"
+          },
+          {
+            "family": "Brook",
+            "given": "Robert D"
+          },
+          {
+            "family": "Calverley",
+            "given": "Peter M A"
+          },
+          {
+            "family": "Celli",
+            "given": "Bartolome R"
+          },
+          {
+            "family": "Crim",
+            "given": "Courtney"
+          },
+          {
+            "family": "Martinez",
+            "given": "Fernando"
+          },
+          {
+            "family": "Yates",
+            "given": "Julie"
+          },
+          {
+            "family": "Newby",
+            "given": "David E"
+          }
+        ],
+        "doi": "10.1016/s0140-6736(16)30069-1",
+        "issue": "10030",
+        "journal": "The Lancet",
+        "pages": "1817-1826",
+        "publisher": "Elsevier BV",
+        "title": "Fluticasone furoate and vilanterol and survival in chronic obstructive pulmonary disease with heightened cardiovascular risk (SUMMIT): a double-blind randomised controlled trial",
+        "type": "journal-article",
+        "volume": "387",
+        "year": 2016
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Vestbo J, Anderson JA, Brook RD, Calverley PMA, Celli BR, Crim C, et al. Fluticasone furoate and vilanterol and survival in chronic obstructive pulmonary disease with heightened cardiovascular risk (SUMMIT): A double-blind randomised controlled trial. The Lancet,2016:387(10030):1817–1826."
+    },
+    {
+      "doi": "10.1164/rccm.201204-0596pp",
+      "metadata": {
+        "authors": [
+          "Jørgen Vestbo",
+          "Suzanne S. Hurd",
+          "Alvar G. Agustí",
+          "Paul W. Jones",
+          "Claus Vogelmeier",
+          "Antonio Anzueto",
+          "Peter J. Barnes",
+          "Leonardo M. Fabbri",
+          "Fernando J. Martinez",
+          "Masaharu Nishimura",
+          "Robert A. Stockley",
+          "Don D. Sin",
+          "Roberto Rodriguez-Roisin"
+        ],
+        "authors_structured": [
+          {
+            "family": "Vestbo",
+            "given": "Jørgen"
+          },
+          {
+            "family": "Hurd",
+            "given": "Suzanne S."
+          },
+          {
+            "family": "Agustí",
+            "given": "Alvar G."
+          },
+          {
+            "family": "Jones",
+            "given": "Paul W."
+          },
+          {
+            "family": "Vogelmeier",
+            "given": "Claus"
+          },
+          {
+            "family": "Anzueto",
+            "given": "Antonio"
+          },
+          {
+            "family": "Barnes",
+            "given": "Peter J."
+          },
+          {
+            "family": "Fabbri",
+            "given": "Leonardo M."
+          },
+          {
+            "family": "Martinez",
+            "given": "Fernando J."
+          },
+          {
+            "family": "Nishimura",
+            "given": "Masaharu"
+          },
+          {
+            "family": "Stockley",
+            "given": "Robert A."
+          },
+          {
+            "family": "Sin",
+            "given": "Don D."
+          },
+          {
+            "family": "Rodriguez-Roisin",
+            "given": "Roberto"
+          }
+        ],
+        "doi": "10.1164/rccm.201204-0596pp",
+        "issue": "4",
+        "journal": "American Journal of Respiratory and Critical Care Medicine",
+        "pages": "347-365",
+        "publisher": "Oxford University Press (OUP)",
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "187",
+        "year": 2013
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Vestbo J, Hurd SS, Agustí AG, Jones PW, Vogelmeier C, Anzueto A, et al. Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: GOLD executive summary. Medicine,2013:187(4):347–365."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "Vitenberga-Verza Z, Pilmane M. The emerging biomarkers in chronic obstructive pulmonary disease: A narrative review. Journal of Clinical Medicine,2025:14(10):3412."
+    },
+    {
+      "doi": "10.1080/15412555.2025.2519598",
+      "metadata": {
+        "authors": [
+          "Nixi Huang",
+          "Lina Peng",
+          "Hongjie Li",
+          "Juncheng Si",
+          "Lei Shi",
+          "Yu Wang",
+          "Jiangrui Liao",
+          "Lili Sun"
+        ],
+        "authors_structured": [
+          {
+            "family": "Huang",
+            "given": "Nixi"
+          },
+          {
+            "family": "Peng",
+            "given": "Lina"
+          },
+          {
+            "family": "Li",
+            "given": "Hongjie"
+          },
+          {
+            "family": "Si",
+            "given": "Juncheng"
+          },
+          {
+            "family": "Shi",
+            "given": "Lei"
+          },
+          {
+            "family": "Wang",
+            "given": "Yu"
+          },
+          {
+            "family": "Liao",
+            "given": "Jiangrui"
+          },
+          {
+            "family": "Sun",
+            "given": "Lili"
+          }
+        ],
+        "doi": "10.1080/15412555.2025.2519598",
+        "issue": "1",
+        "journal": "COPD: Journal of Chronic Obstructive Pulmonary Disease",
+        "pages": null,
+        "publisher": "Informa UK Limited",
+        "title": "Meta-Analysis of the Effect of Aerobic Exercise Combined with Respiratory Training on Stable Chronic Obstructive Pulmonary Disease",
+        "type": "journal-article",
+        "volume": "22",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wang Y, Li T, Zhao X. Meta-analysis of the effect of aerobic exercise combined with respiratory training on stable chronic obstructive pulmonary disease. Journal of Cardiothoracic Surgery,2025:20:2519598."
+    },
+    {
+      "doi": "10.1186/s12967-022-03278-x",
+      "metadata": {
+        "authors": [
+          "Linfan Su",
+          "Yixian Qiao",
+          "Jinmei Luo",
+          "Rong Huang",
+          "Zhiwei Li",
+          "Hongbing Zhang",
+          "Hongmei Zhao",
+          "Jing Wang",
+          "Yi Xiao"
+        ],
+        "authors_structured": [
+          {
+            "family": "Su",
+            "given": "Linfan"
+          },
+          {
+            "family": "Qiao",
+            "given": "Yixian"
+          },
+          {
+            "family": "Luo",
+            "given": "Jinmei"
+          },
+          {
+            "family": "Huang",
+            "given": "Rong"
+          },
+          {
+            "family": "Li",
+            "given": "Zhiwei"
+          },
+          {
+            "family": "Zhang",
+            "given": "Hongbing"
+          },
+          {
+            "family": "Zhao",
+            "given": "Hongmei"
+          },
+          {
+            "family": "Wang",
+            "given": "Jing"
+          },
+          {
+            "family": "Xiao",
+            "given": "Yi"
+          }
+        ],
+        "doi": "10.1186/s12967-022-03278-x",
+        "issue": "1",
+        "journal": "Journal of Translational Medicine",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Characteristics of the sputum microbiome in COPD exacerbations and correlations between clinical indices",
+        "type": "journal-article",
+        "volume": "20",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wang Z, Bafadhel M, Haldar K, Spivak A, Mayhew D, Miller BE, et al. Characteristics of the sputum microbiome in COPD exacerbations and correlations between clinical indices. Journal of Translational Medicine,2022:20:39."
+    },
+    {
+      "doi": "10.1016/s0140-6736(07)61382-8",
+      "metadata": {
+        "authors": [
+          "Jadwiga A Wedzicha",
+          "Terence AR Seemungal"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wedzicha",
+            "given": "Jadwiga A"
+          },
+          {
+            "family": "Seemungal",
+            "given": "Terence AR"
+          }
+        ],
+        "doi": "10.1016/s0140-6736(07)61382-8",
+        "issue": "9589",
+        "journal": "The Lancet",
+        "pages": "786-796",
+        "publisher": "Elsevier BV",
+        "title": "COPD exacerbations: defining their cause and prevention",
+        "type": "journal-article",
+        "volume": "370",
+        "year": 2007
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wedzicha JA, Seemungal TAR. COPD exacerbations: Defining their cause and prevention. The Lancet,2007:370(9589):786–796."
+    },
+    {
+      "doi": null,
+      "resolved": false,
+      "source": "pdf",
+      "text": "World Health Organization. Chronic obstructive pulmonary disease (COPD) fact sheet. World Health Organization,2024."
+    },
+    {
+      "doi": "10.1002/jcsm.13221",
+      "metadata": {
+        "authors": [
+          "Xinrong Zuo",
+          "Xuehong Li",
+          "Kuo Tang",
+          "Rui Zhao",
+          "Minming Wu",
+          "Yang Wang",
+          "Tao Li"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zuo",
+            "given": "Xinrong"
+          },
+          {
+            "family": "Li",
+            "given": "Xuehong"
+          },
+          {
+            "family": "Tang",
+            "given": "Kuo"
+          },
+          {
+            "family": "Zhao",
+            "given": "Rui"
+          },
+          {
+            "family": "Wu",
+            "given": "Minming"
+          },
+          {
+            "family": "Wang",
+            "given": "Yang"
+          },
+          {
+            "family": "Li",
+            "given": "Tao"
+          }
+        ],
+        "doi": "10.1002/jcsm.13221",
+        "issue": "3",
+        "journal": "Journal of Cachexia, Sarcopenia and Muscle",
+        "pages": "1183-1198",
+        "publisher": "Wiley",
+        "title": "Sarcopenia and cardiovascular diseases: A systematic review and meta‐analysis",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Xia X, Liu S, Tan Q. Sarcopenia and cardiovascular diseases: A systematic review and meta-analysis. Journal of Cachexia, Sarcopenia and Muscle,2023:14(3):1183–1198."
+    },
+    {
+      "doi": "10.3389/fmed.2025.1621375",
+      "metadata": {
+        "authors": [
+          "Jun Xie",
+          "Yang Zhu",
+          "Ya Wang",
+          "Yunjun Mo",
+          "Xiaohui Shi",
+          "Wen-Ming Liang",
+          "Fei-Fei Ren",
+          "Zhenmin Bai",
+          "Feng Nie"
+        ],
+        "authors_structured": [
+          {
+            "family": "Xie",
+            "given": "Jun"
+          },
+          {
+            "family": "Zhu",
+            "given": "Yang"
+          },
+          {
+            "family": "Wang",
+            "given": "Ya"
+          },
+          {
+            "family": "Mo",
+            "given": "Yunjun"
+          },
+          {
+            "family": "Shi",
+            "given": "Xiaohui"
+          },
+          {
+            "family": "Liang",
+            "given": "Wen-Ming"
+          },
+          {
+            "family": "Ren",
+            "given": "Fei-Fei"
+          },
+          {
+            "family": "Bai",
+            "given": "Zhenmin"
+          },
+          {
+            "family": "Nie",
+            "given": "Feng"
+          }
+        ],
+        "doi": "10.3389/fmed.2025.1621375",
+        "issue": null,
+        "journal": "Frontiers in Medicine",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Effects of pulmonary rehabilitation combined with inspiratory muscle training on lung function and exercise capacity in older patients with COPD: a systematic review and meta-analysis",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Xie J, Zhu Y, Wang Y, Mo Y, Shi X, Liang W-M, et al. Effects of pulmonary rehabilitation combined with inspiratory muscle training on lung function and exercise capacity in older patients with COPD: A systematic review and meta-analysis. Frontiers in Medicine,2025:12:1621375."
+    },
+    {
+      "doi": "10.3389/fcimb.2024.1386201",
+      "metadata": {
+        "authors": [
+          "Yao Li",
+          "Xiaoyan Mao",
+          "Pengfei Shi",
+          "Zongren Wan",
+          "Dan Yang",
+          "Ting Ma",
+          "Baolan Wang",
+          "Jipeng Wang",
+          "Jingjing Wang",
+          "Rong Zhu"
+        ],
+        "authors_structured": [
+          {
+            "family": "Li",
+            "given": "Yao"
+          },
+          {
+            "family": "Mao",
+            "given": "Xiaoyan"
+          },
+          {
+            "family": "Shi",
+            "given": "Pengfei"
+          },
+          {
+            "family": "Wan",
+            "given": "Zongren"
+          },
+          {
+            "family": "Yang",
+            "given": "Dan"
+          },
+          {
+            "family": "Ma",
+            "given": "Ting"
+          },
+          {
+            "family": "Wang",
+            "given": "Baolan"
+          },
+          {
+            "family": "Wang",
+            "given": "Jipeng"
+          },
+          {
+            "family": "Wang",
+            "given": "Jingjing"
+          },
+          {
+            "family": "Zhu",
+            "given": "Rong"
+          }
+        ],
+        "doi": "10.3389/fcimb.2024.1386201",
+        "issue": null,
+        "journal": "Frontiers in Cellular and Infection Microbiology",
+        "pages": null,
+        "publisher": "Frontiers Media SA",
+        "title": "Microbiome-host interactions in the pathogenesis of acute exacerbation of chronic obstructive pulmonary disease",
+        "type": "journal-article",
+        "volume": "14",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Yan Z, Chen B, Yang F. Microbiome-host interactions in the pathogenesis of acute exacerbation of chronic obstructive pulmonary disease. Frontiers in Cellular and Infection Microbiology,2024:14:1386201."
+    }
+  ],
   "related_works": [
     "W2417485381",
     "W4380482075",
@@ -102,7 +3937,7 @@
     "Cystic Fibrosis Research Advances"
   ],
   "type": "review",
-  "updated": "2026-12-22T04:41:45Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "8",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/copd-lung-pathobiology-diagnostic-advances-systemic-comorbidity-evolving-2026/",
@@ -110,7 +3945,6 @@
   "doi_url": "https://doi.org/10.66856/ijmscr.2026.8.3.8028",
   "license_url": null,
   "license_label": null,
-  "references": [],
   "citations": {
     "apa": "Amelia, V. H., Mubarak, M. H., & Fidianingsih, I. (2026). The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review. International Journal of Medical Science and Clinical Research, 8(3), 32–42. https://doi.org/10.66856/ijmscr.2026.8.3.8028",
     "vancouver": "Amelia VH, Mubarak MH, Fidianingsih I. The COPD lung: Pathobiology, diagnostic advances, systemic comorbidity, and evolving therapeutic strategies — A narrative review. International Journal of Medical Science and Clinical Research. 2026;8(3):32-42. doi:10.66856/ijmscr.2026.8.3.8028",

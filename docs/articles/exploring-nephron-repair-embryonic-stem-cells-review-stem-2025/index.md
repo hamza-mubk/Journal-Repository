@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025.pdf
+- **PDF (publisher):** https://journalofmedical.org//storage/articles/pdf/articles_20251028_085651.pdf
 - **OpenAlex:** https://openalex.org/W4415611744
 - **Keywords:** nephron regeneration, embryonic stem cells, kidney regeneration, stem cell therapy, renal progenitor cells, podocytes, proximal tubular epithelial cells, renal endothelial cells, diabetic nephropathy, glomerulonephritis, acute kidney injury, chronic kidney disease, end-stage renal disease, immunocompatibility, pluripotency
 

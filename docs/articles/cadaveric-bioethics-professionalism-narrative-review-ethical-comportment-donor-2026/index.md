@@ -11,7 +11,8 @@
 - **Publisher:** Royal Publications
 - **Licence:** see publisher
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/
-- **PDF:** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8037.pdf
+- **PDF (this repository):** –
+- **PDF (publisher):** https://www.journalofmedical.com/assets/archives/2026/vol8issue3/8037.pdf
 - **OpenAlex:** https://openalex.org/W7213883974
 - **Keywords:** cadaveric dissection, anatomy education, bioethics, professionalism, informed consent, professional identity formation, Islamic bioethics, commemorative ceremony, virtual dissection, medical students
 

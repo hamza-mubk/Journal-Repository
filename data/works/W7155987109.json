@@ -1254,6 +1254,7 @@
       "text": "Song, Y., Barry, W. T., Seah, D. S., Tung, N. M., Garber, J. E., & Lin, N. U. (2020). Patterns of recurrence and metastasis in BRCA1/BRCA2 ‐ associated breast cancers. Cancer, 126(2), 271–280. https://doi.org/10.1002/cncr.32540 Available at: https://journalofmedical.org/"
     }
   ],
+  "references_parser": 2,
   "related_works": [
     "W4389392870",
     "W4296119696",
@@ -1275,7 +1276,7 @@
     "Mechanisms of cancer metastasis"
   ],
   "type": "article",
-  "updated": "2026-12-22T04:54:34Z",
+  "updated": "2026-12-22T05:19:01Z",
   "volume": "6",
   "year": 2026
 }

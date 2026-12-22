@@ -11,7 +11,8 @@
 - **Publisher:** Politeknik Pratama Purwokerto
 - **Licence:** CC BY-SA https://creativecommons.org/licenses/by-sa/4.0
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/
-- **PDF:** https://researchhub.id/index.php/jikki/article/download/7238/3912
+- **PDF (this repository):** –
+- **PDF (publisher):** https://researchhub.id/index.php/jikki/article/download/7238/3912
 - **OpenAlex:** https://openalex.org/W4412037903
 - **Keywords:** neural stem cells, spinal cord injury, neural tissue regeneration, cell transplantation, cell differentiation, sensorimotor recovery, oligodendrocytes, astrocyte activation, cell survival, clinical translation
 

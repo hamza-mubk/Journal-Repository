@@ -2,6 +2,1219 @@
   {
     "id": "ref1",
     "type": "article-journal",
+    "title": "Approach to Resistant Hypertension: A Review of Recent Pharmacological Advances",
+    "author": [
+      {
+        "family": "Arvanitis",
+        "given": "Lorenzo V."
+      },
+      {
+        "family": "Mewaldt",
+        "given": "Christian"
+      },
+      {
+        "family": "Krawisz",
+        "given": "Anna"
+      },
+      {
+        "family": "Secemsky",
+        "given": "Eric A."
+      }
+    ],
+    "container-title": "Current Treatment Options in Cardiovascular Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "27",
+    "issue": "1",
+    "DOI": "10.1007/s11936-024-01062-2",
+    "URL": "https://doi.org/10.1007/s11936-024-01062-2",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Arvanitis, L.V., Mewaldt, C., Krawisz, A., Secemsky, E.A., 2024. Approach to Resistant Hypertension: A Review of Recent Pharmacological Advances. Curr. Treat. Options Cardiovasc. Med. 27, 6. https://doi.org/10.1007/s11936-024-01062-2"
+  },
+  {
+    "id": "ref2",
+    "type": "article-journal",
+    "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
+    "author": [
+      {
+        "family": "Biffi",
+        "given": "Annalisa"
+      },
+      {
+        "family": "Quarti-Trevano",
+        "given": "Fosca"
+      },
+      {
+        "family": "Vanoli",
+        "given": "Jennifer"
+      },
+      {
+        "family": "Dell’Oro",
+        "given": "Raffaella"
+      },
+      {
+        "family": "Corrao",
+        "given": "Giovanni"
+      },
+      {
+        "family": "Mancia",
+        "given": "Giuseppe"
+      },
+      {
+        "family": "Grassi",
+        "given": "Guido"
+      }
+    ],
+    "container-title": "Hypertension Research",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "47",
+    "issue": "7",
+    "page": "1962-1969",
+    "DOI": "10.1038/s41440-024-01704-9",
+    "URL": "https://doi.org/10.1038/s41440-024-01704-9",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Biffi, A., Quarti-Trevano, F., Vanoli, J., Dell’Oro, R., Corrao, G., Mancia, G., Grassi, G., 2024. Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis. Hypertens. Res. 47, 1962–1969. https://doi.org/10.1038/s41440-024-01704-9"
+  },
+  {
+    "id": "ref3",
+    "type": "article-journal",
+    "title": "The Burden of Resistant Hypertension Across the World",
+    "author": [
+      {
+        "family": "Brant",
+        "given": "Luisa Campos Caldeira"
+      },
+      {
+        "family": "Passaglia",
+        "given": "Luiz Guilherme"
+      },
+      {
+        "family": "Pinto-Filho",
+        "given": "Marcelo Martins"
+      },
+      {
+        "family": "de Castilho",
+        "given": "Fabio Morato"
+      },
+      {
+        "family": "Ribeiro",
+        "given": "Antonio Luiz Pinho"
+      },
+      {
+        "family": "Nascimento",
+        "given": "Bruno Ramos"
+      }
+    ],
+    "container-title": "Current Hypertension Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "3",
+    "page": "55-66",
+    "DOI": "10.1007/s11906-022-01173-w",
+    "URL": "https://doi.org/10.1007/s11906-022-01173-w",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Brant, L.C.C., Passaglia, L.G., Pinto-Filho, M.M., de Castilho, F.M., Ribeiro, A.L.P., Nascimento, B.R., 2022. The Burden of Resistant Hypertension Across the World. Curr. Hypertens. Rep. 24, 55–66. https://doi.org/10.1007/s11906-022-01173-w"
+  },
+  {
+    "id": "ref4",
+    "type": "article-journal",
+    "title": "Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement From the American Heart Association",
+    "author": [
+      {
+        "family": "Carey",
+        "given": "Robert M."
+      },
+      {
+        "family": "Calhoun",
+        "given": "David A."
+      },
+      {
+        "family": "Bakris",
+        "given": "George L."
+      },
+      {
+        "family": "Brook",
+        "given": "Robert D."
+      },
+      {
+        "family": "Daugherty",
+        "given": "Stacie L."
+      },
+      {
+        "family": "Dennison-Himmelfarb",
+        "given": "Cheryl R."
+      },
+      {
+        "family": "Egan",
+        "given": "Brent M."
+      },
+      {
+        "family": "Flack",
+        "given": "John M."
+      },
+      {
+        "family": "Gidding",
+        "given": "Samuel S."
+      },
+      {
+        "family": "Judd",
+        "given": "Eric"
+      },
+      {
+        "family": "Lackland",
+        "given": "Daniel T."
+      },
+      {
+        "family": "Laffer",
+        "given": "Cheryl L."
+      },
+      {
+        "family": "Newton-Cheh",
+        "given": "Christopher"
+      },
+      {
+        "family": "Smith",
+        "given": "Steven M."
+      },
+      {
+        "family": "Taler",
+        "given": "Sandra J."
+      },
+      {
+        "family": "Textor",
+        "given": "Stephen C."
+      },
+      {
+        "family": "Turan",
+        "given": "Tanya N."
+      },
+      {
+        "family": "White",
+        "given": "William B."
+      },
+      {
+        "family": "on behalf of the American Heart Association Professional/Public Education and Publications Committee of the Council on Hypertension; Council on Cardiovascular and Stroke Nursing; Council on Clinical Cardiology; Council on Genomic and Precision Medicine; Council on Peripheral Vascular Disease; Council on Quality of Care and Outcomes Research; and Stroke Council",
+        "given": null
+      }
+    ],
+    "container-title": "Hypertension",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "72",
+    "issue": "5",
+    "DOI": "10.1161/hyp.0000000000000084",
+    "URL": "https://doi.org/10.1161/hyp.0000000000000084",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "note": "Carey, R.M., Calhoun, D.A., Bakris, G.L., et.al, 2018. Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement from the American Heart Association. Hypertension 72. https://doi.org/10.1161/HYP.0000000000000084"
+  },
+  {
+    "id": "ref5",
+    "type": "article-journal",
+    "title": "Effect of electroacupuncture on blood pressure and quality of life in patients with primary hypertension: a randomised controlled trial",
+    "author": [
+      {
+        "family": "Emara",
+        "given": "Tawfeek Tawfeek Mahmoud"
+      },
+      {
+        "family": "Helmy",
+        "given": "Zeinab Mohamed"
+      },
+      {
+        "family": "Abdelatief",
+        "given": "Ahmed Rabee"
+      },
+      {
+        "family": "Felaya",
+        "given": "El-Sayed Essam El-Sayed"
+      }
+    ],
+    "container-title": "Advances in Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "39",
+    "issue": "2",
+    "page": "1-14",
+    "DOI": "10.5114/areh.2025.149192",
+    "URL": "https://doi.org/10.5114/areh.2025.149192",
+    "publisher": "Walter de Gruyter GmbH",
+    "note": "Emara, T., Helmy, Z., Abdelatief, A., Essam El-Sayed Felaya, E.-S., 2025. Effect of electroacupuncture on blood pressure and quality of life in patients with primary hypertension: a randomised controlled trial. Adv. Rehabil. 39, 1–14. https://doi.org/10.5114/areh.2025.149192"
+  },
+  {
+    "id": "ref6",
+    "type": "article-journal",
+    "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
+    "author": [
+      {
+        "family": "Fan",
+        "given": "Maoxia"
+      },
+      {
+        "family": "Dai",
+        "given": "Guohua"
+      },
+      {
+        "family": "Li",
+        "given": "Runmin"
+      },
+      {
+        "family": "Wu",
+        "given": "Xiaoqi"
+      }
+    ],
+    "container-title": "Cardiovascular Therapeutics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "2023",
+    "page": "1-19",
+    "DOI": "10.1155/2023/2722727",
+    "URL": "https://doi.org/10.1155/2023/2722727",
+    "publisher": "Wiley",
+    "note": "Fan, M., Dai, G., Li, R., Wu, X., 2023. Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses. Cardiovasc. Ther. 2023, 2722727. https://doi.org/10.1155/2023/2722727"
+  },
+  {
+    "id": "ref7",
+    "type": "article-journal",
+    "title": "A Biophysical Model for Cardiovascular Effects of Acupuncture—Underlying Mechanisms Based on First Principles",
+    "author": [
+      {
+        "family": "Foley",
+        "given": "Clare"
+      },
+      {
+        "family": "Litscher",
+        "given": "Gerhard"
+      }
+    ],
+    "container-title": "Medical Acupuncture",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "34",
+    "issue": "6",
+    "page": "353-370",
+    "DOI": "10.1089/acu.2022.0050",
+    "URL": "https://doi.org/10.1089/acu.2022.0050",
+    "publisher": "SAGE Publications",
+    "note": "Foley, C., Litscher, G., 2022. A Biophysical Model for Cardiovascular Effects of Acupuncture— Underlying Mechanisms Based on First Principles. Med. Acupunct. 34, 353–370. https://doi.org/10.1089/acu.2022.0050"
+  },
+  {
+    "id": "ref8",
+    "type": "article-journal",
+    "title": "The Effect of Transcutaneous Electrical Nerve Stimulation in Peripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case Report",
+    "author": [
+      {
+        "family": "Giollo-Junior",
+        "given": "Luiz Tadeu"
+      },
+      {
+        "family": "Cosenso-Martin",
+        "given": "Luciana Neves"
+      },
+      {
+        "family": "da Silva Lopes",
+        "given": "Valquiria"
+      },
+      {
+        "family": "Paz Landim",
+        "given": "Manoel"
+      },
+      {
+        "family": "Barufi Fernandes",
+        "given": "Leticia Aparecida"
+      },
+      {
+        "family": "Aparecido de Oliveira",
+        "given": "Kleber"
+      },
+      {
+        "family": "Spaziani",
+        "given": "Amanda Oliva"
+      },
+      {
+        "family": "Santos",
+        "given": "Aleandra Polegati"
+      },
+      {
+        "family": "Silva",
+        "given": "Marco Antonio"
+      },
+      {
+        "family": "Yugar-Toledo",
+        "given": "Juan Carlos"
+      },
+      {
+        "family": "Vilela-Martin",
+        "given": "Jose Fernando"
+      }
+    ],
+    "container-title": "Vascular Health and Risk Management",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "Volume 19",
+    "page": "317-323",
+    "DOI": "10.2147/vhrm.s408082",
+    "URL": "https://doi.org/10.2147/vhrm.s408082",
+    "publisher": "Informa UK Limited",
+    "note": "Giollo-Junior, L.T., Cosenso-Martin, L.N., Da Silva Lopes, V., Paz Landim, M., Barufi Fernandes, L.A., Aparecido De Oliveira, K., Spaziani, A.O., Santos, A.P., Silva, M.A., Yugar-Toledo, J.C., Vilela-Martin, J.F., 2023. The Effect of Transcutaneous Electrical Nerve Stimulation in Peripheral and Central Hemodynamic Parameters on Resistant Hypertension: A Case Report. Vasc. Health Risk Manag. Volume 19, 317–323. https://doi.org/10.2147/VHRM.S408082"
+  },
+  {
+    "id": "ref9",
+    "type": "article-journal",
+    "title": "Acupuncture increases parasympathetic tone, modulating HRV − Systematic review and meta-analysis",
+    "author": [
+      {
+        "family": "Hamvas",
+        "given": "Sz."
+      },
+      {
+        "family": "Hegyi",
+        "given": "P."
+      },
+      {
+        "family": "Kiss",
+        "given": "Sz."
+      },
+      {
+        "family": "Lohner",
+        "given": "Sz."
+      },
+      {
+        "family": "McQueen",
+        "given": "D."
+      },
+      {
+        "family": "Havasi",
+        "given": "M."
+      }
+    ],
+    "container-title": "Complementary Therapies in Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "72",
+    "page": "102905",
+    "DOI": "10.1016/j.ctim.2022.102905",
+    "URL": "https://doi.org/10.1016/j.ctim.2022.102905",
+    "publisher": "Elsevier BV",
+    "note": "Hamvas, Sz., Hegyi, P., Kiss, Sz., Lohner, Sz., McQueen, D., Havasi, M., 2023. Acupuncture increases parasympathetic tone, modulating HRV − Systematic review and meta-analysis. Complement. Ther. Med. 72, 102905. https://doi.org/10.1016/j.ctim.2022.102905"
+  },
+  {
+    "id": "ref10",
+    "type": "article-journal",
+    "title": "Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Chien-Chen"
+      },
+      {
+        "family": "Kotha",
+        "given": "Peddanna"
+      },
+      {
+        "family": "Tu",
+        "given": "Cheng-Hao"
+      },
+      {
+        "family": "Huang",
+        "given": "Ming-Cheng"
+      },
+      {
+        "family": "Chen",
+        "given": "Yi-Hung"
+      },
+      {
+        "family": "Lin",
+        "given": "Jaung-Geng"
+      }
+    ],
+    "container-title": "The American Journal of Chinese Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "52",
+    "issue": "06",
+    "page": "1555-1587",
+    "DOI": "10.1142/s0192415x24500617",
+    "URL": "https://doi.org/10.1142/s0192415x24500617",
+    "publisher": "World Scientific Pub Co Pte Ltd",
+    "note": "Huang, C.-C., Kotha, P., Tu, C.-H., Huang, M.-C., Chen, Y.-H., Lin, J.-G., 2024. Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention. Am. J. Chin. Med. https://doi.org/10.1142/S0192415X24500617"
+  },
+  {
+    "id": "ref11",
+    "type": "article-journal",
+    "title": "Assessment of quality of life and activities of daily living among elderly patients with hypertension and impaired physical mobility in home health care by antihypertensive drugs plus acupuncture",
+    "author": [
+      {
+        "family": "Huang",
+        "given": "Kuei-Yu"
+      },
+      {
+        "family": "Chang",
+        "given": "Ching-Hao"
+      },
+      {
+        "family": "Yu",
+        "given": "Kai-Chiang"
+      },
+      {
+        "family": "Hsu",
+        "given": "Chung-Hua"
+      }
+    ],
+    "container-title": "Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "101",
+    "issue": "11",
+    "DOI": "10.1097/md.0000000000029077",
+    "URL": "https://doi.org/10.1097/md.0000000000029077",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "note": "Huang, K.-Y., Chang, C.-H., Yu, K.-C., Hsu, C.-H., 2022. Assessment of quality of life and activities of daily living among elderly patients with hypertension and impaired physical mobility in home health care by antihypertensive drugs plus acupuncture: A CONSORT-compliant, randomized controlled trial. Medicine (Baltimore) 101, e29077. https://doi.org/10.1097/MD.0000000000029077"
+  },
+  {
+    "id": "ref12",
+    "type": "article-journal",
+    "title": "The effect of transcutaneous electric nerve stimulation in patients with therapy-resistant hypertension",
+    "author": [
+      {
+        "family": "Jacobsson",
+        "given": "F"
+      },
+      {
+        "family": "Himmelmann",
+        "given": "A"
+      },
+      {
+        "family": "Bergbrant",
+        "given": "A"
+      },
+      {
+        "family": "Svensson",
+        "given": "A"
+      },
+      {
+        "family": "Mannheimer",
+        "given": "C"
+      }
+    ],
+    "container-title": "Journal of Human Hypertension",
+    "issued": {
+      "date-parts": [
+        [
+          2000
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "12",
+    "page": "795-798",
+    "DOI": "10.1038/sj.jhh.1001112",
+    "URL": "https://doi.org/10.1038/sj.jhh.1001112",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Jacobsson, F., Himmelmann, A., Bergbrant, A., Svensson, A., Mannheimer, C., 2000. The effect of transcutaneous electric nerve stimulation in patients with therapy-resistant hypertension. J. Hum. Hypertens. 14, 795–798. https://doi.org/10.1038/sj.jhh.1001112"
+  },
+  {
+    "id": "ref13",
+    "type": "article-journal",
+    "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
+    "author": [
+      {
+        "family": "Kim",
+        "given": "Tae-Hun"
+      },
+      {
+        "family": "Lee",
+        "given": "Myeong Soo"
+      },
+      {
+        "family": "Birch",
+        "given": "Stephen"
+      },
+      {
+        "family": "Alræk",
+        "given": "Terje"
+      },
+      {
+        "family": "Norheim",
+        "given": "Arne Johan"
+      },
+      {
+        "family": "Kang",
+        "given": "Jung Won"
+      }
+    ],
+    "container-title": "Heliyon",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "10",
+    "page": "e20577",
+    "DOI": "10.1016/j.heliyon.2023.e20577",
+    "URL": "https://doi.org/10.1016/j.heliyon.2023.e20577",
+    "publisher": "Elsevier BV",
+    "note": "Kim, T.-H., Lee, M.S., Birch, S., Alræk, T., Norheim, A.J., Kang, J.W., 2023. Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies. Heliyon 9. https://doi.org/10.1016/j.heliyon.2023.e20577"
+  },
+  {
+    "id": "ref14",
+    "type": "article-journal",
+    "title": "The Anti-Inflammatory Actions and Mechanisms of Acupuncture from Acupoint to Target Organs via Neuro-Immune Regulation",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Ningcen"
+      },
+      {
+        "family": "Guo",
+        "given": "Yi"
+      },
+      {
+        "family": "Gong",
+        "given": "Yinan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yue"
+      },
+      {
+        "family": "Fan",
+        "given": "Wen"
+      },
+      {
+        "family": "Yao",
+        "given": "Kaifang"
+      },
+      {
+        "family": "Chen",
+        "given": "Zhihan"
+      },
+      {
+        "family": "Dou",
+        "given": "Baomin"
+      },
+      {
+        "family": "Lin",
+        "given": "Xiaowei"
+      },
+      {
+        "family": "Chen",
+        "given": "Bo"
+      },
+      {
+        "family": "Chen",
+        "given": "Zelin"
+      },
+      {
+        "family": "Xu",
+        "given": "Zhifang"
+      },
+      {
+        "family": "Lyu",
+        "given": "Zhongxi"
+      }
+    ],
+    "container-title": "Journal of Inflammation Research",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "Volume 14",
+    "page": "7191-7224",
+    "DOI": "10.2147/jir.s341581",
+    "URL": "https://doi.org/10.2147/jir.s341581",
+    "publisher": "Informa UK Limited",
+    "note": "Li, N., Guo, Y., Gong, Y., Zhang, Y., Fan, W., Yao, K., Chen, Zhihan, Dou, B., Lin, X., Chen, B., Chen, Zelin, Xu, Z., Lyu, Z., 2021. The Anti-Inflammatory Actions and Mechanisms of Acupuncture from Acupoint to Target Organs via Neuro-Immune Regulation. J. Inflamm. Res."
+  },
+  {
+    "id": "ref15",
+    "type": "article-journal",
+    "title": "An arcuate-ventrolateral periaqueductal gray reciprocal circuit participates in electroacupuncture cardiovascular inhibition",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Peng"
+      },
+      {
+        "family": "Tjen-A-Looi",
+        "given": "Stephanie C."
+      },
+      {
+        "family": "Guo",
+        "given": "Zhi-Ling"
+      },
+      {
+        "family": "Longhurst",
+        "given": "John C."
+      }
+    ],
+    "container-title": "Autonomic Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "158",
+    "issue": "1-2",
+    "page": "13-23",
+    "DOI": "10.1016/j.autneu.2010.05.006",
+    "URL": "https://doi.org/10.1016/j.autneu.2010.05.006",
+    "publisher": "Elsevier BV",
+    "note": "Li, P., Tjen-A-Looi, S.C., Guo, Z.-L., Longhurst, J.C., 2010. An arcuate-ventrolateral periaqueductal gray reciprocal circuit participates in electroacupuncture cardiovascular inhibition. Auton. Neurosci. 158, 13–23. https://doi.org/10.1016/j.autneu.2010.05.006"
+  },
+  {
+    "id": "ref16",
+    "type": "article-journal",
+    "title": "The autonomic nervous system: A potential link to the efficacy of acupuncture",
+    "author": [
+      {
+        "family": "Li",
+        "given": "Yan-Wei"
+      },
+      {
+        "family": "Li",
+        "given": "Wei"
+      },
+      {
+        "family": "Wang",
+        "given": "Song-Tao"
+      },
+      {
+        "family": "Gong",
+        "given": "Yi-Nan"
+      },
+      {
+        "family": "Dou",
+        "given": "Bao-Min"
+      },
+      {
+        "family": "Lyu",
+        "given": "Zhong-Xi"
+      },
+      {
+        "family": "Ulloa",
+        "given": "Luis"
+      },
+      {
+        "family": "Wang",
+        "given": "Shen-Jun"
+      },
+      {
+        "family": "Xu",
+        "given": "Zhi-Fang"
+      },
+      {
+        "family": "Guo",
+        "given": "Yi"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "16",
+    "DOI": "10.3389/fnins.2022.1038945",
+    "URL": "https://doi.org/10.3389/fnins.2022.1038945",
+    "publisher": "Frontiers Media SA",
+    "note": "Li, Y.-W., Li, W., Wang, S.-T., Gong, Y.-N., Dou, B.-M., Lyu, Z.-X., Ulloa, L., Wang, S.-J., Xu, Z.-F., Guo, Y., 2022. The autonomic nervous system: A potential link to the efficacy of acupuncture. Front. Neurosci. 16. https://doi.org/10.3389/fnins.2022.1038945"
+  },
+  {
+    "id": "ref17",
+    "type": "article-journal",
+    "title": "Mechanisms underlying acupuncture therapy in chronic kidney disease: A narrative overview of preclinical studies and clinical trials",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Xinyin"
+      },
+      {
+        "family": "Wang",
+        "given": "Xiaoran"
+      },
+      {
+        "family": "Ma",
+        "given": "Hongzhen"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wen"
+      }
+    ],
+    "container-title": "Frontiers in Nephrology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "2",
+    "DOI": "10.3389/fneph.2022.1006506",
+    "URL": "https://doi.org/10.3389/fneph.2022.1006506",
+    "publisher": "Frontiers Media SA",
+    "note": "Liu, X., Wang, X., Ma, H., Zhang, W., 2022. Mechanisms underlying acupuncture therapy in chronic kidney disease: A narrative overview of preclinical studies and clinical trials. Front. Nephrol. 2. https://doi.org/10.3389/fneph.2022.1006506"
+  },
+  {
+    "id": "ref18",
+    "type": "article-journal",
+    "title": "Angiotensin II and the Cardiac Parasympathetic Nervous System in Hypertension",
+    "author": [
+      {
+        "family": "Shanks",
+        "given": "Julia"
+      },
+      {
+        "family": "Ramchandra",
+        "given": "Rohit"
+      }
+    ],
+    "container-title": "International Journal of Molecular Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "22",
+    "page": "12305",
+    "DOI": "10.3390/ijms222212305",
+    "URL": "https://doi.org/10.3390/ijms222212305",
+    "publisher": "MDPI AG",
+    "note": "Shanks, J., Ramchandra, R., 2021. Angiotensin II and the Cardiac Parasympathetic Nervous System in Hypertension. Int. J. Mol. Sci. 22, 12305. https://doi.org/10.3390/ijms222212305"
+  },
+  {
+    "id": "ref19",
+    "type": "article-journal",
+    "title": "Antihypertensive effect of low-frequency transcutaneous electrical nerve stimulation (TENS) in comparison with drug treatment",
+    "author": [
+      {
+        "family": "Silverdal",
+        "given": "Jonas"
+      },
+      {
+        "family": "Mourtzinis",
+        "given": "Georgios"
+      },
+      {
+        "family": "Stener-Victorin",
+        "given": "Elisabet"
+      },
+      {
+        "family": "Mannheimer",
+        "given": "Clas"
+      },
+      {
+        "family": "Manhem",
+        "given": "Karin"
+      }
+    ],
+    "container-title": "Blood Pressure",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "5",
+    "page": "306-310",
+    "DOI": "10.3109/08037051.2012.680737",
+    "URL": "https://doi.org/10.3109/08037051.2012.680737",
+    "publisher": "Informa UK Limited",
+    "note": "Silverdal, J., Mourtzinis, G., Stener-Victorin, E., Mannheimer, C., Manhem, K., 2012. Antihypertensive effect of low-frequency transcutaneous electrical nerve stimulation (TENS) in comparison with drug treatment. Blood Press. 21, 306–310. https://doi.org/10.3109/08037051.2012.680737"
+  },
+  {
+    "id": "ref20",
+    "type": "article-journal",
+    "title": "Hypertension and Device-Based Therapies for Resistant Hypertension: An Up-to-Date Review",
+    "author": [
+      {
+        "family": "Tolu-Akinnawo",
+        "given": "Oluwaremilekun"
+      },
+      {
+        "family": "Ray",
+        "given": "David N"
+      },
+      {
+        "family": "Awosanya",
+        "given": "Tiwalade"
+      },
+      {
+        "family": "Nzerue",
+        "given": "Chike"
+      },
+      {
+        "family": "Okafor",
+        "given": "Henry"
+      }
+    ],
+    "container-title": "Cureus",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "DOI": "10.7759/cureus.66304",
+    "URL": "https://doi.org/10.7759/cureus.66304",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Tolu-Akinnawo, O., Ray, D.N., Awosanya, T., Nzerue, C., Okafor, H., 2024. Hypertension and Device-Based Therapies for Resistant Hypertension: An Up-to-Date Review. Cureus. https://doi.org/10.7759/cureus.66304"
+  },
+  {
+    "id": "ref21",
+    "type": "article-journal",
+    "title": "Acupuncture in Traditional Chinese Medicine: A Complementary Approach for Cardiovascular Health",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Shengfeng"
+      },
+      {
+        "family": "Fang",
+        "given": "Ruxue"
+      },
+      {
+        "family": "Huang",
+        "given": "Lei"
+      },
+      {
+        "family": "Zhou",
+        "given": "Liping"
+      },
+      {
+        "family": "Liu",
+        "given": "Haibo"
+      },
+      {
+        "family": "Cai",
+        "given": "Meiling"
+      },
+      {
+        "family": "Sha’aban",
+        "given": "Abubakar"
+      },
+      {
+        "family": "Yu",
+        "given": "Chunxiang"
+      },
+      {
+        "family": "Akkaif",
+        "given": "Mohammed"
+      }
+    ],
+    "container-title": "Journal of Multidisciplinary Healthcare",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "Volume 17",
+    "page": "3459-3473",
+    "DOI": "10.2147/jmdh.s476319",
+    "URL": "https://doi.org/10.2147/jmdh.s476319",
+    "publisher": "Informa UK Limited",
+    "note": "Wang, S., Fang, R., Huang, L., Zhou, L., Liu, H., Cai, M., Sha’aban, A., Yu, C., Akkaif, M.A., 2024. Acupuncture in Traditional Chinese Medicine: A Complementary Approach for Cardiovascular Health. J. Multidiscip. Healthc. 17, 3459–3473. https://doi.org/10.2147/JMDH.S476319"
+  },
+  {
+    "id": "ref22",
+    "type": "article-journal",
+    "title": "Acupuncture combined with western medicine for the treatment of hypertension",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Si-Han"
+      },
+      {
+        "family": "Xu",
+        "given": "Jia-Tuo"
+      },
+      {
+        "family": "Hu",
+        "given": "Xiao-Juan"
+      },
+      {
+        "family": "Cui",
+        "given": "Ji"
+      }
+    ],
+    "container-title": "Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "100",
+    "issue": "25",
+    "page": "e26412",
+    "DOI": "10.1097/md.0000000000026412",
+    "URL": "https://doi.org/10.1097/md.0000000000026412",
+    "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+    "note": "Wang, S.-H., Xu, J.-T., Hu, X.-J., Cui, J., 2021. Acupuncture combined with western medicine for the treatment of hypertension: A protocol for an updated systematic review and metaanalysis. Medicine (Baltimore) 100, e26412. https://doi.org/10.1097/MD.0000000000026412"
+  },
+  {
+    "id": "ref23",
+    "type": "article-journal",
+    "title": "Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews",
+    "author": [
+      {
+        "family": "Xu",
+        "given": "Meng"
+      },
+      {
+        "family": "Yang",
+        "given": "Chaoqun"
+      },
+      {
+        "family": "Nian",
+        "given": "Tao"
+      },
+      {
+        "family": "Tian",
+        "given": "Chen"
+      },
+      {
+        "family": "Zhou",
+        "given": "Liying"
+      },
+      {
+        "family": "Wu",
+        "given": "Yanan"
+      },
+      {
+        "family": "Li",
+        "given": "Yanfei"
+      },
+      {
+        "family": "Deng",
+        "given": "Xinxin"
+      },
+      {
+        "family": "Li",
+        "given": "Xiuxia"
+      },
+      {
+        "family": "Yang",
+        "given": "Kehu"
+      }
+    ],
+    "container-title": "Chinese Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "1",
+    "DOI": "10.1186/s13020-023-00743-7",
+    "URL": "https://doi.org/10.1186/s13020-023-00743-7",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Xu, M., Yang, C., Nian, T., Tian, C., Zhou, L., Wu, Y., Li, Y., Deng, X., Li, X., Yang, K., 2023. Adverse effects associated with acupuncture therapies: An evidence mapping from 535 systematic reviews. Chin. Med. 18, 38. https://doi.org/10.1186/s13020-023-00743-7"
+  },
+  {
+    "id": "ref24",
+    "type": "article-journal",
+    "title": "Integrative research on the mechanisms of acupuncture mechanics and interdisciplinary innovation",
+    "author": [
+      {
+        "family": "Yunshan",
+        "given": "Liang"
+      },
+      {
+        "family": "Chengli",
+        "given": "Xu"
+      },
+      {
+        "family": "Peiming",
+        "given": "Zhang"
+      },
+      {
+        "family": "Haocheng",
+        "given": "Quan"
+      },
+      {
+        "family": "Xudong",
+        "given": "Liang"
+      },
+      {
+        "family": "Liming",
+        "given": "Lu"
+      }
+    ],
+    "container-title": "BioMedical Engineering OnLine",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "1",
+    "DOI": "10.1186/s12938-025-01357-w",
+    "URL": "https://doi.org/10.1186/s12938-025-01357-w",
+    "publisher": "Springer Science and Business Media LLC",
+    "note": "Yunshan, L., Chengli, X., Peiming, Z., Haocheng, Q., Xudong, L., Liming, L., 2025. Integrative research on the mechanisms of acupuncture mechanics and interdisciplinary innovation. Biomed. Eng. OnLine 24, 30. https://doi.org/10.1186/s12938-025-01357-w"
+  },
+  {
+    "id": "ref25",
+    "type": "article-journal",
+    "title": "Intervention of hypertension by acupuncture‐related therapies: A network meta‐analysis",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Huiling"
+      },
+      {
+        "family": "Xia",
+        "given": "Zheyuan"
+      },
+      {
+        "family": "Liu",
+        "given": "Yongjun"
+      },
+      {
+        "family": "Yu",
+        "given": "Shuang"
+      },
+      {
+        "family": "Shi",
+        "given": "Hui"
+      },
+      {
+        "family": "Meng",
+        "given": "Yahui"
+      },
+      {
+        "family": "Wu",
+        "given": "Xinyu"
+      }
+    ],
+    "container-title": "International Journal of Older People Nursing",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "3",
+    "DOI": "10.1111/opn.12613",
+    "URL": "https://doi.org/10.1111/opn.12613",
+    "publisher": "Wiley",
+    "note": "Zhang, H., Xia, Z., Liu, Y., Yu, S., Shi, H., Meng, Y., Wu, X., 2024. Intervention of hypertension by acupuncture-related therapies: A network meta-analysis. Int. J. Older People Nurs. 19, e12613. https://doi.org/10.1111/opn.12613"
+  },
+  {
+    "id": "ref26",
+    "type": "article-journal",
+    "title": "Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function, Stiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis",
+    "author": [
+      {
+        "family": "Zheng",
+        "given": "Chengqiang"
+      },
+      {
+        "family": "Zhou",
+        "given": "Tianxiu"
+      }
+    ],
+    "container-title": "Journal of Pain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "Volume 15",
+    "page": "315-329",
+    "DOI": "10.2147/jpr.s351320",
+    "URL": "https://doi.org/10.2147/jpr.s351320",
+    "publisher": "Informa UK Limited",
+    "note": "Zheng, C., Zhou, T., 2022. Effect of Acupuncture on Pain, Fatigue, Sleep, Physical Function, Stiffness, Well-Being, and Safety in Fibromyalgia: A Systematic Review and Meta-Analysis. J. Pain Res."
+  },
+  {
+    "id": "ref27",
+    "type": "article-journal",
     "title": "An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension",
     "author": [
       {
@@ -50,10 +1263,68 @@
     "DOI": "10.2147/ijgm.s387490",
     "URL": "https://doi.org/10.2147/ijgm.s387490",
     "publisher": "Informa UK Limited",
-    "note": "Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490 Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety Yanasta Yudo Pratama, et.al / PJPHSR, Vol. 5, No. 3 September, Page. 392–401 diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10."
+    "note": "Zhou, M., Bu, H., Wang, D., Wang, M., Guan, Y., Sun, X., Tian, Z., Wang, H., 2022. An Overview of Systematic Reviews: Acupuncture in the Treatment of Essential Hypertension. Int. J. Gen. Med. 15, 8093–8109. https://doi.org/10.2147/IJGM.S387490"
   },
   {
-    "id": "ref2",
+    "id": "ref28",
+    "type": "article-journal",
+    "title": "Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular diseases: Hypothalamus and autonomic nervous system",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Xiang"
+      },
+      {
+        "family": "Zhou",
+        "given": "Jie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Fan"
+      },
+      {
+        "family": "Shu",
+        "given": "Qi"
+      },
+      {
+        "family": "Wu",
+        "given": "Yan"
+      },
+      {
+        "family": "Chang",
+        "given": "Hui-min"
+      },
+      {
+        "family": "Zhang",
+        "given": "Bin"
+      },
+      {
+        "family": "Cai",
+        "given": "Rong-lin"
+      },
+      {
+        "family": "Yu",
+        "given": "Qing"
+      }
+    ],
+    "container-title": "Heliyon",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "19",
+    "page": "e38197",
+    "DOI": "10.1016/j.heliyon.2024.e38197",
+    "URL": "https://doi.org/10.1016/j.heliyon.2024.e38197",
+    "publisher": "Elsevier BV",
+    "note": "Zhou, X., Zhou, J., Zhang, F., Shu, Q., Wu, Y., Chang, H., Zhang, B., Cai, R., Yu, Q., 2024. Key targets of signal transduction neural mechanisms in acupuncture treatment of cardiovascular diseases: Hypothalamus and autonomic https://doi.org/10.1016/j.heliyon.2024.e38197 nervous system. Heliyon 10."
+  },
+  {
+    "id": "ref29",
     "type": "article-journal",
     "title": "New trials in resistant hypertension: mixed blessing stories",
     "author": [
@@ -87,6 +1358,6 @@
     "DOI": "10.1093/ckj/sfad251",
     "URL": "https://doi.org/10.1093/ckj/sfad251",
     "publisher": "Oxford University Press (OUP)",
-    "note": "Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251 Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Efficacy and Safety"
+    "note": "Zoccali, C., Mallamaci, F., De Nicola, L., Minutolo, R., 2024. New trials in resistant hypertension: mixed blessing stories. Clin. Kidney J. 17, sfad251. https://doi.org/10.1093/ckj/sfad251"
   }
 ]

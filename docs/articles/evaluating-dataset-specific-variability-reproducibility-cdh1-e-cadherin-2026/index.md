@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/
-- **PDF:** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf
+- **PDF (this repository):** https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026.pdf
+- **PDF (publisher):** https://journalofmedical.org//storage/articles/pdf/articles_20260427_064114.pdf
 - **OpenAlex:** https://openalex.org/W7155987109
 - **Keywords:** CDH1, E-cadherin, breast cancer, gene expression, differential gene expression, tumor suppressor, reproducibility, tumor versus normal tissue comparison
 

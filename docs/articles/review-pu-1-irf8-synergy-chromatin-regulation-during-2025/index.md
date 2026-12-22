@@ -11,7 +11,8 @@
 - **Publisher:** International Journal of Clinical Science and Medical Research
 - **Licence:** CC BY https://creativecommons.org/licenses/by/4.0/
 - **Page:** https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/
-- **PDF:** https://journalofmedical.org/index.php/ijcsmr/article/download/248/175
+- **PDF (this repository):** –
+- **PDF (publisher):** https://journalofmedical.org/index.php/ijcsmr/article/download/248/175
 - **OpenAlex:** https://openalex.org/W4410445046
 - **Keywords:** PU.1, IRF8, monocyte-to-macrophage differentiation, macrophage differentiation, chromatin regulation, chromatin remodeling, transcription factor synergy, chromatin accessibility, histone modifications, chronic inflammation, autoimmune disease, cancer
 
