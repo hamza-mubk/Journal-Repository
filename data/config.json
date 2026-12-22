@@ -14,18 +14,42 @@
     "affiliation": "Faculty of Medicine, Universitas Islam Indonesia",
     "affiliation_ror": "https://ror.org/000pmrk50",
     "location": "Yogyakarta, Indonesia",
-    "orcid": "0000-0001-5329-4442",
+    "orcid": "",
     "openalex_id": "A5071742215",
-    "researchgate": "https://www.researchgate.net/profile/Muhammad-Hamza-Mubarak"
+    "researchgate": "https://www.researchgate.net/profile/Muhammad-Hamza-Mubarak",
+    "orcid_note": "Add your own ORCID iD here when you have one. 0000-0001-5329-4442 belongs to a different Muhammad Mubarak and is ignored."
   },
   "sources": {
-    "openalex_author_ids": ["A5071742215"],
-    "use_orcid": true,
+    "openalex_author_ids": [
+      "A5071742215"
+    ],
+    "use_orcid": false,
     "include_dois": [],
     "exclude": [
-      {"openalex_id": "W7201863593", "doi": "10.1016/j.jtumed.2026.07.011", "reason": "Listed on the OpenAlex profile but not on ResearchGate; left out until the owner confirms it is his."}
+      {
+        "openalex_id": "W7201863593",
+        "doi": "10.1016/j.jtumed.2026.07.011",
+        "reason": "Listed on the OpenAlex profile but not on ResearchGate; left out until the owner confirms it is his."
+      },
+      {
+        "openalex_id": "W4402207364",
+        "doi": "10.14309/01.ajg.0001029720.24442.c6",
+        "reason": "A different Muhammad Mubarak (Cedars-Sinai) merged into the OpenAlex profile."
+      }
     ],
-    "only_types": ["article", "review", "letter", "editorial", "preprint", "book-chapter", "conference-paper"]
+    "only_types": [
+      "article",
+      "review",
+      "letter",
+      "editorial",
+      "preprint",
+      "book-chapter",
+      "conference-paper"
+    ],
+    "ignore_orcids": [
+      "0000-0001-5329-4442"
+    ],
+    "owner_name_must_contain": "Hamza"
   },
   "pdf": {
     "mirror_open_licences_only": true,

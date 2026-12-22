@@ -194,6 +194,19 @@ def discover() -> dict:
     return found
 
 
+def owner_name_ok(raw: dict | None) -> bool:
+    """Guard against namesakes merged into the OpenAlex profile."""
+    need = (CONFIG["sources"].get("owner_name_must_contain") or "").lower()
+    if not need or not raw:
+        return True
+    ids = set(CONFIG["sources"].get("openalex_author_ids", []))
+    for a in raw.get("authorships", []):
+        if short_id((a.get("author") or {}).get("id")) in ids:
+            name = (a.get("raw_author_name") or (a.get("author") or {}).get("display_name") or "").lower()
+            return need in name
+    return True  # owner not matched by id (manual DOI): trust the list
+
+
 def excluded(key: str, doi: str | None) -> bool:
     for e in CONFIG["sources"].get("exclude", []):
         if e.get("openalex_id") and e["openalex_id"] == key:
@@ -214,8 +227,11 @@ def from_openalex(w: dict) -> dict:
     for a in w.get("authorships", []):
         au = a.get("author") or {}
         orcid = (au.get("orcid") or "").replace("https://orcid.org/", "") or None
+        if orcid in CONFIG["sources"].get("ignore_orcids", []):
+            orcid = None
         authors.append({
             "name": au.get("display_name") or a.get("raw_author_name"),
+            "raw_name": a.get("raw_author_name"),
             "openalex_id": short_id(au.get("id")),
             "orcid": orcid,
             "position": a.get("author_position"),
@@ -381,18 +397,38 @@ def parse_references(text: str) -> list[dict]:
     return out[:400]
 
 
+def manual_pdf(rec: dict) -> Path | None:
+    """A PDF the owner put in data/pdfs/, named by OpenAlex id or by DOI with / replaced by _."""
+    folder = DATA / "pdfs"
+    names = [rec.get("openalex_id"), (rec.get("doi") or "").replace("/", "_")]
+    for n in names:
+        if n and (folder / (n + ".pdf")).exists():
+            return folder / (n + ".pdf")
+    return None
+
+
 def mirror_pdf(rec: dict) -> None:
     lic = rec.get("license") or rec.get("license_url")
     pdf_url = rec.get("publisher_pdf_url")
     rec["pdf_mirrored"] = False
-    if not pdf_url:
+    own = manual_pdf(rec)
+    if own:
+        target_dir = DOCS / "articles" / rec["slug"]
+        target_dir.mkdir(parents=True, exist_ok=True)
+        target = target_dir / (rec["slug"] + ".pdf")
+        if not target.exists() or target.read_bytes() != own.read_bytes():
+            shutil.copyfile(own, target)
+            log("  using PDF supplied in", own.relative_to(ROOT))
+        rec["pdf_source"] = "supplied by the author"
+        pdf_url = None
+    if not pdf_url and not own:
         return
-    if CONFIG["pdf"].get("mirror_open_licences_only", True) and not is_open_licence(lic):
+    if not own and CONFIG["pdf"].get("mirror_open_licences_only", True) and not is_open_licence(lic):
         rec["pdf_note"] = "Not mirrored: no open licence found. Read it at the publisher."
         return
     target_dir = DOCS / "articles" / rec["slug"]
     target = target_dir / (rec["slug"] + ".pdf")
-    if not target.exists():
+    if not own and not target.exists():
         data = http_get(pdf_url, accept="application/pdf,*/*", raw=True, max_bytes=CONFIG["pdf"].get("max_bytes", 5000000))
         if not data or not data[:5].startswith(b"%PDF"):
             rec["pdf_note"] = "The publisher PDF could not be downloaded automatically."
@@ -439,6 +475,9 @@ def main() -> int:
         if excluded(key, doi):
             continue
         if raw and allowed and raw.get("type") not in allowed:
+            continue
+        if not owner_name_ok(raw):
+            log("  skipped (author name does not match the owner):", key)
             continue
         rec = from_openalex(raw) if raw else {"openalex_id": None, "doi": doi, "authors": []}
         old = existing.get(rec.get("openalex_id") or rec.get("doi")) or next((v for v in existing.values() if doi and v.get("doi") == doi), None)

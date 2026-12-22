@@ -40,6 +40,9 @@ def load_works() -> list[dict]:
         w = json.loads(p.read_text(encoding="utf-8"))
         if w.get("openalex_id") in excl_ids or (w.get("doi") or "") in excl_dois:
             continue
+        for a in w.get("authors", []):
+            if a.get("orcid") in CONFIG["sources"].get("ignore_orcids", []):
+                a["orcid"] = None
         works.append(w)
     works.sort(key=lambda w: (w.get("publication_date") or "", w.get("title") or ""), reverse=True)
     return works
@@ -590,7 +593,7 @@ def article_page(w) -> str:
 </section>
 {('<section class="block" id="full-text"><h2>Full text</h2><p class="meta">Text extracted from the openly licensed PDF (' + e(lic_label(w) or 'open licence') + '). Figures and tables are in the PDF.</p><details><summary>Read the full text (' + format(w.get("fulltext_words") or len(ft.split()), ",") + ' words)</summary><div class="fulltext">' + paragraphs(ft) + '</div></details></section>') if ft else ''}
 {('<section class="block" id="references"><h2>References (' + str(len(refs)) + ')</h2><p class="meta">' + e(ref_src) + '</p><ol class="refs">' + ref_html + '</ol></section>') if refs else ''}
-{('<p class="meta">' + e(w['pdf_note']) + '</p>') if w.get('pdf_note') else ''}
+{('<p class="meta">The PDF is available from the publisher: <a href="' + e(w['publisher_pdf_url']) + '">open the publisher PDF</a>.</p>') if (not w.get('pdf_mirrored') and w.get('publisher_pdf_url')) else ''}
 <p class="meta"><a href="../../index.html">← All articles</a></p>
 </article></main>
 """

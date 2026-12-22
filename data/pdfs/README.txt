@@ -1,0 +1,1 @@
+Put a PDF here to publish it on an article page, for example W4410445046.pdf (OpenAlex id, shown in each article's JSON) or 10.55677_ijcsmr_v5i5-06_2025.pdf (DOI with / as _). Only add files you have the right to post: an openly licensed journal PDF or your accepted manuscript.
