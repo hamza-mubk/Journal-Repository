@@ -371,6 +371,17 @@
     },
     {
       "authors": [
+        "Charlotta G. Lebedenko",
+        "Ipsita A. Banerjee"
+      ],
+      "doi": "10.3390/biomimetics6020040",
+      "journal": "Biomimetics",
+      "openalex_id": "W3174537929",
+      "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
+      "year": 2021
+    },
+    {
+      "authors": [
         "Elena A. Gantsova",
         "Oxana V. Serova",
         "Polina Vishnyakova",
@@ -383,17 +394,6 @@
       "openalex_id": "W4396229026",
       "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
       "year": 2024
-    },
-    {
-      "authors": [
-        "Charlotta G. Lebedenko",
-        "Ipsita A. Banerjee"
-      ],
-      "doi": "10.3390/biomimetics6020040",
-      "journal": "Biomimetics",
-      "openalex_id": "W3174537929",
-      "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
-      "year": 2021
     },
     {
       "authors": [
@@ -1566,7 +1566,7 @@
     "Pluripotent Stem Cells Research"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-23T07:16:16Z",
   "volume": "5",
   "year": 2025
 }

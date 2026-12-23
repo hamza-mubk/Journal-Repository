@@ -137,7 +137,7 @@
     },
     {
       "authors": [
-        "Asil Sadeq",
+        "Alshimaysawee Sadeq",
         "Shaista Salman Guraya",
         "Brian A Fahey",
         "Eric Clarke",
@@ -254,19 +254,6 @@
     },
     {
       "authors": [
-        "Noor Alamgir",
-        "Muhammad Alamgir Khan",
-        "Syed Fawad Mashhadi",
-        "Syeda Alishba Zahra Naqvi"
-      ],
-      "doi": "10.12669/pjms.41.6.11736",
-      "journal": "Pakistan Journal of Medical Sciences",
-      "openalex_id": "W4410943741",
-      "title": "Exploring medical professionalism in undergraduate medical students - A Cross sectional Study",
-      "year": 2025
-    },
-    {
-      "authors": [
         "S.M.B.W. Vilagra",
         "Marlon Mohamud Vilagra",
         "Renata Rocha Barreto Giaxa",
@@ -280,6 +267,19 @@
       "openalex_id": "W4392586507",
       "title": "Professional values at the beginning of medical school: a quasi-experimental study",
       "year": 2024
+    },
+    {
+      "authors": [
+        "Noor Alamgir",
+        "Muhammad Alamgir Khan",
+        "Syed Fawad Mashhadi",
+        "Syeda Alishba Zahra Naqvi"
+      ],
+      "doi": "10.12669/pjms.41.6.11736",
+      "journal": "Pakistan Journal of Medical Sciences",
+      "openalex_id": "W4410943741",
+      "title": "Exploring medical professionalism in undergraduate medical students - A Cross sectional Study",
+      "year": 2025
     },
     {
       "authors": [
@@ -1237,7 +1237,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-23T07:16:16Z",
   "volume": "8",
   "year": 2026
 }

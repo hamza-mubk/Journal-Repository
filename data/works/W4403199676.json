@@ -329,7 +329,7 @@
         "et al."
       ],
       "doi": "10.1093/jnci/djaa023",
-      "journal": "JNCI Journal of the National Cancer Institute",
+      "journal": "JNCI: Journal of the National Cancer Institute",
       "openalex_id": "W3007999894",
       "title": "The Contribution of Germline Predisposition Gene Mutations to Clinical Subtypes of Invasive Breast Cancer From a Clinical Genetic Testing Cohort",
       "year": 2020
@@ -3205,7 +3205,7 @@
     "Breast Cancer Treatment Studies"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-23T07:16:16Z",
   "volume": "1",
   "year": 2024
 }

@@ -332,21 +332,6 @@
     },
     {
       "authors": [
-        "Tae‐Hun Kim",
-        "Myeong Soo Lee",
-        "Stephen Birch",
-        "Terje Alræk",
-        "Arne Johan Norheim",
-        "Jung Won Kang"
-      ],
-      "doi": "10.1016/j.heliyon.2023.e20577",
-      "journal": "Heliyon",
-      "openalex_id": "W4387211148",
-      "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
-      "year": 2023
-    },
-    {
-      "authors": [
         "Annalisa Biffi",
         "Fosca Quarti‐Trevano",
         "Jennifer Vanoli",
@@ -360,6 +345,21 @@
       "openalex_id": "W4397008804",
       "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
       "year": 2024
+    },
+    {
+      "authors": [
+        "Tae‐Hun Kim",
+        "Myeong Soo Lee",
+        "Stephen Birch",
+        "Terje Alræk",
+        "Arne Johan Norheim",
+        "Jung Won Kang"
+      ],
+      "doi": "10.1016/j.heliyon.2023.e20577",
+      "journal": "Heliyon",
+      "openalex_id": "W4387211148",
+      "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
+      "year": 2023
     },
     {
       "authors": [
@@ -489,7 +489,7 @@
         "Sihan Wang",
         "Jiatuo Xu",
         "Xiaojuan Hu",
-        "Ji Cui"
+        "Ji Wen Cui"
       ],
       "doi": "10.1097/md.0000000000026412",
       "journal": "Medicine",
@@ -2090,7 +2090,7 @@
     "Traditional Chinese Medicine Studies"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-23T07:16:16Z",
   "volume": "5",
   "year": 2025
 }

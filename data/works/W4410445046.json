@@ -371,22 +371,6 @@
     },
     {
       "authors": [
-        "Yilong Fang",
-        "Weile Chen",
-        "Zhe Li",
-        "Yu Chen",
-        "Xuming Wu",
-        "Xiangling Zhu",
-        "et al."
-      ],
-      "doi": "10.3389/fimmu.2022.1001201",
-      "journal": "Frontiers in Immunology",
-      "openalex_id": "W4303184314",
-      "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
-      "year": 2022
-    },
-    {
-      "authors": [
         "Natalia Pinello",
         "Renhua Song",
         "Quintin Lee",
@@ -400,6 +384,22 @@
       "openalex_id": "W4398246067",
       "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
       "year": 2024
+    },
+    {
+      "authors": [
+        "Yilong Fang",
+        "Weile Chen",
+        "Zhe Li",
+        "Yu Chen",
+        "Xuming Wu",
+        "Xiangling Zhu",
+        "et al."
+      ],
+      "doi": "10.3389/fimmu.2022.1001201",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W4303184314",
+      "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
+      "year": 2022
     },
     {
       "authors": [
@@ -1875,7 +1875,7 @@
     "Cytokine Signaling Pathways and Interactions"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-23T07:16:16Z",
   "volume": "5",
   "year": 2025
 }

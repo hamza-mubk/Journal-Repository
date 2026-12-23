@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-22T05:35:47Z",
+  "generated": "2026-12-23T07:20:14Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -2968,7 +2968,7 @@
             "Charles S Fuchs"
           ],
           "doi": "10.1093/jnci/94.17.1293",
-          "journal": "JNCI Journal of the National Cancer Institute",
+          "journal": "JNCI: Journal of the National Cancer Institute",
           "openalex_id": "W2156111230",
           "title": "Dietary Sugar, Glycemic Load, and Pancreatic Cancer Risk in a Prospective Study",
           "year": 2002
@@ -5872,7 +5872,7 @@
         "Cancer, Lipids, and Metabolism"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
@@ -6055,7 +6055,7 @@
             "et al."
           ],
           "doi": "10.1093/jnci/djab036",
-          "journal": "JNCI Journal of the National Cancer Institute",
+          "journal": "JNCI: Journal of the National Cancer Institute",
           "openalex_id": "W3133959868",
           "title": "Endometrial Cancer Risk in Women With Germline BRCA1 or BRCA2 Mutations: Multicenter Cohort Study",
           "year": 2021
@@ -7176,7 +7176,7 @@
         "Mechanisms of cancer metastasis"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/evaluating-dataset-specific-variability-reproducibility-cdh1-e-cadherin-2026/",
@@ -16134,7 +16134,7 @@
         },
         {
           "authors": [
-            "Asil Sadeq",
+            "Alshimaysawee Sadeq",
             "Shaista Salman Guraya",
             "Brian A Fahey",
             "Eric Clarke",
@@ -16251,19 +16251,6 @@
         },
         {
           "authors": [
-            "Noor Alamgir",
-            "Muhammad Alamgir Khan",
-            "Syed Fawad Mashhadi",
-            "Syeda Alishba Zahra Naqvi"
-          ],
-          "doi": "10.12669/pjms.41.6.11736",
-          "journal": "Pakistan Journal of Medical Sciences",
-          "openalex_id": "W4410943741",
-          "title": "Exploring medical professionalism in undergraduate medical students - A Cross sectional Study",
-          "year": 2025
-        },
-        {
-          "authors": [
             "S.M.B.W. Vilagra",
             "Marlon Mohamud Vilagra",
             "Renata Rocha Barreto Giaxa",
@@ -16277,6 +16264,19 @@
           "openalex_id": "W4392586507",
           "title": "Professional values at the beginning of medical school: a quasi-experimental study",
           "year": 2024
+        },
+        {
+          "authors": [
+            "Noor Alamgir",
+            "Muhammad Alamgir Khan",
+            "Syed Fawad Mashhadi",
+            "Syeda Alishba Zahra Naqvi"
+          ],
+          "doi": "10.12669/pjms.41.6.11736",
+          "journal": "Pakistan Journal of Medical Sciences",
+          "openalex_id": "W4410943741",
+          "title": "Exploring medical professionalism in undergraduate medical students - A Cross sectional Study",
+          "year": 2025
         },
         {
           "authors": [
@@ -17233,7 +17233,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
@@ -25423,6 +25423,17 @@
         },
         {
           "authors": [
+            "Charlotta G. Lebedenko",
+            "Ipsita A. Banerjee"
+          ],
+          "doi": "10.3390/biomimetics6020040",
+          "journal": "Biomimetics",
+          "openalex_id": "W3174537929",
+          "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
+          "year": 2021
+        },
+        {
+          "authors": [
             "Elena A. Gantsova",
             "Oxana V. Serova",
             "Polina Vishnyakova",
@@ -25435,17 +25446,6 @@
           "openalex_id": "W4396229026",
           "title": "Mechanisms and physiological relevance of acid-base exchange in functional units of the kidney",
           "year": 2024
-        },
-        {
-          "authors": [
-            "Charlotta G. Lebedenko",
-            "Ipsita A. Banerjee"
-          ],
-          "doi": "10.3390/biomimetics6020040",
-          "journal": "Biomimetics",
-          "openalex_id": "W3174537929",
-          "title": "Enhancing Kidney Vasculature in Tissue Engineering—Current Trends and Approaches: A Review",
-          "year": 2021
         },
         {
           "authors": [
@@ -26617,7 +26617,7 @@
         "Pluripotent Stem Cells Research"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
@@ -26969,21 +26969,6 @@
         },
         {
           "authors": [
-            "Tae‐Hun Kim",
-            "Myeong Soo Lee",
-            "Stephen Birch",
-            "Terje Alræk",
-            "Arne Johan Norheim",
-            "Jung Won Kang"
-          ],
-          "doi": "10.1016/j.heliyon.2023.e20577",
-          "journal": "Heliyon",
-          "openalex_id": "W4387211148",
-          "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
-          "year": 2023
-        },
-        {
-          "authors": [
             "Annalisa Biffi",
             "Fosca Quarti‐Trevano",
             "Jennifer Vanoli",
@@ -26997,6 +26982,21 @@
           "openalex_id": "W4397008804",
           "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
           "year": 2024
+        },
+        {
+          "authors": [
+            "Tae‐Hun Kim",
+            "Myeong Soo Lee",
+            "Stephen Birch",
+            "Terje Alræk",
+            "Arne Johan Norheim",
+            "Jung Won Kang"
+          ],
+          "doi": "10.1016/j.heliyon.2023.e20577",
+          "journal": "Heliyon",
+          "openalex_id": "W4387211148",
+          "title": "Publication status and reporting quality of case reports on acupuncture-related adverse events: A systematic reviews of case studies",
+          "year": 2023
         },
         {
           "authors": [
@@ -27126,7 +27126,7 @@
             "Sihan Wang",
             "Jiatuo Xu",
             "Xiaojuan Hu",
-            "Ji Cui"
+            "Ji Wen Cui"
           ],
           "doi": "10.1097/md.0000000000026412",
           "journal": "Medicine",
@@ -28726,7 +28726,7 @@
         "Traditional Chinese Medicine Studies"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
@@ -29116,22 +29116,6 @@
         },
         {
           "authors": [
-            "Yilong Fang",
-            "Weile Chen",
-            "Zhe Li",
-            "Yu Chen",
-            "Xuming Wu",
-            "Xiangling Zhu",
-            "et al."
-          ],
-          "doi": "10.3389/fimmu.2022.1001201",
-          "journal": "Frontiers in Immunology",
-          "openalex_id": "W4303184314",
-          "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
-          "year": 2022
-        },
-        {
-          "authors": [
             "Natalia Pinello",
             "Renhua Song",
             "Quintin Lee",
@@ -29145,6 +29129,22 @@
           "openalex_id": "W4398246067",
           "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
           "year": 2024
+        },
+        {
+          "authors": [
+            "Yilong Fang",
+            "Weile Chen",
+            "Zhe Li",
+            "Yu Chen",
+            "Xuming Wu",
+            "Xiangling Zhu",
+            "et al."
+          ],
+          "doi": "10.3389/fimmu.2022.1001201",
+          "journal": "Frontiers in Immunology",
+          "openalex_id": "W4303184314",
+          "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
+          "year": 2022
         },
         {
           "authors": [
@@ -30619,7 +30619,7 @@
         "Cytokine Signaling Pathways and Interactions"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-pu-1-irf8-synergy-chromatin-regulation-during-2025/",
@@ -32818,7 +32818,7 @@
             "et al."
           ],
           "doi": "10.1093/jnci/djaa023",
-          "journal": "JNCI Journal of the National Cancer Institute",
+          "journal": "JNCI: Journal of the National Cancer Institute",
           "openalex_id": "W3007999894",
           "title": "The Contribution of Germline Predisposition Gene Mutations to Clinical Subtypes of Invasive Breast Cancer From a Clinical Genetic Testing Cohort",
           "year": 2020
@@ -35693,7 +35693,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-23T07:16:16Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",
