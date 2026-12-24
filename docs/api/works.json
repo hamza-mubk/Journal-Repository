@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-23T07:20:14Z",
+  "generated": "2026-12-24T07:27:27Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -183,7 +183,7 @@
           "authors": [
             "Samuel N. Goldman",
             "Gregory K. Paschal",
-            "Kyle Mani",
+            "Kyle A. Mani",
             "Frederik Abel",
             "Fedan Avrumova",
             "Andrew A. Sama",
@@ -677,7 +677,7 @@
         "Spinal Fractures and Fixation Techniques"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-24T07:26:44Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
@@ -2965,7 +2965,7 @@
             "Edward L Giovannucci",
             "Walter C. Willett",
             "Graham A. Colditz",
-            "Charles S Fuchs"
+            "Charles S. Fuchs"
           ],
           "doi": "10.1093/jnci/94.17.1293",
           "journal": "JNCI: Journal of the National Cancer Institute",
@@ -3070,7 +3070,7 @@
             "et al."
           ],
           "doi": "10.1158/1055-9965.epi-09-0862",
-          "journal": "Cancer Epidemiology Biomarkers & Prevention",
+          "journal": "Cancer Epidemiology, Biomarkers & Prevention",
           "openalex_id": "W2115588982",
           "title": "Soft Drink and Juice Consumption and Risk of Pancreatic Cancer: The Singapore Chinese Health Study",
           "year": 2010
@@ -3118,7 +3118,7 @@
             "et al."
           ],
           "doi": "10.1158/1055-9965.epi-05-0459",
-          "journal": "Cancer Epidemiology Biomarkers & Prevention",
+          "journal": "Cancer Epidemiology, Biomarkers & Prevention",
           "openalex_id": "W2052284041",
           "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
           "year": 2005
@@ -5872,7 +5872,7 @@
         "Cancer, Lipids, and Metabolism"
       ],
       "type": "article",
-      "updated": "2026-12-23T07:16:16Z",
+      "updated": "2026-12-24T07:26:44Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
@@ -18593,20 +18593,6 @@
         },
         {
           "authors": [
-            "Ilaisaane Foli Fakapulia",
-            "Willie Solomona Time",
-            "Genevieve TuiSamoa",
-            "Latika Samalia",
-            "Erik Wibowo"
-          ],
-          "doi": "10.1002/ase.2380",
-          "journal": "Anatomical Sciences Education",
-          "openalex_id": "W4391400240",
-          "title": "Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago",
-          "year": 2024
-        },
-        {
-          "authors": [
             "Solomon Tesfaye",
             "Niguse Hamba",
             "Wakjira Kebede",
@@ -18620,6 +18606,20 @@
           "openalex_id": "W3181774930",
           "title": "Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools",
           "year": 2021
+        },
+        {
+          "authors": [
+            "Ilaisaane Foli Fakapulia",
+            "Willie Solomona Time",
+            "Genevieve TuiSamoa",
+            "Latika Samalia",
+            "Erik Wibowo"
+          ],
+          "doi": "10.1002/ase.2380",
+          "journal": "Anatomical Sciences Education",
+          "openalex_id": "W4391400240",
+          "title": "Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago",
+          "year": 2024
         },
         {
           "authors": [
@@ -20579,7 +20579,7 @@
         "Organ Donation and Transplantation"
       ],
       "type": "review",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-24T07:26:44Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
@@ -25361,7 +25361,7 @@
         {
           "authors": [
             "Jiao Lv",
-            "Haiying Yu",
+            "Honghai Yu",
             "Sasa Du",
             "Pengyu Xu",
             "Yunyun Zhao",
@@ -25437,7 +25437,7 @@
             "Elena A. Gantsova",
             "Oxana V. Serova",
             "Polina Vishnyakova",
-            "I. E. Deyev",
+            "Igor E. Deyev",
             "Andrey V. Elchaninov",
             "Timur Fatkhudinov"
           ],
@@ -26617,7 +26617,7 @@
         "Pluripotent Stem Cells Research"
       ],
       "type": "article",
-      "updated": "2026-12-23T07:16:16Z",
+      "updated": "2026-12-24T07:26:44Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/exploring-nephron-repair-embryonic-stem-cells-review-stem-2025/",
@@ -32864,7 +32864,7 @@
             "Dorte Glintborg",
             "Guy G. T'Sjoen",
             "Pernille Ravn",
-            "Marianne Andersen"
+            "Marianne Skovsager Andersen"
           ],
           "doi": "10.1530/eje-21-0059",
           "journal": "European Journal of Endocrinology",
@@ -35693,7 +35693,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-23T07:16:16Z",
+      "updated": "2026-12-24T07:26:44Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",

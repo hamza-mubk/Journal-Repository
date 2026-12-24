@@ -393,7 +393,7 @@
         "Edward L Giovannucci",
         "Walter C. Willett",
         "Graham A. Colditz",
-        "Charles S Fuchs"
+        "Charles S. Fuchs"
       ],
       "doi": "10.1093/jnci/94.17.1293",
       "journal": "JNCI: Journal of the National Cancer Institute",
@@ -498,7 +498,7 @@
         "et al."
       ],
       "doi": "10.1158/1055-9965.epi-09-0862",
-      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "journal": "Cancer Epidemiology, Biomarkers & Prevention",
       "openalex_id": "W2115588982",
       "title": "Soft Drink and Juice Consumption and Risk of Pancreatic Cancer: The Singapore Chinese Health Study",
       "year": 2010
@@ -546,7 +546,7 @@
         "et al."
       ],
       "doi": "10.1158/1055-9965.epi-05-0459",
-      "journal": "Cancer Epidemiology Biomarkers & Prevention",
+      "journal": "Cancer Epidemiology, Biomarkers & Prevention",
       "openalex_id": "W2052284041",
       "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
       "year": 2005
@@ -3300,7 +3300,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-23T07:16:16Z",
+  "updated": "2026-12-24T07:26:44Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",

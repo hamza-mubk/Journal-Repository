@@ -417,20 +417,6 @@
     },
     {
       "authors": [
-        "Ilaisaane Foli Fakapulia",
-        "Willie Solomona Time",
-        "Genevieve TuiSamoa",
-        "Latika Samalia",
-        "Erik Wibowo"
-      ],
-      "doi": "10.1002/ase.2380",
-      "journal": "Anatomical Sciences Education",
-      "openalex_id": "W4391400240",
-      "title": "Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago",
-      "year": 2024
-    },
-    {
-      "authors": [
         "Solomon Tesfaye",
         "Niguse Hamba",
         "Wakjira Kebede",
@@ -444,6 +430,20 @@
       "openalex_id": "W3181774930",
       "title": "Assessment of Ethical Compliance of Handling and Usage of the Human Body in Anatomical Facilities of Ethiopian Medical Schools",
       "year": 2021
+    },
+    {
+      "authors": [
+        "Ilaisaane Foli Fakapulia",
+        "Willie Solomona Time",
+        "Genevieve TuiSamoa",
+        "Latika Samalia",
+        "Erik Wibowo"
+      ],
+      "doi": "10.1002/ase.2380",
+      "journal": "Anatomical Sciences Education",
+      "openalex_id": "W4391400240",
+      "title": "Does religiosity play a role in anatomy learning? Perspectives from Pasifika students at the University of Otago",
+      "year": 2024
     },
     {
       "authors": [
@@ -2404,7 +2404,7 @@
     "Organ Donation and Transplantation"
   ],
   "type": "review",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-24T07:26:44Z",
   "volume": "8",
   "year": 2026
 }
