@@ -546,7 +546,7 @@
         "Laura P. Stabile"
       ],
       "doi": "10.1007/978-3-030-50224-9_2",
-      "journal": "Advances in experimental medicine and biology",
+      "journal": "Advances in Experimental Medicine and Biology",
       "openalex_id": "W3096316283",
       "title": "The Impact of Estrogen in the Tumor Microenvironment",
       "year": 2020
@@ -565,6 +565,18 @@
     },
     {
       "authors": [
+        "Laura Cortesi",
+        "Claudia Piombino",
+        "Angela Toss"
+      ],
+      "doi": "10.3390/jpm11040245",
+      "journal": "Journal of Personalized Medicine",
+      "openalex_id": "W3141716038",
+      "title": "Germline Mutations in Other Homologous Recombination Repair-Related Genes Than BRCA1/2: Predictive or Prognostic Factors?",
+      "year": 2021
+    },
+    {
+      "authors": [
         "Sissel Hauge",
         "Adrian Eek Mariampillai",
         "Gro Elise Rødland",
@@ -576,18 +588,6 @@
       "journal": "International Journal of Radiation Biology",
       "openalex_id": "W3157017599",
       "title": "Expanding roles of cell cycle checkpoint inhibitors in radiation oncology",
-      "year": 2021
-    },
-    {
-      "authors": [
-        "Laura Cortesi",
-        "Claudia Piombino",
-        "Angela Toss"
-      ],
-      "doi": "10.3390/jpm11040245",
-      "journal": "Journal of Personalized Medicine",
-      "openalex_id": "W3141716038",
-      "title": "Germline Mutations in Other Homologous Recombination Repair-Related Genes Than BRCA1/2: Predictive or Prognostic Factors?",
       "year": 2021
     },
     {
@@ -3203,7 +3203,7 @@
     "Breast Cancer Treatment Studies"
   ],
   "type": "article",
-  "updated": "2026-12-24T07:26:44Z",
+  "updated": "2026-12-25T07:40:12Z",
   "volume": "1",
   "year": 2024,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",
