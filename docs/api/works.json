@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-25T07:41:06Z",
+  "generated": "2026-12-26T07:18:18Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -210,22 +210,6 @@
         },
         {
           "authors": [
-            "Francesca Salamanna",
-            "Deyanira Contartese",
-            "Giuseppe Tedesco",
-            "Alberto Ruffilli",
-            "Marco Manzetti",
-            "Giovanni Viroli",
-            "et al."
-          ],
-          "doi": "10.1002/jsp2.1347",
-          "journal": "JOR Spine",
-          "openalex_id": "W4400117998",
-          "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
-          "year": 2024
-        },
-        {
-          "authors": [
             "Todd J. Lansford",
             "Daniel Kwangwon Park",
             "Joshua James Wind",
@@ -238,6 +222,22 @@
           "journal": "The International Journal of Spine Surgery",
           "openalex_id": "W4400977230",
           "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
+          "year": 2024
+        },
+        {
+          "authors": [
+            "Francesca Salamanna",
+            "Deyanira Contartese",
+            "Giuseppe Tedesco",
+            "Alberto Ruffilli",
+            "Marco Manzetti",
+            "Giovanni Viroli",
+            "et al."
+          ],
+          "doi": "10.1002/jsp2.1347",
+          "journal": "JOR Spine",
+          "openalex_id": "W4400117998",
+          "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
           "year": 2024
         },
         {
@@ -677,7 +677,7 @@
         "Spinal Fractures and Fixation Techniques"
       ],
       "type": "article",
-      "updated": "2026-12-24T07:26:44Z",
+      "updated": "2026-12-26T07:17:34Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
@@ -20893,6 +20893,18 @@
         },
         {
           "authors": [
+            "Yoko Nagai",
+            "Christopher Iain Jones",
+            "Arjune Sen"
+          ],
+          "doi": "10.3389/fneur.2019.00377",
+          "journal": "Frontiers in Neurology",
+          "openalex_id": "W2941095674",
+          "title": "Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis",
+          "year": 2019
+        },
+        {
+          "authors": [
             "Noor Ashikin Zulkurnaini",
             "Ros Shilawani S. Abdul Kadir",
             "Zunairah Hj Murat",
@@ -20915,18 +20927,6 @@
           "openalex_id": "W2785979835",
           "title": "The auditory cortex hosts network nodes influential for emotion processing: An fMRI study on music-evoked fear and joy",
           "year": 2018
-        },
-        {
-          "authors": [
-            "Yoko Nagai",
-            "Christopher Iain Jones",
-            "Arjune Sen"
-          ],
-          "doi": "10.3389/fneur.2019.00377",
-          "journal": "Frontiers in Neurology",
-          "openalex_id": "W2941095674",
-          "title": "Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis",
-          "year": 2019
         },
         {
           "authors": [
@@ -22893,7 +22893,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-25T07:40:12Z",
+      "updated": "2026-12-26T07:17:34Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",

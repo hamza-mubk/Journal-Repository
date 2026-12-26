@@ -3,7 +3,7 @@
 > Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.
 
 Author: Muhammad Hamza Mubarak (ORCID ), Faculty of Medicine, Universitas Islam Indonesia.
-All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12-25.
+All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12-26.
 
 ## Data
 

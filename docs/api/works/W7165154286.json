@@ -190,22 +190,6 @@
     },
     {
       "authors": [
-        "Francesca Salamanna",
-        "Deyanira Contartese",
-        "Giuseppe Tedesco",
-        "Alberto Ruffilli",
-        "Marco Manzetti",
-        "Giovanni Viroli",
-        "et al."
-      ],
-      "doi": "10.1002/jsp2.1347",
-      "journal": "JOR Spine",
-      "openalex_id": "W4400117998",
-      "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
-      "year": 2024
-    },
-    {
-      "authors": [
         "Todd J. Lansford",
         "Daniel Kwangwon Park",
         "Joshua James Wind",
@@ -218,6 +202,22 @@
       "journal": "The International Journal of Spine Surgery",
       "openalex_id": "W4400977230",
       "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Francesca Salamanna",
+        "Deyanira Contartese",
+        "Giuseppe Tedesco",
+        "Alberto Ruffilli",
+        "Marco Manzetti",
+        "Giovanni Viroli",
+        "et al."
+      ],
+      "doi": "10.1002/jsp2.1347",
+      "journal": "JOR Spine",
+      "openalex_id": "W4400117998",
+      "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
       "year": 2024
     },
     {
@@ -657,7 +657,7 @@
     "Spinal Fractures and Fixation Techniques"
   ],
   "type": "article",
-  "updated": "2026-12-24T07:26:44Z",
+  "updated": "2026-12-26T07:17:34Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
