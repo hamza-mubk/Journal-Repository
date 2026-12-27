@@ -295,18 +295,6 @@
     },
     {
       "authors": [
-        "Yoko Nagai",
-        "Christopher Iain Jones",
-        "Arjune Sen"
-      ],
-      "doi": "10.3389/fneur.2019.00377",
-      "journal": "Frontiers in Neurology",
-      "openalex_id": "W2941095674",
-      "title": "Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis",
-      "year": 2019
-    },
-    {
-      "authors": [
         "Noor Ashikin Zulkurnaini",
         "Ros Shilawani S. Abdul Kadir",
         "Zunairah Hj Murat",
@@ -317,6 +305,18 @@
       "openalex_id": "W2021851752",
       "title": "The Comparison between Listening to Al-Quran and Listening to Classical Music on the Brainwave Signal for the Alpha Band",
       "year": 2012
+    },
+    {
+      "authors": [
+        "Yoko Nagai",
+        "Christopher Iain Jones",
+        "Arjune Sen"
+      ],
+      "doi": "10.3389/fneur.2019.00377",
+      "journal": "Frontiers in Neurology",
+      "openalex_id": "W2941095674",
+      "title": "Galvanic Skin Response (GSR)/Electrodermal/Skin Conductance Biofeedback on Epilepsy: A Systematic Review and Meta-Analysis",
+      "year": 2019
     },
     {
       "authors": [
@@ -2296,7 +2296,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-26T07:17:34Z",
+  "updated": "2026-12-27T07:15:24Z",
   "volume": "8",
   "year": 2026
 }
