@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-27T07:16:06Z",
+  "generated": "2026-12-28T08:07:41Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -210,22 +210,6 @@
         },
         {
           "authors": [
-            "Todd J. Lansford",
-            "Daniel Kwangwon Park",
-            "Joshua James Wind",
-            "Pierce Dalton Nunley",
-            "Timothy A. Peppers",
-            "Anthony J. Russo",
-            "et al."
-          ],
-          "doi": "10.14444/8612",
-          "journal": "The International Journal of Spine Surgery",
-          "openalex_id": "W4400977230",
-          "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
-          "year": 2024
-        },
-        {
-          "authors": [
             "Francesca Salamanna",
             "Deyanira Contartese",
             "Giuseppe Tedesco",
@@ -238,6 +222,22 @@
           "journal": "JOR Spine",
           "openalex_id": "W4400117998",
           "title": "Efficacy of using autologous cells with graft substitutes for spinal fusion surgery: A systematic review and meta‐analysis of clinical outcomes and imaging features",
+          "year": 2024
+        },
+        {
+          "authors": [
+            "Todd J. Lansford",
+            "Daniel Kwangwon Park",
+            "Joshua James Wind",
+            "Pierce Dalton Nunley",
+            "Timothy A. Peppers",
+            "Anthony J. Russo",
+            "et al."
+          ],
+          "doi": "10.14444/8612",
+          "journal": "The International Journal of Spine Surgery",
+          "openalex_id": "W4400977230",
+          "title": "High Lumbar Spinal Fusion Rates Using Cellular Bone Allograft Irrespective of Surgical Approach",
           "year": 2024
         },
         {
@@ -677,7 +677,7 @@
         "Spinal Fractures and Fixation Techniques"
       ],
       "type": "article",
-      "updated": "2026-12-26T07:17:34Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/",
@@ -2962,7 +2962,7 @@
           "authors": [
             "Dominique S. Michaud",
             "Simin Liu",
-            "Edward L Giovannucci",
+            "Edward L. Giovannucci",
             "Walter Churchill Willett",
             "Graham A. Colditz",
             "Charles S. Fuchs"
@@ -3065,7 +3065,7 @@
             "Andrew Odegaard",
             "Kristin E. Anderson",
             "Jian‐Min Yuan",
-            "Myron Gross",
+            "Myron D. Gross",
             "Woon‐Puay Koh",
             "et al."
           ],
@@ -5872,7 +5872,7 @@
         "Cancer, Lipids, and Metabolism"
       ],
       "type": "article",
-      "updated": "2026-12-25T07:40:12Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",
@@ -20791,7 +20791,7 @@
           "authors": [
             "Steven Laureys",
             "M E Faymonville",
-            "C Degueldre",
+            "Christian Degueldre",
             "G D Fiore",
             "P Damas",
             "B Lambermont",
@@ -22893,7 +22893,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-27T07:15:24Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/auditory-modulation-consciousness-during-awake-craniotomy-neurophysiological-perspectives-2026/",
@@ -26956,19 +26956,6 @@
         },
         {
           "authors": [
-            "Maoxia Fan",
-            "Guohua Dai",
-            "Runmin Li",
-            "Xiaoqi Wu"
-          ],
-          "doi": "10.1155/2023/2722727",
-          "journal": "Cardiovascular Therapeutics",
-          "openalex_id": "W4366332036",
-          "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
-          "year": 2023
-        },
-        {
-          "authors": [
             "Annalisa Biffi",
             "Fosca Quarti‐Trevano",
             "Jennifer Vanoli",
@@ -26982,6 +26969,19 @@
           "openalex_id": "W4397008804",
           "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
           "year": 2024
+        },
+        {
+          "authors": [
+            "Maoxia Fan",
+            "Guohua Dai",
+            "Runmin Li",
+            "Xiaoqi Wu"
+          ],
+          "doi": "10.1155/2023/2722727",
+          "journal": "Cardiovascular Therapeutics",
+          "openalex_id": "W4366332036",
+          "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
+          "year": 2023
         },
         {
           "authors": [
@@ -28726,7 +28726,7 @@
         "Traditional Chinese Medicine Studies"
       ],
       "type": "review",
-      "updated": "2026-12-23T07:16:16Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/acupuncture-treatment-resistant-hypertension-narrative-review-efficacy-safety-2025/",
@@ -30700,7 +30700,7 @@
         "clinical translation"
       ],
       "landing_page_url": "https://doi.org/10.55606/jikki.v5i1.7238",
-      "language": "id",
+      "language": "en",
       "last_page": "334",
       "license": "cc-by-sa",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -32471,7 +32471,7 @@
         "Neurogenesis and neuroplasticity mechanisms"
       ],
       "type": "article",
-      "updated": "2026-12-22T05:35:03Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "5",
       "year": 2025,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/",
@@ -32484,7 +32484,7 @@
         "mla": "Muhammad Hamza Mubarak, and Evy Sulistyoningrum. “A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration.” Jurnal Ilmu Kedokteran dan Kesehatan Indonesia, vol. 5, no. 1, 2025, pp. 322–334. https://doi.org/10.55606/jikki.v5i1.7238.",
         "harvard": "Muhammad Hamza Mubarak and Evy Sulistyoningrum (2025) ‘A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration’, Jurnal Ilmu Kedokteran dan Kesehatan Indonesia, 5(1), pp. 322–334. doi:10.55606/jikki.v5i1.7238.",
         "bibtex": "@article{MuhammadHamzaMubarak2025a,\n  title = {{A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration}},\n  author = {Muhammad Hamza Mubarak and Evy Sulistyoningrum},\n  journal = {Jurnal Ilmu Kedokteran dan Kesehatan Indonesia},\n  year = {2025},\n  volume = {5},\n  number = {1},\n  pages = {322--334},\n  doi = {10.55606/jikki.v5i1.7238},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/},\n  issn = {2827-797X, 2827-8488},\n  publisher = {Politeknik Pratama Purwokerto},\n  abstract = {Cedera tulang belakang (Spinal Cord Injury/SCI) merupakan kondisi neurologis serius yang menyebabkan gangguan fungsional jangka panjang dan penurunan kualitas hidup secara signifikan. Keterbatasan mekanisme regeneratif dalam sistem saraf pusat (CNS) menjadikan pemulihan SCI sebagai tantangan besar dalam dunia medis. Neural Stem Cells (NSCs) muncul sebagai terapi potensial karena kemampuannya berdiferensiasi menjadi berbagai jenis sel saraf dan berintegrasi dengan jaringan yang rusak. Studi ini bertujuan untuk memetakan lanskap riset terkini terkait penggunaan NSCs dalam regenerasi jaringan saraf akibat SCI melalui metode scoping review. Kajian ini dilakukan berdasarkan pedoman PRISMA-ScR, dengan pencarian literatur dari tahun 2015 hingga 2025 melalui database PubMed dan Google Scholar menggunakan kata kunci terkait “Neural Stem Cells” dan “Spinal Cord Injury”. Sebanyak 145 studi memenuhi kriteria inklusi, terdiri dari 88\\% studi praklinis dan 12\\% uji klinis. Mayoritas penelitian menyoroti keberhasilan transplantasi NSCs pada model hewan SCI, dengan 60\\% di antaranya melaporkan peningkatan signifikan dalam fungsi motorik dan sensorik. NSCs terbukti dapat berdiferensiasi menjadi neuron, oligodendrosit, dan astrosit, serta memperbaiki jaringan yang rusak. Meskipun hasil praklinis menunjukkan harapan tinggi, penerapan klinis masih menghadapi hambatan seperti rendahnya tingkat kelangsungan hidup sel, metode transplantasi yang belum optimal, dan isu etik. Oleh karena itu, penelitian lebih lanjut diperlukan untuk mengatasi tantangan tersebut, termasuk perluasan uji klinis dengan populasi lebih besar guna mengevaluasi efektivitas dan keamanan terapi NSC dalam pengobatan SCI.},\n  keywords = {neural stem cells, spinal cord injury, neural tissue regeneration, cell transplantation, cell differentiation, sensorimotor recovery, oligodendrocytes, astrocyte activation, cell survival, clinical translation}\n}\n",
-        "ris": "TY  - JOUR\nAU  - Muhammad Hamza Mubarak, \nAU  - Evy Sulistyoningrum, \nTI  - A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration\nJO  - Jurnal Ilmu Kedokteran dan Kesehatan Indonesia\nPY  - 2025\nDA  - 2025/03/30\nVL  - 5\nIS  - 1\nSP  - 322\nEP  - 334\nDO  - 10.55606/jikki.v5i1.7238\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/\nPB  - Politeknik Pratama Purwokerto\nAB  - Cedera tulang belakang (Spinal Cord Injury/SCI) merupakan kondisi neurologis serius yang menyebabkan gangguan fungsional jangka panjang dan penurunan kualitas hidup secara signifikan. Keterbatasan mekanisme regeneratif dalam sistem saraf pusat (CNS) menjadikan pemulihan SCI sebagai tantangan besar dalam dunia medis. Neural Stem Cells (NSCs) muncul sebagai terapi potensial karena kemampuannya berdiferensiasi menjadi berbagai jenis sel saraf dan berintegrasi dengan jaringan yang rusak. Studi ini bertujuan untuk memetakan lanskap riset terkini terkait penggunaan NSCs dalam regenerasi jaringan saraf akibat SCI melalui metode scoping review. Kajian ini dilakukan berdasarkan pedoman PRISMA-ScR, dengan pencarian literatur dari tahun 2015 hingga 2025 melalui database PubMed dan Google Scholar menggunakan kata kunci terkait “Neural Stem Cells” dan “Spinal Cord Injury”. Sebanyak 145 studi memenuhi kriteria inklusi, terdiri dari 88% studi praklinis dan 12% uji klinis. Mayoritas penelitian menyoroti keberhasilan transplantasi NSCs pada model hewan SCI, dengan 60% di antaranya melaporkan peningkatan signifikan dalam fungsi motorik dan sensorik. NSCs terbukti dapat berdiferensiasi menjadi neuron, oligodendrosit, dan astrosit, serta memperbaiki jaringan yang rusak. Meskipun hasil praklinis menunjukkan harapan tinggi, penerapan klinis masih menghadapi hambatan seperti rendahnya tingkat kelangsungan hidup sel, metode transplantasi yang belum optimal, dan isu etik. Oleh karena itu, penelitian lebih lanjut diperlukan untuk mengatasi tantangan tersebut, termasuk perluasan uji klinis dengan populasi lebih besar guna mengevaluasi efektivitas dan keamanan terapi NSC dalam pengobatan SCI.\nLA  - id\nSN  - 2827-797X\nSN  - 2827-8488\nKW  - neural stem cells\nKW  - spinal cord injury\nKW  - neural tissue regeneration\nKW  - cell transplantation\nKW  - cell differentiation\nKW  - sensorimotor recovery\nKW  - oligodendrocytes\nKW  - astrocyte activation\nKW  - cell survival\nKW  - clinical translation\nER  - \n"
+        "ris": "TY  - JOUR\nAU  - Muhammad Hamza Mubarak, \nAU  - Evy Sulistyoningrum, \nTI  - A Review of The Potential of Neural Stem Cells in Spinal Cord Injury Repair and Neural Tissue Regeneration\nJO  - Jurnal Ilmu Kedokteran dan Kesehatan Indonesia\nPY  - 2025\nDA  - 2025/03/30\nVL  - 5\nIS  - 1\nSP  - 322\nEP  - 334\nDO  - 10.55606/jikki.v5i1.7238\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/\nPB  - Politeknik Pratama Purwokerto\nAB  - Cedera tulang belakang (Spinal Cord Injury/SCI) merupakan kondisi neurologis serius yang menyebabkan gangguan fungsional jangka panjang dan penurunan kualitas hidup secara signifikan. Keterbatasan mekanisme regeneratif dalam sistem saraf pusat (CNS) menjadikan pemulihan SCI sebagai tantangan besar dalam dunia medis. Neural Stem Cells (NSCs) muncul sebagai terapi potensial karena kemampuannya berdiferensiasi menjadi berbagai jenis sel saraf dan berintegrasi dengan jaringan yang rusak. Studi ini bertujuan untuk memetakan lanskap riset terkini terkait penggunaan NSCs dalam regenerasi jaringan saraf akibat SCI melalui metode scoping review. Kajian ini dilakukan berdasarkan pedoman PRISMA-ScR, dengan pencarian literatur dari tahun 2015 hingga 2025 melalui database PubMed dan Google Scholar menggunakan kata kunci terkait “Neural Stem Cells” dan “Spinal Cord Injury”. Sebanyak 145 studi memenuhi kriteria inklusi, terdiri dari 88% studi praklinis dan 12% uji klinis. Mayoritas penelitian menyoroti keberhasilan transplantasi NSCs pada model hewan SCI, dengan 60% di antaranya melaporkan peningkatan signifikan dalam fungsi motorik dan sensorik. NSCs terbukti dapat berdiferensiasi menjadi neuron, oligodendrosit, dan astrosit, serta memperbaiki jaringan yang rusak. Meskipun hasil praklinis menunjukkan harapan tinggi, penerapan klinis masih menghadapi hambatan seperti rendahnya tingkat kelangsungan hidup sel, metode transplantasi yang belum optimal, dan isu etik. Oleh karena itu, penelitian lebih lanjut diperlukan untuk mengatasi tantangan tersebut, termasuk perluasan uji klinis dengan populasi lebih besar guna mengevaluasi efektivitas dan keamanan terapi NSC dalam pengobatan SCI.\nLA  - en\nSN  - 2827-797X\nSN  - 2827-8488\nKW  - neural stem cells\nKW  - spinal cord injury\nKW  - neural tissue regeneration\nKW  - cell transplantation\nKW  - cell differentiation\nKW  - sensorimotor recovery\nKW  - oligodendrocytes\nKW  - astrocyte activation\nKW  - cell survival\nKW  - clinical translation\nER  - \n"
       },
       "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/review-potential-neural-stem-cells-spinal-cord-injury-2025/index.md"
     },
@@ -32930,19 +32930,6 @@
         },
         {
           "authors": [
-            "Chia-Yu Chou",
-            "Tzu-Tsen Shen",
-            "Wen‐Ching Wang",
-            "Ming‐Ping Wu"
-          ],
-          "doi": "10.1016/j.tjog.2023.11.012",
-          "journal": "Taiwanese Journal of Obstetrics and Gynecology",
-          "openalex_id": "W4400576953",
-          "title": "Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures",
-          "year": 2024
-        },
-        {
-          "authors": [
             "Jia Cao",
             "Dan Liu",
             "Shiyun Zhao",
@@ -33012,6 +32999,19 @@
           "openalex_id": "W4322503294",
           "title": "Giant Juvenile Fibroadenoma: Case Report and Review of the Literature",
           "year": 2023
+        },
+        {
+          "authors": [
+            "Chia-Yu Chou",
+            "Tzu-Tsen Shen",
+            "Wen‐Ching Wang",
+            "Ming‐Ping Wu"
+          ],
+          "doi": "10.1016/j.tjog.2023.11.012",
+          "journal": "Taiwanese Journal of Obstetrics and Gynecology",
+          "openalex_id": "W4400576953",
+          "title": "Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures",
+          "year": 2024
         },
         {
           "authors": [
@@ -35693,7 +35693,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-25T07:40:12Z",
+      "updated": "2026-12-28T08:07:00Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",

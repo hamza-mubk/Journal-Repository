@@ -319,19 +319,6 @@
     },
     {
       "authors": [
-        "Maoxia Fan",
-        "Guohua Dai",
-        "Runmin Li",
-        "Xiaoqi Wu"
-      ],
-      "doi": "10.1155/2023/2722727",
-      "journal": "Cardiovascular Therapeutics",
-      "openalex_id": "W4366332036",
-      "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
-      "year": 2023
-    },
-    {
-      "authors": [
         "Annalisa Biffi",
         "Fosca Quarti‐Trevano",
         "Jennifer Vanoli",
@@ -345,6 +332,19 @@
       "openalex_id": "W4397008804",
       "title": "Effects of acute carotid baroreceptor stimulation on sympathetic nerve traffic in resistant and uncontrolled hypertension: a systematic review and meta-analysis",
       "year": 2024
+    },
+    {
+      "authors": [
+        "Maoxia Fan",
+        "Guohua Dai",
+        "Runmin Li",
+        "Xiaoqi Wu"
+      ],
+      "doi": "10.1155/2023/2722727",
+      "journal": "Cardiovascular Therapeutics",
+      "openalex_id": "W4366332036",
+      "title": "Efficacy of Acupuncture in the Treatment of Essential Hypertension: An Overview of Systematic Reviews and Meta-Analyses",
+      "year": 2023
     },
     {
       "authors": [
@@ -2090,7 +2090,7 @@
     "Traditional Chinese Medicine Studies"
   ],
   "type": "review",
-  "updated": "2026-12-23T07:16:16Z",
+  "updated": "2026-12-28T08:07:00Z",
   "volume": "5",
   "year": 2025
 }
