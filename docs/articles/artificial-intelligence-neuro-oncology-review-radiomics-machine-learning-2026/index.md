@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 216–221
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ Modern glioma diagnosis depends on molecular alterations that cannot be determin
 
 ## Cite as
 
-APA: Mubarak, M. H., & Waleed, M. (2026). Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-11/2026
+APA: Mubarak, M. H., & Waleed, M. (2026). Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research, 6(6), 216–221. https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 
-Vancouver: Mubarak MH, Waleed M. Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-11/2026
+Vancouver: Mubarak MH, Waleed M. Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research. 2026;6(6):216-221. doi:10.55677/ijcsmr/v6i6-11/2026
 
 ## Full text
 

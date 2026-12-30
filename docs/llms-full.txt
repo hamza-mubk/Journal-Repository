@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 210–215
 - **Type:** Research article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-10/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ Successful spinal arthrodesis requires a biologically active environment, mechan
 
 ## Cite as
 
-APA: Mubarak, M. H., Ali, M., & Mubarak, M. H. (2026). The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-10/2026
+APA: Mubarak, M. H., Ali, M., & Mubarak, M. H. (2026). The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research, 6(6), 210–215. https://doi.org/10.55677/ijcsmr/v6i6-10/2026
 
-Vancouver: Mubarak MH, Ali M, Mubarak MH. The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-10/2026
+Vancouver: Mubarak MH, Ali M, Mubarak MH. The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research. 2026;6(6):210-215. doi:10.55677/ijcsmr/v6i6-10/2026
 
 ## Full text
 
@@ -649,7 +649,7 @@ Available at: https://journalofmedical.org/
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 216–221
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -667,9 +667,9 @@ Modern glioma diagnosis depends on molecular alterations that cannot be determin
 
 ## Cite as
 
-APA: Mubarak, M. H., & Waleed, M. (2026). Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-11/2026
+APA: Mubarak, M. H., & Waleed, M. (2026). Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research, 6(6), 216–221. https://doi.org/10.55677/ijcsmr/v6i6-11/2026
 
-Vancouver: Mubarak MH, Waleed M. Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-11/2026
+Vancouver: Mubarak MH, Waleed M. Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles. International Journal of Clinical Science and Medical Research. 2026;6(6):216-221. doi:10.55677/ijcsmr/v6i6-11/2026
 
 ## Full text
 
@@ -1256,7 +1256,7 @@ Available at: https://journalofmedical.org/
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 11 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 193–205
 - **Type:** Research article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-08/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -1274,9 +1274,9 @@ Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies w
 
 ## Cite as
 
-APA: Asghar, M. S., Mubarak, M. H., & Mubarak, M. H. (2026). Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-08/2026
+APA: Asghar, M. S., Mubarak, M. H., & Mubarak, M. H. (2026). Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research, 6(6), 193–205. https://doi.org/10.55677/ijcsmr/v6i6-08/2026
 
-Vancouver: Asghar MS, Mubarak MH, Mubarak MH. Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-08/2026
+Vancouver: Asghar MS, Mubarak MH, Mubarak MH. Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research. 2026;6(6):193-205. doi:10.55677/ijcsmr/v6i6-08/2026
 
 ## Full text
 
@@ -4220,7 +4220,7 @@ Vancouver: Amelia VH, Mubarak MH, Akhmad SA. A systematic review of anatomical v
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 28 October 2025
-- **Volume / issue / pages:** 5 / 10 / –
+- **Volume / issue / pages:** 5 / 10 / 264–271
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i10-08/2025
 - **ISSN:** 2770-5803, 2770-582X
@@ -4238,9 +4238,9 @@ The nephron, the functional unit of the kidney, is responsible for filtration, r
 
 ## Cite as
 
-APA: Amelia, V. H., Mubarak, M. H., Yazid, R. H., & Fidianingsih, I. (2025). Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research, 5(10). https://doi.org/10.55677/ijcsmr/v5i10-08/2025
+APA: Amelia, V. H., Mubarak, M. H., Yazid, R. H., & Fidianingsih, I. (2025). Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research, 5(10), 264–271. https://doi.org/10.55677/ijcsmr/v5i10-08/2025
 
-Vancouver: Amelia VH, Mubarak MH, Yazid RH, Fidianingsih I. Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research. 2025;5(10). doi:10.55677/ijcsmr/v5i10-08/2025
+Vancouver: Amelia VH, Mubarak MH, Yazid RH, Fidianingsih I. Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research. 2025;5(10):264-271. doi:10.55677/ijcsmr/v5i10-08/2025
 
 ## Full text
 
@@ -5638,7 +5638,7 @@ Acupuncture in the Treatment of Resistant Hypertension: A Narrative Review of Ef
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 15 May 2025
-- **Volume / issue / pages:** 5 / 5 / –
+- **Volume / issue / pages:** 5 / 5 / 118–126
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 - **ISSN:** 2770-5803, 2770-582X
@@ -5656,9 +5656,9 @@ Background: The differentiation of monocytes into macrophages is a fundamental p
 
 ## Cite as
 
-APA: Amelia, V. H., Mubarak, M. H., & Devita, N. (2025). Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research, 5(5). https://doi.org/10.55677/ijcsmr/v5i5-06/2025
+APA: Amelia, V. H., Mubarak, M. H., & Devita, N. (2025). Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research, 5(5), 118–126. https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 
-Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research. 2025;5(5). doi:10.55677/ijcsmr/v5i5-06/2025
+Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research. 2025;5(5):118-126. doi:10.55677/ijcsmr/v5i5-06/2025
 
 ## References
 

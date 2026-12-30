@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 28 October 2025
-- **Volume / issue / pages:** 5 / 10 / –
+- **Volume / issue / pages:** 5 / 10 / 264–271
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i10-08/2025
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ The nephron, the functional unit of the kidney, is responsible for filtration, r
 
 ## Cite as
 
-APA: Amelia, V. H., Mubarak, M. H., Yazid, R. H., & Fidianingsih, I. (2025). Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research, 5(10). https://doi.org/10.55677/ijcsmr/v5i10-08/2025
+APA: Amelia, V. H., Mubarak, M. H., Yazid, R. H., & Fidianingsih, I. (2025). Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research, 5(10), 264–271. https://doi.org/10.55677/ijcsmr/v5i10-08/2025
 
-Vancouver: Amelia VH, Mubarak MH, Yazid RH, Fidianingsih I. Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research. 2025;5(10). doi:10.55677/ijcsmr/v5i10-08/2025
+Vancouver: Amelia VH, Mubarak MH, Yazid RH, Fidianingsih I. Exploring Nephron Repair via Embryonic Stem Cells: A Review of Stem Cell-Based Kidney Therapies. International Journal of Clinical Science and Medical Research. 2025;5(10):264-271. doi:10.55677/ijcsmr/v5i10-08/2025
 
 ## Full text
 

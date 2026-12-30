@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 11 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 193–205
 - **Type:** Research article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-08/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ Pancreatic ductal adenocarcinoma (PDAC) is one of the most lethal malignancies w
 
 ## Cite as
 
-APA: Asghar, M. S., Mubarak, M. H., & Mubarak, M. H. (2026). Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-08/2026
+APA: Asghar, M. S., Mubarak, M. H., & Mubarak, M. H. (2026). Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research, 6(6), 193–205. https://doi.org/10.55677/ijcsmr/v6i6-08/2026
 
-Vancouver: Asghar MS, Mubarak MH, Mubarak MH. Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-08/2026
+Vancouver: Asghar MS, Mubarak MH, Mubarak MH. Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus. International Journal of Clinical Science and Medical Research. 2026;6(6):193-205. doi:10.55677/ijcsmr/v6i6-08/2026
 
 ## Full text
 

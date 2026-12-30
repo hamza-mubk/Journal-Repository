@@ -49,7 +49,7 @@
   "cited_by_count": 0,
   "doi": "10.55677/ijcsmr/v6i6-10/2026",
   "field": "Medicine",
-  "first_page": null,
+  "first_page": "210",
   "fulltext_file": "data/fulltext/W7165154286.txt",
   "fulltext_words": 3133,
   "is_oa": true,
@@ -77,7 +77,7 @@
   ],
   "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-10/2026",
   "language": "en",
-  "last_page": null,
+  "last_page": "215",
   "license": "cc-by",
   "oa_status": "diamond",
   "openalex_id": "W7165154286",
@@ -659,7 +659,7 @@
     "Spinal Fractures and Fixation Techniques"
   ],
   "type": "article",
-  "updated": "2026-12-28T08:07:00Z",
+  "updated": "2026-12-30T07:55:03Z",
   "volume": "6",
   "year": 2026
 }

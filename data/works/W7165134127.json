@@ -38,7 +38,7 @@
   "cited_by_count": 0,
   "doi": "10.55677/ijcsmr/v6i6-11/2026",
   "field": "Medicine",
-  "first_page": null,
+  "first_page": "216",
   "fulltext_file": "data/fulltext/W7165134127.txt",
   "fulltext_words": 3119,
   "is_oa": true,
@@ -66,7 +66,7 @@
   ],
   "landing_page_url": "https://doi.org/10.55677/ijcsmr/v6i6-11/2026",
   "language": "en",
-  "last_page": null,
+  "last_page": "221",
   "license": "cc-by",
   "oa_status": "diamond",
   "openalex_id": "W7165134127",
@@ -1855,7 +1855,7 @@
     "Brain Tumor Detection and Classification"
   ],
   "type": "article",
-  "updated": "2026-12-22T05:35:03Z",
+  "updated": "2026-12-30T07:55:03Z",
   "volume": "6",
   "year": 2026
 }

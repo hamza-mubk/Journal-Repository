@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 15 May 2025
-- **Volume / issue / pages:** 5 / 5 / –
+- **Volume / issue / pages:** 5 / 5 / 118–126
 - **Type:** Review article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ Background: The differentiation of monocytes into macrophages is a fundamental p
 
 ## Cite as
 
-APA: Amelia, V. H., Mubarak, M. H., & Devita, N. (2025). Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research, 5(5). https://doi.org/10.55677/ijcsmr/v5i5-06/2025
+APA: Amelia, V. H., Mubarak, M. H., & Devita, N. (2025). Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research, 5(5), 118–126. https://doi.org/10.55677/ijcsmr/v5i5-06/2025
 
-Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research. 2025;5(5). doi:10.55677/ijcsmr/v5i5-06/2025
+Vancouver: Amelia VH, Mubarak MH, Devita N. Review of PU.1 and IRF8 Synergy in Chromatin Regulation during Monocyte-to-Macrophage Differentiation. International Journal of Clinical Science and Medical Research. 2025;5(5):118-126. doi:10.55677/ijcsmr/v5i5-06/2025
 
 ## References
 

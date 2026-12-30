@@ -4,7 +4,7 @@
 - **Affiliations:** Universitas Islam Indonesia; Universitas Syiah Kuala
 - **Journal:** International Journal of Clinical Science and Medical Research
 - **Published:** 18 June 2026
-- **Volume / issue / pages:** 6 / 6 / –
+- **Volume / issue / pages:** 6 / 6 / 210–215
 - **Type:** Research article
 - **DOI:** https://doi.org/10.55677/ijcsmr/v6i6-10/2026
 - **ISSN:** 2770-5803, 2770-582X
@@ -22,9 +22,9 @@ Successful spinal arthrodesis requires a biologically active environment, mechan
 
 ## Cite as
 
-APA: Mubarak, M. H., Ali, M., & Mubarak, M. H. (2026). The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research, 6(6). https://doi.org/10.55677/ijcsmr/v6i6-10/2026
+APA: Mubarak, M. H., Ali, M., & Mubarak, M. H. (2026). The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research, 6(6), 210–215. https://doi.org/10.55677/ijcsmr/v6i6-10/2026
 
-Vancouver: Mubarak MH, Ali M, Mubarak MH. The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research. 2026;6(6). doi:10.55677/ijcsmr/v6i6-10/2026
+Vancouver: Mubarak MH, Ali M, Mubarak MH. The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions. International Journal of Clinical Science and Medical Research. 2026;6(6):210-215. doi:10.55677/ijcsmr/v6i6-10/2026
 
 ## Full text
 

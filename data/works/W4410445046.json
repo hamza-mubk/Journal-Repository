@@ -48,7 +48,7 @@
   "cited_by_count": 1,
   "doi": "10.55677/ijcsmr/v5i5-06/2025",
   "field": "Biochemistry, Genetics and Molecular Biology",
-  "first_page": null,
+  "first_page": "118",
   "is_oa": true,
   "issn": [
     "2770-5803",
@@ -74,7 +74,7 @@
   ],
   "landing_page_url": "https://doi.org/10.55677/ijcsmr/v5i5-06/2025",
   "language": "en",
-  "last_page": null,
+  "last_page": "126",
   "license": "cc-by",
   "oa_status": "diamond",
   "openalex_id": "W4410445046",
@@ -1875,7 +1875,7 @@
     "Cytokine Signaling Pathways and Interactions"
   ],
   "type": "article",
-  "updated": "2026-12-27T07:15:24Z",
+  "updated": "2026-12-30T07:55:03Z",
   "volume": "5",
   "year": 2025
 }
