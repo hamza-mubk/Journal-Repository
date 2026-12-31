@@ -349,22 +349,6 @@
     },
     {
       "authors": [
-        "Augusto Leone",
-        "Veronica Di Napoli",
-        "Nicola Pio Fochi",
-        "Giuseppe Di Perna",
-        "Uwe Spetzger",
-        "Elena Filimonova",
-        "et al."
-      ],
-      "doi": "10.3390/diagnostics15030251",
-      "journal": "Diagnostics",
-      "openalex_id": "W4406696174",
-      "title": "Virtual Biopsy for the Prediction of MGMT Promoter Methylation in Gliomas: A Comprehensive Review of Radiomics and Deep Learning Approaches Applied to MRI",
-      "year": 2025
-    },
-    {
-      "authors": [
         "Xiaoli Chen",
         "Junqiang Lei",
         "Shuaiwen Wang",
@@ -390,6 +374,22 @@
       "openalex_id": "W4405073968",
       "title": "Quality Assessment of MRI-Radiomics-Based Machine Learning Methods in Classification of Brain Tumors: Systematic Review",
       "year": 2024
+    },
+    {
+      "authors": [
+        "Augusto Leone",
+        "Veronica Di Napoli",
+        "Nicola Pio Fochi",
+        "Giuseppe Di Perna",
+        "Uwe Spetzger",
+        "Elena Filimonova",
+        "et al."
+      ],
+      "doi": "10.3390/diagnostics15030251",
+      "journal": "Diagnostics",
+      "openalex_id": "W4406696174",
+      "title": "Virtual Biopsy for the Prediction of MGMT Promoter Methylation in Gliomas: A Comprehensive Review of Radiomics and Deep Learning Approaches Applied to MRI",
+      "year": 2025
     },
     {
       "authors": [
@@ -1855,7 +1855,7 @@
     "Brain Tumor Detection and Classification"
   ],
   "type": "article",
-  "updated": "2026-12-30T07:55:03Z",
+  "updated": "2026-12-31T07:57:47Z",
   "volume": "6",
   "year": 2026
 }

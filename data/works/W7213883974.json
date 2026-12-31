@@ -459,6 +459,17 @@
     },
     {
       "authors": [
+        "Sabine Hildebrandt",
+        "Thomas H. Champney"
+      ],
+      "doi": "10.1007/978-3-030-43283-6_23",
+      "journal": "Springer eBooks",
+      "openalex_id": "W3108136052",
+      "title": "Ethical Considerations of Body Donation",
+      "year": 2020
+    },
+    {
+      "authors": [
         "Shaikh Mohd Saifuddeen"
       ],
       "doi": "10.56389/tafhim.vol16no1.3",
@@ -478,17 +489,6 @@
       "openalex_id": "W1978077168",
       "title": "A need for logical and consistent anatomical nomenclature for cutaneous nerves of the limbs",
       "year": 2009
-    },
-    {
-      "authors": [
-        "Sabine Hildebrandt",
-        "Thomas H. Champney"
-      ],
-      "doi": "10.1007/978-3-030-43283-6_23",
-      "journal": "Springer eBooks",
-      "openalex_id": "W3108136052",
-      "title": "Ethical Considerations of Body Donation",
-      "year": 2020
     },
     {
       "authors": [
@@ -2404,7 +2404,7 @@
     "Organ Donation and Transplantation"
   ],
   "type": "review",
-  "updated": "2026-12-24T07:26:44Z",
+  "updated": "2026-12-31T07:57:47Z",
   "volume": "8",
   "year": 2026
 }

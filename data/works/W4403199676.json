@@ -415,17 +415,6 @@
     },
     {
       "authors": [
-        "Ioannis A. Voutsadakis",
-        "Athina Stravodimou"
-      ],
-      "doi": "10.21873/anticanres.16241",
-      "journal": "Anticancer Research",
-      "openalex_id": "W4322626660",
-      "title": "Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies",
-      "year": 2023
-    },
-    {
-      "authors": [
         "Tong Yi Jin",
         "Kyoung Sik Park",
         "Sang Eun Nam",
@@ -438,6 +427,17 @@
       "openalex_id": "W4221076584",
       "title": "BRCA1/2 Serves as a Biomarker for Poor Prognosis in Breast Carcinoma",
       "year": 2022
+    },
+    {
+      "authors": [
+        "Ioannis A. Voutsadakis",
+        "Athina Stravodimou"
+      ],
+      "doi": "10.21873/anticanres.16241",
+      "journal": "Anticancer Research",
+      "openalex_id": "W4322626660",
+      "title": "Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies",
+      "year": 2023
     },
     {
       "authors": [
@@ -3205,7 +3205,7 @@
     "Breast Cancer Treatment Studies"
   ],
   "type": "article",
-  "updated": "2026-12-28T08:07:00Z",
+  "updated": "2026-12-31T07:57:47Z",
   "volume": "1",
   "year": 2024
 }

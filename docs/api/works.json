@@ -2,7 +2,7 @@
   "title": "Journal Repository of Muhammad Hamza Mubarak",
   "description": "Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.",
   "url": "https://hamza-mubk.github.io/Journal-Repository/",
-  "generated": "2026-12-30T07:58:54Z",
+  "generated": "2026-12-31T07:58:32Z",
   "license": "CC0-1.0 (metadata); article texts keep their own licences",
   "author": {
     "name": "Muhammad Hamza Mubarak",
@@ -1046,22 +1046,6 @@
         },
         {
           "authors": [
-            "Augusto Leone",
-            "Veronica Di Napoli",
-            "Nicola Pio Fochi",
-            "Giuseppe Di Perna",
-            "Uwe Spetzger",
-            "Elena Filimonova",
-            "et al."
-          ],
-          "doi": "10.3390/diagnostics15030251",
-          "journal": "Diagnostics",
-          "openalex_id": "W4406696174",
-          "title": "Virtual Biopsy for the Prediction of MGMT Promoter Methylation in Gliomas: A Comprehensive Review of Radiomics and Deep Learning Approaches Applied to MRI",
-          "year": 2025
-        },
-        {
-          "authors": [
             "Xiaoli Chen",
             "Junqiang Lei",
             "Shuaiwen Wang",
@@ -1087,6 +1071,22 @@
           "openalex_id": "W4405073968",
           "title": "Quality Assessment of MRI-Radiomics-Based Machine Learning Methods in Classification of Brain Tumors: Systematic Review",
           "year": 2024
+        },
+        {
+          "authors": [
+            "Augusto Leone",
+            "Veronica Di Napoli",
+            "Nicola Pio Fochi",
+            "Giuseppe Di Perna",
+            "Uwe Spetzger",
+            "Elena Filimonova",
+            "et al."
+          ],
+          "doi": "10.3390/diagnostics15030251",
+          "journal": "Diagnostics",
+          "openalex_id": "W4406696174",
+          "title": "Virtual Biopsy for the Prediction of MGMT Promoter Methylation in Gliomas: A Comprehensive Review of Radiomics and Deep Learning Approaches Applied to MRI",
+          "year": 2025
         },
         {
           "authors": [
@@ -2551,7 +2551,7 @@
         "Brain Tumor Detection and Classification"
       ],
       "type": "article",
-      "updated": "2026-12-30T07:55:03Z",
+      "updated": "2026-12-31T07:57:47Z",
       "volume": "6",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/",
@@ -16216,6 +16216,17 @@
         },
         {
           "authors": [
+            "Ruth F. Chadwick",
+            "Duncan Wilson"
+          ],
+          "doi": "10.1093/medlaw/fwy011",
+          "journal": "Medical Law Review",
+          "openalex_id": "W2789469730",
+          "title": "The Emergence and Development of Bioethics in the Uk",
+          "year": 2018
+        },
+        {
+          "authors": [
             "Şahin Aksoy",
             "Abdurrahman Elmai"
           ],
@@ -16237,17 +16248,6 @@
           "openalex_id": "W2013295937",
           "title": "Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia",
           "year": 2014
-        },
-        {
-          "authors": [
-            "Ruth F. Chadwick",
-            "Duncan Wilson"
-          ],
-          "doi": "10.1093/medlaw/fwy011",
-          "journal": "Medical Law Review",
-          "openalex_id": "W2789469730",
-          "title": "The Emergence and Development of Bioethics in the Uk",
-          "year": 2018
         },
         {
           "authors": [
@@ -16304,6 +16304,18 @@
         },
         {
           "authors": [
+            "Sagnika Chowdhury",
+            "K G Naveen",
+            "Robin T Vavachan"
+          ],
+          "doi": "10.7759/cureus.70392",
+          "journal": "Cureus",
+          "openalex_id": "W4402942335",
+          "title": "Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study",
+          "year": 2024
+        },
+        {
+          "authors": [
             "Sana Noor",
             "Anusha Nauroz Ali",
             "Azhar Ejaz",
@@ -16329,18 +16341,6 @@
           "openalex_id": "W2086780986",
           "title": "Relation of Religiosity with Academic Dishonesty in a Sample of College Students",
           "year": 2006
-        },
-        {
-          "authors": [
-            "Sagnika Chowdhury",
-            "K G Naveen",
-            "Robin T Vavachan"
-          ],
-          "doi": "10.7759/cureus.70392",
-          "journal": "Cureus",
-          "openalex_id": "W4402942335",
-          "title": "Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study",
-          "year": 2024
         },
         {
           "authors": [
@@ -17233,7 +17233,7 @@
         "Religion, Spirituality, and Psychology"
       ],
       "type": "article",
-      "updated": "2026-12-23T07:16:16Z",
+      "updated": "2026-12-31T07:57:47Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/religiosity-formation-bioethical-reasoning-comparative-review-ethical-attitudes-2026/",
@@ -18635,6 +18635,17 @@
         },
         {
           "authors": [
+            "Sabine Hildebrandt",
+            "Thomas H. Champney"
+          ],
+          "doi": "10.1007/978-3-030-43283-6_23",
+          "journal": "Springer eBooks",
+          "openalex_id": "W3108136052",
+          "title": "Ethical Considerations of Body Donation",
+          "year": 2020
+        },
+        {
+          "authors": [
             "Shaikh Mohd Saifuddeen"
           ],
           "doi": "10.56389/tafhim.vol16no1.3",
@@ -18654,17 +18665,6 @@
           "openalex_id": "W1978077168",
           "title": "A need for logical and consistent anatomical nomenclature for cutaneous nerves of the limbs",
           "year": 2009
-        },
-        {
-          "authors": [
-            "Sabine Hildebrandt",
-            "Thomas H. Champney"
-          ],
-          "doi": "10.1007/978-3-030-43283-6_23",
-          "journal": "Springer eBooks",
-          "openalex_id": "W3108136052",
-          "title": "Ethical Considerations of Body Donation",
-          "year": 2020
         },
         {
           "authors": [
@@ -20579,7 +20579,7 @@
         "Organ Donation and Transplantation"
       ],
       "type": "review",
-      "updated": "2026-12-24T07:26:44Z",
+      "updated": "2026-12-31T07:57:47Z",
       "volume": "8",
       "year": 2026,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cadaveric-bioethics-professionalism-narrative-review-ethical-comportment-donor-2026/",
@@ -32904,17 +32904,6 @@
         },
         {
           "authors": [
-            "Ioannis A. Voutsadakis",
-            "Athina Stravodimou"
-          ],
-          "doi": "10.21873/anticanres.16241",
-          "journal": "Anticancer Research",
-          "openalex_id": "W4322626660",
-          "title": "Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies",
-          "year": 2023
-        },
-        {
-          "authors": [
             "Tong Yi Jin",
             "Kyoung Sik Park",
             "Sang Eun Nam",
@@ -32927,6 +32916,17 @@
           "openalex_id": "W4221076584",
           "title": "BRCA1/2 Serves as a Biomarker for Poor Prognosis in Breast Carcinoma",
           "year": 2022
+        },
+        {
+          "authors": [
+            "Ioannis A. Voutsadakis",
+            "Athina Stravodimou"
+          ],
+          "doi": "10.21873/anticanres.16241",
+          "journal": "Anticancer Research",
+          "openalex_id": "W4322626660",
+          "title": "Homologous Recombination Defects and Mutations in DNA Damage Response (DDR) Genes Besides BRCA1and BRCA2as Breast Cancer Biomarkers for PARP Inhibitors and Other DDR Targeting Therapies",
+          "year": 2023
         },
         {
           "authors": [
@@ -35693,7 +35693,7 @@
         "Breast Cancer Treatment Studies"
       ],
       "type": "article",
-      "updated": "2026-12-28T08:07:00Z",
+      "updated": "2026-12-31T07:57:47Z",
       "volume": "1",
       "year": 2024,
       "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-estrogen-therapy-brca1-associated-breast-cancer-progression-2024/",

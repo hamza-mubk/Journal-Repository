@@ -219,6 +219,17 @@
     },
     {
       "authors": [
+        "Ruth F. Chadwick",
+        "Duncan Wilson"
+      ],
+      "doi": "10.1093/medlaw/fwy011",
+      "journal": "Medical Law Review",
+      "openalex_id": "W2789469730",
+      "title": "The Emergence and Development of Bioethics in the Uk",
+      "year": 2018
+    },
+    {
+      "authors": [
         "Şahin Aksoy",
         "Abdurrahman Elmai"
       ],
@@ -240,17 +251,6 @@
       "openalex_id": "W2013295937",
       "title": "Who would students ask for help in academic cheating? Cross-sectional study of medical students in Croatia",
       "year": 2014
-    },
-    {
-      "authors": [
-        "Ruth F. Chadwick",
-        "Duncan Wilson"
-      ],
-      "doi": "10.1093/medlaw/fwy011",
-      "journal": "Medical Law Review",
-      "openalex_id": "W2789469730",
-      "title": "The Emergence and Development of Bioethics in the Uk",
-      "year": 2018
     },
     {
       "authors": [
@@ -307,6 +307,18 @@
     },
     {
       "authors": [
+        "Sagnika Chowdhury",
+        "K G Naveen",
+        "Robin T Vavachan"
+      ],
+      "doi": "10.7759/cureus.70392",
+      "journal": "Cureus",
+      "openalex_id": "W4402942335",
+      "title": "Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study",
+      "year": 2024
+    },
+    {
+      "authors": [
         "Sana Noor",
         "Anusha Nauroz Ali",
         "Azhar Ejaz",
@@ -332,18 +344,6 @@
       "openalex_id": "W2086780986",
       "title": "Relation of Religiosity with Academic Dishonesty in a Sample of College Students",
       "year": 2006
-    },
-    {
-      "authors": [
-        "Sagnika Chowdhury",
-        "K G Naveen",
-        "Robin T Vavachan"
-      ],
-      "doi": "10.7759/cureus.70392",
-      "journal": "Cureus",
-      "openalex_id": "W4402942335",
-      "title": "Empathy, Moral Sensitivity, and Prosocial Behavior Among Medical Undergraduates in a South Indian Tertiary Care Teaching Institute: An Analytical Cross-Sectional Study",
-      "year": 2024
     },
     {
       "authors": [
@@ -1237,7 +1237,7 @@
     "Religion, Spirituality, and Psychology"
   ],
   "type": "article",
-  "updated": "2026-12-23T07:16:16Z",
+  "updated": "2026-12-31T07:57:47Z",
   "volume": "8",
   "year": 2026
 }
