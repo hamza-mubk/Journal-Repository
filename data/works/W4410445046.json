@@ -246,6 +246,18 @@
     },
     {
       "authors": [
+        "Ellen V. Rothenberg",
+        "Hiroyuki Hosokawa",
+        "Jonas Ungerbäck"
+      ],
+      "doi": "10.3389/fimmu.2019.00228",
+      "journal": "Frontiers in Immunology",
+      "openalex_id": "W2915813447",
+      "title": "Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development",
+      "year": 2019
+    },
+    {
+      "authors": [
         "Joslyn M. Albright",
         "Robert C. Dunn",
         "Jill A. Shults",
@@ -285,18 +297,6 @@
       "openalex_id": "W2809157428",
       "title": "Transcription Factor PU.1 Represses and Activates Gene Expression in Early T Cells by Redirecting Partner Transcription Factor Binding",
       "year": 2018
-    },
-    {
-      "authors": [
-        "Ellen V. Rothenberg",
-        "Hiroyuki Hosokawa",
-        "Jonas Ungerbäck"
-      ],
-      "doi": "10.3389/fimmu.2019.00228",
-      "journal": "Frontiers in Immunology",
-      "openalex_id": "W2915813447",
-      "title": "Mechanisms of Action of Hematopoietic Transcription Factor PU.1 in Initiation of T-Cell Development",
-      "year": 2019
     },
     {
       "authors": [
@@ -371,22 +371,6 @@
     },
     {
       "authors": [
-        "Natalia Pinello",
-        "Renhua Song",
-        "Quintin Lee",
-        "Emilie Calonne",
-        "Kun‐Long Duan",
-        "Emilie Wong",
-        "et al."
-      ],
-      "doi": "10.1007/s00018-024-05261-9",
-      "journal": "Cellular and Molecular Life Sciences",
-      "openalex_id": "W4398246067",
-      "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
-      "year": 2024
-    },
-    {
-      "authors": [
         "Yilong Fang",
         "Weile Chen",
         "Zhe Li",
@@ -400,6 +384,22 @@
       "openalex_id": "W4303184314",
       "title": "The role of a key transcription factor PU.1 in autoimmune diseases",
       "year": 2022
+    },
+    {
+      "authors": [
+        "Natalia Pinello",
+        "Renhua Song",
+        "Quintin Lee",
+        "Emilie Calonne",
+        "Kun‐Long Duan",
+        "Emilie Wong",
+        "et al."
+      ],
+      "doi": "10.1007/s00018-024-05261-9",
+      "journal": "Cellular and Molecular Life Sciences",
+      "openalex_id": "W4398246067",
+      "title": "Dynamic changes in RNA m6A and 5 hmC influence gene expression programs during macrophage differentiation and polarisation",
+      "year": 2024
     },
     {
       "authors": [
@@ -1875,7 +1875,7 @@
     "Cytokine Signaling Pathways and Interactions"
   ],
   "type": "article",
-  "updated": "2026-12-30T07:55:03Z",
+  "updated": "2027-01-01T08:19:34Z",
   "volume": "5",
   "year": 2025
 }

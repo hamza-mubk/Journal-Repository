@@ -1,0 +1,1815 @@
+{
+  "abstract": "Background: Cardiovascular disease (CVD) is a leading cause of intensive care admission and death during the Hajj pilgrimage, but the comparative burden across Asian source countries has not been mapped. Purpose: To chart studies reporting cardiovascular prevalence, cardiometabolic risk factors, or cardiac mortality among pilgrims from Asian countries, and to identify which quantitative claims the evidence base can support. Method: Scoping review reported in accordance with PRISMA-ScR. PubMed/MEDLINE, Europe PMC, and OpenAlex were searched from 1 January 2001 to 19 September 2026 for records reporting a cardiovascular outcome in a Hajj or Umrah pilgrim population. Of 421 retrieved records, 258 unique records were screened against a priori criteria and 28 studies were charted. Results: Among 459,934 Iranian pilgrims screened for Hajj, CVD prevalence was 3.83%, rising from 0.23% at 15–44 years to 10.36% at 70 years or older; hypertension prevalence reached 47% in a Chinese Hui cohort, against pooled international estimates of 12.2% for hypertension and 5.0% for diabetes. The cardiac share of mortality was reported as 66% in Indonesia by death certificate versus 49% by verbal autopsy, 38.2% in an East Javan cohort, and 46–66% pooled across pre-2019 Hajj hospitals, whereas the cardiovascular share of routine morbidity was 12.4–19.4%. Two national datasets show that comorbidities are commonly omitted from cause-of-death statements and that pre-departure screening operates as administrative fitness certification rather than clinical optimisation. Conclusion: The evidence supports risk-stratified rather than uniform pre-departure screening, but not any single pan-Asian prevalence threshold: the source studies use incompatible denominators, and the widely repeated 60–70% cardiac mortality figures are not traceable to the underlying data. A harmonised denominator for pilgrim cardiac mortality is a prerequisite for comparable screening policy.",
+  "added": "2027-01-01T08:19:34Z",
+  "authors": [
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": null,
+      "position": "first",
+      "raw_name": "Muhammad Hamza Mubarak"
+    },
+    {
+      "corresponding": false,
+      "family": "Jeem",
+      "given": "Yaltafit Abror",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Yaltafit Abror Jeem",
+      "openalex_id": "A5057980629",
+      "orcid": "0000-0003-1388-2922",
+      "position": "last",
+      "raw_name": "Yaltafit Abror Jeem"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.33024/hjk.v20i10.29035",
+  "field": "Medicine",
+  "first_page": "01",
+  "fulltext_words": 7017,
+  "is_oa": true,
+  "issn": [
+    "1978-3337",
+    "2620-7478"
+  ],
+  "issn_l": "1978-3337",
+  "issue": "10",
+  "journal": "Holistik Jurnal Kesehatan",
+  "journal_openalex_id": "S4210175118",
+  "keywords": [
+    "cardiovascular disease",
+    "Hajj pilgrims",
+    "umrah pilgrims",
+    "hypertension",
+    "diabetes mellitus",
+    "cardiometabolic risk factors",
+    "cardiac mortality",
+    "risk stratification",
+    "cause of death certification",
+    "verbal autopsy",
+    "pilgrim health"
+  ],
+  "landing_page_url": "https://doi.org/10.33024/hjk.v20i10.29035",
+  "language": "en",
+  "last_page": "13",
+  "license": "cc-by-nc",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+  "oa_status": "diamond",
+  "openalex_id": "W7255409311",
+  "pdf_bytes": 313155,
+  "pdf_mirrored": true,
+  "publication_date": "2026-12-31",
+  "publisher": "Universitas Malahayati",
+  "publisher_pdf_url": "https://ejurnalmalahayati.ac.id/index.php/holistik/article/download/29035/pdf",
+  "referenced_works": [
+    "W1733775973",
+    "W2009007957",
+    "W2142552629",
+    "W2148165285",
+    "W2282000009",
+    "W2332393210",
+    "W2467470260",
+    "W2726672931",
+    "W2891378911",
+    "W2909224972",
+    "W2934511611",
+    "W2971848573",
+    "W2988885923",
+    "W3030067642",
+    "W3124846740",
+    "W4220719236",
+    "W4296353307",
+    "W4366331296",
+    "W4388189368",
+    "W4392711518",
+    "W4405402820",
+    "W4412752629",
+    "W4413397733",
+    "W4416181901",
+    "W7169629077",
+    "W7202048140"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Andrea C. Tricco",
+        "Erin Lillie",
+        "Wasifa Zarin",
+        "Kelly Kathleen O’Brien",
+        "Heather L. Colquhoun",
+        "Danielle Elaine Levac",
+        "et al."
+      ],
+      "doi": "10.7326/m18-0850",
+      "journal": "Annals of Internal Medicine",
+      "openalex_id": "W2891378911",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Saeed M G Al-Ghamdi",
+        "Hisham Osman Akbar",
+        "Yousif A. Qari",
+        "Omer A Fathaldin",
+        "Rahed S Al-Rashed"
+      ],
+      "doi": "10.15537/1658-3175.2185",
+      "journal": "Saudi Medical Journal",
+      "openalex_id": "W1733775973",
+      "title": "Pattern of admission to hospitals during muslim pilgrimage (Hajj)",
+      "year": 2003
+    },
+    {
+      "authors": [
+        "Inam Danish Khan",
+        "Shahbaz Ali Khan",
+        "Bushra Asima",
+        "Syed Bahavuddin Hussaini",
+        "M. Zakiuddin",
+        "F Faisal"
+      ],
+      "doi": "10.1016/j.jiph.2017.06.004",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2726672931",
+      "title": "Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Abdulaziz Mushi",
+        "Yasir S. Almuzaini",
+        "Bander S. Balkhi",
+        "Yara M. Yassin",
+        "Anas A. Khan"
+      ],
+      "doi": "10.3390/ijerph18031155",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "openalex_id": "W3124846740",
+      "title": "Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Abdullah G. Alzahrani",
+        "Abdul Jamil Choudhry",
+        "Mohammad A. Al Mazroa",
+        "Abdulhafiz M. Turkistani",
+        "Ghassan S. Nouman",
+        "Ziad Ahmed Memish"
+      ],
+      "doi": "10.1016/j.jiph.2011.10.003",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2142552629",
+      "title": "Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G)",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Abdullah Al Shimemeri"
+      ],
+      "doi": "10.1016/j.jsha.2012.02.004",
+      "journal": "Journal of the Saudi Heart Association",
+      "openalex_id": "W2009007957",
+      "title": "Cardiovascular disease in Hajj pilgrims",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Mahmoud A. Gaddoury",
+        "Haroutune K. Armenian"
+      ],
+      "doi": "10.1016/j.jiph.2023.05.021",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2988885923",
+      "title": "Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Meity Ardiana",
+        "Eka Rahayu Utami",
+        "Makhyan Jibril Al Farabi",
+        "Yusuf Azmi"
+      ],
+      "doi": "10.1155/2023/9037159",
+      "journal": "The Scientific World JOURNAL",
+      "openalex_id": "W4366331296",
+      "title": "The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Tariq A. Madani",
+        "Tawfik Ghabrah",
+        "Ali M. Albarrak",
+        "Mohammad A. Alhazmi",
+        "Tarik A. Al-Azraqi",
+        "Abdulahakeem O. Althaqafi",
+        "et al."
+      ],
+      "doi": "10.5144/0256-4947.2007.101",
+      "journal": "Annals of Saudi Medicine",
+      "openalex_id": "W2148165285",
+      "title": "Causes of admission to intensive care units in the Hajj period of the Islamic Year 1424 (2004)",
+      "year": 2007
+    },
+    {
+      "authors": [
+        "Masdalina Pane",
+        "Fiona Yin Mei Kong",
+        "Tri Bayu Purnama",
+        "Kathryn Glass",
+        "Sholah Imari",
+        "Gina Samaan",
+        "et al."
+      ],
+      "doi": "10.2991/jegh.k.181231.001",
+      "journal": "Journal of Epidemiology and Global Health",
+      "openalex_id": "W2934511611",
+      "title": "Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Rustika Rustika",
+        "Rr Suzy Indharty",
+        "Hasnida Hasnida",
+        "Desvi Yanti Mukhtar",
+        "Nora Violita Nasution",
+        "Elman Boy",
+        "et al."
+      ],
+      "doi": "10.4103/jfcm.jfcm_145_26",
+      "journal": "Journal of Family and Community Medicine",
+      "openalex_id": "W7169629077",
+      "title": "Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Masdalina Pane",
+        "Raharni Raharni",
+        "Asep Hermawan",
+        "Iin Nurlinawati",
+        "Made Ayu Lely Suratri",
+        "Sarah Humaira",
+        "et al."
+      ],
+      "doi": "10.5144/0256-4947.2026.258",
+      "journal": "Annals of Saudi Medicine",
+      "openalex_id": "W7202048140",
+      "title": "Determinants of hospitalization among Indonesian Hajj pilgrims in Saudi Arabia: a nationwide retrospective cohort study",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Al’aina Yuhainis Firus Khan",
+        "Anis Safura Ramli",
+        "Suraya Abdul-Razak",
+        "Noor Alicezah Mohd Kasim",
+        "Yung-An Chua",
+        "Ahmad Zia Ul–Saufie",
+        "et al."
+      ],
+      "doi": "10.3390/ijerph191811789",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "openalex_id": "W4296353307",
+      "title": "The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Yasir S. Almuzaini",
+        "Fahad Abdulrahman Alamri",
+        "Lamis Alabdullatif",
+        "Anas A. Khan"
+      ],
+      "doi": "10.1038/s41598-025-23504-y",
+      "journal": "Scientific Reports",
+      "openalex_id": "W4416181901",
+      "title": "Critical determinants of morbidity and adverse outcomes during the Hajj using the Haddon matrix and the combined model",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Pirhossein Kolivand",
+        "Samad Azari",
+        "Hossein Saffari",
+        "Taher Doroudi",
+        "Ali Marashi",
+        "Masoud Behzadifar",
+        "et al."
+      ],
+      "doi": "10.1186/s12882-025-04248-3",
+      "journal": "BMC Nephrology",
+      "openalex_id": "W4412752629",
+      "title": "Epidemiology and economic burden of end-stage kidney disease by age, gender, and province among Iranian Hajj pilgrims in 2012-22: a retrospective study of 469,581 participants",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Yasser Mandourah",
+        "Ali Ocheltree",
+        "Assim Al-Radi",
+        "Robert A. Fowler"
+      ],
+      "doi": "10.1097/ccm.0b013e318236f49b",
+      "journal": "Critical Care Medicine",
+      "openalex_id": "W2332393210",
+      "title": "The epidemiology of Hajj-related critical illness: Lessons for deployment of temporary critical care services*",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Osama A. Samarkandi",
+        "Fahad Abdulrahman Alamri",
+        "Hala Aljishi",
+        "Lamis Alabdullatif",
+        "Ghadah Sulaiman Alsaleh",
+        "Mohammad Alfelali",
+        "et al."
+      ],
+      "doi": "10.12659/msm.948979",
+      "journal": "Medical Science Monitor",
+      "openalex_id": "W4413397733",
+      "title": "Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Badriah M Alotaibi",
+        "Abdulaziz A. Bin Saeed"
+      ],
+      "doi": "10.1016/s0140-6736(16)00505-5",
+      "journal": "The Lancet",
+      "openalex_id": "W2282000009",
+      "title": "The Hajj Health Requirements: time for a serious review?",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Yinxia Zhang",
+        "Fangfang Shi",
+        "Zhanbiao Yu",
+        "Aimin Yang",
+        "Maolan Zeng",
+        "Jiaoyue Wang",
+        "et al."
+      ],
+      "doi": "10.1186/s12889-019-7357-1",
+      "journal": "BMC Public Health",
+      "openalex_id": "W2971848573",
+      "title": "A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensin-aldosterone system in Chinese hui pilgrims to hajj",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Sheeren Khaled",
+        "Walaa Eldeen Ahmed",
+        "Ghada Shalaby",
+        "Hadeel Alqasimi",
+        "Rahaf Abu Ruzaizah",
+        "Mryam Haddad",
+        "et al."
+      ],
+      "doi": "10.1186/s43044-020-00068-y",
+      "journal": "The Egyptian Heart Journal",
+      "openalex_id": "W3030067642",
+      "title": "Disparities of demographics, clinical characteristics, and hospital outcomes of AMI pilgrims vs non-pilgrims—tertiary center experience",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Khalid A. Al Faraidy",
+        "Lukman Thalib",
+        "Owayed Al Shammeri",
+        "Fayez Bokhari",
+        "Ahmad Salah Hersi",
+        "Hussam AlFaleh",
+        "et al."
+      ],
+      "doi": "10.1177/0003319718822630",
+      "journal": "Angiology",
+      "openalex_id": "W2909224972",
+      "title": "A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Rizawati Ramli",
+        "Nik Sherina Hanafi",
+        "Norita Binti Hussein",
+        "Ping Yein Lee",
+        "Sazlina Shariff Ghazali",
+        "Ai Theng Cheong",
+        "et al."
+      ],
+      "doi": "10.7189/jogh.12.04023",
+      "journal": "Journal of Global Health",
+      "openalex_id": "W4220719236",
+      "title": "Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Ali Faris Altebainawi",
+        "Salwa A AlSuhaibani",
+        "AsmaM Alshahrani"
+      ],
+      "doi": "10.4103/sjcp.sjcp_17_23",
+      "journal": "Saudi Journal of Clinical Pharmacy",
+      "openalex_id": "W4388189368",
+      "title": "Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Anggi Lukman Wicaksana",
+        "Nuzul Sri Hertanti"
+      ],
+      "doi": "10.1111/phn.13299",
+      "journal": "Public Health Nursing",
+      "openalex_id": "W4392711518",
+      "title": "A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Pirhossein Kolivand",
+        "Mohammadrafie Khorgami",
+        "Peyman Saberian",
+        "Taher Doroudi",
+        "Ali Marashi",
+        "Masoud Behzadifar",
+        "et al."
+      ],
+      "doi": "10.47176/mjiri.38.122",
+      "journal": "Medical Journal of the Islamic Republic of Iran",
+      "openalex_id": "W4405402820",
+      "title": "Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Badriah M Alotaibi",
+        "Abdulaziz A. Bin Saeed"
+      ],
+      "doi": "10.1016/s0140-6736(16)30893-5",
+      "journal": "The Lancet",
+      "openalex_id": "W2467470260",
+      "title": "The Hajj health requirements: changing a mindset",
+      "year": 2016
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.5144/0256-4947.1999.55",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Farsad Afshin-Nia",
+          "Hamid M. Dehkordi",
+          "Mohammad-Reza Fazel",
+          "Mostafa Ghanei"
+        ],
+        "authors_structured": [
+          {
+            "family": "Afshin-Nia",
+            "given": "Farsad"
+          },
+          {
+            "family": "Dehkordi",
+            "given": "Hamid M."
+          },
+          {
+            "family": "Fazel",
+            "given": "Mohammad-Reza"
+          },
+          {
+            "family": "Ghanei",
+            "given": "Mostafa"
+          }
+        ],
+        "doi": "10.5144/0256-4947.1999.55",
+        "issue": "1",
+        "journal": "Annals of Saudi Medicine",
+        "pages": "55-57",
+        "publisher": "King Faisal Specialist Hospital and Research Centre",
+        "title": "How to Reduce Cardiovascular Mortality and Morbidity among Hajj Pilgrims: A Multiphasic Screening, Intervention and Assessment",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 1999
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Afshin-Nia, F., Dehkordi, H. M., Fazel, M.-R., & Ghanei, M. (1999). How to Reduce Cardiovascular Mortality and Morbidity among Hajj Pilgrims: A Multiphasic Screening, Intervention and Assessment. Annals of Saudi Medicine, 19(1), 55–57. https://doi.org/10.5144/0256-4947.1999.55"
+    },
+    {
+      "doi": "10.1177/0003319718822630",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Khalid A. Al Faraidy",
+          "Lukman Thalib",
+          "Owayed Al Shammeri",
+          "Fayez Bokhari",
+          "Ahmad Hersi",
+          "Hussam Alfaleh",
+          "Tarek Kashour"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al Faraidy",
+            "given": "Khalid A."
+          },
+          {
+            "family": "Thalib",
+            "given": "Lukman"
+          },
+          {
+            "family": "Al Shammeri",
+            "given": "Owayed"
+          },
+          {
+            "family": "Bokhari",
+            "given": "Fayez"
+          },
+          {
+            "family": "Hersi",
+            "given": "Ahmad"
+          },
+          {
+            "family": "Alfaleh",
+            "given": "Hussam"
+          },
+          {
+            "family": "Kashour",
+            "given": "Tarek"
+          }
+        ],
+        "doi": "10.1177/0003319718822630",
+        "issue": "6",
+        "journal": "Angiology",
+        "pages": "547-553",
+        "publisher": "SAGE Publications",
+        "title": "A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study",
+        "type": "journal-article",
+        "volume": "70",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al Faraidy, K. A., Thalib, L., Al Shammeri, O., Bokhari, F., Hersi, A., Alfaleh, H., & Kashour, T. (2019). A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study. Angiology, 70(6), 547–553. https://doi.org/10.1177/0003319718822630"
+    },
+    {
+      "doi": "10.1016/j.jsha.2012.02.004",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Abdullah Al Shimemeri"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al Shimemeri",
+            "given": "Abdullah"
+          }
+        ],
+        "doi": "10.1016/j.jsha.2012.02.004",
+        "issue": "2",
+        "journal": "Journal of the Saudi Heart Association",
+        "pages": "123-127",
+        "publisher": "Saudi Heart Association",
+        "title": "Cardiovascular disease in Hajj pilgrims",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al Shimemeri, A. (2012). Cardiovascular disease in Hajj pilgrims. Journal of the Saudi Heart Association, 24(2), 123–127. https://doi.org/10.1016/j.jsha.2012.02.004"
+    },
+    {
+      "doi": "10.15537/1658-3175.2185",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Saeed M. Al-Ghamdi",
+          "Hisham O. Akbar",
+          "Yousif A. Qari",
+          "Omer A. Fathaldin",
+          "Rahed S. Al-Rashed"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al-Ghamdi",
+            "given": "Saeed M."
+          },
+          {
+            "family": "Akbar",
+            "given": "Hisham O."
+          },
+          {
+            "family": "Qari",
+            "given": "Yousif A."
+          },
+          {
+            "family": "Fathaldin",
+            "given": "Omer A."
+          },
+          {
+            "family": "Al-Rashed",
+            "given": "Rahed S."
+          }
+        ],
+        "doi": "10.15537/1658-3175.2185",
+        "issue": "10",
+        "journal": "Saudi Medical Journal",
+        "pages": "1073-1076",
+        "publisher": "Armed Forces Medical Services",
+        "title": "Pattern of admission to hospitals during muslim pilgrimage (Hajj)",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2003
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al-Ghamdi, S. M., Akbar, H. O., Qari, Y. A., Fathaldin, O. A., & Al-Rashed, R. S. (2003). Pattern of admission to hospitals during muslim pilgrimage (Hajj). Saudi Medical Journal, 24(10), 1073–1076. https://doi.org/10.15537/1658-3175.2185"
+    },
+    {
+      "doi": "10.17712/nsj.2017.3.201602",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Almekhlafi, M. A., Alhazmi, M. A., Alsulami, S. S., & Almorsy, S. A. (2017). Incidence and impact of stroke during Hajj: Results of 2015 Hajj stroke registry. Neurosciences, 22(3), 181–185. https://doi.org/10.17712/nsj.2017.3.201602"
+    },
+    {
+      "doi": "10.1038/s41598-025-23504y",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Almuzaini, Y., Alamri, F., Alabdullatif, L., & Khan, A. (2025). Critical determinants of morbidity and adverse outcomes during the Hajj using the Haddon matrix and the combined model. Scientific Reports, 15(1), 39824. https://doi.org/10.1038/s41598-025-23504y"
+    },
+    {
+      "doi": "10.3389/femer.2025.153436",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Alsaleh, G., Khan, A., Alabdulatif, L., Alhazmi, J., & Althobaiti, A. (2025). Quality of care and challenges in medical convoy transfers during Hajj season 2023: A cross-sectional study. Frontiers in Disaster and Emergency Medicine, 3, 1534361. https://doi.org/10.3389/femer.2025.153436"
+    },
+    {
+      "doi": "10.4103/sjcp.sjcp_17_23",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Ali F Altebainawi",
+          "Salwa A AlSuhaibani",
+          "Asma M Alshahrani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Altebainawi",
+            "given": "Ali F"
+          },
+          {
+            "family": "AlSuhaibani",
+            "given": "Salwa A"
+          },
+          {
+            "family": "Alshahrani",
+            "given": "Asma M"
+          }
+        ],
+        "doi": "10.4103/sjcp.sjcp_17_23",
+        "issue": "3",
+        "journal": "Saudi Journal of Clinical Pharmacy",
+        "pages": "75-78",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Altebainawi, A. F., AlSuhaibani, S. A., & Alshahrani, A. M. (2023). Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review. Saudi Journal of Clinical Pharmacy, 2(3), 75–78. https://doi.org/10.4103/sjcp.sjcp_17_23"
+    },
+    {
+      "doi": "10.1016/j.jiph.2011.10.003",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Abdullah G. Alzahrani",
+          "Abdul Jamil Choudhry",
+          "Mohammad A. Al Mazroa",
+          "Abdul Hafiz M. Turkistani",
+          "Ghassan S. Nouman",
+          "Ziad A. Memish"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alzahrani",
+            "given": "Abdullah G."
+          },
+          {
+            "family": "Choudhry",
+            "given": "Abdul Jamil"
+          },
+          {
+            "family": "Al Mazroa",
+            "given": "Mohammad A."
+          },
+          {
+            "family": "Turkistani",
+            "given": "Abdul Hafiz M."
+          },
+          {
+            "family": "Nouman",
+            "given": "Ghassan S."
+          },
+          {
+            "family": "Memish",
+            "given": "Ziad A."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2011.10.003",
+        "issue": "1",
+        "journal": "Journal of Infection and Public Health",
+        "pages": "22-34",
+        "publisher": "Elsevier BV",
+        "title": "Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G)",
+        "type": "journal-article",
+        "volume": "5",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alzahrani, A. G., Choudhry, A. J., Al Mazroa, M. A., Turkistani, A. H. M., Nouman, G. S., & Memish, Z. A. (2012). Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G). Journal of Infection and Public Health, 5(1), 22–34. https://doi.org/10.1016/j.jiph.2011.10.003"
+    },
+    {
+      "doi": "10.1155/2023/9037159",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Meity Ardiana",
+          "Eka Rahayu Utami",
+          "Makhyan Jibril Al Farabi",
+          "Yusuf Azmi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ardiana",
+            "given": "Meity"
+          },
+          {
+            "family": "Utami",
+            "given": "Eka Rahayu"
+          },
+          {
+            "family": "Al Farabi",
+            "given": "Makhyan Jibril"
+          },
+          {
+            "family": "Azmi",
+            "given": "Yusuf"
+          }
+        ],
+        "doi": "10.1155/2023/9037159",
+        "issue": null,
+        "journal": "The Scientific World Journal",
+        "pages": "1-9",
+        "publisher": "Wiley",
+        "title": "The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims",
+        "type": "journal-article",
+        "volume": "2023",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ardiana, M., Utami, E. R., Al Farabi, M. J., & Azmi, Y. (2023). The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims. The Scientific World Journal, 2023, 1–9. https://doi.org/10.1155/2023/9037159"
+    },
+    {
+      "doi": "10.1038/jhh.2017.54",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "S Balsari",
+          "P Vemulapalli",
+          "M Gofine",
+          "K Oswal",
+          "R Merchant",
+          "S Saunik",
+          "G Greenough",
+          "T Khanna"
+        ],
+        "authors_structured": [
+          {
+            "family": "Balsari",
+            "given": "S"
+          },
+          {
+            "family": "Vemulapalli",
+            "given": "P"
+          },
+          {
+            "family": "Gofine",
+            "given": "M"
+          },
+          {
+            "family": "Oswal",
+            "given": "K"
+          },
+          {
+            "family": "Merchant",
+            "given": "R"
+          },
+          {
+            "family": "Saunik",
+            "given": "S"
+          },
+          {
+            "family": "Greenough",
+            "given": "G"
+          },
+          {
+            "family": "Khanna",
+            "given": "T"
+          }
+        ],
+        "doi": "10.1038/jhh.2017.54",
+        "issue": "11",
+        "journal": "Journal of Human Hypertension",
+        "pages": "750-753",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "A retrospective analysis of hypertension screening at a mass gathering in India: implications for non-communicable disease control strategies",
+        "type": "journal-article",
+        "volume": "31",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Balsari, S., Vemulapalli, P., Gofine, M., Oswal, K., Merchant, R., Saunik, S., Greenough, G., & Khanna, T. (2017). A retrospective analysis of hypertension screening at a mass gathering in India: Implications for disease control strategies. Journal of Human Hypertension, 31(11), 750–753. https://doi.org/10.1038/jhh.2017.54"
+    },
+    {
+      "doi": "10.3390/ijerph191811789",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Al’aina Yuhainis Firus Khan",
+          "Anis Safura Ramli",
+          "Suraya Abdul Razak",
+          "Noor Alicezah Mohd Kasim",
+          "Yung-An Chua",
+          "Ahmad Zia Ul-Saufie",
+          "Mohd Amin Jalaludin",
+          "Hapizah Nawawi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Firus Khan",
+            "given": "Al’aina Yuhainis"
+          },
+          {
+            "family": "Ramli",
+            "given": "Anis Safura"
+          },
+          {
+            "family": "Abdul Razak",
+            "given": "Suraya"
+          },
+          {
+            "family": "Mohd Kasim",
+            "given": "Noor Alicezah"
+          },
+          {
+            "family": "Chua",
+            "given": "Yung-An"
+          },
+          {
+            "family": "Ul-Saufie",
+            "given": "Ahmad Zia"
+          },
+          {
+            "family": "Jalaludin",
+            "given": "Mohd Amin"
+          },
+          {
+            "family": "Nawawi",
+            "given": "Hapizah"
+          }
+        ],
+        "doi": "10.3390/ijerph191811789",
+        "issue": "18",
+        "journal": "International Journal of Environmental Research and Public Health",
+        "pages": "11789",
+        "publisher": "MDPI AG",
+        "title": "The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Firus Khan, A. Y., Ramli, A. S., Abdul Razak, S., Mohd Kasim, N. A., Chua, Y.-A., Ul-Saufie, A. Z., Jalaludin, M. A., & Nawawi, H. (2022). The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community. International Journal of Environmental Research and Public Health, 19(18), 11789. https://doi.org/10.3390/ijerph191811789"
+    },
+    {
+      "doi": "10.1016/j.jiph.2023.05.021",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Mahmoud A. Gaddoury",
+          "Haroutune K. Armenian"
+        ],
+        "authors_structured": [
+          {
+            "family": "Gaddoury",
+            "given": "Mahmoud A."
+          },
+          {
+            "family": "Armenian",
+            "given": "Haroutune K."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2023.05.021",
+        "issue": null,
+        "journal": "Journal of Infection and Public Health",
+        "pages": "49-61",
+        "publisher": "Elsevier BV",
+        "title": "Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Gaddoury, M. A., & Armenian, H. K. (2024). Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention. Journal of Infection and Public Health, 17, 49–61. https://doi.org/10.1016/j.jiph.2023.05.021"
+    },
+    {
+      "doi": "10.1186/s43044-020-00068y",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Khaled, S., Ahmed, W. E., Shalaby, G., Alqasimi, H., Ruzaizah, R. A., Haddad, M., Alsabri, M., Almalki, S., Kufiah, H., Aboul Elnein, F., & Jaha, N. (2020). Disparities of demographics, clinical characteristics, and hospital outcomes of AMI pilgrims vs nonpilgrims—Tertiary center experience. The Egyptian Heart Journal, 72(1), 31. https://doi.org/10.1186/s43044-020-00068y"
+    },
+    {
+      "doi": "10.1016/j.jiph.2017.06.004",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Inam D. Khan",
+          "Shahbaz A. Khan",
+          "Bushra Asima",
+          "Syed B. Hussaini",
+          "M. Zakiuddin",
+          "F.A. Faisal"
+        ],
+        "authors_structured": [
+          {
+            "family": "Khan",
+            "given": "Inam D."
+          },
+          {
+            "family": "Khan",
+            "given": "Shahbaz A."
+          },
+          {
+            "family": "Asima",
+            "given": "Bushra"
+          },
+          {
+            "family": "Hussaini",
+            "given": "Syed B."
+          },
+          {
+            "family": "Zakiuddin",
+            "given": "M."
+          },
+          {
+            "family": "Faisal",
+            "given": "F.A."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2017.06.004",
+        "issue": "2",
+        "journal": "Journal of Infection and Public Health",
+        "pages": "165-170",
+        "publisher": "Elsevier BV",
+        "title": "Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Khan, I. D., Khan, S. A., Asima, B., Hussaini, S. B., Zakiuddin, M., & Faisal, F. A. (2018). Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine. Journal of Infection and Public Health, 11(2), 165–170. https://doi.org/10.1016/j.jiph.2017.06.004"
+    },
+    {
+      "doi": "10.1186/s12882025-04248-3",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Kolivand, P., Azari, S., Saffari, H., Doroudi, T., Marashi, A., Behzadifar, M., Karimi, F., Rajaie, S., Raei, B., Ehsanzadeh, S. J., Parvari, A., Khesal, M. K., & Saberian, P. (2025). Epidemiology and economic burden of end-stage kidney disease by age, gender, and province among Iranian Hajj pilgrims in 2012-22: A retrospective study of 469,581 participants. BMC Nephrology, 26(1), 424. https://doi.org/10.1186/s12882025-04248-3"
+    },
+    {
+      "doi": "10.47176/mjiri.38.122",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Pirhossein Kolivand",
+          "Mohammadrafie Khorgami",
+          "Peyman Saberian",
+          "Taher Doroudi",
+          "Ali Marashi",
+          "Masoud Behzadifar",
+          "Fereshte Karimi",
+          "Soheila Rajaie",
+          "Negar Omidi",
+          "Behzad Raei",
+          "Seyed Jafar Ehsanzadeh",
+          "Arash Parvari",
+          "Samad Azari"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kolivand",
+            "given": "Pirhossein"
+          },
+          {
+            "family": "Khorgami",
+            "given": "Mohammadrafie"
+          },
+          {
+            "family": "Saberian",
+            "given": "Peyman"
+          },
+          {
+            "family": "Doroudi",
+            "given": "Taher"
+          },
+          {
+            "family": "Marashi",
+            "given": "Ali"
+          },
+          {
+            "family": "Behzadifar",
+            "given": "Masoud"
+          },
+          {
+            "family": "Karimi",
+            "given": "Fereshte"
+          },
+          {
+            "family": "Rajaie",
+            "given": "Soheila"
+          },
+          {
+            "family": "Omidi",
+            "given": "Negar"
+          },
+          {
+            "family": "Raei",
+            "given": "Behzad"
+          },
+          {
+            "family": "Ehsanzadeh",
+            "given": "Seyed Jafar"
+          },
+          {
+            "family": "Parvari",
+            "given": "Arash"
+          },
+          {
+            "family": "Azari",
+            "given": "Samad"
+          }
+        ],
+        "doi": "10.47176/mjiri.38.122",
+        "issue": null,
+        "journal": "Medical Journal of The Islamic Republic of Iran",
+        "pages": null,
+        "publisher": "Academic World Research",
+        "title": "Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective",
+        "type": "journal-article",
+        "volume": null,
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kolivand, P., Khorgami, M., Saberian, P., Doroudi, T., Marashi, A., Behzadifar, M., Karimi, F., Rajaie, S., Omidi, N., Raei, B., Ehsanzadeh, S. J., Parvari, A., & Azari, S. (2024). Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective. Medical Journal of The Islamic Republic of Iran. https://doi.org/10.47176/mjiri.38.122"
+    },
+    {
+      "doi": "10.5144/02564947.2007.101",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Madani, T. A., Ghabrah, T. M., Albarrak, A. M., Alhazmi, M. A., Alazraqi, T. A., Althaqafi, A. O., & Ishaq, A. H. (2007). Causes of admission to intensive care units in the Hajj period of the Islamic Year 1424 (2004). Annals of Saudi Medicine, 27(2), 101–105. https://doi.org/10.5144/02564947.2007.101"
+    },
+    {
+      "doi": "10.1097/ccm.0b013e31823",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Mandourah, Y., Ocheltree, A., Al Radi, A., & Fowler, R. (2012). The epidemiology of Hajj-related critical illness: Lessons for deployment of temporary critical care services*. Critical Care Medicine, 40(3), 829–834. https://doi.org/10.1097/CCM.0b013e31823 6f49b Pane, M., Imari, S., Alwi, Q., Nyoman Kandun, I., Cook, A. R., & Samaan, G. (2013). Causes of Mortality for Indonesian Hajj Pilgrims: Comparison between Routine Death Certificate and Verbal Autopsy Findings. PLoS ONE, 8(8), e73243. https://doi.org/10.1371/journal.pone.00732"
+    },
+    {
+      "doi": "10.2991/jegh.k.181231.001",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Masdalina Pane",
+          "Fiona Yin Mei Kong",
+          "Tri Bayu Purnama",
+          "Kathryn Glass",
+          "Sholah Imari",
+          "Gina Samaan",
+          "Hitoshi Oshitani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pane",
+            "given": "Masdalina"
+          },
+          {
+            "family": "Kong",
+            "given": "Fiona Yin Mei"
+          },
+          {
+            "family": "Purnama",
+            "given": "Tri Bayu"
+          },
+          {
+            "family": "Glass",
+            "given": "Kathryn"
+          },
+          {
+            "family": "Imari",
+            "given": "Sholah"
+          },
+          {
+            "family": "Samaan",
+            "given": "Gina"
+          },
+          {
+            "family": "Oshitani",
+            "given": "Hitoshi"
+          }
+        ],
+        "doi": "10.2991/jegh.k.181231.001",
+        "issue": "1",
+        "journal": "Journal of Epidemiology and Global Health",
+        "pages": "11",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pane, M., Kong, F. Y. M., Purnama, T. B., Glass, K., Imari, S., Samaan, G., & Oshitani, H. (2019). Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011. Journal of Epidemiology and Global Health, 9(1), 11. https://doi.org/10.2991/jegh.k.181231.001"
+    },
+    {
+      "doi": "10.5144/02564947.2026.258",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Pane, M., Raharni, R., Hermawan, A., Nurlinawati, I., Suratri, M., Humaira, S., Rahman, A., Wahidin, M., Rahajeng, E., & Herawati, M. (2026). Determinants of hospitalization among Indonesian Hajj pilgrims in Saudi Arabia: A nationwide retrospective cohort study. Annals of Saudi Medicine, 46(4), 258–267. https://doi.org/10.5144/02564947.2026.258"
+    },
+    {
+      "doi": "10.7189/jogh.12.04023",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Rizawati Ramli",
+          "Nik Sherina Hanafi",
+          "Norita Hussein",
+          "Ping Yein Lee",
+          "Sazlina Shariff Ghazali",
+          "Ai Theng Cheong",
+          "Ahmad Ihsan Abu Bakar",
+          "Azah Abdul Samad",
+          "Suhazeli Abdullah",
+          "Hilary Pinnock",
+          "Aziz Sheikh",
+          "Ee Ming Khoo",
+          "the RESPIRE Collaborators"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ramli",
+            "given": "Rizawati"
+          },
+          {
+            "family": "Hanafi",
+            "given": "Nik Sherina"
+          },
+          {
+            "family": "Hussein",
+            "given": "Norita"
+          },
+          {
+            "family": "Lee",
+            "given": "Ping Yein"
+          },
+          {
+            "family": "Ghazali",
+            "given": "Sazlina Shariff"
+          },
+          {
+            "family": "Cheong",
+            "given": "Ai Theng"
+          },
+          {
+            "family": "Abu Bakar",
+            "given": "Ahmad Ihsan"
+          },
+          {
+            "family": "Samad",
+            "given": "Azah Abdul"
+          },
+          {
+            "family": "Abdullah",
+            "given": "Suhazeli"
+          },
+          {
+            "family": "Pinnock",
+            "given": "Hilary"
+          },
+          {
+            "family": "Sheikh",
+            "given": "Aziz"
+          },
+          {
+            "family": "Khoo",
+            "given": "Ee Ming"
+          },
+          {
+            "family": "the RESPIRE Collaborators",
+            "given": null
+          }
+        ],
+        "doi": "10.7189/jogh.12.04023",
+        "issue": null,
+        "journal": "Journal of Global Health",
+        "pages": null,
+        "publisher": "International Society of Global Health",
+        "title": "Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ramli, R., Hanafi, N. S., Hussein, N., Lee, P. Y., Ghazali, S. S., Cheong, A. T., Abu Bakar, A. I., Samad, A. A., Abdullah, S., Pinnock, H., Sheikh, A., Khoo, E. M., & the RESPIRE Collaborators. (2022). Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study. Journal of Global Health, 12, 04023. https://doi.org/10.7189/jogh.12.04023"
+    },
+    {
+      "doi": "10.1101/2025.07.01.253306",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Roikhan, M. A., & Rahmah, F. S. (2025). Risk Factors for Hypertension in Indonesian Hajj Pilgrims: A Systematic Review and Meta-Analysis. Epidemiology. https://doi.org/10.1101/2025.07.01.253306"
+    },
+    {
+      "doi": "10.4103/jfcm.jfcm_145_26",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Rustika Rustika",
+          "Suzy Indharty",
+          "Hasnida Hasnida",
+          "Desvi Y. Mukhtar",
+          "Nora V. Nasution",
+          "Elman Boy",
+          "Ristrini Ristrini",
+          "Joko Irianto",
+          "Jane K. Propiona",
+          "Iin Nurlinawati",
+          "Wahyu P. Nugraheni",
+          "Mohammad R. Akbar",
+          "Asep Kusnali"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rustika",
+            "given": "Rustika"
+          },
+          {
+            "family": "Indharty",
+            "given": "Suzy"
+          },
+          {
+            "family": "Hasnida",
+            "given": "Hasnida"
+          },
+          {
+            "family": "Mukhtar",
+            "given": "Desvi Y."
+          },
+          {
+            "family": "Nasution",
+            "given": "Nora V."
+          },
+          {
+            "family": "Boy",
+            "given": "Elman"
+          },
+          {
+            "family": "Ristrini",
+            "given": "Ristrini"
+          },
+          {
+            "family": "Irianto",
+            "given": "Joko"
+          },
+          {
+            "family": "Propiona",
+            "given": "Jane K."
+          },
+          {
+            "family": "Nurlinawati",
+            "given": "Iin"
+          },
+          {
+            "family": "Nugraheni",
+            "given": "Wahyu P."
+          },
+          {
+            "family": "Akbar",
+            "given": "Mohammad R."
+          },
+          {
+            "family": "Kusnali",
+            "given": "Asep"
+          }
+        ],
+        "doi": "10.4103/jfcm.jfcm_145_26",
+        "issue": "3",
+        "journal": "Journal of Family and Community Medicine",
+        "pages": "180-187",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra",
+        "type": "journal-article",
+        "volume": "33",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rustika, R., Indharty, S., Hasnida, H., Mukhtar, D. Y., Nasution, N. V., Boy, E., Ristrini, R., Irianto, J., Propiona, J. K., Nurlinawati, I., Nugraheni, W. P., Akbar, M. R., & Kusnali, A. (2026). Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra. Journal of Family and Community Medicine, 33(3), 180–187. https://doi.org/10.4103/jfcm.jfcm_145_26"
+    },
+    {
+      "doi": "10.12659/msm.948979",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Osama A. Samarkandi",
+          "Fahad Alamri",
+          "Hala Aljishi",
+          "Lamis Alabdullatif",
+          "Ghadah S. Alsaleh",
+          "Mohammad Alfelali",
+          "Jumanah Alhazmi",
+          "Waleed Alazmy",
+          "Anas Khan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Samarkandi",
+            "given": "Osama A."
+          },
+          {
+            "family": "Alamri",
+            "given": "Fahad"
+          },
+          {
+            "family": "Aljishi",
+            "given": "Hala"
+          },
+          {
+            "family": "Alabdullatif",
+            "given": "Lamis"
+          },
+          {
+            "family": "Alsaleh",
+            "given": "Ghadah S."
+          },
+          {
+            "family": "Alfelali",
+            "given": "Mohammad"
+          },
+          {
+            "family": "Alhazmi",
+            "given": "Jumanah"
+          },
+          {
+            "family": "Alazmy",
+            "given": "Waleed"
+          },
+          {
+            "family": "Khan",
+            "given": "Anas"
+          }
+        ],
+        "doi": "10.12659/msm.948979",
+        "issue": null,
+        "journal": "Medical Science Monitor",
+        "pages": null,
+        "publisher": "International Scientific Information, Inc.",
+        "title": "Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024",
+        "type": "journal-article",
+        "volume": "31",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Samarkandi, O. A., Alamri, F., Aljishi, H., Alabdullatif, L., Alsaleh, G. S., Alfelali, M., Alhazmi, J., Alazmy, W., & Khan, A. (2025). Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024. Medical Science Monitor, 31. https://doi.org/10.12659/MSM.948979"
+    },
+    {
+      "doi": "10.1371/journal.pone.03175",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Samarkandi, O., Alamri, F., Alsaleh, G., Al Abdullatif, L., Alhazmi, J., Basnawi, M., Alazmy, W., & Khan, A. (2025). Exploring the prevalence of chronic diseases and health status among international Hajj pilgrims. PLOS ONE, 20(4), e0317555. https://doi.org/10.1371/journal.pone.03175"
+    },
+    {
+      "doi": "10.7326/m18-0850",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Andrea C. Tricco",
+          "Erin Lillie",
+          "Wasifa Zarin",
+          "Kelly K. O'Brien",
+          "Heather Colquhoun",
+          "Danielle Levac",
+          "David Moher",
+          "Micah D.J. Peters",
+          "Tanya Horsley",
+          "Laura Weeks",
+          "Susanne Hempel",
+          "Elie A. Akl",
+          "Christine Chang",
+          "Jessie McGowan",
+          "Lesley Stewart",
+          "Lisa Hartling",
+          "Adrian Aldcroft",
+          "Michael G. Wilson",
+          "Chantelle Garritty",
+          "Simon Lewin",
+          "Christina M. Godfrey",
+          "Marilyn T. Macdonald",
+          "Etienne V. Langlois",
+          "Karla Soares-Weiser",
+          "Jo Moriarty",
+          "Tammy Clifford",
+          "Özge Tunçalp",
+          "Sharon E. Straus"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tricco",
+            "given": "Andrea C."
+          },
+          {
+            "family": "Lillie",
+            "given": "Erin"
+          },
+          {
+            "family": "Zarin",
+            "given": "Wasifa"
+          },
+          {
+            "family": "O'Brien",
+            "given": "Kelly K."
+          },
+          {
+            "family": "Colquhoun",
+            "given": "Heather"
+          },
+          {
+            "family": "Levac",
+            "given": "Danielle"
+          },
+          {
+            "family": "Moher",
+            "given": "David"
+          },
+          {
+            "family": "Peters",
+            "given": "Micah D.J."
+          },
+          {
+            "family": "Horsley",
+            "given": "Tanya"
+          },
+          {
+            "family": "Weeks",
+            "given": "Laura"
+          },
+          {
+            "family": "Hempel",
+            "given": "Susanne"
+          },
+          {
+            "family": "Akl",
+            "given": "Elie A."
+          },
+          {
+            "family": "Chang",
+            "given": "Christine"
+          },
+          {
+            "family": "McGowan",
+            "given": "Jessie"
+          },
+          {
+            "family": "Stewart",
+            "given": "Lesley"
+          },
+          {
+            "family": "Hartling",
+            "given": "Lisa"
+          },
+          {
+            "family": "Aldcroft",
+            "given": "Adrian"
+          },
+          {
+            "family": "Wilson",
+            "given": "Michael G."
+          },
+          {
+            "family": "Garritty",
+            "given": "Chantelle"
+          },
+          {
+            "family": "Lewin",
+            "given": "Simon"
+          },
+          {
+            "family": "Godfrey",
+            "given": "Christina M."
+          },
+          {
+            "family": "Macdonald",
+            "given": "Marilyn T."
+          },
+          {
+            "family": "Langlois",
+            "given": "Etienne V."
+          },
+          {
+            "family": "Soares-Weiser",
+            "given": "Karla"
+          },
+          {
+            "family": "Moriarty",
+            "given": "Jo"
+          },
+          {
+            "family": "Clifford",
+            "given": "Tammy"
+          },
+          {
+            "family": "Tunçalp",
+            "given": "Özge"
+          },
+          {
+            "family": "Straus",
+            "given": "Sharon E."
+          }
+        ],
+        "doi": "10.7326/m18-0850",
+        "issue": "7",
+        "journal": "Annals of Internal Medicine",
+        "pages": "467-473",
+        "publisher": "American College of Physicians",
+        "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+        "type": "journal-article",
+        "volume": "169",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Tricco, A. C., Lillie, E., Zarin, W., O’Brien, K. K., Colquhoun, H., Levac, D., Moher, D., Peters, M. D. J., Horsley, T., Weeks, L., Hempel, S., Akl, E. A., Chang, C., McGowan, J., Stewart, L., Hartling, L., Aldcroft, A., Wilson, M. G., Garritty, C., … Straus, S. E. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine, 169(7), 467–473. https://doi.org/10.7326/M18-0850"
+    },
+    {
+      "doi": "10.1111/phn.13299",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Anggi Lukman Wicaksana",
+          "Nuzul Sri Hertanti"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wicaksana",
+            "given": "Anggi Lukman"
+          },
+          {
+            "family": "Hertanti",
+            "given": "Nuzul Sri"
+          }
+        ],
+        "doi": "10.1111/phn.13299",
+        "issue": "3",
+        "journal": "Public Health Nursing",
+        "pages": "487-502",
+        "publisher": "Wiley",
+        "title": "A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions",
+        "type": "journal-article",
+        "volume": "41",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wicaksana, A. L., & Hertanti, N. S. (2024). A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions. Public Health Nursing, 41(3), 487–502. https://doi.org/10.1111/phn.13299"
+    },
+    {
+      "doi": "10.1016/s01406736(16)30893-5",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Yezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016a). The Hajj health requirements: Changing a mindset. The Lancet, 388(10039), 25–26. https://doi.org/10.1016/S01406736(16)30893-5"
+    },
+    {
+      "doi": "10.1016/s01406736(16)00505-5",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Yezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016b). The Hajj Health Requirements: Time for a serious review? The Lancet, 387(10021), 845–846. https://doi.org/10.1016/S01406736(16)00505-5"
+    },
+    {
+      "doi": "10.3390/ijerph18031155",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Saber Yezli",
+          "Abdulaziz Mushi",
+          "Yasir Almuzaini",
+          "Bander Balkhi",
+          "Yara Yassin",
+          "Anas Khan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Yezli",
+            "given": "Saber"
+          },
+          {
+            "family": "Mushi",
+            "given": "Abdulaziz"
+          },
+          {
+            "family": "Almuzaini",
+            "given": "Yasir"
+          },
+          {
+            "family": "Balkhi",
+            "given": "Bander"
+          },
+          {
+            "family": "Yassin",
+            "given": "Yara"
+          },
+          {
+            "family": "Khan",
+            "given": "Anas"
+          }
+        ],
+        "doi": "10.3390/ijerph18031155",
+        "issue": "3",
+        "journal": "International Journal of Environmental Research and Public Health",
+        "pages": "1155",
+        "publisher": "MDPI AG",
+        "title": "Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review",
+        "type": "journal-article",
+        "volume": "18",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Yezli, S., Mushi, A., Almuzaini, Y., Balkhi, B., Yassin, Y., & Khan, A. (2021). Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review. International Journal of Environmental Research and Public Health, 18(3), 1155. https://doi.org/10.3390/ijerph18031155"
+    },
+    {
+      "doi": "10.1186/s12889-019-7357-1",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Yinxia Zhang",
+          "Fangfang Shi",
+          "Zhanbiao Yu",
+          "Aimin Yang",
+          "Maolan Zeng",
+          "Jiaoyue Wang",
+          "Haiping Yin",
+          "Benzhong Zhang",
+          "Xiao Ma"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zhang",
+            "given": "Yinxia"
+          },
+          {
+            "family": "Shi",
+            "given": "Fangfang"
+          },
+          {
+            "family": "Yu",
+            "given": "Zhanbiao"
+          },
+          {
+            "family": "Yang",
+            "given": "Aimin"
+          },
+          {
+            "family": "Zeng",
+            "given": "Maolan"
+          },
+          {
+            "family": "Wang",
+            "given": "Jiaoyue"
+          },
+          {
+            "family": "Yin",
+            "given": "Haiping"
+          },
+          {
+            "family": "Zhang",
+            "given": "Benzhong"
+          },
+          {
+            "family": "Ma",
+            "given": "Xiao"
+          }
+        ],
+        "doi": "10.1186/s12889-019-7357-1",
+        "issue": "1",
+        "journal": "BMC Public Health",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensin-aldosterone system in Chinese hui pilgrims to hajj",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhang, Y., Shi, F., Yu, Z., Yang, A., Zeng, M., Wang, J., Yin, H., Zhang, B., & Ma, X. (2019). A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensinaldosterone system in Chinese hui pilgrims to hajj. BMC Public Health, 19(1), 1223. https://doi.org/10.1186/s12889-019-7357-1"
+    }
+  ],
+  "references_parser": 2,
+  "related_works": [
+    "W3047900527",
+    "W4405402820",
+    "W4366331296",
+    "W7152436544",
+    "W2009007957",
+    "W4388189368",
+    "W2960629711",
+    "W3124846740",
+    "W2184598770",
+    "W4409049434"
+  ],
+  "subfield": "Public Health, Environmental and Occupational Health",
+  "title": "Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics",
+  "topics": [
+    "Travel-related health issues",
+    "Religious Tourism and Spaces",
+    "Cardiovascular Health and Risk Factors"
+  ],
+  "type": "article",
+  "updated": "2027-01-01T08:19:34Z",
+  "volume": "20",
+  "year": 2026,
+  "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/",
+  "pdf_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026.pdf",
+  "doi_url": "https://doi.org/10.33024/hjk.v20i10.29035",
+  "license_label": "CC BY-NC",
+  "citations": {
+    "apa": "Mubarak, M. H., & Jeem, Y. A. (2026). Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics. Holistik Jurnal Kesehatan, 20(10), 01–13. https://doi.org/10.33024/hjk.v20i10.29035",
+    "vancouver": "Mubarak MH, Jeem YA. Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics. Holistik Jurnal Kesehatan. 2026;20(10):01-13. doi:10.33024/hjk.v20i10.29035",
+    "mla": "Mubarak, Muhammad Hamza, and Yaltafit Abror Jeem. “Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics.” Holistik Jurnal Kesehatan, vol. 20, no. 10, 2026, pp. 01–13. https://doi.org/10.33024/hjk.v20i10.29035.",
+    "harvard": "Mubarak, M.H. and Jeem, Y.A. (2026) ‘Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics’, Holistik Jurnal Kesehatan, 20(10), pp. 01–13. doi:10.33024/hjk.v20i10.29035.",
+    "bibtex": "@article{Mubarak2026cardiovascular,\n  title = {{Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics}},\n  author = {Mubarak, Muhammad Hamza and Jeem, Yaltafit Abror},\n  journal = {Holistik Jurnal Kesehatan},\n  year = {2026},\n  volume = {20},\n  number = {10},\n  pages = {01--13},\n  doi = {10.33024/hjk.v20i10.29035},\n  url = {https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/},\n  issn = {1978-3337, 2620-7478},\n  publisher = {Universitas Malahayati},\n  abstract = {Background: Cardiovascular disease (CVD) is a leading cause of intensive care admission and death during the Hajj pilgrimage, but the comparative burden across Asian source countries has not been mapped. Purpose: To chart studies reporting cardiovascular prevalence, cardiometabolic risk factors, or cardiac mortality among pilgrims from Asian countries, and to identify which quantitative claims the evidence base can support. Method: Scoping review reported in accordance with PRISMA-ScR. PubMed/MEDLINE, Europe PMC, and OpenAlex were searched from 1 January 2001 to 19 September 2026 for records reporting a cardiovascular outcome in a Hajj or Umrah pilgrim population. Of 421 retrieved records, 258 unique records were screened against a priori criteria and 28 studies were charted. Results: Among 459,934 Iranian pilgrims screened for Hajj, CVD prevalence was 3.83\\%, rising from 0.23\\% at 15–44 years to 10.36\\% at 70 years or older; hypertension prevalence reached 47\\% in a Chinese Hui cohort, against pooled international estimates of 12.2\\% for hypertension and 5.0\\% for diabetes. The cardiac share of mortality was reported as 66\\% in Indonesia by death certificate versus 49\\% by verbal autopsy, 38.2\\% in an East Javan cohort, and 46–66\\% pooled across pre-2019 Hajj hospitals, whereas the cardiovascular share of routine morbidity was 12.4–19.4\\%. Two national datasets show that comorbidities are commonly omitted from cause-of-death statements and that pre-departure screening operates as administrative fitness certification rather than clinical optimisation. Conclusion: The evidence supports risk-stratified rather than uniform pre-departure screening, but not any single pan-Asian prevalence threshold: the source studies use incompatible denominators, and the widely repeated 60–70\\% cardiac mortality figures are not traceable to the underlying data. A harmonised denominator for pilgrim cardiac mortality is a prerequisite for comparable screening policy.},\n  keywords = {cardiovascular disease, Hajj pilgrims, umrah pilgrims, hypertension, diabetes mellitus, cardiometabolic risk factors, cardiac mortality, risk stratification, cause of death certification, verbal autopsy, pilgrim health}\n}\n",
+    "ris": "TY  - JOUR\nAU  - Mubarak, Muhammad Hamza\nAU  - Jeem, Yaltafit Abror\nTI  - Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics\nJO  - Holistik Jurnal Kesehatan\nPY  - 2026\nDA  - 2026/12/31\nVL  - 20\nIS  - 10\nSP  - 01\nEP  - 13\nDO  - 10.33024/hjk.v20i10.29035\nUR  - https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/\nPB  - Universitas Malahayati\nAB  - Background: Cardiovascular disease (CVD) is a leading cause of intensive care admission and death during the Hajj pilgrimage, but the comparative burden across Asian source countries has not been mapped. Purpose: To chart studies reporting cardiovascular prevalence, cardiometabolic risk factors, or cardiac mortality among pilgrims from Asian countries, and to identify which quantitative claims the evidence base can support. Method: Scoping review reported in accordance with PRISMA-ScR. PubMed/MEDLINE, Europe PMC, and OpenAlex were searched from 1 January 2001 to 19 September 2026 for records reporting a cardiovascular outcome in a Hajj or Umrah pilgrim population. Of 421 retrieved records, 258 unique records were screened against a priori criteria and 28 studies were charted. Results: Among 459,934 Iranian pilgrims screened for Hajj, CVD prevalence was 3.83%, rising from 0.23% at 15–44 years to 10.36% at 70 years or older; hypertension prevalence reached 47% in a Chinese Hui cohort, against pooled international estimates of 12.2% for hypertension and 5.0% for diabetes. The cardiac share of mortality was reported as 66% in Indonesia by death certificate versus 49% by verbal autopsy, 38.2% in an East Javan cohort, and 46–66% pooled across pre-2019 Hajj hospitals, whereas the cardiovascular share of routine morbidity was 12.4–19.4%. Two national datasets show that comorbidities are commonly omitted from cause-of-death statements and that pre-departure screening operates as administrative fitness certification rather than clinical optimisation. Conclusion: The evidence supports risk-stratified rather than uniform pre-departure screening, but not any single pan-Asian prevalence threshold: the source studies use incompatible denominators, and the widely repeated 60–70% cardiac mortality figures are not traceable to the underlying data. A harmonised denominator for pilgrim cardiac mortality is a prerequisite for comparable screening policy.\nLA  - en\nSN  - 1978-3337\nSN  - 2620-7478\nKW  - cardiovascular disease\nKW  - Hajj pilgrims\nKW  - umrah pilgrims\nKW  - hypertension\nKW  - diabetes mellitus\nKW  - cardiometabolic risk factors\nKW  - cardiac mortality\nKW  - risk stratification\nKW  - cause of death certification\nKW  - verbal autopsy\nKW  - pilgrim health\nL1  - https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026.pdf\nER  - \n"
+  },
+  "markdown_url": "https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/index.md",
+  "fulltext": "Beban Penyakit Kardiovaskular di Kalangan Jemaah Haji dari Negara-Negara Asal\nAsia: Scoping Review tentang Prevalensi, Profil Faktor Risiko, Angka Kematian,\ndan Aspek Etika Skrining Pra-Keberangkatan\nCardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping\nReview of Prevalence, Risk-Factor Profiles, Mortality Fractions,\nand Pre-Departure Screening Ethics\nMuhammad Hamza Mubarak¹, Yaltafit Abror Jeem²\n¹Fakultas Kedokteran, Universitas Islam Indonesia, Yogyakarta, Indonesia\n²Departemen Kesehatan Masyarakat, Fakultas Kedokteran, Universitas Islam Indonesia, Yogyakarta, Indonesia\nKorespondensi: Muhammad Hamza Mubarak. Email: 23711173@students.uii.ac.id\nORCID1: https://orcid.org/0009-0004-5694-0111\nORCID2: https://orcid.org/0000-0003-1388-2922\nINFORMASI ARTIKEL: Received [12/11/2026] | Revised [18/11/2026] | Accepted [26 /11/2026] | Available online [14/12/2026]\n\nAbstract\nBackground: Cardiovascular disease (CVD) is a leading cause of intensive care admission and death during the Hajj\npilgrimage, but the comparative burden across Asian source countries has not been mapped. Purpose: To chart studies\nreporting cardiovascular prevalence, cardiometabolic risk factors, or cardiac mortality among pilgrims from Asian countries,\nand to identify which quantitative claims the evidence base can support. Method: Scoping review reported in accordance\nwith PRISMA-ScR. PubMed/MEDLINE, Europe PMC, and OpenAlex were searched from 1 January 2001 to 19 September\n2026 for records reporting a cardiovascular outcome in a Hajj or Umrah pilgrim population. Of 421 retrieved records, 258\nunique records were screened against a priori criteria and 28 studies were charted. Results: Among 459,934 Iranian pilgrims\nscreened for Hajj, CVD prevalence was 3.83%, rising from 0.23% at 15–44 years to 10.36% at 70 years or older;\nhypertension prevalence reached 47% in a Chinese Hui cohort, against pooled international estimates of 12.2% for\nhypertension and 5.0% for diabetes. The cardiac share of mortality was reported as 66% in Indonesia by death certificate\nversus 49% by verbal autopsy, 38.2% in an East Javan cohort, and 46–66% pooled across pre-2019 Hajj hospitals, whereas\nthe cardiovascular share of routine morbidity was 12.4–19.4%. Two national datasets show that comorbidities are commonly\nomitted from cause-of-death statements and that pre-departure screening operates as administrative fitness certification\nrather than clinical optimisation. Conclusion: The evidence supports risk-stratified rather than uniform pre-departure\nscreening, but not any single pan-Asian prevalence threshold: the source studies use incompatible denominators, and the\nwidely repeated 60–70% cardiac mortality figures are not traceable to the underlying data. A harmonised denominator for\npilgrim cardiac mortality is a prerequisite for comparable screening policy.\nKeywords: Hajj; cardiovascular disease; pre-departure screening; bioethics\nAbstrak\nLatar Belakang: Penyakit kardiovaskular merupakan penyebab utama perawatan intensif dan kematian selama ibadah haji.\nNamun, perbandingan beban penyakit antarnegara Asia masih terbatas. Tujuan: Memetakan prevalensi penyakit\nkardiovaskular, faktor risiko kardiometabolik, dan kematian jantung pada jemaah haji dari negara-negara Asia. Metode:\nTinjauan cakupan (scoping review) berdasarkan PRISMA-ScR melalui PubMed/MEDLINE, Europe PMC, dan OpenAlex\n(2001–2026). Sebanyak 258 rekaman unik diseleksi dan 28 penelitian dianalisis. Hasil: Prevalensi penyakit kardiovaskular\npada jemaah Iran mencapai 3,83%, sedangkan hipertensi pada kelompok Hui di Tiongkok mencapai 47%. Proporsi kematian\nakibat penyakit jantung bervariasi antara 38,2–66%, menunjukkan perbedaan metode dan pelaporan data. Simpulan:\nPemeriksaan kesehatan sebelum keberangkatan perlu didasarkan pada stratifikasi risiko, bukan pendekatan seragam.\nStandardisasi pelaporan kematian kardiovaskular diperlukan untuk mendukung kebijakan kesehatan haji di Asia.\nKata Kunci: Hajj; cardiovascular disease; pre-departure screening; bioethics\n\nISSN: 1978-3337 (printed), ISSN: 2620-7478 (online). Website: http://ejurnalmalahayati.ac.id/index.php/holistik\nDOI: https://doi.org/10.33024/hjk.v20i10/29035 This work is licensed under a Creative Commons Attribution-NonCommercialShareAlike 4.0 International License (https://creativecommons.org/licenses/by-nc-sa/4.0/). Copyright © 2026 The Author(s)\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nBACKGROUND\nThe Hajj pilgrimage to Makkah, Saudi Arabia,\ndraws over two million Muslims annually from more\nthan 180 countries to complete physically demanding\nrites within a compressed five- to six-day period.\nDuring the twentieth century the dominant health\nthreats were infectious, and coordinated vaccination\nand sanitation policy substantially reduced that burden;\ncardiovascular disease (CVD) has since become a\nprincipal cause of both intensive care unit (ICU)\nadmission and in-hospital death. Among 104 ICU\nadmissions during the 2004 Hajj, 64% were\ncardiovascular in origin, and the leading single\ndiagnosis was myocardial infarction (25%); just over\n10% of those patients died, 60% of them from a\ncardiovascular cause. A prospective cohort of 110\ncritically ill pilgrims during the 2009 Hajj found 37.3%\nadmitted for cardiovascular disease, 23.6% of them\nwith myocardial infarction. Aggregate analyses of\nMakkah\nand\nsacred-site\nhospitals\nplace\ncardiovascular disease at roughly one quarter of\nhospital admissions and at 46–66% of in-hospital\ndeaths before 2019 (Al Faraidy et al., 2019; Al\nShimemeri, 2012; Balsari et al., 2017; Wicaksana &\nHertanti, 2024; Zhang et al., 2019).\nThis shift is largely demographic. Pilgrims are\ntypically older than the populations they travel from\nand frequently carry undiagnosed or poorly controlled\nhypertension, diabetes, and ischaemic heart disease.\nThe only multinational synthesis to pool prevalence,\nwhich included 26 studies conducted between 1993\nand 2018 and 285,467 participants, estimated\nweighted pooled prevalence of 12.2% for hypertension\n(95% CI 12.0–12.3) and 5.0% for diabetes (95% CI\n4.9–5.1). A scoping review of health concerns at the\npilgrimage charted 36 studies covering 17,075,887\npilgrims, recorded 7,603 deaths (about 44 per 100,000\npilgrims), and identified hypertension among the\nleading issues in every domain examined (Wicaksana\n& Hertanti, 2024). A 2025 framework analysis using\nthe Haddon matrix likewise identified cardiovascular\ndisease, respiratory infection, and heat-related illness\nas the dominant causes of morbidity, with older\npilgrims and those with pre-existing conditions\naffected disproportionately (Afshin-Nia et al., 1999; AlGhamdi et al., 2003; Almekhlafi et al., 2017; Alsaleh et\nal., 2025; Alzahrani et al., 2012; Khan et al., 2018;\nPane et al., 2019; Ramli et al., 2022; O. A.\nSamarkandi et al., 2025; Tricco et al., 2018; Yezli et\nal., 2021).\nIndonesia supplies the largest single national\ncontingent. In 2008, 206,831 Indonesian pilgrims\nperformed Hajj and 446 died; death certificates\nattributed 66% of deaths to cardiovascular disease\nand 28% to respiratory disease, whereas verbal\nautopsy attributed 49% to cardiovascular disease, a\n\nsignificant discordance (p < 0.001). Across 2004–\n2011, circulatory and respiratory diseases were the\ntwo leading causes of death in this cohort, with annual\nmortality between 149 and 337 per 100,000 pilgrims.\nA nationwide cohort covering the 2016–2019 and\n2022 seasons, comprising 876,700 pilgrims, recorded\n8,978 hospitalisations (1.02%); age 65 years or older\ncarried an adjusted odds ratio of 8.31 (95% CI 7.39–\n9.34) and accounted for 49.8% of attributable risk, and\nthe most frequent primary diagnoses among\nhospitalised pilgrims were pneumonia (36.7%),\nchronic obstructive pulmonary disease (21.4%), and\nmyocardial infarction or coronary heart disease\n(12.4%). A retrospective East Javan cohort of 72,078\npilgrims reported an overall death rate of 240 per\n100,000 and identified cardiovascular disease as the\nleading cause of death (38.2%), while only 13.1% of\nhospitalised patients carried an initial cardiovascular\ndiagnosis (Al Shimemeri, 2012; Almuzaini et al., 2025;\nKolivand et al., 2024; Madani et al., 2007; Pane et al.,\n2013; Rustika et al., 2026).\nBecause the terminology, diagnostic criteria,\nand denominators differ across these studies, and\nbecause pre-departure cardiac screening determines\naccess to a core religious obligation, this review asks\nthree questions. First, which reported estimates of\ncardiovascular prevalence, risk-factor profile, and\nmortality burden among Asian Hajj pilgrims are\nreproducible from their source data, and which are not?\nSecond, does the section of the literature that reports\na disproportionately high cardiac burden in particular\nAsian cohorts survive scrutiny of its denominators?\nThird, what do the included studies report about the\nethics and implementation of pre-departure\ncardiovascular screening (Gaddoury & Armenian,\n2024; Khaled et al., 2020; Kolivand et al., 2025; Pane\net al., 2026; O. Samarkandi et al., 2025).\nMETHOD\nThis review is reported in accordance with\nthe PRISMA extension for Scoping Reviews\n(PRISMA-ScR). A scoping design was chosen\nbecause the objective was to map the breadth and\nheterogeneity of the evidence and to interrogate the\nreproducibility of reported figures, not to pool a single\neffect estimate. No review protocol was registered\nbefore the search was executed; this is stated as a\nlimitation rather than concealed, and the criteria below\nwere fixed before screening began. That departure\nfrom the PRISMA-ScR item on protocol registration is\nrecorded in the Limitations.\nRecords were eligible if they (a) reported\noriginal quantitative data, or a systematic, scoping, or\nnarrative synthesis, concerning cardiovascular\ndisease, hypertension, or cardiac mortality in a Hajj or\nUmrah pilgrim population; (b) reported a\n2\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\ncardiovascular outcome measured in pilgrims from at\nleast one Asian country of origin, or reported\ndisaggregated data for such pilgrims within a\nmultinational sample; (c) were published between 1\nJanuary 2001 and 19 September 2026; and (d) carried\na resolvable digital object identifier or a stable\nrepository identifier. Records were excluded if they\naddressed only infectious disease, trauma, heat\nillness, or a non-pilgrim mass gathering without a\ncardiovascular component; if the cardiovascular\noutcome could not be separated from its denominator;\nor if no abstract or full text was retrievable for\nverification. One study published in 1999 is retained\nbecause it is the direct predecessor of the Iranian\nscreening literature and is cited throughout it; that\nexception is declared here rather than introduced in\nthe Results.\nThree databases were searched on 19\nSeptember 2026: PubMed/MEDLINE, Europe PMC,\nand OpenAlex. Google Scholar and publisher-wide\nsearch interfaces were not used, because their result\nsets cannot be reproduced and no verifiable coverage\nclaim can be attached to them. The PubMed strategy\ncombined controlled vocabulary with free text:\n(Hajj[Title/Abstract] OR pilgrimage[Title/Abstract] OR\n\"mass\ngathering\"[Title/Abstract])\nAND\n(cardiovascular[Title/Abstract]\nOR\ncardiac[Title/Abstract] OR hypertension[Title/Abstract]\nOR \"myocardial infarction\"[Title/Abstract]), limited by\n2001:2026[dp]. The Europe PMC strategy applied the\nequivalent TITLE_ABS fields with the filter\nFIRST_PDATE: [2001-01-01 TO 2026-09-19];\nOpenAlex was queried with the equivalent\ntitle_and_abstract.search filters over the same\npublication window. No language filter was applied at\nretrieval. Reference lists of retrieved systematic\nreviews were hand-searched for additional eligible\nprimary studies. Yields per database are reported in\nTable 1.\nRecords were pooled by source and deduplicated successively on digital object identifier,\nthen on PubMed identifier, then on normalised title.\nDe-duplication and title/abstract screening were\nperformed programmatically against the pre-specified\ncriteria by a single reviewer with a reason code\nrecorded for every excluded record; the complete\nscreened log is available from the corresponding\nauthor. Because screening was not performed in\nduplicate, no inter-rater agreement statistic is reported\nand the review is classified as scoping rather than\nsystematic. Data were charted into a standardised\nextraction table capturing authors and year, study\ndesign and setting, country or cohort of origin, sample\nsize, the reported prevalence or mortality figure\n\ntogether with its denominator, and the location of that\nfigure within the source (abstract, results text, or table).\n\nFigure 1. PRISMA-ScR flow diagram for the\nscoping review.\nETHICAL CLEARANCE\nEthical approval was not required. This\nreview analysed published literature only, and no\nhuman participants or identifiable data were accessed.\nThe bioethical analysis in Section 3.6 applies\nestablished principlist reasoning to published policy\ndevelopments and is presented as normative\nargument rather than empirical finding.\nRESULT\nThe search returned 421 records: 111 from\nPubMed/MEDLINE, 110 from Europe PMC, and 200\nfrom OpenAlex. De-duplication removed 163 records,\nleaving 258 unique records for title and abstract\nscreening. Of these, 194 were excluded at title and\nabstract stage for the reasons recorded in Table 1 and\nFigure 1: one had no retrievable title, 62 did not study\na pilgrim population, 93 reported no cardiovascular\ncomponent, 35 reported no cardiovascular outcome,\nand 3 addressed a different primary topic within a\npilgrim population. Sixty-four records passed title and\nabstract screening and were assessed against the full\neligibility criteria; 36 were excluded at that stage\nbecause the cardiovascular outcome could not be\nseparated from its denominator, because the\npopulation was not drawn from an Asian source\ncountry and could not be disaggregated, or because\nno verifiable text was retrievable. Twenty-eight studies\nwere charted: 24 report a primary quantitative\ncardiovascular estimate in an Asian or predominantly\n\n3\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nAsian pilgrim cohort and 4 are syntheses retained for\nevidence mapping.\nThe 28 included records span publication\nyears from 1999 to 2026, with the majority (n = 17)\npublished in 2019 or later. Designs comprise national\nor regional retrospective cohorts and registry analyses\n(n = 12), cross-sectional surveys and screeningprogramme analyses (n = 8), prospective cohorts (n =\n3), hospital case series (n = 2), and systematic or\nscoping reviews (n = 3). Sample sizes range from 56\npilgrims in a two-group stress and hypertension study\nto national datasets of 459,934 Iranian pilgrims and\n876,700 Indonesian pilgrims. Geographically, the\nevidence is dominated by Indonesia (n = 7), Iran (n =\n3), India (n = 2), Malaysia (n = 2), Saudi Arabia-based\ncohorts including non-Asian pilgrims (n = 6), China (n\n= 1), and multinational or pooled analyses (n = 7). No\neligible primary study was identified for Bangladesh,\nPakistan, or Turkey as a sole or primary cohort;\nPakistan appears only within multinational pooled\nestimates. Table 1 presents the full charting table.\nThree national datasets with large\ndenominators permit comparison. The Iranian Hajj\nmedical examination database covers 459,934\npilgrims screened between 2012 and 2022, of whom\n21.02% were hypertensive, 13.62% had diabetes, and\n3.71% had ischaemic heart disease; the overall CVD\nprevalence in the screened cohort was 3.83% (4.25%\nin men, 3.41% in women), with the peak annual figure\nof 5.18% in 2018. The Indonesian nationwide cohort\nof 876,700 pilgrims found that myocardial infarction or\ncoronary heart disease accounted for 12.4% of\nprimary diagnoses among hospitalised pilgrims,\nbehind pneumonia (36.7%) and chronic obstructive\npulmonary disease (21.4%). The East Javan cohort of\n72,078 pilgrims classified 58.9% as high risk on the\nbasis of hypertension, diabetes, or age 60 years or\nolder, with a hospitalisation rate of 971 per 100,000\nand a death rate of 240 per 100,000.\nRisk-factor\nprevalence\nin\nscreened\npopulations diverges sharply by setting. A crosssectional analysis of 1,465 Hui pilgrims from Gansu\nProvince, China, aged 30–70 years, found\nhypertension prevalence of 47%, associated with\nfried-food preference (OR 1.53; 95% CI 1.13–2.09)\nand with polymorphisms in the renin–angiotensin–\naldosterone system, including the angiotensinconverting enzyme rs4425 TT genotype (OR 2.16; 95%\nCI 1.17–4.00). The only multinational pooled estimate\nreports 12.2% for hypertension and 5.0% for diabetes\nacross 285,467 pilgrims; the same review notes that\nthe Chinese Hui figure of 47% is the highest singlecohort hypertension figure in the literature and that\n42.6% was reported among pilgrims from 17 Arabicspeaking countries. A literature review of strategies for\nreducing the cardiac burden cites a United States-\n\nbased pre-departure clinic cohort with hypertension\nprevalence of 22%. Among 1,920 international\npilgrims surveyed at Jeddah International Airport\nduring the 2024 Hajj, chronic disease prevalence was\n36.3%, comprising hypertension 16%, diabetes 11.6%,\nasthma 4%, and cardiovascular disease 3.4%; in the\nsame season, chronic disease prevalence across\ndeparture terminals was 40.1%, with polypharmacy in\n4.9% and consistent medication adherence in only\n48.9%.\nTwo further sources bound the range\nindependently. Among 295 patients transferred by\nmedical convoy between Makkah and Madinah\nhospitals and Arafat during the 2023 Hajj, the most\ncommon nationalities were Asian (48.1%), and the\nleading comorbidities were hypertension (34.2%) and\ndiabetes (33.2%), while the most frequent diagnoses\nwere fracture (15.3%) and heat stroke (10.5%). In an\nairport-based series of 7,643 pilgrims, hypertension\naccounted for 19.9% of emergency presentations and\nmyocardial infarction for 5.4%. Among 5,362\nprospective pilgrims from North Sumatra, comorbidity\nwas independently associated with moderate-tosevere stress (one comorbidity: OR 1.29; 95% CI\n1.06–1.56; two or more: OR 1.33; 95% CI 1.04–1.71).\nAlthough comorbidity itself is consistently associated\nwith adverse outcomes, no included study reports a\npan-Asian composite prevalence, and the spread\nbetween the highest (47%) and lowest (0.23% at ages\n15–44) reported figures reflects the denominator and\nthe population screened rather than the epidemic. The\nearliest study in this literature, an interventional\nscreening programme among Iranian pilgrims with\npre-existing cardiac disease, proposed exactly this\nstrategy, multiphasic screening followed by targeted\nintervention and reassessment, two decades before\nthe national registries now used to evaluate it.\n\n4\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nTable 1. Charting table of included studies (n = 28)\nAuthors\n\nYear\n\nCountry /\ncohort\nIran (pilgrims\nwith preexisting\ncardiac\ndisease)\nMultinational\n(Makkah\nhospitals)\n\nDesign and\nsample\nInterventional\nscreening\nprogramme\n\nAfshin-Nia et\nal.\n\n1999\n\nAl Shimemeri\n\n2012\n\nAlzahrani et\nal.\n\nFocus\n\nNarrative\nreview\n\nCardiovascular\ndisease in Hajj\npilgrims\n\n2012\n\nMultinational\n(Mina primary\ncare, 2008)\n\nDescriptive,\n4,136 patient\nrecords\n\nPattern of\ndiseases at Mina\nhealth centres\n\nAl-Ghamdi et\nal.\n\n2003\n\nMultinational\n(Al-Mashaer\nhospitals,\n2002)\n\nProspective\ncohort, n = 160\n\nPattern of\nhospital\nadmission during\nHajj\n\nMadani et al.\n\n2007\n\nMultinational (7\nhospitals,\n2004)\n\nProspective\nICU cohort, n =\n104\n\nCauses of ICU\nadmission in Hajj\n1424\n\nMandourah\net al.\n\n2012\n\nMultinational (4\nhospitals,\n2009)\n\nProspective\ncohort, n = 110\n\nEpidemiology of\nHajj-related\ncritical illness\n\nPane et al.\n\n2013\n\nIndonesia\n(2008)\n\nAlmekhlafi et\nal.\n\n2017\n\nMultinational (6\nMakkah\nhospitals,\n2015)\n\nSurveillance\nplus verbal\nautopsy, n =\n206,831\nProspective\nregistry, n =\n186 stroke\ncases\n\nCauses of\nmortality for\nIndonesian\npilgrims\nIncidence and\nimpact of stroke\nduring Hajj\n\nKhan et al.\n\n2018\n\nIndia (2014–\n2016)\n\nAmbispective\nmission\nanalysis,\n~140,000\npilgrims/yr\n\nMorbidity and\nmortality among\nIndian pilgrims\n\nAl Faraidy et\nal.\n\n2019\n\nSaudi Arabia\n(national\nprogramme)\n\nPopulationbased beforeand-after\n\nBundle-care\nintervention to\nreduce cardiac\nmortality\n\nZhang et al.\n\n2019\n\nChina, Hui\nMuslims,\nGansu (2017)\n\nCrosssectional, n =\n1,465\n\nHypertension\nand RAAS\npolymorphisms\nin Hui pilgrims\n\nMultiphasic preHajj screening,\nintervention and\nassessment\n\nKey charted\nfinding\nPredecessor study\nof the Iranian\nscreening literature\nnarrative review; 20\nstudies; ICU and\nmortality dominated\nby CVD\nRespiratory disease\n60.8%; diabetes,\nasthma and\nhypertension each\n<3% of total\ndisease\nRespiratory 57%;\ncardiovascular\n19.4%;\nhypertension 17.5%\ncomorbidity\n64% of ICU\nadmissions\ncardiovascular;\nmyocardial\ninfarction 25%\n37.3%\ncardiovascular;\n23.6% myocardial\ninfarction; 54.6%\nventilated\n446 deaths; CVD\n66% by death\ncertificate vs 49%\nby verbal autopsy\nStroke incidence\n8.9/100,000;\nhypertension\n57.0%; mortality\n11.3%\nCrude mortality\n11.99/10,000; 163\ndeaths;\ncardiorespiratory\narrest most\ncommon terminal\nevent\nDedicated cardiac\nteam and 24-hour\ncatheterisation\nreduced cardiac\nmortality across\nseasons\nHypertension 47%;\nfried-food\npreference OR\n1.53; ACE rs4425\nTT OR 2.16\n\nRef.\n(Afshin-Nia et\nal., 1999)\n\n(Al\nShimemeri,\n2012)\n(Alzahrani et\nal., 2012)\n\n(Al-Ghamdi\net al., 2003)\n\n(Madani et\nal., 2007)\n\n(Mandourah\net al., 2012)\n\n(Pane et al.,\n2013)\n(Almekhlafi et\nal., 2017)\n\n(Khan et al.,\n2018)\n\n(Al Faraidy et\nal., 2019)\n\n(Zhang et al.,\n2019)\n\n5\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nAuthors\n\nYear\n\nCountry /\ncohort\n\nDesign and\nsample\n\nFocus\n\nKey charted\nfinding\n\nRef.\n\nKhaled et al.\n\n2020\n\nMultinational\n— 1,008\npilgrim vs\n2,036 nonpilgrim AMI\n\nRetrospective\ncomparative, n\n= 3,044\n\nDisparities in\nAMI outcomes,\npilgrims vs nonpilgrims\n\n(Khaled et\nal., 2020)\n\nYezli et al.\n\n2021\n\nMultinational\npooled (26\nstudies, 1993–\n2018)\n\nSystematic\nreview, n =\n285,467\n\nPrevalence of\ndiabetes and\nhypertension\namong pilgrims\n\nRamli et al.\n\n2022\n\nMalaysia\n\nEthnographic\nstudy\n\nHajj health\nexamination for\npilgrims with\nasthma\n\nPilgrims older,\nfewer risk factors,\nworse in-hospital\noutcomes; pilgrim\nstatus independent\nmortality predictor\nPooled\nhypertension 12.2%\n(12.0–12.3);\ndiabetes 5.0%\n(4.9–5.1)\nScreening functions\nas administrative\nfitness certification\nrather than chronicdisease\noptimisation\n\nMyHEBAT\nStudy Group\n\n2022\n\nMalaysia\n(community,\nnot pilgrims)\n\nNational\nregistry\nprotocol, 11\nstates\n\nMalaysian\nnational\ncardiovascular\nrisk registry\nprotocol\n\n(Firus Khan\net al., 2022)\n\nArdiana et al.\n\n2023\n\nIndonesia,\nEast Java\n(2017–2019)\n\nRetrospective\ncohort, n =\n72,078\n\nClassical risk\nfactors,\nhospitalisation\nand mortality\n\nAltebainawi\net al.\n\n2023\n\nMultinational\n(review)\n\nNarrative\nreview\n\nStrategies to\ncurtail the\ncardiovascular\nburden during\nHajj\n\nWicaksana &\nHertanti\n\n2024\n\nMultinational\n(36 studies,\n2012–2023)\n\nScoping\nreview, n =\n17,075,887\n\nHealth concerns\nat the Islamic\npilgrimage\n\nGaddoury &\nArmenian\n\n2024\n\nSaudi Arabia\n(Makkah and\nsacred-site\nhospitals,\n2012–2017)\n\nMatched casecontrol, 2,237\ndeaths vs\n4,474 controls\n\nEpidemiology of\nHajj pilgrimage\nmortality\n\nContext only:\nnational\nhypertension\nprevalence 34.6%\n(2006) rising to\n35.3% (2015)\nHospitalisation\n971/100,000;\ndeaths\n240/100,000; CVD\n38.2% of deaths;\n58.9% high risk\nCVD ~25% of\nadmissions and\n46–66% of inhospital deaths pre2019; 22%\nhypertension in a\npredeparture US\nclinic cohort\n7,603 deaths\n(~44/100,000);\nhypertension\namong leading\nconcerns; 6,178\nnon-communicable\ndisease cases\nInpatient mortality\nassociated with\ndiabetes,\nhypertension and\nCVD; effect\nmodification\nbetween CVD and\neach\n\n(Yezli et al.,\n2021)\n\n(Ramli et al.,\n2022)\n\n(Ardiana et\nal., 2023)\n\n(Altebainawi\net al., 2023)\n\n(Wicaksana\n& Hertanti,\n2024)\n\n(Gaddoury &\nArmenian,\n2024)\n\n6\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nAuthors\n\nYear\n\nCountry /\ncohort\n\nDesign and\nsample\n\nFocus\n\nKey charted\nfinding\n\nRef.\n\nKolivand et\nal.\n\n2024\n\nIran (2012–\n2022)\n\nNational\nregistry\nanalysis, n =\n459,934\n\nCardiovascular\ndiseases among\nIranian Hajj\npilgrims\n\nCVD 3.83% overall;\n0.23% at 15–44 y\nvs 10.36% at ≥70\ny; hypertension\n21.02%; peak\n5.18% (2018)\n\n(Kolivand et\nal., 2024)\n\nSamarkandi\net al.\n\n2025a\n\nMultinational\n(Jeddah\nairport, 2024)\n\nCrosssectional, n =\n1,920\n\n2025b\n\nCross-sectional\n\nKolivand et\nal.\n\n2025\n\nMultinational\n(Jeddah and\nMadinah\nterminals,\n2024)\nIran (2012–\n2022)\n\nRoikhan &\nRahmah\n\n2025\n\nIndonesia\n(meta-analysis\nof 5 surveys)\n\nSystematic\nreview and\nmeta-analysis,\nn = 286,987\n\nRisk factors for\nhypertension in\nIndonesian\npilgrims\n\nAlsaleh et al.\n\n2025\n\nMultinational\n(medical\nconvoy, 2023)\n\nRetrospective\ncross-sectional,\nn = 295\n\nQuality of care in\nmedical convoy\ntransfers\n\nAlmuzaini et\nal.\n\n2025\n\nMultinational\n(framework\nanalysis)\n\nHaddon matrix\nand combined\nmodel\nsynthesis\n\nCritical\ndeterminants of\nmorbidity at Hajj\n\nRustika et al.\n\n2026\n\nIndonesia,\nNorth Sumatra\n(2024)\n\nCrosssectional, n =\n5,362\n\nComorbidity\nstatus and stress\nlevels\n\nPane et al.\n\n2026\n\nIndonesia\n(2016–2019,\n2022)\n\nNationwide\nretrospective\ncohort, n =\n876,700\n\nDeterminants of\nhospitalisation\namong\nIndonesian\npilgrims\n\nBalsari et al.\n\n2017\n\nIndia (Kumbh\nMela mass\ngathering)\n\nScreening\nprogramme\nanalysis, n =\n5,760 screened\n\nHypertension\nscreening at a\nmass gathering\n\nChronic disease\n36.3%;\nhypertension 16%;\ndiabetes 11.6%;\nCVD 3.4%\nChronic disease\n40.1%;\npolypharmacy\n4.9%; consistent\nadherence 48.9%\nDiabetes OR 2.33\nand hypertension\nOR 3.345 for\nESKD; mean\nhospital cost USD\n4,178.4\nDiabetes OR 1.86\n(1.72–2.01); obesity\nOR 1.39 (1.26–\n1.53); family history\nOR 1.70 (1.29–\n2.23)\nAsian 48.1%;\nhypertension\n34.2%, diabetes\n33.2%; fracture\n15.3%, heat stroke\n10.5%\nCVD, respiratory\ninfection and heat\nillness dominant;\nolder adults and\ncomorbid pilgrims\nworst affected\nOne comorbidity\nOR 1.29 (1.06–\n1.56); two or more\nOR 1.33 (1.04–\n1.71)\nHospitalisation\n1.02%; age ≥65 y\naOR 8.31 (7.39–\n9.34); MI/CHD\n12.4% of primary\ndiagnoses\n33.6% screened\npositive; 1,580\npreviously\nunaware; 52.8% of\nknown cases under\ntreatment\n\n(Samarkandi\net al., 2025a)\n\nSamarkandi\net al.\n\nPrevalence of\nchronic diseases\namong\ninternational\npilgrims\nMedication\nadherence\namong pilgrims\nwith chronic\ndiseases\nEnd-stage\nkidney disease\nburden and cost\namong Iranian\npilgrims\n\nRetrospective\nregistry\nanalysis, n =\n469,581\n\n(Samarkandi\net al., 2025b)\n\n(Kolivand et\nal., 2025)\n\n(Roikhan &\nRahmah,\n2025)\n\n(Alsaleh et\nal., 2025)\n\n(Almuzaini et\nal., 2025)\n\n(Rustika et\nal., 2026)\n\n(Pane et al.,\n2026)\n\n(Balsari et\nal., 2017)\n\n7\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nTable 2. Reported cardiovascular and risk-factor prevalence by cohort\nSource\nKolivand et al. (2024)\n\nCohort / dataset\nIran — national screening\nregistry, 2012–2022\n\nZhang et al. (2019)\n\nChina — Hui pilgrims,\nGansu, 2017\nMultinational — pooled\nestimate, 1993–2018\nMultinational — Jeddah\nairport survey, 2024\n\nYezli et al. (2021)\nSamarkandi\n(2025a)\n\net\n\nal.\n\nSamarkandi et al.\n(2025b)\nRoikhan & Rahmah\n(2025)\n\nMultinational — departure\nterminals, 2024\nIndonesia\n—\nmetaanalysis of risk factors\n\nArdiana et al. (2023)\n\nIndonesia — East Java,\n2017–2019\nIndia — mass-gathering\nscreening\n(non-Hajj\ncomparator)\nMalaysia — community\nreference (not pilgrims)\n\nBalsari et al. (2017)\nFirus Khan et al.\n(2022)\n\nReported cardiovascular estimate\nCVD\n3.83%\noverall;\n21.02%\nhypertension; 13.62% diabetes; 3.71%\nischaemic heart disease\nHypertension 47%\nHypertension 12.2% (95% CI 12.0–\n12.3); diabetes 5.0% (4.9–5.1)\nAny\nchronic\ndisease\n36.3%;\nhypertension 16%; diabetes 11.6%;\nCVD 3.4%\nAny\nchronic\ndisease\n40.1%;\npolypharmacy 4.9%\nHypertension risk: diabetes OR 1.86\n(1.72–2.01); obesity OR 1.39 (1.26–\n1.53)\n58.9%\nclassified\nhigh\nrisk\n(hypertension, diabetes or age ≥60 y)\n33.6%\nscreened\npositive\nfor\nhypertension; 1,580 of 1,783\npreviously unaware\nNational hypertension prevalence\n34.6% (2006) to 35.3% (2015)\n\nDenominator\n459,934\npilgrims\nscreened\n1,465 pilgrims aged\n30–70 y\n285,467 pilgrims, 26\nstudies\n1,920\ninternational\npilgrims\nPilgrims\ndeparting\nJeddah and Madinah\n286,987 pilgrims, 5\ncross-sectional studies\n72,078 pilgrims\n5,760 screened\nKumbh Mela 2015\n\nat\n\nMyHEBAT\nregistry\nprotocol;\nnational\nsurvey context\n\nTable 4. Separation of constructs\nSource\nPane et al. (2026)\n\nConstruct measured\nCardiovascular share\nof morbidity\nCardiovascular share\nof morbidity\nCardiovascular share\nof morbidity\n\nCohort / setting\nIndonesia nationwide,\n2016–2019 and 2022\nIndonesia, East Java\n\nAlsaleh et al. (2025)\n\nCardiovascular share\nof morbidity\n\nMultinational,\nhealth centre\n\nPane et al. (2013)\n\nCardiovascular share\nof mortality\nCardiovascular share\nof mortality\nCardiovascular share\nof mortality\nCardiovascular share\nof mortality\nCardiovascular share\nof ICU admission\nCardiovascular share\nof ICU admission\n\nIndonesia, 2008\n\nArdiana et al. (2023)\nAl-Ghamdi\n(2003)\n\net\n\nal.\n\nPane et al. (2013)\nArdiana et al. (2023)\nAltebainawi et al.\n(2023)\nMadani et al. (2007)\nMandourah\n(2012)\n\net\n\nal.\n\nMultinational, 2002\nairport\n\nIndonesia, 2008\nIndonesia, East Java\nMultinational,\npooled\npre-2019\nMultinational, 2004\nMultinational, 2009\n\nDISCUSSION\nThis scoping review charted 28 studies of\ncardiovascular disease in pilgrims, 24 of which\nreport primary quantitative estimates in Asian or\npredominantly Asian cohorts. Three findings\nemerge. First, the reported cardiac share of\nmortality is three to five times the reported cardiac\nshare of morbidity, and the gap is at least partly an\nartefact of denominators and of cause-of-death\n\nReported value\nMI/CHD 12.4% of primary diagnoses\namong 8,978 hospitalised pilgrims\n13.1% initial CVD diagnosis among\nhospitalised pilgrims\nCardiovascular system 19.4% of 160\nadmissions; hypertension comorbidity\n17.5%\nHypertension\n19.9%,\nmyocardial\ninfarction\n5.4%\nof\nemergency\npresentations\n66% of 446 deaths by death certificate\n49% of 446 deaths by verbal autopsy (p\n< 0.001 vs death certificate)\n38.2% of deaths; respiratory disease\n29.0%\n46–66% of in-hospital deaths\n64% of ICU admissions; myocardial\ninfarction the leading diagnosis (25%)\n37.3% of 110 critical-care admissions;\n23.6% myocardial infarction\n\nclassification rather than a property of the disease.\nSecond, age and cardiometabolic comorbidity, not\nnational origin, account for most of the measured\nrisk, and the largest national datasets agree on this\npoint even though they differ on nearly everything\nelse. Third, several quantitative claims that circulate\nas established facts about particular Asian cohorts\ndo not survive comparison with the sources that are\nsupposed to support them.\n8\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nThe denominator problem is the central\nmethodological finding. The same 2008 Indonesian\ncohort yields a cardiovascular mortality fraction of\n66% by death certificate and 49% by verbal autopsy,\nwith the difference statistically significant and a\nsignificantly larger ill-defined residual under verbal\nautopsy. This is a classification discordance of 17\npercentage points within one dataset. Studies that\nreport a single cardiac mortality fraction without\nstating the classification method therefore cannot be\ncompared with one another, which is the structural\nreason the range 38.2–66% persists in the literature.\nThe same problem applies to the ICU figure that is\nmost often quoted, 64% of admissions being\ncardiovascular, which derives from a single 104patient ICU cohort in 2004 and is frequently restated\nas a national or regional rate. The included\nanalyses that separate morbidity from mortality\nconstructs directly support reading the two as\ndistinct and non-interchangeable (Altebainawi et al.,\n2023; Mandourah et al., 2012; Roikhan & Rahmah,\n2025; Yezli et al., 2016a).\nOn comparative burden, the review does\nnot reproduce the widely repeated claim that\nparticular Asian cohorts carry disproportionately\nhigh cardiac mortality. The Chinese Hui\nhypertension figure of 47% is the highest singlecohort prevalence in the literature and is well\nsupported as a prevalence estimate in a specific\nscreened population , but prevalence at screening is\nnot mortality. The Indonesian 45–66% figure, which\noriginates from a review-level summary of\ncirculatory and respiratory mortality rather than from\na disaggregated cardiac analysis, is not a cardiac\nmortality rate. The figure of more than 70% cardiac\nmortality attributed to the Indian Hajj medical\nmission rests on a single secondary sentence, while\nthe primary three-year analysis reports a crude\nmortality of 11.99 per 10,000 pilgrims and names\ncardiorespiratory arrest as the most common\nterminal event without stating a cardiac fraction.\nWhere denominators are stated, the cardiovascular\nshare of morbidity is consistently low: 12.4% of\nprimary diagnoses among 8,978 hospitalised\nIndonesian pilgrims, 13.1% initial cardiovascular\ndiagnosis in an East Javan inpatient cohort, 3.4%\nself-reported cardiovascular disease among 1,920\ninternational pilgrims, and 19.4% of 160 admissions\nin 2002. The comparative conclusion that survives\nthis audit is weaker and more useful than the\noriginal claim: cardiac disease is over-represented\nin mortality relative to morbidity everywhere it has\nbeen measured, and the measured magnitude of\nthat over-representation depends primarily on how\ncause of death was assigned.\n\nOn determinants, the included studies are\nunusually consistent. Age dominates in every cohort\nthat stratified by it, with adjusted odds of\nhospitalisation more than eightfold higher at age 65\nyears or older and nearly half of attributable risk\nconcentrated there. The stepwise gradient in the\nIranian screening registry, from 0.23% at 15–44\nyears to 10.36% at 70 years or older, quantifies the\nsame phenomenon in a screened rather than\nhospitalised population. Diabetes and hypertension\nare independently associated with inpatient\nmortality in a matched case-control analysis of\n2,237 deaths (Gaddoury & Armenian, 2024), and\nwith hospitalisation in the Indonesian national cohort\nwhere diabetes carried an adjusted odds ratio of\n2.34. A meta-analysis of 286,987 Indonesian\npilgrims found diabetes (OR 1.86; 95% CI 1.72–\n2.01) and obesity (OR 1.39; 95% CI 1.26–1.53) to\nbe hypertension risk factors, with dyslipidaemia not\nstatistically significant (OR 1.18; 95% CI 0.99–1.40)\n(Roikhan & Rahmah, 2025). The consistency of\nthese associations across cohorts that differ in\ndesign, setting, and period is the strongest evidence\nin this literature and is the proper basis for\nscreening policy.\nOn ethics, the reviewed evidence supports\na procedural rather than a categorical reading. The\nfinding that Malaysian pre-departure examinations\nfunction as certification rather than clinical\noptimisation sits alongside the terminal-survey\nfinding that only 48.9% of pilgrims with chronic\ndisease adhere consistently and that 25.7% cite\ninsufficient medication supply as the reason. These\ntwo results describe the same failure from different\nends: a screening encounter that records eligibility\nwithout producing a management plan predicts the\nnon-adherence observed at departure. The\ncommentary arguing that Hajj health requirements\nneed systematic review on clinical and ethical\ngrounds is consistent with this, as is the observation\nthat eligibility restriction distributes a populationlevel problem onto individuals whose ability to travel\nat a younger age is constrained by circumstance.\nThe Kumbh Mela screening programme\ndemonstrates the counterfactual within a massgathering setting: opportunistic blood pressure\nscreening identified 1,580 people previously\nunaware of their hypertension, and 52.8% of those\npreviously known to be hypertensive were under\ntreatment. Opportunistic identification and treatment\ninitiation are therefore feasible at scale in a\ncomparable setting, which weakens the argument\nthat screening must operate as a filter (Ardiana et\nal., 2023; Firus Khan et al., 2022; Yezli et al.,\n2016b).\n\n9\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nTwo intervention studies bear directly on\nwhat a functioning system looks like. The\npopulation-based before-and-after evaluation of a\ntailored bundle-care strategy, comprising a\ndedicated cardiac team, a 24-hour catheterisation\nservice, standardised care pathways, cardiac\ncoordination, and a transport system, reported\nreductions in cardiac mortality across successive\nHajj seasons. The comparative analysis of 1,008\npilgrims and 2,036 non-pilgrim patients with acute\nmyocardial infarction found that pilgrims were older,\ncarried fewer conventional risk factors, were less\nlikely to receive thrombolysis, more often had\nmultivessel or left-main disease, and had worse inhospital outcomes, with pilgrim status and postinfarction left ventricular systolic dysfunction the two\nindependent predictors of mortality. Read together,\nthese indicate that the tractable margin is in acute\ncare pathways and reperfusion access during the\nevent, not only in pre-departure selection.\nThis review has several limitations. No\nreview protocol was registered, and screening was\nperformed by a single reviewer without duplicate\nabstraction or an inter-rater agreement statistic; the\nreview is therefore scoping by design and cannot\nclaim the reproducibility of a systematic review.\nGoogle Scholar, Scopus, and Web of Science were\nnot searched, so coverage of regional journals is\nincomplete, and the three databases used are\ndominated by English-language indexing; relevant\nIndonesian-, Persian-, Arabic-, and Chineselanguage literature is likely under-represented,\nwhich is a substantive limitation for a review whose\ncentral question is comparative burden by country\nof origin. No eligible primary study was identified for\nBangladesh or Pakistan as a stand-alone cohort, so\nthe comparative claims in this review are restricted\nto the countries for which primary data exist. No\nformal risk-of-bias instrument was applied, and the\nincluded designs range from single-centre case\nseries to national registries, so the pooled figures\nquoted here are reported as source estimates and\nnot as consensus values. Two cohorts are drawn\nfrom the same Iranian registry programme and two\nfrom the same Saudi survey programme, which\nmeans the number of independent data sources is\nsmaller than the number of included studies. Finally,\none frequently referenced source family in this\nliterature, the numerical claims of the 45–66%\nand >70% cardiac mortality type, could not be\nvalidated against primary data and is reported here\nas unverifiable rather than corrected.\nCONCLUSION\nCardiovascular disease is the largest\nsingle contributor to Hajj-related mortality in every\n\ncohort in which cause of death has been classified\nwith a stated method, and it remains a modest\nshare of routine morbidity at the same event. This\nreview finds that the widely repeated figures of 60–\n70% cardiac mortality in particular Asian cohorts are\nnot traceable to the underlying data, that the\ndefensible range is 38.2–66% depending on\nclassification method, and that age and\ncardiometabolic comorbidity rather than country of\norigin account for most of the measurable risk. The\npolicy implication is that pre-departure screening\nshould be stratified by measured risk rather than by\nnationality, and that the priority for comparable\nresearch is a harmonised denominator and a\nstandard cause-of-death classification for pilgrim\ndeaths; without them, no cross-country comparison\nof cardiac burden can be valid. The ethical\nimplication is that a screening encounter which\ncertifies fitness without producing a management\nplan predicts the medication non-adherence\nobserved at departure, and that the tractable\ninterventions in the reviewed evidence lie in\nadherence support, medication supply, and in-event\nacute cardiac pathways\nFUNDING\nNo funding has been received in any stage of the\nwriting.\nCONFLICT OF INTEREST\nThere is no conflict of Interest.\nARTIFICIAL\nINTELLIGENCE\n(AI)\nUSE\nSTATEMENT\nAI has been utilized strictly in paraphrasing and\nformatting of the article.\nAUTHOR CONTRIBUTION\nMubarak, M.H. conceived the study idea\nand developed the initial concept. Jeem, Y.A.\nreviewed the manuscript and provided supervision.\nBoth authors reviewed and approved the final\nmanuscript.\nREFERENCES\nAfshin-Nia, F., Dehkordi, H. M., Fazel, M.-R., &\nGhanei, M. (1999). How to Reduce\nCardiovascular Mortality and Morbidity\namong Hajj Pilgrims: A Multiphasic\nScreening, Intervention and Assessment.\nAnnals of Saudi Medicine, 19(1), 55–57.\nhttps://doi.org/10.5144/0256-4947.1999.55\nAl Faraidy, K. A., Thalib, L., Al Shammeri, O.,\nBokhari, F., Hersi, A., Alfaleh, H., &\nKashour, T. (2019). A Tailored, Bundle\nCare Intervention Strategy to Reduce\n10\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nCardiac Mortality During the Hajj: A\nPopulation-Based, Before and After Study.\nAngiology,\n70(6),\n547–553.\nhttps://doi.org/10.1177/0003319718822630\nAl Shimemeri, A. (2012). Cardiovascular disease in\nHajj pilgrims. Journal of the Saudi Heart\nAssociation,\n24(2),\n123–127.\nhttps://doi.org/10.1016/j.jsha.2012.02.004\nAl-Ghamdi, S. M., Akbar, H. O., Qari, Y. A.,\nFathaldin, O. A., & Al-Rashed, R. S. (2003).\nPattern of admission to hospitals during\nmuslim pilgrimage (Hajj). Saudi Medical\nJournal,\n24(10),\n1073–1076.\nhttps://doi.org/10.15537/1658-3175.2185\nAlmekhlafi, M. A., Alhazmi, M. A., Alsulami, S. S., &\nAlmorsy, S. A. (2017). Incidence and\nimpact of stroke during Hajj: Results of\n2015 Hajj stroke registry. Neurosciences,\n22(3),\n181–185.\nhttps://doi.org/10.17712/nsj.2017.3.201602\n46\nAlmuzaini, Y., Alamri, F., Alabdullatif, L., & Khan, A.\n(2025). Critical determinants of morbidity\nand adverse outcomes during the Hajj\nusing the Haddon matrix and the combined\nmodel. Scientific Reports, 15(1), 39824.\nhttps://doi.org/10.1038/s41598-025-23504y\nAlsaleh, G., Khan, A., Alabdulatif, L., Alhazmi, J., &\nAlthobaiti, A. (2025). Quality of care and\nchallenges in medical convoy transfers\nduring Hajj season 2023: A cross-sectional\nstudy. Frontiers in Disaster and\nEmergency Medicine, 3, 1534361.\nhttps://doi.org/10.3389/femer.2025.153436\n1\nAltebainawi, A. F., AlSuhaibani, S. A., & Alshahrani,\nA. M. (2023). Strategies to curtail the\nburden of cardiovascular diseases during\nHajj activities: A review. Saudi Journal of\nClinical\nPharmacy,\n2(3),\n75–78.\nhttps://doi.org/10.4103/sjcp.sjcp_17_23\nAlzahrani, A. G., Choudhry, A. J., Al Mazroa, M. A.,\nTurkistani, A. H. M., Nouman, G. S., &\nMemish, Z. A. (2012). Pattern of diseases\namong visitors to Mina health centers\nduring the Hajj season, 1429 H (2008 G).\nJournal of Infection and Public Health, 5(1),\n22–34.\nhttps://doi.org/10.1016/j.jiph.2011.10.003\nArdiana, M., Utami, E. R., Al Farabi, M. J., & Azmi,\nY. (2023). The Impact of Classical\nCardiovascular\nRisk\nFactors\non\nHospitalization and Mortality among Hajj\nPilgrims. The Scientific World Journal,\n\n2023,\n1–9.\nhttps://doi.org/10.1155/2023/9037159\nBalsari, S., Vemulapalli, P., Gofine, M., Oswal, K.,\nMerchant, R., Saunik, S., Greenough, G.,\n& Khanna, T. (2017). A retrospective\nanalysis of hypertension screening at a\nmass gathering in India: Implications for\nnon-communicable\ndisease\ncontrol\nstrategies. Journal of Human Hypertension,\n31(11),\n750–753.\nhttps://doi.org/10.1038/jhh.2017.54\nFirus Khan, A. Y., Ramli, A. S., Abdul Razak, S.,\nMohd Kasim, N. A., Chua, Y.-A., Ul-Saufie,\nA. Z., Jalaludin, M. A., & Nawawi, H.\n(2022). The Malaysian HEalth and\nWellBeing AssessmenT (MyHEBAT) Study\nProtocol: An Initiation of a National\nRegistry for Extended Cardiovascular Risk\nEvaluation in the Community. International\nJournal of Environmental Research and\nPublic\nHealth,\n19(18),\n11789.\nhttps://doi.org/10.3390/ijerph191811789\nGaddoury, M. A., & Armenian, H. K. (2024).\nEpidemiology of Hajj pilgrimage mortality:\nAnalysis for potential intervention. Journal\nof Infection and Public Health, 17, 49–61.\nhttps://doi.org/10.1016/j.jiph.2023.05.021\nKhaled, S., Ahmed, W. E., Shalaby, G., Alqasimi, H.,\nRuzaizah, R. A., Haddad, M., Alsabri, M.,\nAlmalki, S., Kufiah, H., Aboul Elnein, F., &\nJaha, N. (2020). Disparities of\ndemographics, clinical characteristics, and\nhospital outcomes of AMI pilgrims vs nonpilgrims—Tertiary center experience. The\nEgyptian Heart Journal, 72(1), 31.\nhttps://doi.org/10.1186/s43044-020-00068y\nKhan, I. D., Khan, S. A., Asima, B., Hussaini, S. B.,\nZakiuddin, M., & Faisal, F. A. (2018).\nMorbidity and mortality amongst Indian\nHajj pilgrims: A 3-year experience of Indian\nHajj medical mission in mass-gathering\nmedicine. Journal of Infection and Public\nHealth,\n11(2),\n165–170.\nhttps://doi.org/10.1016/j.jiph.2017.06.004\nKolivand, P., Azari, S., Saffari, H., Doroudi, T.,\nMarashi, A., Behzadifar, M., Karimi, F.,\nRajaie, S., Raei, B., Ehsanzadeh, S. J.,\nParvari, A., Khesal, M. K., & Saberian, P.\n(2025). Epidemiology and economic\nburden of end-stage kidney disease by age,\ngender, and province among Iranian Hajj\npilgrims in 2012-22: A retrospective study\nof 469,581 participants. BMC Nephrology,\n26(1), 424. https://doi.org/10.1186/s12882025-04248-3\n11\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nKolivand, P., Khorgami, M., Saberian, P., Doroudi,\nT., Marashi, A., Behzadifar, M., Karimi, F.,\nRajaie, S., Omidi, N., Raei, B.,\nEhsanzadeh, S. J., Parvari, A., & Azari, S.\n(2024). Cardiovascular Diseases among\nIranian Hajj Pilgrims from 2012 to 2022:\nPrevalence, Trends, and Economic\nPerspective. Medical Journal of The\nIslamic\nRepublic\nof\nIran.\nhttps://doi.org/10.47176/mjiri.38.122\nMadani, T. A., Ghabrah, T. M., Albarrak, A. M.,\nAlhazmi, M. A., Alazraqi, T. A., Althaqafi, A.\nO., & Ishaq, A. H. (2007). Causes of\nadmission to intensive care units in the\nHajj period of the Islamic Year 1424 (2004).\nAnnals of Saudi Medicine, 27(2), 101–105.\nhttps://doi.org/10.5144/02564947.2007.101\nMandourah, Y., Ocheltree, A., Al Radi, A., & Fowler,\nR. (2012). The epidemiology of Hajj-related\ncritical illness: Lessons for deployment of\ntemporary critical care services*. Critical\nCare\nMedicine,\n40(3),\n829–834.\nhttps://doi.org/10.1097/CCM.0b013e31823\n6f49b\nPane, M., Imari, S., Alwi, Q., Nyoman Kandun, I.,\nCook, A. R., & Samaan, G. (2013). Causes\nof Mortality for Indonesian Hajj Pilgrims:\nComparison between Routine Death\nCertificate and Verbal Autopsy Findings.\nPLoS\nONE,\n8(8),\ne73243.\nhttps://doi.org/10.1371/journal.pone.00732\n43\nPane, M., Kong, F. Y. M., Purnama, T. B., Glass, K.,\nImari, S., Samaan, G., & Oshitani, H.\n(2019). Indonesian Hajj Cohorts and\nMortality in Saudi Arabia from 2004 to\n2011. Journal of Epidemiology and Global\nHealth,\n9(1),\n11.\nhttps://doi.org/10.2991/jegh.k.181231.001\nPane, M., Raharni, R., Hermawan, A., Nurlinawati, I.,\nSuratri, M., Humaira, S., Rahman, A.,\nWahidin, M., Rahajeng, E., & Herawati, M.\n(2026). Determinants of hospitalization\namong Indonesian Hajj pilgrims in Saudi\nArabia: A nationwide retrospective cohort\nstudy. Annals of Saudi Medicine, 46(4),\n258–267.\nhttps://doi.org/10.5144/02564947.2026.258\nRamli, R., Hanafi, N. S., Hussein, N., Lee, P. Y.,\nGhazali, S. S., Cheong, A. T., Abu Bakar,\nA. I., Samad, A. A., Abdullah, S., Pinnock,\nH., Sheikh, A., Khoo, E. M., & the\nRESPIRE Collaborators. (2022). Hajj\nhealth examination for pilgrims with\nasthma in Malaysia: An ethnographic study.\n\nJournal of Global Health, 12, 04023.\nhttps://doi.org/10.7189/jogh.12.04023\nRoikhan, M. A., & Rahmah, F. S. (2025). Risk\nFactors for Hypertension in Indonesian\nHajj Pilgrims: A Systematic Review and\nMeta-Analysis.\nEpidemiology.\nhttps://doi.org/10.1101/2025.07.01.253306\n61\nRustika, R., Indharty, S., Hasnida, H., Mukhtar, D.\nY., Nasution, N. V., Boy, E., Ristrini, R.,\nIrianto, J., Propiona, J. K., Nurlinawati, I.,\nNugraheni, W. P., Akbar, M. R., & Kusnali,\nA. (2026). Comorbidity status and stress\nlevels during the 2024 Hajj season: A\nLogistic regression analysis of Hajj pilgrims\nin North Sumatra. Journal of Family and\nCommunity Medicine, 33(3), 180–187.\nhttps://doi.org/10.4103/jfcm.jfcm_145_26\nSamarkandi, O. A., Alamri, F., Aljishi, H.,\nAlabdullatif, L., Alsaleh, G. S., Alfelali, M.,\nAlhazmi, J., Alazmy, W., & Khan, A. (2025).\nMedication Adherence Among Pilgrims\nwith Chronic Diseases at Hajj 2024.\nMedical\nScience\nMonitor,\n31.\nhttps://doi.org/10.12659/MSM.948979\nSamarkandi, O., Alamri, F., Alsaleh, G., Al Abdullatif,\nL., Alhazmi, J., Basnawi, M., Alazmy, W., &\nKhan, A. (2025). Exploring the prevalence\nof chronic diseases and health status\namong international Hajj pilgrims. PLOS\nONE,\n20(4),\ne0317555.\nhttps://doi.org/10.1371/journal.pone.03175\n55\nTricco, A. C., Lillie, E., Zarin, W., O’Brien, K. K.,\nColquhoun, H., Levac, D., Moher, D.,\nPeters, M. D. J., Horsley, T., Weeks, L.,\nHempel, S., Akl, E. A., Chang, C.,\nMcGowan, J., Stewart, L., Hartling, L.,\nAldcroft, A., Wilson, M. G., Garritty, C., …\nStraus, S. E. (2018). PRISMA Extension\nfor Scoping Reviews (PRISMA-ScR):\nChecklist and Explanation. Annals of\nInternal Medicine, 169(7), 467–473.\nhttps://doi.org/10.7326/M18-0850\nWicaksana, A. L., & Hertanti, N. S. (2024). A\nscoping review of Islamic pilgrimage to\nMecca: Mapping the health concerns and\nproposed solutions. Public Health Nursing,\n41(3),\n487–502.\nhttps://doi.org/10.1111/phn.13299\nYezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016a).\nThe Hajj health requirements: Changing a\nmindset. The Lancet, 388(10039), 25–26.\nhttps://doi.org/10.1016/S01406736(16)30893-5\n\n12\n\n\fHolistik Jurnal Kesehatan, Volume 20, No.10, Desember 2026: 1 - 13\n\nYezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016b).\nThe Hajj Health Requirements: Time for a\nserious review? The Lancet, 387(10021),\n845–846. https://doi.org/10.1016/S01406736(16)00505-5\nYezli, S., Mushi, A., Almuzaini, Y., Balkhi, B., Yassin,\nY., & Khan, A. (2021). Prevalence of\nDiabetes and Hypertension among Hajj\nPilgrims:\nA\nSystematic\nReview.\nInternational Journal of Environmental\nResearch and Public Health, 18(3), 1155.\nhttps://doi.org/10.3390/ijerph18031155\n\nZhang, Y., Shi, F., Yu, Z., Yang, A., Zeng, M., Wang,\nJ., Yin, H., Zhang, B., & Ma, X. (2019). A\ncross-sectional study on factors associated\nwith\nhypertension\nand\ngenetic\npolymorphisms of renin-angiotensinaldosterone system in Chinese hui pilgrims\nto hajj. BMC Public Health, 19(1), 1223.\nhttps://doi.org/10.1186/s12889-019-7357-1\n\n13\n\n\f"
+}

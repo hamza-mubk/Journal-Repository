@@ -1,0 +1,1803 @@
+{
+  "abstract": "Background: Cardiovascular disease (CVD) is a leading cause of intensive care admission and death during the Hajj pilgrimage, but the comparative burden across Asian source countries has not been mapped. Purpose: To chart studies reporting cardiovascular prevalence, cardiometabolic risk factors, or cardiac mortality among pilgrims from Asian countries, and to identify which quantitative claims the evidence base can support. Method: Scoping review reported in accordance with PRISMA-ScR. PubMed/MEDLINE, Europe PMC, and OpenAlex were searched from 1 January 2001 to 19 September 2026 for records reporting a cardiovascular outcome in a Hajj or Umrah pilgrim population. Of 421 retrieved records, 258 unique records were screened against a priori criteria and 28 studies were charted. Results: Among 459,934 Iranian pilgrims screened for Hajj, CVD prevalence was 3.83%, rising from 0.23% at 15–44 years to 10.36% at 70 years or older; hypertension prevalence reached 47% in a Chinese Hui cohort, against pooled international estimates of 12.2% for hypertension and 5.0% for diabetes. The cardiac share of mortality was reported as 66% in Indonesia by death certificate versus 49% by verbal autopsy, 38.2% in an East Javan cohort, and 46–66% pooled across pre-2019 Hajj hospitals, whereas the cardiovascular share of routine morbidity was 12.4–19.4%. Two national datasets show that comorbidities are commonly omitted from cause-of-death statements and that pre-departure screening operates as administrative fitness certification rather than clinical optimisation. Conclusion: The evidence supports risk-stratified rather than uniform pre-departure screening, but not any single pan-Asian prevalence threshold: the source studies use incompatible denominators, and the widely repeated 60–70% cardiac mortality figures are not traceable to the underlying data. A harmonised denominator for pilgrim cardiac mortality is a prerequisite for comparable screening policy.",
+  "added": "2027-01-01T08:19:34Z",
+  "authors": [
+    {
+      "corresponding": false,
+      "family": "Mubarak",
+      "given": "Muhammad Hamza",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Muhammad Hamza Mubarak",
+      "openalex_id": "A5071742215",
+      "orcid": null,
+      "position": "first",
+      "raw_name": "Muhammad Hamza Mubarak"
+    },
+    {
+      "corresponding": false,
+      "family": "Jeem",
+      "given": "Yaltafit Abror",
+      "institutions": [
+        {
+          "name": "Universitas Islam Indonesia",
+          "ror": "https://ror.org/000pmrk50"
+        }
+      ],
+      "name": "Yaltafit Abror Jeem",
+      "openalex_id": "A5057980629",
+      "orcid": "0000-0003-1388-2922",
+      "position": "last",
+      "raw_name": "Yaltafit Abror Jeem"
+    }
+  ],
+  "cited_by_count": 0,
+  "doi": "10.33024/hjk.v20i10.29035",
+  "field": "Medicine",
+  "first_page": "01",
+  "fulltext_file": "data/fulltext/W7255409311.txt",
+  "fulltext_words": 7017,
+  "is_oa": true,
+  "issn": [
+    "1978-3337",
+    "2620-7478"
+  ],
+  "issn_l": "1978-3337",
+  "issue": "10",
+  "journal": "Holistik Jurnal Kesehatan",
+  "journal_openalex_id": "S4210175118",
+  "keywords": [
+    "cardiovascular disease",
+    "Hajj pilgrims",
+    "umrah pilgrims",
+    "hypertension",
+    "diabetes mellitus",
+    "cardiometabolic risk factors",
+    "cardiac mortality",
+    "risk stratification",
+    "cause of death certification",
+    "verbal autopsy",
+    "pilgrim health"
+  ],
+  "landing_page_url": "https://doi.org/10.33024/hjk.v20i10.29035",
+  "language": "en",
+  "last_page": "13",
+  "license": "cc-by-nc",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0",
+  "oa_status": "diamond",
+  "openalex_id": "W7255409311",
+  "pdf_bytes": 313155,
+  "pdf_mirrored": true,
+  "publication_date": "2026-12-31",
+  "publisher": "Universitas Malahayati",
+  "publisher_pdf_url": "https://ejurnalmalahayati.ac.id/index.php/holistik/article/download/29035/pdf",
+  "referenced_works": [
+    "W1733775973",
+    "W2009007957",
+    "W2142552629",
+    "W2148165285",
+    "W2282000009",
+    "W2332393210",
+    "W2467470260",
+    "W2726672931",
+    "W2891378911",
+    "W2909224972",
+    "W2934511611",
+    "W2971848573",
+    "W2988885923",
+    "W3030067642",
+    "W3124846740",
+    "W4220719236",
+    "W4296353307",
+    "W4366331296",
+    "W4388189368",
+    "W4392711518",
+    "W4405402820",
+    "W4412752629",
+    "W4413397733",
+    "W4416181901",
+    "W7169629077",
+    "W7202048140"
+  ],
+  "referenced_works_resolved": [
+    {
+      "authors": [
+        "Andrea C. Tricco",
+        "Erin Lillie",
+        "Wasifa Zarin",
+        "Kelly Kathleen O’Brien",
+        "Heather L. Colquhoun",
+        "Danielle Elaine Levac",
+        "et al."
+      ],
+      "doi": "10.7326/m18-0850",
+      "journal": "Annals of Internal Medicine",
+      "openalex_id": "W2891378911",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+      "year": 2018
+    },
+    {
+      "authors": [
+        "Saeed M G Al-Ghamdi",
+        "Hisham Osman Akbar",
+        "Yousif A. Qari",
+        "Omer A Fathaldin",
+        "Rahed S Al-Rashed"
+      ],
+      "doi": "10.15537/1658-3175.2185",
+      "journal": "Saudi Medical Journal",
+      "openalex_id": "W1733775973",
+      "title": "Pattern of admission to hospitals during muslim pilgrimage (Hajj)",
+      "year": 2003
+    },
+    {
+      "authors": [
+        "Inam Danish Khan",
+        "Shahbaz Ali Khan",
+        "Bushra Asima",
+        "Syed Bahavuddin Hussaini",
+        "M. Zakiuddin",
+        "F Faisal"
+      ],
+      "doi": "10.1016/j.jiph.2017.06.004",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2726672931",
+      "title": "Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine",
+      "year": 2017
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Abdulaziz Mushi",
+        "Yasir S. Almuzaini",
+        "Bander S. Balkhi",
+        "Yara M. Yassin",
+        "Anas A. Khan"
+      ],
+      "doi": "10.3390/ijerph18031155",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "openalex_id": "W3124846740",
+      "title": "Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review",
+      "year": 2021
+    },
+    {
+      "authors": [
+        "Abdullah G. Alzahrani",
+        "Abdul Jamil Choudhry",
+        "Mohammad A. Al Mazroa",
+        "Abdulhafiz M. Turkistani",
+        "Ghassan S. Nouman",
+        "Ziad Ahmed Memish"
+      ],
+      "doi": "10.1016/j.jiph.2011.10.003",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2142552629",
+      "title": "Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G)",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Abdullah Al Shimemeri"
+      ],
+      "doi": "10.1016/j.jsha.2012.02.004",
+      "journal": "Journal of the Saudi Heart Association",
+      "openalex_id": "W2009007957",
+      "title": "Cardiovascular disease in Hajj pilgrims",
+      "year": 2012
+    },
+    {
+      "authors": [
+        "Mahmoud A. Gaddoury",
+        "Haroutune K. Armenian"
+      ],
+      "doi": "10.1016/j.jiph.2023.05.021",
+      "journal": "Journal of Infection and Public Health",
+      "openalex_id": "W2988885923",
+      "title": "Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Meity Ardiana",
+        "Eka Rahayu Utami",
+        "Makhyan Jibril Al Farabi",
+        "Yusuf Azmi"
+      ],
+      "doi": "10.1155/2023/9037159",
+      "journal": "The Scientific World JOURNAL",
+      "openalex_id": "W4366331296",
+      "title": "The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Tariq A. Madani",
+        "Tawfik Ghabrah",
+        "Ali M. Albarrak",
+        "Mohammad A. Alhazmi",
+        "Tarik A. Al-Azraqi",
+        "Abdulahakeem O. Althaqafi",
+        "et al."
+      ],
+      "doi": "10.5144/0256-4947.2007.101",
+      "journal": "Annals of Saudi Medicine",
+      "openalex_id": "W2148165285",
+      "title": "Causes of admission to intensive care units in the Hajj period of the Islamic Year 1424 (2004)",
+      "year": 2007
+    },
+    {
+      "authors": [
+        "Masdalina Pane",
+        "Fiona Yin Mei Kong",
+        "Tri Bayu Purnama",
+        "Kathryn Glass",
+        "Sholah Imari",
+        "Gina Samaan",
+        "et al."
+      ],
+      "doi": "10.2991/jegh.k.181231.001",
+      "journal": "Journal of Epidemiology and Global Health",
+      "openalex_id": "W2934511611",
+      "title": "Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Rustika Rustika",
+        "Rr Suzy Indharty",
+        "Hasnida Hasnida",
+        "Desvi Yanti Mukhtar",
+        "Nora Violita Nasution",
+        "Elman Boy",
+        "et al."
+      ],
+      "doi": "10.4103/jfcm.jfcm_145_26",
+      "journal": "Journal of Family and Community Medicine",
+      "openalex_id": "W7169629077",
+      "title": "Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Masdalina Pane",
+        "Raharni Raharni",
+        "Asep Hermawan",
+        "Iin Nurlinawati",
+        "Made Ayu Lely Suratri",
+        "Sarah Humaira",
+        "et al."
+      ],
+      "doi": "10.5144/0256-4947.2026.258",
+      "journal": "Annals of Saudi Medicine",
+      "openalex_id": "W7202048140",
+      "title": "Determinants of hospitalization among Indonesian Hajj pilgrims in Saudi Arabia: a nationwide retrospective cohort study",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Al’aina Yuhainis Firus Khan",
+        "Anis Safura Ramli",
+        "Suraya Abdul-Razak",
+        "Noor Alicezah Mohd Kasim",
+        "Yung-An Chua",
+        "Ahmad Zia Ul–Saufie",
+        "et al."
+      ],
+      "doi": "10.3390/ijerph191811789",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "openalex_id": "W4296353307",
+      "title": "The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Yasir S. Almuzaini",
+        "Fahad Abdulrahman Alamri",
+        "Lamis Alabdullatif",
+        "Anas A. Khan"
+      ],
+      "doi": "10.1038/s41598-025-23504-y",
+      "journal": "Scientific Reports",
+      "openalex_id": "W4416181901",
+      "title": "Critical determinants of morbidity and adverse outcomes during the Hajj using the Haddon matrix and the combined model",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Pirhossein Kolivand",
+        "Samad Azari",
+        "Hossein Saffari",
+        "Taher Doroudi",
+        "Ali Marashi",
+        "Masoud Behzadifar",
+        "et al."
+      ],
+      "doi": "10.1186/s12882-025-04248-3",
+      "journal": "BMC Nephrology",
+      "openalex_id": "W4412752629",
+      "title": "Epidemiology and economic burden of end-stage kidney disease by age, gender, and province among Iranian Hajj pilgrims in 2012-22: a retrospective study of 469,581 participants",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Yasser Mandourah",
+        "Ali Ocheltree",
+        "Assim Al-Radi",
+        "Robert A. Fowler"
+      ],
+      "doi": "10.1097/ccm.0b013e318236f49b",
+      "journal": "Critical Care Medicine",
+      "openalex_id": "W2332393210",
+      "title": "The epidemiology of Hajj-related critical illness: Lessons for deployment of temporary critical care services*",
+      "year": 2011
+    },
+    {
+      "authors": [
+        "Osama A. Samarkandi",
+        "Fahad Abdulrahman Alamri",
+        "Hala Aljishi",
+        "Lamis Alabdullatif",
+        "Ghadah Sulaiman Alsaleh",
+        "Mohammad Alfelali",
+        "et al."
+      ],
+      "doi": "10.12659/msm.948979",
+      "journal": "Medical Science Monitor",
+      "openalex_id": "W4413397733",
+      "title": "Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024",
+      "year": 2025
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Badriah M Alotaibi",
+        "Abdulaziz A. Bin Saeed"
+      ],
+      "doi": "10.1016/s0140-6736(16)00505-5",
+      "journal": "The Lancet",
+      "openalex_id": "W2282000009",
+      "title": "The Hajj Health Requirements: time for a serious review?",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Yinxia Zhang",
+        "Fangfang Shi",
+        "Zhanbiao Yu",
+        "Aimin Yang",
+        "Maolan Zeng",
+        "Jiaoyue Wang",
+        "et al."
+      ],
+      "doi": "10.1186/s12889-019-7357-1",
+      "journal": "BMC Public Health",
+      "openalex_id": "W2971848573",
+      "title": "A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensin-aldosterone system in Chinese hui pilgrims to hajj",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Sheeren Khaled",
+        "Walaa Eldeen Ahmed",
+        "Ghada Shalaby",
+        "Hadeel Alqasimi",
+        "Rahaf Abu Ruzaizah",
+        "Mryam Haddad",
+        "et al."
+      ],
+      "doi": "10.1186/s43044-020-00068-y",
+      "journal": "The Egyptian Heart Journal",
+      "openalex_id": "W3030067642",
+      "title": "Disparities of demographics, clinical characteristics, and hospital outcomes of AMI pilgrims vs non-pilgrims—tertiary center experience",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Khalid A. Al Faraidy",
+        "Lukman Thalib",
+        "Owayed Al Shammeri",
+        "Fayez Bokhari",
+        "Ahmad Salah Hersi",
+        "Hussam AlFaleh",
+        "et al."
+      ],
+      "doi": "10.1177/0003319718822630",
+      "journal": "Angiology",
+      "openalex_id": "W2909224972",
+      "title": "A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Rizawati Ramli",
+        "Nik Sherina Hanafi",
+        "Norita Binti Hussein",
+        "Ping Yein Lee",
+        "Sazlina Shariff Ghazali",
+        "Ai Theng Cheong",
+        "et al."
+      ],
+      "doi": "10.7189/jogh.12.04023",
+      "journal": "Journal of Global Health",
+      "openalex_id": "W4220719236",
+      "title": "Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study",
+      "year": 2022
+    },
+    {
+      "authors": [
+        "Ali Faris Altebainawi",
+        "Salwa A AlSuhaibani",
+        "AsmaM Alshahrani"
+      ],
+      "doi": "10.4103/sjcp.sjcp_17_23",
+      "journal": "Saudi Journal of Clinical Pharmacy",
+      "openalex_id": "W4388189368",
+      "title": "Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review",
+      "year": 2023
+    },
+    {
+      "authors": [
+        "Anggi Lukman Wicaksana",
+        "Nuzul Sri Hertanti"
+      ],
+      "doi": "10.1111/phn.13299",
+      "journal": "Public Health Nursing",
+      "openalex_id": "W4392711518",
+      "title": "A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Pirhossein Kolivand",
+        "Mohammadrafie Khorgami",
+        "Peyman Saberian",
+        "Taher Doroudi",
+        "Ali Marashi",
+        "Masoud Behzadifar",
+        "et al."
+      ],
+      "doi": "10.47176/mjiri.38.122",
+      "journal": "Medical Journal of the Islamic Republic of Iran",
+      "openalex_id": "W4405402820",
+      "title": "Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Saber Yezli",
+        "Badriah M Alotaibi",
+        "Abdulaziz A. Bin Saeed"
+      ],
+      "doi": "10.1016/s0140-6736(16)30893-5",
+      "journal": "The Lancet",
+      "openalex_id": "W2467470260",
+      "title": "The Hajj health requirements: changing a mindset",
+      "year": 2016
+    }
+  ],
+  "references": [
+    {
+      "doi": "10.5144/0256-4947.1999.55",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Farsad Afshin-Nia",
+          "Hamid M. Dehkordi",
+          "Mohammad-Reza Fazel",
+          "Mostafa Ghanei"
+        ],
+        "authors_structured": [
+          {
+            "family": "Afshin-Nia",
+            "given": "Farsad"
+          },
+          {
+            "family": "Dehkordi",
+            "given": "Hamid M."
+          },
+          {
+            "family": "Fazel",
+            "given": "Mohammad-Reza"
+          },
+          {
+            "family": "Ghanei",
+            "given": "Mostafa"
+          }
+        ],
+        "doi": "10.5144/0256-4947.1999.55",
+        "issue": "1",
+        "journal": "Annals of Saudi Medicine",
+        "pages": "55-57",
+        "publisher": "King Faisal Specialist Hospital and Research Centre",
+        "title": "How to Reduce Cardiovascular Mortality and Morbidity among Hajj Pilgrims: A Multiphasic Screening, Intervention and Assessment",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 1999
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Afshin-Nia, F., Dehkordi, H. M., Fazel, M.-R., & Ghanei, M. (1999). How to Reduce Cardiovascular Mortality and Morbidity among Hajj Pilgrims: A Multiphasic Screening, Intervention and Assessment. Annals of Saudi Medicine, 19(1), 55–57. https://doi.org/10.5144/0256-4947.1999.55"
+    },
+    {
+      "doi": "10.1177/0003319718822630",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Khalid A. Al Faraidy",
+          "Lukman Thalib",
+          "Owayed Al Shammeri",
+          "Fayez Bokhari",
+          "Ahmad Hersi",
+          "Hussam Alfaleh",
+          "Tarek Kashour"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al Faraidy",
+            "given": "Khalid A."
+          },
+          {
+            "family": "Thalib",
+            "given": "Lukman"
+          },
+          {
+            "family": "Al Shammeri",
+            "given": "Owayed"
+          },
+          {
+            "family": "Bokhari",
+            "given": "Fayez"
+          },
+          {
+            "family": "Hersi",
+            "given": "Ahmad"
+          },
+          {
+            "family": "Alfaleh",
+            "given": "Hussam"
+          },
+          {
+            "family": "Kashour",
+            "given": "Tarek"
+          }
+        ],
+        "doi": "10.1177/0003319718822630",
+        "issue": "6",
+        "journal": "Angiology",
+        "pages": "547-553",
+        "publisher": "SAGE Publications",
+        "title": "A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study",
+        "type": "journal-article",
+        "volume": "70",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al Faraidy, K. A., Thalib, L., Al Shammeri, O., Bokhari, F., Hersi, A., Alfaleh, H., & Kashour, T. (2019). A Tailored, Bundle Care Intervention Strategy to Reduce Cardiac Mortality During the Hajj: A Population-Based, Before and After Study. Angiology, 70(6), 547–553. https://doi.org/10.1177/0003319718822630"
+    },
+    {
+      "doi": "10.1016/j.jsha.2012.02.004",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Abdullah Al Shimemeri"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al Shimemeri",
+            "given": "Abdullah"
+          }
+        ],
+        "doi": "10.1016/j.jsha.2012.02.004",
+        "issue": "2",
+        "journal": "Journal of the Saudi Heart Association",
+        "pages": "123-127",
+        "publisher": "Saudi Heart Association",
+        "title": "Cardiovascular disease in Hajj pilgrims",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al Shimemeri, A. (2012). Cardiovascular disease in Hajj pilgrims. Journal of the Saudi Heart Association, 24(2), 123–127. https://doi.org/10.1016/j.jsha.2012.02.004"
+    },
+    {
+      "doi": "10.15537/1658-3175.2185",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Saeed M. Al-Ghamdi",
+          "Hisham O. Akbar",
+          "Yousif A. Qari",
+          "Omer A. Fathaldin",
+          "Rahed S. Al-Rashed"
+        ],
+        "authors_structured": [
+          {
+            "family": "Al-Ghamdi",
+            "given": "Saeed M."
+          },
+          {
+            "family": "Akbar",
+            "given": "Hisham O."
+          },
+          {
+            "family": "Qari",
+            "given": "Yousif A."
+          },
+          {
+            "family": "Fathaldin",
+            "given": "Omer A."
+          },
+          {
+            "family": "Al-Rashed",
+            "given": "Rahed S."
+          }
+        ],
+        "doi": "10.15537/1658-3175.2185",
+        "issue": "10",
+        "journal": "Saudi Medical Journal",
+        "pages": "1073-1076",
+        "publisher": "Armed Forces Medical Services",
+        "title": "Pattern of admission to hospitals during muslim pilgrimage (Hajj)",
+        "type": "journal-article",
+        "volume": "24",
+        "year": 2003
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Al-Ghamdi, S. M., Akbar, H. O., Qari, Y. A., Fathaldin, O. A., & Al-Rashed, R. S. (2003). Pattern of admission to hospitals during muslim pilgrimage (Hajj). Saudi Medical Journal, 24(10), 1073–1076. https://doi.org/10.15537/1658-3175.2185"
+    },
+    {
+      "doi": "10.17712/nsj.2017.3.201602",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Almekhlafi, M. A., Alhazmi, M. A., Alsulami, S. S., & Almorsy, S. A. (2017). Incidence and impact of stroke during Hajj: Results of 2015 Hajj stroke registry. Neurosciences, 22(3), 181–185. https://doi.org/10.17712/nsj.2017.3.201602"
+    },
+    {
+      "doi": "10.1038/s41598-025-23504y",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Almuzaini, Y., Alamri, F., Alabdullatif, L., & Khan, A. (2025). Critical determinants of morbidity and adverse outcomes during the Hajj using the Haddon matrix and the combined model. Scientific Reports, 15(1), 39824. https://doi.org/10.1038/s41598-025-23504y"
+    },
+    {
+      "doi": "10.3389/femer.2025.153436",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Alsaleh, G., Khan, A., Alabdulatif, L., Alhazmi, J., & Althobaiti, A. (2025). Quality of care and challenges in medical convoy transfers during Hajj season 2023: A cross-sectional study. Frontiers in Disaster and Emergency Medicine, 3, 1534361. https://doi.org/10.3389/femer.2025.153436"
+    },
+    {
+      "doi": "10.4103/sjcp.sjcp_17_23",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Ali F Altebainawi",
+          "Salwa A AlSuhaibani",
+          "Asma M Alshahrani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Altebainawi",
+            "given": "Ali F"
+          },
+          {
+            "family": "AlSuhaibani",
+            "given": "Salwa A"
+          },
+          {
+            "family": "Alshahrani",
+            "given": "Asma M"
+          }
+        ],
+        "doi": "10.4103/sjcp.sjcp_17_23",
+        "issue": "3",
+        "journal": "Saudi Journal of Clinical Pharmacy",
+        "pages": "75-78",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review",
+        "type": "journal-article",
+        "volume": "2",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Altebainawi, A. F., AlSuhaibani, S. A., & Alshahrani, A. M. (2023). Strategies to curtail the burden of cardiovascular diseases during Hajj activities: A review. Saudi Journal of Clinical Pharmacy, 2(3), 75–78. https://doi.org/10.4103/sjcp.sjcp_17_23"
+    },
+    {
+      "doi": "10.1016/j.jiph.2011.10.003",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Abdullah G. Alzahrani",
+          "Abdul Jamil Choudhry",
+          "Mohammad A. Al Mazroa",
+          "Abdul Hafiz M. Turkistani",
+          "Ghassan S. Nouman",
+          "Ziad A. Memish"
+        ],
+        "authors_structured": [
+          {
+            "family": "Alzahrani",
+            "given": "Abdullah G."
+          },
+          {
+            "family": "Choudhry",
+            "given": "Abdul Jamil"
+          },
+          {
+            "family": "Al Mazroa",
+            "given": "Mohammad A."
+          },
+          {
+            "family": "Turkistani",
+            "given": "Abdul Hafiz M."
+          },
+          {
+            "family": "Nouman",
+            "given": "Ghassan S."
+          },
+          {
+            "family": "Memish",
+            "given": "Ziad A."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2011.10.003",
+        "issue": "1",
+        "journal": "Journal of Infection and Public Health",
+        "pages": "22-34",
+        "publisher": "Elsevier BV",
+        "title": "Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G)",
+        "type": "journal-article",
+        "volume": "5",
+        "year": 2012
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Alzahrani, A. G., Choudhry, A. J., Al Mazroa, M. A., Turkistani, A. H. M., Nouman, G. S., & Memish, Z. A. (2012). Pattern of diseases among visitors to Mina health centers during the Hajj season, 1429 H (2008 G). Journal of Infection and Public Health, 5(1), 22–34. https://doi.org/10.1016/j.jiph.2011.10.003"
+    },
+    {
+      "doi": "10.1155/2023/9037159",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Meity Ardiana",
+          "Eka Rahayu Utami",
+          "Makhyan Jibril Al Farabi",
+          "Yusuf Azmi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ardiana",
+            "given": "Meity"
+          },
+          {
+            "family": "Utami",
+            "given": "Eka Rahayu"
+          },
+          {
+            "family": "Al Farabi",
+            "given": "Makhyan Jibril"
+          },
+          {
+            "family": "Azmi",
+            "given": "Yusuf"
+          }
+        ],
+        "doi": "10.1155/2023/9037159",
+        "issue": null,
+        "journal": "The Scientific World Journal",
+        "pages": "1-9",
+        "publisher": "Wiley",
+        "title": "The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims",
+        "type": "journal-article",
+        "volume": "2023",
+        "year": 2023
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ardiana, M., Utami, E. R., Al Farabi, M. J., & Azmi, Y. (2023). The Impact of Classical Cardiovascular Risk Factors on Hospitalization and Mortality among Hajj Pilgrims. The Scientific World Journal, 2023, 1–9. https://doi.org/10.1155/2023/9037159"
+    },
+    {
+      "doi": "10.1038/jhh.2017.54",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "S Balsari",
+          "P Vemulapalli",
+          "M Gofine",
+          "K Oswal",
+          "R Merchant",
+          "S Saunik",
+          "G Greenough",
+          "T Khanna"
+        ],
+        "authors_structured": [
+          {
+            "family": "Balsari",
+            "given": "S"
+          },
+          {
+            "family": "Vemulapalli",
+            "given": "P"
+          },
+          {
+            "family": "Gofine",
+            "given": "M"
+          },
+          {
+            "family": "Oswal",
+            "given": "K"
+          },
+          {
+            "family": "Merchant",
+            "given": "R"
+          },
+          {
+            "family": "Saunik",
+            "given": "S"
+          },
+          {
+            "family": "Greenough",
+            "given": "G"
+          },
+          {
+            "family": "Khanna",
+            "given": "T"
+          }
+        ],
+        "doi": "10.1038/jhh.2017.54",
+        "issue": "11",
+        "journal": "Journal of Human Hypertension",
+        "pages": "750-753",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "A retrospective analysis of hypertension screening at a mass gathering in India: implications for non-communicable disease control strategies",
+        "type": "journal-article",
+        "volume": "31",
+        "year": 2017
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Balsari, S., Vemulapalli, P., Gofine, M., Oswal, K., Merchant, R., Saunik, S., Greenough, G., & Khanna, T. (2017). A retrospective analysis of hypertension screening at a mass gathering in India: Implications for disease control strategies. Journal of Human Hypertension, 31(11), 750–753. https://doi.org/10.1038/jhh.2017.54"
+    },
+    {
+      "doi": "10.3390/ijerph191811789",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Al’aina Yuhainis Firus Khan",
+          "Anis Safura Ramli",
+          "Suraya Abdul Razak",
+          "Noor Alicezah Mohd Kasim",
+          "Yung-An Chua",
+          "Ahmad Zia Ul-Saufie",
+          "Mohd Amin Jalaludin",
+          "Hapizah Nawawi"
+        ],
+        "authors_structured": [
+          {
+            "family": "Firus Khan",
+            "given": "Al’aina Yuhainis"
+          },
+          {
+            "family": "Ramli",
+            "given": "Anis Safura"
+          },
+          {
+            "family": "Abdul Razak",
+            "given": "Suraya"
+          },
+          {
+            "family": "Mohd Kasim",
+            "given": "Noor Alicezah"
+          },
+          {
+            "family": "Chua",
+            "given": "Yung-An"
+          },
+          {
+            "family": "Ul-Saufie",
+            "given": "Ahmad Zia"
+          },
+          {
+            "family": "Jalaludin",
+            "given": "Mohd Amin"
+          },
+          {
+            "family": "Nawawi",
+            "given": "Hapizah"
+          }
+        ],
+        "doi": "10.3390/ijerph191811789",
+        "issue": "18",
+        "journal": "International Journal of Environmental Research and Public Health",
+        "pages": "11789",
+        "publisher": "MDPI AG",
+        "title": "The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Firus Khan, A. Y., Ramli, A. S., Abdul Razak, S., Mohd Kasim, N. A., Chua, Y.-A., Ul-Saufie, A. Z., Jalaludin, M. A., & Nawawi, H. (2022). The Malaysian HEalth and WellBeing AssessmenT (MyHEBAT) Study Protocol: An Initiation of a National Registry for Extended Cardiovascular Risk Evaluation in the Community. International Journal of Environmental Research and Public Health, 19(18), 11789. https://doi.org/10.3390/ijerph191811789"
+    },
+    {
+      "doi": "10.1016/j.jiph.2023.05.021",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Mahmoud A. Gaddoury",
+          "Haroutune K. Armenian"
+        ],
+        "authors_structured": [
+          {
+            "family": "Gaddoury",
+            "given": "Mahmoud A."
+          },
+          {
+            "family": "Armenian",
+            "given": "Haroutune K."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2023.05.021",
+        "issue": null,
+        "journal": "Journal of Infection and Public Health",
+        "pages": "49-61",
+        "publisher": "Elsevier BV",
+        "title": "Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention",
+        "type": "journal-article",
+        "volume": "17",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Gaddoury, M. A., & Armenian, H. K. (2024). Epidemiology of Hajj pilgrimage mortality: Analysis for potential intervention. Journal of Infection and Public Health, 17, 49–61. https://doi.org/10.1016/j.jiph.2023.05.021"
+    },
+    {
+      "doi": "10.1186/s43044-020-00068y",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Khaled, S., Ahmed, W. E., Shalaby, G., Alqasimi, H., Ruzaizah, R. A., Haddad, M., Alsabri, M., Almalki, S., Kufiah, H., Aboul Elnein, F., & Jaha, N. (2020). Disparities of demographics, clinical characteristics, and hospital outcomes of AMI pilgrims vs nonpilgrims—Tertiary center experience. The Egyptian Heart Journal, 72(1), 31. https://doi.org/10.1186/s43044-020-00068y"
+    },
+    {
+      "doi": "10.1016/j.jiph.2017.06.004",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Inam D. Khan",
+          "Shahbaz A. Khan",
+          "Bushra Asima",
+          "Syed B. Hussaini",
+          "M. Zakiuddin",
+          "F.A. Faisal"
+        ],
+        "authors_structured": [
+          {
+            "family": "Khan",
+            "given": "Inam D."
+          },
+          {
+            "family": "Khan",
+            "given": "Shahbaz A."
+          },
+          {
+            "family": "Asima",
+            "given": "Bushra"
+          },
+          {
+            "family": "Hussaini",
+            "given": "Syed B."
+          },
+          {
+            "family": "Zakiuddin",
+            "given": "M."
+          },
+          {
+            "family": "Faisal",
+            "given": "F.A."
+          }
+        ],
+        "doi": "10.1016/j.jiph.2017.06.004",
+        "issue": "2",
+        "journal": "Journal of Infection and Public Health",
+        "pages": "165-170",
+        "publisher": "Elsevier BV",
+        "title": "Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine",
+        "type": "journal-article",
+        "volume": "11",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Khan, I. D., Khan, S. A., Asima, B., Hussaini, S. B., Zakiuddin, M., & Faisal, F. A. (2018). Morbidity and mortality amongst Indian Hajj pilgrims: A 3-year experience of Indian Hajj medical mission in mass-gathering medicine. Journal of Infection and Public Health, 11(2), 165–170. https://doi.org/10.1016/j.jiph.2017.06.004"
+    },
+    {
+      "doi": "10.1186/s12882025-04248-3",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Kolivand, P., Azari, S., Saffari, H., Doroudi, T., Marashi, A., Behzadifar, M., Karimi, F., Rajaie, S., Raei, B., Ehsanzadeh, S. J., Parvari, A., Khesal, M. K., & Saberian, P. (2025). Epidemiology and economic burden of end-stage kidney disease by age, gender, and province among Iranian Hajj pilgrims in 2012-22: A retrospective study of 469,581 participants. BMC Nephrology, 26(1), 424. https://doi.org/10.1186/s12882025-04248-3"
+    },
+    {
+      "doi": "10.47176/mjiri.38.122",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Pirhossein Kolivand",
+          "Mohammadrafie Khorgami",
+          "Peyman Saberian",
+          "Taher Doroudi",
+          "Ali Marashi",
+          "Masoud Behzadifar",
+          "Fereshte Karimi",
+          "Soheila Rajaie",
+          "Negar Omidi",
+          "Behzad Raei",
+          "Seyed Jafar Ehsanzadeh",
+          "Arash Parvari",
+          "Samad Azari"
+        ],
+        "authors_structured": [
+          {
+            "family": "Kolivand",
+            "given": "Pirhossein"
+          },
+          {
+            "family": "Khorgami",
+            "given": "Mohammadrafie"
+          },
+          {
+            "family": "Saberian",
+            "given": "Peyman"
+          },
+          {
+            "family": "Doroudi",
+            "given": "Taher"
+          },
+          {
+            "family": "Marashi",
+            "given": "Ali"
+          },
+          {
+            "family": "Behzadifar",
+            "given": "Masoud"
+          },
+          {
+            "family": "Karimi",
+            "given": "Fereshte"
+          },
+          {
+            "family": "Rajaie",
+            "given": "Soheila"
+          },
+          {
+            "family": "Omidi",
+            "given": "Negar"
+          },
+          {
+            "family": "Raei",
+            "given": "Behzad"
+          },
+          {
+            "family": "Ehsanzadeh",
+            "given": "Seyed Jafar"
+          },
+          {
+            "family": "Parvari",
+            "given": "Arash"
+          },
+          {
+            "family": "Azari",
+            "given": "Samad"
+          }
+        ],
+        "doi": "10.47176/mjiri.38.122",
+        "issue": null,
+        "journal": "Medical Journal of The Islamic Republic of Iran",
+        "pages": null,
+        "publisher": "Academic World Research",
+        "title": "Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective",
+        "type": "journal-article",
+        "volume": null,
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Kolivand, P., Khorgami, M., Saberian, P., Doroudi, T., Marashi, A., Behzadifar, M., Karimi, F., Rajaie, S., Omidi, N., Raei, B., Ehsanzadeh, S. J., Parvari, A., & Azari, S. (2024). Cardiovascular Diseases among Iranian Hajj Pilgrims from 2012 to 2022: Prevalence, Trends, and Economic Perspective. Medical Journal of The Islamic Republic of Iran. https://doi.org/10.47176/mjiri.38.122"
+    },
+    {
+      "doi": "10.5144/02564947.2007.101",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Madani, T. A., Ghabrah, T. M., Albarrak, A. M., Alhazmi, M. A., Alazraqi, T. A., Althaqafi, A. O., & Ishaq, A. H. (2007). Causes of admission to intensive care units in the Hajj period of the Islamic Year 1424 (2004). Annals of Saudi Medicine, 27(2), 101–105. https://doi.org/10.5144/02564947.2007.101"
+    },
+    {
+      "doi": "10.1097/ccm.0b013e31823",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Mandourah, Y., Ocheltree, A., Al Radi, A., & Fowler, R. (2012). The epidemiology of Hajj-related critical illness: Lessons for deployment of temporary critical care services*. Critical Care Medicine, 40(3), 829–834. https://doi.org/10.1097/CCM.0b013e31823 6f49b Pane, M., Imari, S., Alwi, Q., Nyoman Kandun, I., Cook, A. R., & Samaan, G. (2013). Causes of Mortality for Indonesian Hajj Pilgrims: Comparison between Routine Death Certificate and Verbal Autopsy Findings. PLoS ONE, 8(8), e73243. https://doi.org/10.1371/journal.pone.00732"
+    },
+    {
+      "doi": "10.2991/jegh.k.181231.001",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Masdalina Pane",
+          "Fiona Yin Mei Kong",
+          "Tri Bayu Purnama",
+          "Kathryn Glass",
+          "Sholah Imari",
+          "Gina Samaan",
+          "Hitoshi Oshitani"
+        ],
+        "authors_structured": [
+          {
+            "family": "Pane",
+            "given": "Masdalina"
+          },
+          {
+            "family": "Kong",
+            "given": "Fiona Yin Mei"
+          },
+          {
+            "family": "Purnama",
+            "given": "Tri Bayu"
+          },
+          {
+            "family": "Glass",
+            "given": "Kathryn"
+          },
+          {
+            "family": "Imari",
+            "given": "Sholah"
+          },
+          {
+            "family": "Samaan",
+            "given": "Gina"
+          },
+          {
+            "family": "Oshitani",
+            "given": "Hitoshi"
+          }
+        ],
+        "doi": "10.2991/jegh.k.181231.001",
+        "issue": "1",
+        "journal": "Journal of Epidemiology and Global Health",
+        "pages": "11",
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011",
+        "type": "journal-article",
+        "volume": "9",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Pane, M., Kong, F. Y. M., Purnama, T. B., Glass, K., Imari, S., Samaan, G., & Oshitani, H. (2019). Indonesian Hajj Cohorts and Mortality in Saudi Arabia from 2004 to 2011. Journal of Epidemiology and Global Health, 9(1), 11. https://doi.org/10.2991/jegh.k.181231.001"
+    },
+    {
+      "doi": "10.5144/02564947.2026.258",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Pane, M., Raharni, R., Hermawan, A., Nurlinawati, I., Suratri, M., Humaira, S., Rahman, A., Wahidin, M., Rahajeng, E., & Herawati, M. (2026). Determinants of hospitalization among Indonesian Hajj pilgrims in Saudi Arabia: A nationwide retrospective cohort study. Annals of Saudi Medicine, 46(4), 258–267. https://doi.org/10.5144/02564947.2026.258"
+    },
+    {
+      "doi": "10.7189/jogh.12.04023",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Rizawati Ramli",
+          "Nik Sherina Hanafi",
+          "Norita Hussein",
+          "Ping Yein Lee",
+          "Sazlina Shariff Ghazali",
+          "Ai Theng Cheong",
+          "Ahmad Ihsan Abu Bakar",
+          "Azah Abdul Samad",
+          "Suhazeli Abdullah",
+          "Hilary Pinnock",
+          "Aziz Sheikh",
+          "Ee Ming Khoo",
+          "the RESPIRE Collaborators"
+        ],
+        "authors_structured": [
+          {
+            "family": "Ramli",
+            "given": "Rizawati"
+          },
+          {
+            "family": "Hanafi",
+            "given": "Nik Sherina"
+          },
+          {
+            "family": "Hussein",
+            "given": "Norita"
+          },
+          {
+            "family": "Lee",
+            "given": "Ping Yein"
+          },
+          {
+            "family": "Ghazali",
+            "given": "Sazlina Shariff"
+          },
+          {
+            "family": "Cheong",
+            "given": "Ai Theng"
+          },
+          {
+            "family": "Abu Bakar",
+            "given": "Ahmad Ihsan"
+          },
+          {
+            "family": "Samad",
+            "given": "Azah Abdul"
+          },
+          {
+            "family": "Abdullah",
+            "given": "Suhazeli"
+          },
+          {
+            "family": "Pinnock",
+            "given": "Hilary"
+          },
+          {
+            "family": "Sheikh",
+            "given": "Aziz"
+          },
+          {
+            "family": "Khoo",
+            "given": "Ee Ming"
+          },
+          {
+            "family": "the RESPIRE Collaborators",
+            "given": null
+          }
+        ],
+        "doi": "10.7189/jogh.12.04023",
+        "issue": null,
+        "journal": "Journal of Global Health",
+        "pages": null,
+        "publisher": "International Society of Global Health",
+        "title": "Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study",
+        "type": "journal-article",
+        "volume": "12",
+        "year": 2022
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Ramli, R., Hanafi, N. S., Hussein, N., Lee, P. Y., Ghazali, S. S., Cheong, A. T., Abu Bakar, A. I., Samad, A. A., Abdullah, S., Pinnock, H., Sheikh, A., Khoo, E. M., & the RESPIRE Collaborators. (2022). Hajj health examination for pilgrims with asthma in Malaysia: An ethnographic study. Journal of Global Health, 12, 04023. https://doi.org/10.7189/jogh.12.04023"
+    },
+    {
+      "doi": "10.1101/2025.07.01.253306",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Roikhan, M. A., & Rahmah, F. S. (2025). Risk Factors for Hypertension in Indonesian Hajj Pilgrims: A Systematic Review and Meta-Analysis. Epidemiology. https://doi.org/10.1101/2025.07.01.253306"
+    },
+    {
+      "doi": "10.4103/jfcm.jfcm_145_26",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Rustika Rustika",
+          "Suzy Indharty",
+          "Hasnida Hasnida",
+          "Desvi Y. Mukhtar",
+          "Nora V. Nasution",
+          "Elman Boy",
+          "Ristrini Ristrini",
+          "Joko Irianto",
+          "Jane K. Propiona",
+          "Iin Nurlinawati",
+          "Wahyu P. Nugraheni",
+          "Mohammad R. Akbar",
+          "Asep Kusnali"
+        ],
+        "authors_structured": [
+          {
+            "family": "Rustika",
+            "given": "Rustika"
+          },
+          {
+            "family": "Indharty",
+            "given": "Suzy"
+          },
+          {
+            "family": "Hasnida",
+            "given": "Hasnida"
+          },
+          {
+            "family": "Mukhtar",
+            "given": "Desvi Y."
+          },
+          {
+            "family": "Nasution",
+            "given": "Nora V."
+          },
+          {
+            "family": "Boy",
+            "given": "Elman"
+          },
+          {
+            "family": "Ristrini",
+            "given": "Ristrini"
+          },
+          {
+            "family": "Irianto",
+            "given": "Joko"
+          },
+          {
+            "family": "Propiona",
+            "given": "Jane K."
+          },
+          {
+            "family": "Nurlinawati",
+            "given": "Iin"
+          },
+          {
+            "family": "Nugraheni",
+            "given": "Wahyu P."
+          },
+          {
+            "family": "Akbar",
+            "given": "Mohammad R."
+          },
+          {
+            "family": "Kusnali",
+            "given": "Asep"
+          }
+        ],
+        "doi": "10.4103/jfcm.jfcm_145_26",
+        "issue": "3",
+        "journal": "Journal of Family and Community Medicine",
+        "pages": "180-187",
+        "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+        "title": "Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra",
+        "type": "journal-article",
+        "volume": "33",
+        "year": 2026
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Rustika, R., Indharty, S., Hasnida, H., Mukhtar, D. Y., Nasution, N. V., Boy, E., Ristrini, R., Irianto, J., Propiona, J. K., Nurlinawati, I., Nugraheni, W. P., Akbar, M. R., & Kusnali, A. (2026). Comorbidity status and stress levels during the 2024 Hajj season: A Logistic regression analysis of Hajj pilgrims in North Sumatra. Journal of Family and Community Medicine, 33(3), 180–187. https://doi.org/10.4103/jfcm.jfcm_145_26"
+    },
+    {
+      "doi": "10.12659/msm.948979",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Osama A. Samarkandi",
+          "Fahad Alamri",
+          "Hala Aljishi",
+          "Lamis Alabdullatif",
+          "Ghadah S. Alsaleh",
+          "Mohammad Alfelali",
+          "Jumanah Alhazmi",
+          "Waleed Alazmy",
+          "Anas Khan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Samarkandi",
+            "given": "Osama A."
+          },
+          {
+            "family": "Alamri",
+            "given": "Fahad"
+          },
+          {
+            "family": "Aljishi",
+            "given": "Hala"
+          },
+          {
+            "family": "Alabdullatif",
+            "given": "Lamis"
+          },
+          {
+            "family": "Alsaleh",
+            "given": "Ghadah S."
+          },
+          {
+            "family": "Alfelali",
+            "given": "Mohammad"
+          },
+          {
+            "family": "Alhazmi",
+            "given": "Jumanah"
+          },
+          {
+            "family": "Alazmy",
+            "given": "Waleed"
+          },
+          {
+            "family": "Khan",
+            "given": "Anas"
+          }
+        ],
+        "doi": "10.12659/msm.948979",
+        "issue": null,
+        "journal": "Medical Science Monitor",
+        "pages": null,
+        "publisher": "International Scientific Information, Inc.",
+        "title": "Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024",
+        "type": "journal-article",
+        "volume": "31",
+        "year": 2025
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Samarkandi, O. A., Alamri, F., Aljishi, H., Alabdullatif, L., Alsaleh, G. S., Alfelali, M., Alhazmi, J., Alazmy, W., & Khan, A. (2025). Medication Adherence Among Pilgrims with Chronic Diseases at Hajj 2024. Medical Science Monitor, 31. https://doi.org/10.12659/MSM.948979"
+    },
+    {
+      "doi": "10.1371/journal.pone.03175",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Samarkandi, O., Alamri, F., Alsaleh, G., Al Abdullatif, L., Alhazmi, J., Basnawi, M., Alazmy, W., & Khan, A. (2025). Exploring the prevalence of chronic diseases and health status among international Hajj pilgrims. PLOS ONE, 20(4), e0317555. https://doi.org/10.1371/journal.pone.03175"
+    },
+    {
+      "doi": "10.7326/m18-0850",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Andrea C. Tricco",
+          "Erin Lillie",
+          "Wasifa Zarin",
+          "Kelly K. O'Brien",
+          "Heather Colquhoun",
+          "Danielle Levac",
+          "David Moher",
+          "Micah D.J. Peters",
+          "Tanya Horsley",
+          "Laura Weeks",
+          "Susanne Hempel",
+          "Elie A. Akl",
+          "Christine Chang",
+          "Jessie McGowan",
+          "Lesley Stewart",
+          "Lisa Hartling",
+          "Adrian Aldcroft",
+          "Michael G. Wilson",
+          "Chantelle Garritty",
+          "Simon Lewin",
+          "Christina M. Godfrey",
+          "Marilyn T. Macdonald",
+          "Etienne V. Langlois",
+          "Karla Soares-Weiser",
+          "Jo Moriarty",
+          "Tammy Clifford",
+          "Özge Tunçalp",
+          "Sharon E. Straus"
+        ],
+        "authors_structured": [
+          {
+            "family": "Tricco",
+            "given": "Andrea C."
+          },
+          {
+            "family": "Lillie",
+            "given": "Erin"
+          },
+          {
+            "family": "Zarin",
+            "given": "Wasifa"
+          },
+          {
+            "family": "O'Brien",
+            "given": "Kelly K."
+          },
+          {
+            "family": "Colquhoun",
+            "given": "Heather"
+          },
+          {
+            "family": "Levac",
+            "given": "Danielle"
+          },
+          {
+            "family": "Moher",
+            "given": "David"
+          },
+          {
+            "family": "Peters",
+            "given": "Micah D.J."
+          },
+          {
+            "family": "Horsley",
+            "given": "Tanya"
+          },
+          {
+            "family": "Weeks",
+            "given": "Laura"
+          },
+          {
+            "family": "Hempel",
+            "given": "Susanne"
+          },
+          {
+            "family": "Akl",
+            "given": "Elie A."
+          },
+          {
+            "family": "Chang",
+            "given": "Christine"
+          },
+          {
+            "family": "McGowan",
+            "given": "Jessie"
+          },
+          {
+            "family": "Stewart",
+            "given": "Lesley"
+          },
+          {
+            "family": "Hartling",
+            "given": "Lisa"
+          },
+          {
+            "family": "Aldcroft",
+            "given": "Adrian"
+          },
+          {
+            "family": "Wilson",
+            "given": "Michael G."
+          },
+          {
+            "family": "Garritty",
+            "given": "Chantelle"
+          },
+          {
+            "family": "Lewin",
+            "given": "Simon"
+          },
+          {
+            "family": "Godfrey",
+            "given": "Christina M."
+          },
+          {
+            "family": "Macdonald",
+            "given": "Marilyn T."
+          },
+          {
+            "family": "Langlois",
+            "given": "Etienne V."
+          },
+          {
+            "family": "Soares-Weiser",
+            "given": "Karla"
+          },
+          {
+            "family": "Moriarty",
+            "given": "Jo"
+          },
+          {
+            "family": "Clifford",
+            "given": "Tammy"
+          },
+          {
+            "family": "Tunçalp",
+            "given": "Özge"
+          },
+          {
+            "family": "Straus",
+            "given": "Sharon E."
+          }
+        ],
+        "doi": "10.7326/m18-0850",
+        "issue": "7",
+        "journal": "Annals of Internal Medicine",
+        "pages": "467-473",
+        "publisher": "American College of Physicians",
+        "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation",
+        "type": "journal-article",
+        "volume": "169",
+        "year": 2018
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Tricco, A. C., Lillie, E., Zarin, W., O’Brien, K. K., Colquhoun, H., Levac, D., Moher, D., Peters, M. D. J., Horsley, T., Weeks, L., Hempel, S., Akl, E. A., Chang, C., McGowan, J., Stewart, L., Hartling, L., Aldcroft, A., Wilson, M. G., Garritty, C., … Straus, S. E. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine, 169(7), 467–473. https://doi.org/10.7326/M18-0850"
+    },
+    {
+      "doi": "10.1111/phn.13299",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Anggi Lukman Wicaksana",
+          "Nuzul Sri Hertanti"
+        ],
+        "authors_structured": [
+          {
+            "family": "Wicaksana",
+            "given": "Anggi Lukman"
+          },
+          {
+            "family": "Hertanti",
+            "given": "Nuzul Sri"
+          }
+        ],
+        "doi": "10.1111/phn.13299",
+        "issue": "3",
+        "journal": "Public Health Nursing",
+        "pages": "487-502",
+        "publisher": "Wiley",
+        "title": "A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions",
+        "type": "journal-article",
+        "volume": "41",
+        "year": 2024
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Wicaksana, A. L., & Hertanti, N. S. (2024). A scoping review of Islamic pilgrimage to Mecca: Mapping the health concerns and proposed solutions. Public Health Nursing, 41(3), 487–502. https://doi.org/10.1111/phn.13299"
+    },
+    {
+      "doi": "10.1016/s01406736(16)30893-5",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Yezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016a). The Hajj health requirements: Changing a mindset. The Lancet, 388(10039), 25–26. https://doi.org/10.1016/S01406736(16)30893-5"
+    },
+    {
+      "doi": "10.1016/s01406736(16)00505-5",
+      "doi_source": "printed",
+      "resolved": false,
+      "source": "pdf",
+      "text": "Yezli, S., Alotaibi, B. M., & Saeed, A. A. B. (2016b). The Hajj Health Requirements: Time for a serious review? The Lancet, 387(10021), 845–846. https://doi.org/10.1016/S01406736(16)00505-5"
+    },
+    {
+      "doi": "10.3390/ijerph18031155",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Saber Yezli",
+          "Abdulaziz Mushi",
+          "Yasir Almuzaini",
+          "Bander Balkhi",
+          "Yara Yassin",
+          "Anas Khan"
+        ],
+        "authors_structured": [
+          {
+            "family": "Yezli",
+            "given": "Saber"
+          },
+          {
+            "family": "Mushi",
+            "given": "Abdulaziz"
+          },
+          {
+            "family": "Almuzaini",
+            "given": "Yasir"
+          },
+          {
+            "family": "Balkhi",
+            "given": "Bander"
+          },
+          {
+            "family": "Yassin",
+            "given": "Yara"
+          },
+          {
+            "family": "Khan",
+            "given": "Anas"
+          }
+        ],
+        "doi": "10.3390/ijerph18031155",
+        "issue": "3",
+        "journal": "International Journal of Environmental Research and Public Health",
+        "pages": "1155",
+        "publisher": "MDPI AG",
+        "title": "Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review",
+        "type": "journal-article",
+        "volume": "18",
+        "year": 2021
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Yezli, S., Mushi, A., Almuzaini, Y., Balkhi, B., Yassin, Y., & Khan, A. (2021). Prevalence of Diabetes and Hypertension among Hajj Pilgrims: A Systematic Review. International Journal of Environmental Research and Public Health, 18(3), 1155. https://doi.org/10.3390/ijerph18031155"
+    },
+    {
+      "doi": "10.1186/s12889-019-7357-1",
+      "doi_source": "printed",
+      "metadata": {
+        "authors": [
+          "Yinxia Zhang",
+          "Fangfang Shi",
+          "Zhanbiao Yu",
+          "Aimin Yang",
+          "Maolan Zeng",
+          "Jiaoyue Wang",
+          "Haiping Yin",
+          "Benzhong Zhang",
+          "Xiao Ma"
+        ],
+        "authors_structured": [
+          {
+            "family": "Zhang",
+            "given": "Yinxia"
+          },
+          {
+            "family": "Shi",
+            "given": "Fangfang"
+          },
+          {
+            "family": "Yu",
+            "given": "Zhanbiao"
+          },
+          {
+            "family": "Yang",
+            "given": "Aimin"
+          },
+          {
+            "family": "Zeng",
+            "given": "Maolan"
+          },
+          {
+            "family": "Wang",
+            "given": "Jiaoyue"
+          },
+          {
+            "family": "Yin",
+            "given": "Haiping"
+          },
+          {
+            "family": "Zhang",
+            "given": "Benzhong"
+          },
+          {
+            "family": "Ma",
+            "given": "Xiao"
+          }
+        ],
+        "doi": "10.1186/s12889-019-7357-1",
+        "issue": "1",
+        "journal": "BMC Public Health",
+        "pages": null,
+        "publisher": "Springer Science and Business Media LLC",
+        "title": "A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensin-aldosterone system in Chinese hui pilgrims to hajj",
+        "type": "journal-article",
+        "volume": "19",
+        "year": 2019
+      },
+      "resolved": true,
+      "source": "pdf",
+      "text": "Zhang, Y., Shi, F., Yu, Z., Yang, A., Zeng, M., Wang, J., Yin, H., Zhang, B., & Ma, X. (2019). A cross-sectional study on factors associated with hypertension and genetic polymorphisms of renin-angiotensinaldosterone system in Chinese hui pilgrims to hajj. BMC Public Health, 19(1), 1223. https://doi.org/10.1186/s12889-019-7357-1"
+    }
+  ],
+  "references_parser": 2,
+  "related_works": [
+    "W3047900527",
+    "W4405402820",
+    "W4366331296",
+    "W7152436544",
+    "W2009007957",
+    "W4388189368",
+    "W2960629711",
+    "W3124846740",
+    "W2184598770",
+    "W4409049434"
+  ],
+  "slug": "cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026",
+  "subfield": "Public Health, Environmental and Occupational Health",
+  "title": "Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics",
+  "topics": [
+    "Travel-related health issues",
+    "Religious Tourism and Spaces",
+    "Cardiovascular Health and Risk Factors"
+  ],
+  "type": "article",
+  "updated": "2027-01-01T08:19:34Z",
+  "volume": "20",
+  "year": 2026
+}

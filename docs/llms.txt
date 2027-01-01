@@ -3,7 +3,7 @@
 > Open repository of peer-reviewed journal articles by Muhammad Hamza Mubarak (Faculty of Medicine, Universitas Islam Indonesia), with full metadata, abstracts, open-access PDFs, references and machine-readable citation data.
 
 Author: Muhammad Hamza Mubarak (ORCID ), Faculty of Medicine, Universitas Islam Indonesia.
-All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12-31.
+All metadata is CC0. Cite the published version of record (DOI). Updated 2027-01-01.
 
 ## Data
 
@@ -13,6 +13,7 @@ All metadata is CC0. Cite the published version of record (DOI). Updated 2026-12
 
 ## Articles
 
+- [Cardiovascular Disease Burden Among Hajj Pilgrims from Asian Source Countries: A Scoping Review of Prevalence, Risk-Factor Profiles, Mortality Fractions, and Pre-Departure Screening Ethics](https://hamza-mubk.github.io/Journal-Repository/articles/cardiovascular-disease-burden-among-hajj-pilgrims-from-asian-2026/index.md): Muhammad Hamza Mubarak, Yaltafit Abror Jeem. Holistik Jurnal Kesehatan, 31 December 2026. DOI 10.33024/hjk.v20i10.29035
 - [The Role of Biologics and Bone Graft Substitutes in Spinal Fusion: Current Evidence and Future Directions](https://hamza-mubk.github.io/Journal-Repository/articles/role-biologics-bone-graft-substitutes-spinal-fusion-current-2026/index.md): Muhammad Hamza Mubarak, M. Mubarak Ali, Muhammad Hammad Mubarak. International Journal of Clinical Science and Medical Research, 18 June 2026. DOI 10.55677/ijcsmr/v6i6-10/2026
 - [Artificial Intelligence in Neuro-Oncology: A Review of Radiomics and Machine Learning for Predicting Glioma Molecular Profiles](https://hamza-mubk.github.io/Journal-Repository/articles/artificial-intelligence-neuro-oncology-review-radiomics-machine-learning-2026/index.md): Muhammad Hamza Mubarak, Muhammad Waleed. International Journal of Clinical Science and Medical Research, 18 June 2026. DOI 10.55677/ijcsmr/v6i6-11/2026
 - [Impact of High Sugar Intake on KRAS-Mediated Pancreatic Carcinogenesis in Diabetes Mellitus](https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/index.md): Muhammad Salman Asghar, Muhammad Hamza Mubarak, Muhammad Hammad Mubarak. International Journal of Clinical Science and Medical Research, 11 June 2026. DOI 10.55677/ijcsmr/v6i6-08/2026

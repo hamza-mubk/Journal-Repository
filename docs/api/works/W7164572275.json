@@ -521,22 +521,6 @@
     },
     {
       "authors": [
-        "Katsuhiko Sato",
-        "Hayato Hikita",
-        "Yuta Myojin",
-        "Kenji Fukumoto",
-        "Kazuhiro Murai",
-        "Sadatsugu Sakane",
-        "et al."
-      ],
-      "doi": "10.1371/journal.pone.0235573",
-      "journal": "PLoS ONE",
-      "openalex_id": "W3039928036",
-      "title": "Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels",
-      "year": 2020
-    },
-    {
-      "authors": [
         "Jiyoung Ahn",
         "Marilie D. Gammon",
         "Regina M. Santella",
@@ -550,6 +534,22 @@
       "openalex_id": "W2052284041",
       "title": "No Association Between Glutathione Peroxidase Pro198Leu Polymorphism and Breast Cancer Risk",
       "year": 2005
+    },
+    {
+      "authors": [
+        "Katsuhiko Sato",
+        "Hayato Hikita",
+        "Yuta Myojin",
+        "Kenji Fukumoto",
+        "Kazuhiro Murai",
+        "Sadatsugu Sakane",
+        "et al."
+      ],
+      "doi": "10.1371/journal.pone.0235573",
+      "journal": "PLoS ONE",
+      "openalex_id": "W3039928036",
+      "title": "Hyperglycemia enhances pancreatic cancer progression accompanied by elevations in phosphorylated STAT3 and MYC levels",
+      "year": 2020
     },
     {
       "authors": [
@@ -3300,7 +3300,7 @@
     "Cancer, Lipids, and Metabolism"
   ],
   "type": "article",
-  "updated": "2026-12-30T07:55:03Z",
+  "updated": "2027-01-01T08:19:34Z",
   "volume": "6",
   "year": 2026,
   "page_url": "https://hamza-mubk.github.io/Journal-Repository/articles/impact-high-sugar-intake-kras-mediated-pancreatic-carcinogenesis-2026/",

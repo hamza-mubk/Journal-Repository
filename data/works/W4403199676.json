@@ -441,6 +441,19 @@
     },
     {
       "authors": [
+        "Chia-Yu Chou",
+        "Tzu-Tsen Shen",
+        "Wen‐Ching Wang",
+        "Ming‐Ping Wu"
+      ],
+      "doi": "10.1016/j.tjog.2023.11.012",
+      "journal": "Taiwanese Journal of Obstetrics and Gynecology",
+      "openalex_id": "W4400576953",
+      "title": "Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures",
+      "year": 2024
+    },
+    {
+      "authors": [
         "Jia Cao",
         "Dan Liu",
         "Shiyun Zhao",
@@ -510,19 +523,6 @@
       "openalex_id": "W4322503294",
       "title": "Giant Juvenile Fibroadenoma: Case Report and Review of the Literature",
       "year": 2023
-    },
-    {
-      "authors": [
-        "Chia-Yu Chou",
-        "Tzu-Tsen Shen",
-        "Wen‐Ching Wang",
-        "Ming‐Ping Wu"
-      ],
-      "doi": "10.1016/j.tjog.2023.11.012",
-      "journal": "Taiwanese Journal of Obstetrics and Gynecology",
-      "openalex_id": "W4400576953",
-      "title": "Favorable breast cancer mortality-to-incidence ratios of countries with good human development index rankings and high health expenditures",
-      "year": 2024
     },
     {
       "authors": [
@@ -3205,7 +3205,7 @@
     "Breast Cancer Treatment Studies"
   ],
   "type": "article",
-  "updated": "2026-12-31T07:57:47Z",
+  "updated": "2027-01-01T08:19:34Z",
   "volume": "1",
   "year": 2024
 }
